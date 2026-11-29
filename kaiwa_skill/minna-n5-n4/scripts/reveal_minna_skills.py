@@ -83,6 +83,17 @@ def capture_reveal(page, number, family, entry, interval_ms=3800, probe_only=Fal
         return len(ids), len(items)
     visit(page, entry["url"], interval_ms)
     page.wait_for_function("typeof window.VnjpAnswer?.reveal === 'function'", timeout=10000)
+    selector, attr, _ = EXERCISES[family]
+    live = page.locator(selector)
+    live.first.wait_for(state="attached", timeout=12000)
+    live_ids = set(live.evaluate_all(
+        "(items, cfg) => items.filter(el => el.querySelector(cfg.control))"
+        ".map(el => el.getAttribute(cfg.attr))",
+        {"control": CONTROLS[family], "attr": attr},
+    ))
+    pending = [key for key in pending if key in live_ids]
+    if not pending:
+        return len(ids), len(items)
     source = None if probe_only or observed_sources is None else observed_sources.get(family)
     if not source:
         first = pending.pop(0)
