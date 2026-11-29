@@ -130,7 +130,7 @@ Có 16 tình huống, từ lúc bạn khen một thành viên sau việc khó đ
 
 ###### → Hôm nay chị đã kiểm lại ngay chỗ điều kiện không khớp. Nhờ vậy ta đã không trả lời khách trên một giả định sai.
 
-**2. Làm rõ vì sao bạn khen.** Nối tiếp tình huống 1. Hana tưởng bạn khen vì chị đã ở lại muộn. Bạn nhận ra mình nói chưa rõ và giải thích lời khen nhắm vào cách chị xử lý khi thấy điều kiện không khớp. Khi Hana nói lần sau không cần cố ở lại, bạn đồng ý và nhờ chị báo sớm nếu thiếu thời gian.
+**2. Làm rõ vì sao bạn khen.** Nối tiếp tình huống 1. Hana tưởng bạn khen vì chị đã ở lại làm muộn. Bạn giải thích rằng mình khen quyết định dừng lại để kiểm chỗ điều kiện không khớp, như trong lời khen ở tình huống 1. Hana yên tâm vì lần sau chị không cần cố ở lại muộn, còn bạn nhờ chị báo sớm nếu thiếu thời gian.
 
 ##### 伝わり方が悪かったですね。
 
@@ -154,7 +154,7 @@ Có 16 tình huống, từ lúc bạn khen một thành viên sau việc khó đ
 
 ### Ghi nhận người làm việc phía sau
 
-**5. Cảm ơn người chuẩn bị số liệu.** Bạn nói với Yuki rằng nhóm trả lời được câu hỏi nhờ chị đã kiểm cả xuất xứ của các con số. Bạn cảm ơn chị vì còn kèm lịch sử thay đổi. Chị vui vì phần việc phía sau được nhắc tới.
+**5. Cảm ơn người chuẩn bị số liệu.** Bạn nói với Yuki rằng nhóm trả lời được câu hỏi nhờ chị đã kiểm cả xuất xứ của các con số. Chị vui vì phần việc phía sau được nhắc tới. Bạn nói thêm là phần lịch sử thay đổi chị kèm theo cũng giúp ích nhiều.
 
 ##### 今日の説明で使った数字は、ユキさんが出所まで確認してくれました。質問に答えられたのは、その準備のおかげです。
 
@@ -218,13 +218,13 @@ Có 16 tình huống, từ lúc bạn khen một thành viên sau việc khó đ
 
 ###### → Tôi hiểu. Sau tiệc tôi cảm ơn riêng chị được không?
 
-**15. Cảm ơn riêng sau buổi tiệc.** Nối tiếp tình huống 14. Bạn nói với Yuki rằng mình đã cảm ơn chung mà không nêu tên chị. Khi gặp riêng, bạn cảm ơn chị đã sắp xếp cả lịch sử thay đổi của tài liệu. Yuki vui vì phần việc ấy được nhìn nhận và vì bạn đã hỏi trước ý chị.
+**15. Cảm ơn riêng sau buổi tiệc.** Nối tiếp tình huống 14. Gặp riêng Yuki sau tiệc, bạn nói mình đã cảm ơn chung mà không nêu tên chị. Bạn cảm ơn chị đã sắp xếp cả lịch sử thay đổi của tài liệu. Yuki vui vì phần việc ấy được nhìn nhận và vì bạn đã hỏi trước ý chị.
 
 ##### 今日は名前を出さずにお礼を伝えました。改めて、資料の変更履歴まで整えてくれてありがとうございました。
 
 ###### → Hôm nay tôi đã cảm ơn chung mà không nêu tên chị. Một lần nữa, cảm ơn chị đã sắp xếp cả lịch sử thay đổi của tài liệu.
 
-**16. Hỏi khách còn cần hỗ trợ gì.** Nối tiếp tình huống 13. Sau tiệc, bạn hỏi Hana còn việc gì liên quan đến hỗ trợ khách. Chị muốn theo dõi câu hỏi của những người dùng quy trình mới tới tuần sau. Chị đồng ý với đề xuất nhận câu hỏi trước và chuyển cho bạn những việc cần quyết định.
+**16. Hỏi Hana về phần hỗ trợ khách còn lại.** Nối tiếp tình huống 13. Sau tiệc, bạn hỏi Hana còn việc gì liên quan đến hỗ trợ khách. Chị muốn theo dõi câu hỏi của những người dùng quy trình mới tới tuần sau. Chị đồng ý với đề xuất nhận câu hỏi trước và chuyển cho bạn những việc cần quyết định.
 
 ##### 分かりました。質問の窓口はハナさん、判断が必要な件は私に上げてもらう形でどうでしょう。
 
