@@ -71,6 +71,8 @@
 | S-066 | đạt | 0 | 1 | 0 |  |
 | S-067 | đạt | 0 | 0 | 0 |  |
 | S-068 | đạt | 0 | 1 | 0 |  |
+| S-069 | đạt | 0 | 1 | 0 |  |
+| S-070 | đạt | 0 | 0 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -137,6 +139,10 @@
 | T-064 | đạt | 0 | 1 | 0 |  |
 | T-065 | đạt | 0 | 0 | 0 |  |
 | T-066 | đạt | 0 | 1 | 1 |  |
+| T-067 | đạt | 0 | 1 | 0 |  |
+| T-068 | đạt | 0 | 0 | 1 |  |
+| T-069 | đạt | 0 | 0 | 0 |  |
+| T-070 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -189,6 +195,7 @@
 | H-050 | đạt | 0 | 2 | 0 |  |
 | H-051 | đạt | 0 | 1 | 0 |  |
 | H-052 | đạt | 0 | 2 | 0 |  |
+| H-053 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
 
@@ -616,6 +623,18 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Tình huống (dòng 218):** Cảnh 9 dùng một giờ chiều để báo lúc mình rảnh và vẫn chờ người phụ trách báo lại. V11 đặt cảnh 10 và 12 sau khi người phụ trách đã nhờ tới ca chiều. Cảnh 11 là ghé trước ca sáng chỉ để bàn giao. Mô tả rút gọn có thể khiến nhiều nhánh đọc như một lần tới theo giờ tự đề xuất. Gợi ý: Có thể nhắc người phụ trách đã nhắn gọi bạn tới ca chiều ở cảnh 10 và 12. Ở cảnh 11, nêu bạn chỉ ghé trước ca sáng để giao bản đồ.
+
+## S-069
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 116):** ‘Ở quán này’ được giữ nguyên từ bản Việt V11 và phù hợp bối cảnh. Trong chính ví dụ dạy だけ, お茶だけ giới hạn hoạt động đã hẹn, còn câu Nhật không nêu nơi chốn. Cụm thêm có thể làm mờ phạm vi mà mục ngữ pháp đang minh họa. Gợi ý: Có thể dùng ‘Mình chỉ hẹn uống nước thôi ạ’ ở cả mục ngữ pháp lẫn cảnh 15, ghi lý do điều chỉnh bản Việt trong sources.json. Giữ địa điểm trong phần mô tả nếu cần.
+
+## S-070
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
 
 ## T-001
 
@@ -1049,6 +1068,30 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Tình huống (dòng 297):** Trạng ngữ ‘Sau một buổi gặp nữa’ dễ được hiểu là áp dụng cho cả việc nghe thông tin. Trong V11, Mai nghe thông tin ngay trong buổi gặp và sau đó mới gọi Kato. Gợi ý: Tách mốc nghe trong buổi gặp và mốc gọi Kato sau đó.
 - **Ghi chú · Bám chủ đề (dòng 1):** Check báo H1 khác chữ ‘chặng nghỉ nghề’ trong V10. H1 dùng ‘khoảng nghỉ nghề’ cùng nghĩa để phù hợp quy tắc về từ dùng trong nội dung người học đọc. Tên V10 nguyên văn có trong metadata và lý do đổi đã được ghi trong hồ sơ nguồn. Gợi ý: Giữ cách gọi hiện tại trong H1.
 
+## T-067
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tổng kết, nhất quán (dòng 251):** Mốc 9 giờ 15 khớp V11 ở cảnh 15 và bài đã ghi đúng cảnh gốc là 11. Ngay phía trên, cảnh 14 đã xác nhận 10 giờ cùng ngày tại cùng lễ tân. Khi đọc liền, người học có thể tưởng cảnh 15 tiếp tục cuộc gọi đổi giờ vừa xong. Gợi ý: Nêu rõ đây là một nhánh khác nối từ tình huống 11, trong đó giờ có mặt trong hướng dẫn vẫn là 9 giờ 15.
+
+## T-068
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Ghi chú · Bám chủ đề (dòng 7):** Trọng tâm V10 có người phụ trách hành chính, còn 12 cảnh V11 không có vai này. Bài dùng các đầu mối thực sự xuất hiện trong hội thoại và giữ đúng vai Tanaka, kho, trưởng nhóm và người hướng dẫn. Gợi ý: Giữ cách phân vai trong bài.
+
+## T-069
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-070
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 47):** Câu Việt truyền được việc cần nhờ nhưng dễ nghe như yêu cầu trực tiếp. Mục này đang đối chiếu câu hỏi てもらえる với てくれると助かる, trong đó Kimura nói đặt tám bộ lên bàn sẽ giúp mình. Gợi ý: Có thể dịch “Ừ, cậu đặt tám bộ lên bàn là giúp được tớ rồi. Một bộ dự phòng thì tớ tự mang.”
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1390,3 +1433,11 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 31):** Câu trước đã xác định Mai là bạn của Yuna, nhưng bản dịch câu chứa 友人として không nói rõ Mai gửi lời chúc với tư cách đó. Đây là điểm đang được minh họa. Dòng 271 lặp bản dịch này. Gợi ý: Có thể viết ‘Với tư cách bạn của Yuna, tôi xin gửi vài lời chúc mừng hai bạn’ ở cả hai chỗ.
 - **Nên xem · Mẫu ngữ pháp (dòng 131):** Các bản dịch 一つだけ và 一文だけ ở dòng 131, 135 và bản lặp 175, 265 có số lượng nhưng làm nhẹ ý chủ động giới hạn phần nói. Đây là chức năng đang dạy trong mục だけ, khi người điều phối rút thời lượng. Gợi ý: Có thể dùng ‘tôi sẽ chỉ kể một kỷ niệm’ và ‘tôi sẽ chỉ nói một câu’ ở các bản dịch tương ứng.
+
+## H-053
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 393):** お名前を挙げてよいか hỏi liệu MC có được nêu tên Aki hay không. Bản dịch có thể khiến người đọc hiểu Aki là người sẽ nêu tên. Phần mô tả ngay trên giữ đúng ý xin phép. Gợi ý: Dịch “Anh đã xác nhận với chị ấy xem tôi có được nêu tên chị ấy không ạ?”.
+- **Nên xem · Tình huống (dòng 415):** 会場と進行を支えてくれた ghi nhận Haru hỗ trợ địa điểm và chương trình. Chữ “điều phối” đứng riêng có thể làm mờ vai giữ nhịp của Mai mà Haru cảm ơn ở lượt sau. Gợi ý: Viết “cảm ơn Haru đã lo địa điểm và hỗ trợ chương trình” để giữ rõ phần việc của hai người.
+- **Nên xem · Tình huống (dòng 425):** 入口のそば xác định chỗ hẹn cụ thể là gần cửa vào. “Ở đây” phụ thuộc người đọc biết hai người đang đứng đâu. Phần mô tả đã có địa điểm đúng. Gợi ý: Dịch “Trong lúc kiểm, chị đợi một chút ở gần cửa vào giúp tôi nhé?”.

@@ -1,0 +1,622 @@
+{
+  "code": "H-053",
+  "stage_uid": "7b2bec88-c40f-545d-af47-1ef69cf6dcef",
+  "title": "Dẫn chương trình và điều phối sự kiện công ty",
+  "level": "Thượng",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/H-053/dialogues.json",
+    "v11_sha256": "04d4708f9c3e6d75287ab09d60667f348acc68d32646953f67caf2a01fbec3e3",
+    "v13": "kaiwa_skill/planning/v13/stages/H-053/shadowing.json",
+    "v13_sha256": "c243e98e5308c4380c7694b0a32a0f6e4b3c174ec23276911f638c017ebfd358",
+    "bai_giang_sha256": "6a976e6ec19f851e9e1fe1bd16c5ada56f6c15cf1b64877a451844eb30d3602a"
+  },
+  "examples": [
+    {
+      "ja": "承知しました。原稿の「佐藤課長」を直します。ご本人にも、読み方と役職を開会前に確認してよろしいですか。",
+      "vi": "Tôi hiểu. Tôi sửa “trưởng phòng Sato” trong bản dẫn. Trước giờ mở tôi kiểm cách đọc tên và chức danh với chính anh ấy được chứ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fd2fb2e7-8c56-5b42-bb2e-fc3316da0340",
+        "turn": 2
+      },
+      "source_vi": "Tôi hiểu. Tôi sửa “trưởng phòng Sato” trong bản dẫn. Trước giờ mở tôi kiểm lại tên và chức danh với chính anh ấy được chứ?",
+      "vi_note": "読み方 là cách đọc tên. Giữ ý xin xác nhận trực tiếp với người được giới thiệu trước giờ mở."
+    },
+    {
+      "ja": "リンさん、紹介ではお名前と配属先だけお伝えします。前職やご家族のことは話しません。これでよろしいですか。",
+      "vi": "Linh, tôi sẽ chỉ giới thiệu tên và nhóm chị tham gia. Tôi không nhắc công việc cũ hay gia đình. Vậy được chứ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dc21a0b7-c567-534b-aac4-a2ee61158c36",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "続いて、田中さんから今年の振り返りを二、三分でお話しいただきます。田中さん、お願いいたします。",
+      "vi": "Tiếp theo, xin mời anh Tanaka nhìn lại năm vừa qua trong hai ba phút. Xin mời anh.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fc5069bb-02a7-5b19-b505-e5ed42d1cbf3",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "続いて、企画チームに加わったリンさんから、一言ご挨拶をいただきます。リンさん、お願いします。",
+      "vi": "Tiếp theo, xin mời chị Linh, thành viên mới của nhóm kế hoạch, chào mọi người vài lời.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "df9579ea-0215-5a8f-bb9e-0b3067a9f228",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "続いて、企画部の佐藤部長から、今回の試用で見えた点をお話しいただきます。佐藤部長、お願いいたします。",
+      "vi": "Tiếp theo, xin mời trưởng bộ phận kế hoạch Sato chia sẻ điều rút ra từ đợt dùng thử. Xin mời anh.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dfc18368-6acd-5a9c-87f8-a823ee16c62e",
+        "turn": 1
+      },
+      "source_vi": "Tiếp theo, xin mời trưởng bộ phận Sato của phòng kế hoạch chia sẻ điều rút ra từ đợt dùng thử. Xin mời anh.",
+      "vi_note": "企画部の佐藤部長 chỉ chức danh trưởng bộ phận kế hoạch; giữ khác biệt với 企画課の佐藤課長 ở cảnh 2."
+    },
+    {
+      "ja": "ここからは交流の時間です。アキさん、試用で分かったことについて聞きたい方がいらしたら、少しお話しいただけますか。",
+      "vi": "Giờ là phần giao lưu. Aki, nếu có người muốn hỏi điều nhóm học được khi dùng thử, chị có thể trò chuyện một chút không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "10361c6c-dde8-5de4-8f29-d563fefcf39e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "少しよろしいですか。サポートチームには日頃から支えていただいています。ここでは、今回どんな仕事をしてくださったかお話しいただけますか。",
+      "vi": "Cho tôi xen một chút ạ. Nhóm hỗ trợ vẫn luôn giúp đỡ chúng ta. Anh có thể nói cụ thể lần này họ đã giúp những việc gì không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ba6735b5-f4cc-5d44-89e4-9660ab46fc5d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お願いします。冒頭の挨拶は三分以内でお願いします。",
+      "vi": "Nhờ chị. Phần mở đầu nói tối đa ba phút giúp tôi nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8a7702e8-af81-501d-99ac-63f348d4455a",
+        "turn": 4
+      },
+      "source_vi": "Nhờ chị. Phần mở đầu nói trong ba phút giúp tôi nhé.",
+      "vi_note": "三分以内 nêu mức tối đa ba phút, gồm cả mốc ba phút."
+    },
+    {
+      "ja": "皆さん、次のご案内の前に進行を確認します。二分ほどお待ちください。",
+      "vi": "Mọi người, trước phần tiếp theo tôi xin kiểm lại chương trình. Xin đợi khoảng hai phút.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "08c74497-cd17-5211-9bc3-181c9cd684f4",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "大きな変更は私に確認してください。二、三分のつなぎなら幹事のハルと相談して進めてください。",
+      "vi": "Đổi lớn thì hỏi tôi. Nếu chỉ lấp hai ba phút, chị bàn với Haru rồi xử lý.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1461dc3-9c35-5477-bc2f-83be798fc785",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。少し延びたら、終わりの一文を待ってから私が次の案内を短くします。",
+      "vi": "Vâng. Nếu quá một chút, tôi chờ hết câu cuối rồi rút ngắn phần dẫn tiếp theo.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "97587834-9589-5ee7-bc53-a83d6575516d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私から決定をお伝えしたわけではありません。田中さんがこれから話す予定、とご案内しただけです。",
+      "vi": "Tôi chưa công bố quyết định nào. Tôi chỉ báo lát nữa anh Tanaka sẽ trình bày.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e2ec0b07-3d6d-51a9-96d8-aa670ec9e22c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、確かめてからマイクでご紹介します。",
+      "vi": "Vậy tôi xác nhận xong mới giới thiệu qua mic.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fd2fb2e7-8c56-5b42-bb2e-fc3316da0340",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。後ろの方にはまだ案内が届いていないので、直るまでは進めません。",
+      "vi": "Tôi hiểu. Người ngồi sau chưa nghe được, tôi sẽ chưa chuyển phần cho tới khi âm thanh ổn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1c113ae-1ec3-50fb-afab-7befacf7faec",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ご挨拶はここまでです。ここからは交流の時間です。席を離れて、ほかのチームの方ともお話しください。",
+      "vi": "Phần chào đầu năm đến đây là xong. Giờ là lúc giao lưu. Mọi người có thể rời chỗ và trò chuyện với nhóm khác.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "76408513-6f3d-5204-94c1-71919edd5441",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "佐藤部長、具体的なお話をありがとうございました。ご質問のある方は、交流の時間に佐藤部長に直接お尋ねください。では、ここから交流の時間です。",
+      "vi": "Cảm ơn trưởng bộ phận Sato về phần trình bày cụ thể. Ai có câu hỏi có thể hỏi trực tiếp anh Sato trong phần giao lưu. Bây giờ xin chuyển sang giao lưu.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "59d3872a-22ab-532c-a530-f36baf7dca9b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "皆さん、本日はお集まりいただきありがとうございます。司会のマイです。今年、現場を支えてくださった方々と、今日の準備をしてくださった皆さんに、まず感謝をお伝えします。この後、田中さんから一年の振り返りを伺い、その後は皆さんでゆっくりお話しください。",
+      "vi": "Xin cảm ơn mọi người đã có mặt. Tôi là Mai, dẫn chương trình hôm nay. Trước hết xin cảm ơn những người đã hỗ trợ công việc tại hiện trường suốt năm và những người chuẩn bị buổi gặp này. Sau đây mời anh Tanaka nhìn lại năm vừa qua; sau đó mọi người cùng trò chuyện thoải mái.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "21777596-7a14-5a87-ad0b-663bc377c668",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。今年は新しい窓口を始め、慣れるまで皆さんに負担をかけました。支えてくださってありがとう。",
+      "vi": "Cảm ơn. Năm nay chúng ta mở một đầu mối mới, thời gian đầu mọi người phải gánh thêm việc. Cảm ơn mọi người đã hỗ trợ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fc5069bb-02a7-5b19-b505-e5ed42d1cbf3",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "アキさん、先ほどマイクで「あきこさん」と呼んでしまいました。お名前を間違えて、申し訳ありません。会場でも言い直した方がいいですか。",
+      "vi": "Aki, lúc nãy tôi gọi nhầm chị thành “Akiko” qua mic. Tôi xin lỗi vì đọc sai tên. Tôi nên đính chính trước cả phòng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "11894597-0128-5f93-8db7-debb53c8e44a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。報告メールの表記を直して、送る前にもう一度確認します。",
+      "vi": "Tôi hiểu. Tôi sửa tên trong email tổng kết và kiểm thêm một lần trước khi gửi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "11894597-0128-5f93-8db7-debb53c8e44a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "田中さん、今年の忘年会で、冒頭に何を一番伝えたいですか。",
+      "vi": "Anh Tanaka, mở đầu tiệc cuối năm anh muốn nhấn điều gì nhất?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8a7702e8-af81-501d-99ac-63f348d4455a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "挨拶の順番と、紹介するときの役職を確認したいです。",
+      "vi": "Tôi muốn xác nhận thứ tự phát biểu và chức danh khi giới thiệu.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dd84e3e6-5d23-58e2-9bd0-36d2fcfdb5b7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。挨拶を飛ばす判断は田中さん、短いつなぎはハルさんと確認します。",
+      "vi": "Tôi rõ rồi. Bỏ hẳn một lời phát biểu thì anh quyết; nối ngắn thì tôi hỏi Haru.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1461dc3-9c35-5477-bc2f-83be798fc785",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "各挨拶は三分です。残り三十秒で私が横からカードを見せ、終わったら次へつないでいいですか。",
+      "vi": "Mỗi bài nói ba phút. Khi còn 30 giây, tôi sẽ giơ thẻ từ bên cạnh. Đợi người nói kết thúc rồi tôi chuyển phần, được chứ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "97587834-9589-5ee7-bc53-a83d6575516d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "皆さん、あけましておめでとうございます。本日の司会を務めるマイです。今日は新年のご挨拶と、顔を合わせて話す時間を設けています。",
+      "vi": "Xin chúc mừng năm mới. Tôi là Mai, dẫn buổi hôm nay. Chúng ta sẽ chào năm mới và có thời gian gặp gỡ, trò chuyện.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49bdb43e-388f-5e45-a10b-c3f8e0060b3d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日はコアさんが別のチームへ移る前に、皆さんでお礼を伝える会です。コアさんは毎月の案内文を読み直し、数字の誤りを何度も見つけてくださいました。",
+      "vi": "Hôm nay chúng ta cùng cảm ơn anh Khoa trước khi anh chuyển sang nhóm khác. Anh đã đọc lại bản thông báo hằng tháng và nhiều lần phát hiện số liệu sai.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "645e58e8-17e6-5859-809d-0ddcbb169304",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "もちろんです。一言で十分です。では、今よろしいですか。",
+      "vi": "Tất nhiên, vài lời là đủ rồi ạ. Anh phát biểu ngay bây giờ được chứ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "70c79cee-a365-53ba-aa06-9bde72571ac3",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "コアさん、これまで案内文の確認をありがとうございました。来月からは私が原稿の窓口になり、数字は企画チームと照合します。",
+      "vi": "Anh Khoa, cảm ơn anh đã kiểm bản thông báo tới nay. Từ tháng sau tôi nhận bản thảo, phần số liệu sẽ đối chiếu với nhóm kế hoạch.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aa639ff9-784e-56be-9278-6a0c82ea0a5d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では「一部署で試用開始」と紹介し、今後の予定はアキさんご本人からお願いします。",
+      "vi": "Vậy tôi giới thiệu “bắt đầu dùng thử tại một bộ phận”; kế hoạch sau đó xin chị tự trình bày.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f69639d5-d200-5fd1-acfb-b5f8935921ee",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "このたび企画チームのリーダーに就任したアキさんから、一言いただきます。アキさん、お願いいたします。",
+      "vi": "Tiếp theo xin mời chị Aki, vừa nhận vai trưởng nhóm kế hoạch, chia sẻ vài lời.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "69ab25c0-bd8d-56f0-996a-21befcf469e1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "試用開始まで、企画チームだけでなく、画面を整えたデザインチーム、利用者からの質問を受けたサポートチームにも支えていただきました。ありがとうございます。",
+      "vi": "Đến lúc dùng thử, ngoài nhóm kế hoạch còn có nhóm thiết kế giao diện và nhóm hỗ trợ trả lời người dùng. Xin cảm ơn các nhóm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2154be3d-7371-5f7b-8283-1b10d79ad5f9",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほどのお礼に一つ抜けがありました。試用前の確認を担当した品質確認チームの皆さんにも、感謝をお伝えします。",
+      "vi": "Vừa rồi tôi bỏ sót một nhóm trong lời cảm ơn. Xin cảm ơn cả nhóm kiểm tra chất lượng đã rà soát trước khi dùng thử.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "842ae46f-a4d2-5196-b9ca-5834026edbb6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "後の交流に五分の余裕がありますので、二分をこちらに回します。二つ目の意見と結論まででお願いします。",
+      "vi": "Phần giao lưu sau có năm phút dự phòng, tôi chuyển hai phút sang đây. Xin anh nói ý kiến thứ hai và kết luận trong thời gian ấy.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f989667c-d046-55da-b6a0-0b5ef09ede5c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ハルさん、次の交流まで何分残っていますか。佐藤さんの話をどこまで延ばせるか確認したいです。",
+      "vi": "Haru, còn mấy phút trước phần giao lưu? Tôi cần biết có thể để anh Sato nói thêm bao lâu.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "50ca4b1a-1495-5caa-b589-5405467c528b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "佐藤部長は今どちらにいらっしゃいますか。到着までの目安は分かりますか。",
+      "vi": "Trưởng bộ phận Sato đang ở đâu? Anh biết khoảng bao lâu nữa đến không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1e678ea5-8e13-511d-adad-ef80f6e78911",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "到着時刻がまだ分からないなら、挨拶を飛ばす判断は田中さんに確認したいです。ハルさん、今お呼びできますか。",
+      "vi": "Nếu vẫn chưa biết giờ đến, tôi muốn hỏi anh Tanaka trước khi bỏ phần phát biểu. Haru gọi anh ấy tới được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "08c74497-cd17-5211-9bc3-181c9cd684f4",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。皆さん、ここで五分ほど交流の時間を先に取ります。お近くの方とお話しください。次のご案内は十八時十分にいたします。",
+      "vi": "Cảm ơn. Mọi người, bây giờ ta giao lưu trước khoảng năm phút. Xin trò chuyện với người bên cạnh. Tôi sẽ báo phần tiếp lúc 18 giờ 10.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a58f55b0-70d0-5e6c-84c3-d33a8eb864fd",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。皆さん、交流のお時間をありがとうございました。続いて企画部の佐藤部長からお話を伺います。佐藤部長、お願いいたします。",
+      "vi": "Tôi hiểu. Xin cảm ơn mọi người đã giao lưu. Tiếp theo, xin mời trưởng bộ phận kế hoạch Sato phát biểu. Xin mời anh.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67c0ba1d-3531-58d9-9592-3b8ac843671b",
+        "turn": 2
+      },
+      "source_vi": "Tôi hiểu. Xin cảm ơn mọi người đã giao lưu. Tiếp theo, xin mời trưởng bộ phận Sato của phòng kế hoạch phát biểu. Xin mời anh.",
+      "vi_note": "Chuẩn hóa cách gọi 企画部の佐藤部長 theo chức danh đã xác nhận."
+    },
+    {
+      "ja": "すみません、マイクの音が出ていないようです。確認してから次のご案内をしますので、少しお待ちください。",
+      "vi": "Xin mọi người chờ một chút. Hình như mic không có tiếng. Tôi sẽ kiểm rồi thông báo phần tiếp theo.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1c113ae-1ec3-50fb-afab-7befacf7faec",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。皆さん、音が戻りました。次のご案内です。企画部の佐藤部長からお話を伺います。",
+      "vi": "Cảm ơn anh. Mọi người, âm thanh đã trở lại. Tiếp theo xin mời trưởng bộ phận kế hoạch Sato chia sẻ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d4c3f1f-e0e8-5132-998c-0baf14e87f26",
+        "turn": 2
+      },
+      "source_vi": "Cảm ơn anh. Mọi người, mic đã hoạt động lại. Tiếp theo xin mời trưởng bộ phận Sato của phòng kế hoạch chia sẻ.",
+      "vi_note": "Mạch V11 dùng mic dự phòng, nên 音が戻りました nói về âm thanh đã trở lại. Giữ cách gọi 企画部の佐藤部長 như các cảnh khác."
+    },
+    {
+      "ja": "皆さん、会場を三階の三〇五号室に移します。出口を出て右のエレベーターで三階へお進みください。次の佐藤部長の発言は移動後に始めます。",
+      "vi": "Mọi người, ta chuyển lên phòng 305 tầng ba. Xin ra cửa rồi đi thang máy bên phải lên tầng ba. Phần phát biểu của anh Sato sẽ bắt đầu sau khi mọi người chuyển xong.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "422e1ff5-2044-56a7-b3e3-840e5340bc00",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "皆さん、お待たせしました。中断したのは佐藤部長の挨拶の前でした。ここから改めてご紹介します。",
+      "vi": "Xin lỗi đã để mọi người chờ. Ta tạm dừng ngay trước phần phát biểu của trưởng bộ phận Sato. Giờ tôi xin giới thiệu lại.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1d13827-dcb2-562c-9b00-fb70e9b2e9ed",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。お名前を挙げてよいかも確認していますか。難しければチーム全体への感謝にします。",
+      "vi": "Tôi hiểu. Anh đã hỏi chị ấy có muốn nêu tên không? Nếu không tiện, tôi sẽ cảm ơn cả nhóm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1831bb56-9391-50a9-a483-6a523e1c249a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "皆さん、この節目を支えてくださった企画チームの皆さんに、感謝の気持ちを込めて拍手をお願いします。",
+      "vi": "Mọi người, xin dành một tràng pháo tay để cảm ơn cả nhóm kế hoạch đã góp sức đến cột mốc này.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4444b452-801f-58a3-a5a7-a452a983af3a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この会では、飲み物は自由に選んでいただいています。あちらにお茶とジュースもあります。",
+      "vi": "Trong buổi này, mọi người tự chọn đồ uống. Bên kia cũng có trà và nước trái cây.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ce51b08f-f2a7-5226-838a-c41c68ab3135",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "これで本日の会を閉じます。お帰りの前に、持ち物をご確認ください。",
+      "vi": "Buổi hôm nay xin khép lại tại đây. Trước khi về, mọi người kiểm lại đồ cá nhân nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fd98e175-93d0-5eaf-b159-841bc733b1be",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。私からハルさんに特徴を伝えます。確認している間、入口のそばで少しお待ちいただけますか。",
+      "vi": "Tôi hiểu. Tôi báo đặc điểm cho Haru. Chị đợi ở đây trong lúc kiểm giúp tôi nhé?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f4a573a-33f6-5b63-9528-3b7b40dd4ed4",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日は会場の準備から、終了後の出口の案内までありがとうございました。",
+      "vi": "Hôm qua anh lo từ việc chuẩn bị phòng đến hướng dẫn lối ra lúc kết thúc. Cảm ơn anh.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8a17c08c-0b5a-5938-8e72-4a977cf45e85",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "田中さん、次回の進行で一つ変えるなら、どの部分がよさそうですか。",
+      "vi": "Anh Tanaka, nếu lần sau đổi một điểm trong nhịp chương trình, anh muốn đổi phần nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "349e7c63-37f7-5bee-83a2-f5075d9fb72d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜てよろしいですか và これでよろしいですか để xin xác nhận",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "お〜いただきます và お願いいたします để mời phát biểu",
+      "jlpt_hint": "Kính ngữ thường gặp",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "お〜いただけますか để nhờ người kia trong lúc đang điều phối",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜以内 và 〜ほど để nói giới hạn và thời gian ước chừng",
+      "jlpt_hint": "Cụm từ chỉ thời lượng",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜なら và 〜たら để nói cách xử lý khi có thay đổi",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜わけではありません và 〜ただけです để làm rõ mức đã công bố",
+      "jlpt_hint": "N5–N3",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md"
+    },
+    {
+      "heading": "〜てから và 〜までは để đặt điều kiện trước khi tiếp tục",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "ここからは và では để báo chuyển phần",
+      "jlpt_hint": "Cụm từ nối lượt",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てくださって và お〜いただきありがとうございます để cảm ơn cụ thể",
+      "jlpt_hint": "Kính ngữ thường gặp",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てしまいました và 〜前に để nhận lỗi rồi báo cách sửa",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_てしまいました_v01.md"
+    }
+  ],
+  "practical_notes": [],
+  "notes": [
+    "Mở đầu dùng một tình tiết giả định với giọng xưng mình. Tên người, chức danh, công ty, phòng, mốc thời gian, việc dùng thử và lựa chọn đồ uống thuộc tình huống hư cấu.",
+    "Registry V10 xác nhận H-46 hiển thị H-053. T-22 là T-116 về tham dự và giao lưu, V5P-118 là T-117 về vai 幹事, T-23 là T-118 về phụ trách chuyến du lịch công ty. Bài tập trung vào lời và nhịp do MC điều phối, cùng các điểm cần người tổ chức, kỹ thuật hoặc chủ trì xác nhận.",
+    "Đã mở B17 13-忘年会の幹事.md dòng 1–52 để so vai tổ chức, B13 08-unit-8-hoi-thoai-dai.md dòng 260–266 để so lời MC giới thiệu diễn giả, B18 05-PART1-謙譲語・丁重語.md dòng 804–813 để so cách xưng vai MC. Đã đọc sj-thuong-15/lesson.md. Câu Nhật sử dụng trong bài đều là lượt từ V11.",
+    "S001–S005 giữ tối đa ba phút cho lời mở, các lượt ba phút, thẻ khi còn 30 giây và quyền đổi lớn của Tanaka. Ở S011 chỉ công khai tên, nhóm và cách đọc đã thống nhất. S016–S020 phân biệt mốc bắt đầu dùng thử ở một bộ phận với việc triển khai toàn công ty còn chưa quyết.",
+    "S021–S024 giữ thời lượng nói, phần hỏi và hai phút dùng từ năm phút đệm theo từng cảnh. S025–S028 giữ riêng trạng thái đang di chuyển, lời báo chờ khoảng hai phút, phép giao lưu trước năm phút, mốc báo 18 giờ 10 và xác nhận đã đến trước khi mời Sato. S029–S032 giữ quyền xác nhận của kỹ thuật và người tổ chức, đúng thứ tự báo âm thanh và chuyển phòng 201 sang 305.",
+    "S033/S034 giữ yêu cầu không xướng tên và dùng lời cảm ơn tập thể. S037–S041 tách người hướng dẫn lối ra, việc tìm đồ thất lạc, nơi sửa cách ghi tên và quyền quyết cuối của Tanaka. Bản dịch sửa ở năm lượt để làm rõ cách đọc, thời lượng tối đa, cách gọi chức danh và trạng thái âm thanh."
+  ]
+}
