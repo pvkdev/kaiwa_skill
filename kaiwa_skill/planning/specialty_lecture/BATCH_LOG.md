@@ -40,27 +40,27 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 | sj-trung-16 | viet_2 | reviewed | 1108 | 0 |
 | sj-trung-17 | viet_3 | reviewed | 785 | 0 |
 | sj-trung-18 | viet_1 | reviewed | 1182 | 0 |
-| sj-trung-19 | viet_2 | đang viết | — | 0 |
+| sj-trung-19 | viet_2 | reviewed | 1407 | 0 |
 | sj-trung-20 | viet_3 | reviewed | 1143 | 0 |
 | sj-trung-21 | viet_1 | reviewed | 1110 | 0 |
-| sj-trung-22 | viet_2 | đã giao | — | 0 |
+| sj-trung-22 | viet_2 | đang viết | — | 0 |
 | sj-trung-23 | viet_3 | reviewed | 974 | 0 |
-| sj-trung-24 | viet_1 | đang viết | — | 0 |
+| sj-trung-24 | viet_1 | reviewed | 1375 | 1 |
 | sj-trung-25 | viet_2 | đã giao | — | 0 |
 | sj-trung-26 | viet_3 | reviewed | 1273 | 0 |
-| sj-trung-27 | viet_1 | đã giao | — | 0 |
+| sj-trung-27 | viet_1 | reviewed | 1146 | 0 |
 | sj-trung-28 | viet_2 | đã giao | — | 0 |
-| sj-trung-29 | viet_3 | đang viết | — | 0 |
-| sj-trung-30 | viet_1 | đã giao | — | 0 |
+| sj-trung-29 | viet_3 | reviewed | 1277 | 0 |
+| sj-trung-30 | viet_1 | đang viết | — | 0 |
 | sj-trung-31 | viet_2 | đã giao | — | 0 |
-| sj-trung-32 | viet_3 | đã giao | — | 0 |
+| sj-trung-32 | viet_3 | reviewed | 1059 | 0 |
 | sj-trung-33 | viet_1 | đã giao | — | 0 |
 | sj-trung-34 | viet_2 | đã giao | — | 0 |
-| sj-trung-35 | viet_3 | đã giao | — | 0 |
+| sj-trung-35 | viet_3 | reviewed | 1095 | 0 |
 | sj-trung-36 | viet_1 | đã giao | — | 0 |
 | sj-thuong-01 | viet_2 | đã giao | — | 0 |
 | sj-thuong-02 | — | bài mẫu (draft_self_reviewed) | 1369 | 0 |
-| sj-thuong-03 | viet_3 | đã giao | — | 0 |
+| sj-thuong-03 | viet_3 | đang viết | — | 0 |
 | sj-thuong-04 | viet_1 | đã giao | — | 0 |
 | sj-thuong-05 | viet_2 | đã giao | — | 0 |
 | sj-thuong-06 | viet_3 | đã giao | — | 0 |
