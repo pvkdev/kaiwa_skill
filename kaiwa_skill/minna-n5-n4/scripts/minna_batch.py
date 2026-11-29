@@ -168,15 +168,14 @@ def project(lesson, rows, pool, pilot_dir):
     supplements = lesson.get("supplements", {})
     for node in lesson["nodes"]:
         kind = node["kind"]
-        if kind not in MEDIA_BY_NODE:
+        if number == 1 and kind == "listening":
             continue
-        required = MEDIA_BY_NODE[kind]
-        paths = [supplements[name] for name in required if name in supplements]
-        pending = len(paths) != len(required) or not required
-        nodes.append({**node, "exercise_id": None if pending else node["id"],
-                      "status": "pending_source" if pending and required else node["status"]})
-        if not pending:
-            exercises.append({"id": node["id"], "kind": kind, "files": paths})
+        required = MEDIA_BY_NODE.get(kind)
+        if not required or any(name not in supplements for name in required):
+            continue
+        paths = [supplements[name] for name in required]
+        nodes.append({**node, "exercise_id": node["id"]})
+        exercises.append({"id": node["id"], "kind": kind, "files": paths})
 
     unit = {
         "id": key, "lesson_number": number, "label": f"Bài {number:02}",
@@ -221,16 +220,21 @@ def build(pilot_dir, output, revision):
             names = {unit["vocabulary"]["path"]}
             for exercise in unit["exercises"]:
                 names.update(exercise.get("files", []))
-            for audio in (local / "supplements" / f"{number:02}").rglob("*.mp3"):
-                names.add(audio.relative_to(local).as_posix())
+                if exercise["kind"] == "listening":
+                    for name in exercise["files"]:
+                        sections = load(local / name)["sections"]
+                        names.update(section["audio_file"] for section in sections if section.get("audio_file"))
             files.update({name: (local / name).read_bytes() for name in sorted(names)})
+            included_ids = {node["id"] for node in roadmap["nodes"]}
             report[str(number)] = {
                 "mapped_entries": sum(entry["pool_entry_id"] is not None for entry in unit["grammar_entries"]),
                 "new_entries_awaiting_import": sum("new_entry" in entry for entry in unit["grammar_entries"]),
                 "unresolved_grammar": unit["unresolved_grammar"],
                 "grammar_questions": sum(len(exercise.get("items", [])) for exercise in unit["exercises"]),
-                "pending_nodes": [node["kind"] for node in roadmap["nodes"]
-                                  if node.get("status") in {"pending_source", "planned"}],
+                "omitted_skills": [
+                    node["kind"] for node in source["nodes"]
+                    if node["kind"] in MEDIA_BY_NODE and node["id"] not in included_ids
+                ],
             }
         course_packages[course] = files
     if rows:
@@ -246,6 +250,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pilot_dir", type=Path)
     parser.add_argument("--output", type=Path, default=DEST)
-    parser.add_argument("--revision", type=int, default=2)
+    parser.add_argument("--revision", type=int, default=3)
     args = parser.parse_args()
     build(args.pilot_dir, args.output, args.revision)

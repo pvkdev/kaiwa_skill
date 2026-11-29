@@ -70,16 +70,27 @@ def write_json(path, value):
 
 
 class AccessStopped(Exception):
+    def __init__(self, message, status=None, retry_after=None):
+        super().__init__(message)
+        self.status = status
+        self.retry_after = retry_after
+
+
+class SourcePartAbsent(Exception):
     pass
 
 
-def visit(page, url):
-    page.wait_for_timeout(2000)
-    response = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+def visit(page, url, interval_ms=2000):
+    page.wait_for_timeout(interval_ms)
+    response = page.goto(url, wait_until="commit", timeout=25000)
+    status = response.status if response else None
+    retry_after = response.headers.get("retry-after") if response else None
+    if status in (401, 403, 429):
+        raise AccessStopped(f"Access check at {url} (HTTP {status})", status, retry_after)
+    page.wait_for_function("Boolean(document.title)", timeout=10000)
     title = page.title().casefold()
-    if (response and response.status in (401, 403, 429)) or any(
-            x in title for x in ("just a moment", "xác minh", "xác nhận truy cập", "one moment")):
-        raise AccessStopped(f"Access check or rate limit at {url}")
+    if any(x in title for x in ("just a moment", "xác minh", "xác nhận truy cập", "one moment")):
+        raise AccessStopped(f"Access check at {url} (HTTP {status})", status, retry_after)
     if not response or response.status != 200 or page.url.rstrip("/") != url.rstrip("/"):
         raise ValueError(f"Review response for {url}: {response.status if response else None}, {page.url}")
 
@@ -103,8 +114,8 @@ def indexes(page):
     return found
 
 
-def lesson_links(page, number, url):
-    visit(page, url)
+def lesson_links(page, number, url, interval_ms=2000):
+    visit(page, url, interval_ms)
     page.wait_for_selector("#vnjp-mlh a[href]", state="attached", timeout=12000)
     hrefs = set(page.locator("#vnjp-mlh a[href]").evaluate_all("(xs)=>xs.map(a=>a.href.split('#')[0])"))
     pages = {}
@@ -116,15 +127,20 @@ def lesson_links(page, number, url):
     return pages
 
 
-def capture(page, number, family, url):
-    visit(page, url)
-    page.wait_for_selector(SECTIONS[family], state="attached", timeout=12000)
+def capture(page, number, family, url, interval_ms=2000):
+    visit(page, url, interval_ms)
+    if family == "short_reading":
+        page.wait_for_selector(".mx-sec", state="attached", timeout=12000)
+        if not page.locator(SECTIONS[family]).count():
+            raise SourcePartAbsent("Trang Bài tập đã render, không có phần đọc ngắn")
+    else:
+        page.wait_for_selector(SECTIONS[family], state="attached", timeout=12000)
     data = page.evaluate(CAPTURE.replace("SELECTOR", json.dumps(SECTIONS[family])), family)
     if not data["sections"]:
         raise ValueError("No scoped sections in the rendered page")
     ids = [section["id"] for section in data["sections"]]
-    if family == "long_reading" and set(ids) != {"mtp-panel-read", "mtp-panel-questions"}:
-        raise ValueError("Missing passage or questions panel")
+    if family == "long_reading" and "mtp-panel-read" not in ids:
+        raise ValueError("Missing passage panel")
     if family == "conversation" and ("mk-kaiwa" not in ids or not any(re.fullmatch(r"mk-c\d+", i or "") for i in ids)):
         raise ValueError("Missing Kaiwa or Renshuu C")
     if family == "shadowing" and ("mr-bunkei" not in ids or not any(re.fullmatch(r"mr-a\d+", i or "") for i in ids)):
@@ -154,42 +170,66 @@ def capture(page, number, family, url):
 def main(args):
     selected = args.family or ["grammar"]
     families = list(SECTIONS) if "all" in selected else list(dict.fromkeys(selected))
-    report = ROOT / "reports/crawl-coverage.json"
-    ledger = json.loads(report.read_bytes()) if report.exists() else {}
-    for n in range(1, 51):
-        ledger.setdefault(str(n), {})
+    central_report = ROOT / "reports/crawl-coverage.json"
+    report = args.worker_ledger or central_report
+    seed = report if report.exists() else central_report
+    ledger = json.loads(seed.read_bytes()) if seed.exists() else {}
+    if args.worker_ledger and not report.exists():
+        ledger = {str(n): ledger.get(str(n), {}) for n in range(args.start, args.end + 1)}
+    else:
+        for n in range(args.start, args.end + 1):
+            ledger.setdefault(str(n), {})
     write_json(report, ledger)
     with sync_playwright() as engine:
-        browser = engine.chromium.launch(channel=args.browser)
+        browser = engine.chromium.launch(
+            executable_path=args.executable, channel=None if args.executable else args.browser)
         page = browser.new_page()
         grammar = indexes(page) if "grammar" in families else {}
+        consecutive_gates = 0
         for n in range(args.start, args.end+1):
             row = ledger[str(n)]
             hub = None
             for family in families:
                 old = row.get(family, {})
-                if old.get("state") == "captured" and (ROOT / old["snapshot"]).is_file() and not args.refresh:
-                    continue
+                if not args.refresh:
+                    if old.get("state") == "absent_confirmed":
+                        continue
+                    if (old.get("state") == "access_check" or old.get("reason", "").startswith("Access check")
+                            ) and not args.resume_access_checks:
+                        continue
+                    if old.get("state") == "captured" and (ROOT / old["snapshot"]).is_file():
+                        continue
                 url = None
                 try:
                     if family == "grammar":
                         url = grammar.get(n)
                     else:
                         if hub is None:
-                            hub = lesson_links(page, n, f"{DOMAIN}/minna-no-nihongo/bai-{n}.html")
+                            hub = lesson_links(page, n, f"{DOMAIN}/minna-no-nihongo/bai-{n}.html",
+                                               args.interval_ms)
                         url = hub.get(family)
                     if not url:
                         raise ValueError("Missing source link; inspect the lesson hub for a variant")
-                    row[family] = capture(page, n, family, url)
-                except (ValueError, BrowserError, AccessStopped) as err:
+                    row[family] = capture(page, n, family, url, args.interval_ms)
+                    consecutive_gates = 0
+                except SourcePartAbsent as err:
+                    row[family] = {"url": url, "state": "absent_confirmed", "reason": str(err)}
+                except AccessStopped as err:
+                    row[family] = {**old, "state": "access_check", "attempted_url": url,
+                                   "reason": str(err), "http_status": err.status, "retry_after": err.retry_after}
+                    consecutive_gates += 1
+                    write_json(report, ledger)
+                    if not args.record_access_gaps or err.status in (401, 429) or consecutive_gates >= 2:
+                        raise
+                    # The affected URL remains pending; unrelated lesson pages may be public.
+                    if not url:
+                        break
+                except (ValueError, BrowserError) as err:
                     row[family] = {**old, "state":"needs_review", "attempted_url":url,
                                    "reason":str(err).splitlines()[0]}
-                    if isinstance(err, AccessStopped):
-                        write_json(report, ledger)
-                        raise
                 write_json(report, ledger)
                 print(n, family, row[family]["state"], flush=True)
-        return int(any(ledger[str(n)].get(f, {}).get("state") != "captured"
+        return int(any(ledger[str(n)].get(f, {}).get("state") not in {"captured", "absent_confirmed"}
                        for n in range(args.start, args.end+1) for f in families))
 
 
@@ -200,6 +240,13 @@ if __name__ == "__main__":
     parser.add_argument("--family", choices=["all", *SECTIONS], action="append")
     parser.add_argument("--refresh", action="store_true")
     parser.add_argument("--browser", default="msedge")
+    parser.add_argument("--executable", type=Path)
+    parser.add_argument("--worker-ledger", type=Path, help="Write progress to this worker's ledger")
+    parser.add_argument("--record-access-gaps", action="store_true",
+                        help="Record an isolated access check and leave that URL pending")
+    parser.add_argument("--resume-access-checks", action="store_true",
+                        help="Revisit pending access-check URLs in a later, authorized run")
+    parser.add_argument("--interval-ms", type=int, default=2000)
     args = parser.parse_args()
     if args.end < args.start:
         parser.error("--end must be at least --start")

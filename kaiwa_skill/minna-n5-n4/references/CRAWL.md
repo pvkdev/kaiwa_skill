@@ -22,6 +22,10 @@ Dùng `--start 39 --end 39` để xử lý một bài, hoặc chạy lại lện
 
 ## Từ snapshot đến nội dung học
 
+Trước khi chạy song song các dải bài, truyền `--worker-ledger exports/minna-skills/worker-N/coverage.json` cho từng tiến trình. `--record-access-gaps` để URL gặp xác minh ở trạng thái chờ và tiếp tục trang công khai kế tiếp. Khi nhận 401, 429 hoặc gặp hai lần xác minh liên tiếp, tiến trình dừng. Lượt chạy tiếp giữ checkpoint và bỏ qua các URL đang chờ truy cập.
+
+Chạy `py -B -X utf8 scripts/normalize_minna_skills.py` để ghép ledger, xuất dữ liệu kỹ năng local và ghi `reports/skills-coverage.json`. Sau đó chạy `roadmap_viewer.py` để đưa dữ liệu nguồn đã có vào HTML. Script nghe `reveal_minna_skills.py` dùng chức năng hiện đáp án công khai đã quan sát trong giao diện và dừng khi nguồn giới hạn. Chỉ công nhận đáp án hoặc script đã lưu theo đúng ID câu.
+
 Trong lượt kiểm ngày 2026-11-25, chức năng reveal bài 39 từng trả đủ 32 ID ở phiên khảo sát trước. Lần chạy script tải đầy đủ ở phiên này gặp trang “Xác nhận truy cập”. Script dừng ở bước mở trang. Khi nguồn cho truy cập bình thường, chạy lại lệnh để lưu phần đáp án còn thiếu. Biên bản cũ có metadata và một câu mẫu; bộ kiểm chỉ đếm đáp án thực sự lưu cạnh snapshot hiện tại.
 
 - **Ngữ pháp và B.** Dùng danh mục VNJPClub làm khung. Với từng mục, lưu ID, câu Nhật, dịch Việt, ví dụ, audio hoặc track + clip. Với B, script đáp án phía trên chỉ reveal các ID đã thấy, lưu cạnh snapshot dưới tên `<hash>.answers.json` và tiếp tục từ ID còn thiếu. Đọc `answer`, `reveal_html` (dịch/clip) và `explanation_html` theo ID. Kiểm riêng lời giải và quiz nhanh. Nếu lời giải nguồn trống, biên soạn lời giải Việt có nhãn AI. Đặt nhóm B sau mẫu cuối cùng cần dùng. Nhóm hình được viết lại thành tình huống chữ có đủ dữ kiện; câu chưa có nhóm B được bổ sung luyện thêm. Giữ ID câu/biến thể khi sửa.

@@ -22,26 +22,20 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fold=x=>String(x??'').normalize('NFKC').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const link=(dest,title,cls='')=>`<a class="${cls}" href="#${esc(dest)}">${esc(title)}</a>`;
 const route=(n,id='')=>'bai-'+n+(id?'/'+encodeURIComponent(id):'');
-const bankNames={'quick-checks':'Kiểm tra nhanh','renshuu':'Renshuu B · Bài đại diện','renshuu-drills':'Renshuu B · Luyện thêm'};
-const kindNames={vocabulary_video:'Video từ vựng',vocabulary_learning:'Học từ vựng',grammar_video:'Bài giảng',grammar_practice:'Luyện tập',shadowing:'Shadowing · Văn mẫu và Renshuu A',listening:'Luyện nghe',short_reading:'Đọc ngắn',long_reading:'Đọc dài',conversation_video:'Video hướng dẫn hội thoại',renshuu_c:'Hội thoại · Renshuu C',kaiwa:'Hội thoại tổng hợp · Kaiwa',assessment:'Kiểm tra · Mondai 1–6',pilot:'Bản luyện bổ sung bài 39',templates:'Năm dạng bài tập mẫu'};
-const templateNames={manualQnA:'Chọn một đáp án',manualFillInBlank:'Điền chỗ trống',manualMultiSelect:'Chọn nhiều đáp án',jlptReading:'Đọc hiểu JLPT',jlptListening:'Nghe hiểu JLPT'};
-const article39=['61594c26-60d4-4b86-90ab-9c0adeb618ae','61594c26-60d4-4b86-90ab-9c0adeb618ae','61594c26-60d4-4b86-90ab-9c0adeb618ae','447866c5-e3d1-4483-afd4-5b023990f6d5','d740c696-c5c7-44ab-b560-e0d581f51810','3fd64d53-716c-41fe-9e3f-fd5eed6179a4'];
-const groupsOf=l=>Object.fromEntries(l.groups.map(g=>[g.grammar_ref,g]));
-const allNodes=l=>l.extra.templates?[...l.nodes,...['pilot','templates'].map(kind=>({id:kind,kind}))]:l.nodes;
-const visibleNodes=l=>allNodes(l).filter(n=>$('#show-extra').checked||!n.optional);
-const isEmpty=n=>['pending','needs_review','snapshot_missing'].includes(n.status);
-const isVideo=n=>['vocabulary_video','conversation_video'].includes(n.kind);
-const isVocabulary=n=>['vocabulary_video','vocabulary_learning'].includes(n.kind);
+const kindNames={vocabulary_learning:'Học từ vựng',grammar:'Bài giảng',grammar_practice:'Luyện tập',shadowing:'Shadowing · Văn mẫu và Renshuu A',listening:'Luyện nghe',short_reading:'Đọc ngắn',long_reading:'Đọc dài',renshuu_c:'Hội thoại · Renshuu C',kaiwa:'Hội thoại tổng hợp · Kaiwa',assessment:'Kiểm tra · Mondai 1–6'};
+const articles=new Map(library.map(a=>[a.id,a]));
+const visibleNodes=l=>l.nodes.filter(n=>$('#show-extra').checked||!n.optional);
+const isVocabulary=n=>n.kind==='vocabulary_learning';
+const isGrammar=n=>n.kind==='grammar'||n.kind==='grammar_practice';
 function nodeForRoute(l,id){
- const node=allNodes(l).find(n=>n.id===id);
+ const node=l.nodes.find(n=>n.id===id);
  if(node)return node;
  if(id==='tu-vung')return l.nodes.find(n=>n.kind==='vocabulary_learning');
- const previous=id.match(/^minna\.l(\d{2})\.v\d{2}\.(vocabulary_video|vocabulary_learning)$/);
- if(previous&&Number(previous[1])===l.n)return l.nodes.find(n=>n.kind===previous[2]);
+ if(id.endsWith('.video'))return l.nodes.find(n=>n.kind==='grammar'&&n.id===id.slice(0,-6));
 }
-function nodeTitle(n,l,short=false){
+function nodeTitle(n,short=false){
  const base=kindNames[n.kind]||n.kind;
- if(n.grammar_ref){let title=groupsOf(l)[n.grammar_ref].title; if(short)title=title.split(' — ')[0];return base+' · '+title}
+ if(n.title)return short&&n.kind==='grammar'?n.title:base+' · '+n.title;
  return base;
 }
 let current=lessons[0],active='',graded={},entries=new Map(),clipList=[],playing=null;
@@ -53,13 +47,14 @@ function renderTree(){
  $('#tree').innerHTML=[0,1].map(level=>{
   let html='';
   for(const l of lessons.slice(level*25,(level+1)*25)){
-   const label='Bài '+l.n;const matches=l.groups.filter(g=>fold(g.title).includes(query));
+   const label='Bài '+l.n;
+   const matches=l.nodes.filter(n=>n.kind==='grammar'&&fold([n.title,...n.patterns].join(' ')).includes(query));
    if(query&&!fold(label).includes(query)&&!String(l.n).padStart(2,'0').includes(query)&&!matches.length)continue;
    shown++;const selected=current===l&&!location.hash.startsWith('#thu-vien');
    html+=`<div class="lesson-row">${link(route(l.n),label,'lesson-link'+(selected?' active':''))}`;
    if(selected||query&&matches.length&&!fold(label).includes(query)){
-    const nodes=selected&&!query?visibleNodes(l):l.nodes.filter(n=>n.kind==='grammar_video'&&matches.some(g=>g.grammar_ref===n.grammar_ref));
-    html+=`<div class="branch">${nodes.map(n=>link(route(l.n,n.id),nodeTitle(n,l,true),active===n.id&&selected?'active':'')).join('')}</div>`;
+    const nodes=selected&&!query?visibleNodes(l):matches;
+    html+=`<div class="branch">${nodes.map(n=>link(route(l.n,n.id),nodeTitle(n,true),active===n.id&&selected?'active':'')).join('')}</div>`;
    }
    html+='</div>';
   }
@@ -67,15 +62,17 @@ function renderTree(){
  }).join('')||(shown?'':'<p class="dim">Không tìm thấy bài phù hợp.</p>');
 }
 function navRow(l,n){
- const badge=isEmpty(n)?'Chờ nội dung':isVideo(n)?'Chờ video':n.kind==='grammar_video'?'Có bài giảng chữ':n.kind==='grammar_practice'?groupsOf(l)[n.grammar_ref].items.length+' câu':'';
- return `<a class="navrow" href="#${route(l.n,n.id)}"><span class="text">${esc(nodeTitle(n,l))}</span>${badge?'<span class="tag">'+esc(badge)+'</span>':''}<span class="arrow" aria-hidden="true">›</span></a>`;
+ const badge=n.kind==='grammar_practice'?n.items.length+' câu':'';
+ return `<a class="navrow" href="#${route(l.n,n.id)}"><span class="text">${esc(nodeTitle(n))}</span>${badge?'<span class="tag">'+esc(badge)+'</span>':''}<span class="arrow" aria-hidden="true">›</span></a>`;
 }
 function overview(l){
- const count=l.groups.reduce((a,g)=>a+g.items.length,0);
+ const grammarCount=l.nodes.filter(n=>n.kind==='grammar').length;
+ const count=l.nodes.reduce((total,n)=>total+(n.items?.length||0),0);
  const study=l.nodes.find(n=>n.kind==='vocabulary_learning');
- const blocks=[['Từ vựng',isVocabulary],['Ngữ pháp và Renshuu B',n=>n.grammar_ref],['Luyện kỹ năng và kiểm tra',n=>!isVocabulary(n)&&!n.grammar_ref&&l.nodes.includes(n)],['Tài liệu bổ sung',n=>['pilot','templates'].includes(n.kind)]];
- return `<div class="hero"><div class="accent">Minna no Nihongo · ${l.n<=25?'N5':'N4'}</div><h1>Bài ${l.n}</h1><div class="metrics">${link(route(l.n,study.id),l.words.length+' từ vựng')}<span>${l.groups.length} mẫu ngữ pháp</span><span>${count} câu luyện ngữ pháp</span></div></div>`+
- blocks.map(([s,test])=>{const rows=visibleNodes(l).filter(test);return rows.length?`<h2>${s}</h2><div class="listbox">${rows.map(n=>navRow(l,n)).join('')}</div>`:''}).join('');
+ const blocks=[['Từ vựng',isVocabulary],['Ngữ pháp và Renshuu B',isGrammar],['Luyện kỹ năng và kiểm tra',n=>!isVocabulary(n)&&!isGrammar(n)]];
+ return `<div class="hero"><div class="accent">Minna no Nihongo · ${l.n<=25?'N5':'N4'}</div><h1>Bài ${l.n}</h1><div class="metrics">${link(route(l.n,study.id),l.words.length+' từ vựng')}<span>${grammarCount} bài giảng ngữ pháp</span><span>${count} câu luyện ngữ pháp</span></div></div>`+
+ blocks.map(([s,test])=>{const rows=visibleNodes(l).filter(test);return rows.length?`<h2>${s}</h2><div class="listbox">${rows.map(n=>navRow(l,n)).join('')}</div>`:''}).join('')+
+ (l.missing_skills.length?`<p class="note">Chưa có dữ liệu trong bản preview cho ${l.missing_skills.map(kind=>esc(kindNames[kind])).join(', ')}.</p>`:'');
 }
 function vocab(l){
  return `<div class="tools"><input id="word-search" type="search" placeholder="Tìm từ, cách đọc hoặc nghĩa…" aria-label="Tìm trong danh sách từ"><label><input id="study-words" type="checkbox"> Tự ôn nghĩa</label></div><div class="gridtable"><table class="words"><thead><tr><th>#</th><th>Từ</th><th>Cách đọc</th><th>Hán Việt</th><th>Nghĩa</th></tr></thead><tbody>${l.words.map(w=>'<tr class="word-row">'+w.map((t,i)=>i===4?'<td><span class="word-meaning">'+esc(t)+'</span><button type="button" class="plain smallbtn hide reveal-word">Xem nghĩa</button></td>':'<td'+(i===1||i===2?' lang="ja"':'')+'>'+esc(t)+'</td>').join('')+'</tr>').join('')}</tbody></table></div><p id="no-words" class="dim hide">Không tìm thấy từ phù hợp.</p>`;
@@ -83,18 +80,18 @@ function vocab(l){
 function clip(url,times){
  if(!url||!/^https:\/\//i.test(url))return '';
  const id=clipList.push({url,times})-1;
- return `<button class="plain smallbtn clip" type="button" data-clip="${id}">▷ Nghe từ nguồn</button>`;
+ const segment=times?.length===2&&Number(times[1])>Number(times[0])?' · '+times[0]+'–'+times[1]+' giây':'';
+ return `<button class="plain smallbtn clip" type="button" data-clip="${id}">▷ Nghe từ nguồn${esc(segment)}</button>`;
 }
-function examples(rows,l){
+function examples(rows){
  return '<div class="panel">'+rows.map(ex=>{
  const m=ex.media||{},times=m.clip_seconds||(m['data-t']||'').split(',').map(Number);
- return `<div class="example">${ex.speaker?'<strong>'+esc(ex.speaker)+'</strong>':''}<div class="ja" lang="ja">${esc(ex.ja)}</div><div class="vi">${esc(ex.vi)}</div>${clip(m.source_url||l.tracks[m['data-track']],times)}</div>`
+ return `<div class="example">${ex.speaker?'<strong>'+esc(ex.speaker)+'</strong>':''}<div class="ja" lang="ja">${esc(ex.ja)}</div><div class="vi">${esc(ex.vi)}</div>${clip(m.source_url,times)}</div>`
  }).join('')+'</div>';
 }
-function grammar(l,g){
- let article='';
- if(l.n===39){const id=article39[l.groups.indexOf(g)],a=library.find(a=>a.id===id);if(a)article=link('thu-vien/'+id,a.name,'btn')}
- return `<p class="note">Video đang chờ sản xuất. Bài giảng chữ và ví dụ đã có bên dưới.</p><div class="formula">${g.formula.map(esc).join('<br>')}</div><h2>Ý nghĩa</h2><p>${esc(g.meaning)}</p><h2>Cách dùng</h2><ul>${g.usage.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><h2>Ví dụ Nhật–Việt</h2>${examples(g.examples,l)}<div class="tools">${article}${link('thu-vien','Tra thư viện bài giảng Harumii','btn')}</div>`;
+function grammar(article){
+ const source=article.new?'Bài mới · Chờ áp dụng vào kho Harumii':'Kho ngữ pháp Harumii';
+ return `<p class="unit">${esc(article.level)} · ${source}</p><article class="article">${article.html}</article>`;
 }
 function card(q,i){
  const ix=entries.size;entries.set(ix,q);
@@ -118,31 +115,82 @@ function check(form,reveal){
  const state={values,reveal,ok:reveal?null:ok};graded[q.id]=state;preserve();
  form.querySelector('.result').innerHTML=feedback(q,state);
 }
-function practice(g){
- return Object.entries(bankNames).map(([key,name])=>{
-  const items=g.items.filter(q=>q.bank===key);
-  return items.length?`<h2>${name} <small>· ${items.length} câu</small></h2>${items.map(card).join('')}`:'';
- }).join('');
-}
-function speech(l,kind){
- const isShadow=kind==='shadowing',sections=l.extra[isShadow?'shadowing':'conversation'];
+function speech(l,kind,source){
+ const isShadow=kind==='shadowing',sections=source?.sections||l.extra[isShadow?'shadowing':'conversation'];
  if(!sections)return '';
  const relevant=sections.filter(s=>isShadow||((s.id==='mk-kaiwa')===(kind==='kaiwa')));
  return relevant.map((s,i)=>{
   const title=isShadow?(s.id==='mr-bunkei'?'Văn mẫu':'Renshuu A · '+s.id.replace('mr-a','')):kind==='kaiwa'?'Kaiwa':'Renshuu C · '+s.id.replace('mk-c','');
-  const variants=s.variants?.length?s.variants.map(v=>`<h3>${esc(v.label)} ${esc(v.cue||'')}</h3>${examples(s.turns.filter(t=>t.variant_id===v.id),l)}`).join(''):examples(s.turns,l);
+  const variants=s.variants?.length?s.variants.map(v=>`<h3>${esc(v.label)} ${esc(v.cue||'')}</h3>${examples(s.turns.filter(t=>t.variant_id===v.id))}`).join(''):examples(s.turns);
   const frames=s.frames?.length?disclosure('Bảng thay thế',`<div class="gridtable"><table>${s.frames.map(row=>'<tr>'+row.map(c=>`<td colspan="${Number(c.colspan)||1}" rowspan="${Number(c.rowspan)||1}">${esc(c.text)}</td>`).join('')+'</tr>').join('')}</table></div>`):'';
   return disclosure(title+' · '+s.turns.length+' lượt',frames+variants,i===0);
  }).join('');
 }
-function sectionView(s,i){
- const name=templateNames[s.kind]||s.id;
+function sectionView(s){
  const au=s.audio&&mediaFiles[s.audio]?`<audio controls preload="metadata" aria-label="Audio tiếng Nhật" src="${mediaFiles[s.audio]}"></audio>`:'';
  const text=s.passage?`<div class="panel"><div class="ja" lang="ja">${esc(s.passage[0])}</div>${disclosure('Bản dịch tiếng Việt',esc(s.passage[1]))}</div>`:'';
  return au+text+s.questions.map(card).join('')+(s.transcript?disclosure('Xem lời nghe và bản dịch',`<p lang="ja">${esc(s.transcript[0])}</p><p>${esc(s.transcript[1])}</p>`):'');
 }
+function sourceImages(images){
+ return (images||[]).filter(x=>/^https:\/\//i.test(x.url)).map(x=>
+  `<div class="tools"><a class="btn" href="${esc(x.url)}" target="_blank" rel="noreferrer">${esc(x.alt||'Mở hình minh họa')}</a></div>`
+ ).join('');
+}
+function sourceClip(media){
+ return media?.source_url?clip(media.source_url,media.clip_seconds):'';
+}
+const hasSourceAnswer=q=>q.answer!==null&&q.answer!==''&&q.answer!==undefined;
+function sourceQuestion(q,i){
+ const groups=q.choice_groups.length?q.choice_groups:[q.choices];
+ const options=groups.map(xs=>xs.length?`<ol>${xs.map(x=>`<li lang="ja">${esc(x.text)}</li>`).join('')}</ol>`:'').join('');
+ const hasAnswer=hasSourceAnswer(q);
+ const answerText=typeof q.answer==='object'?JSON.stringify(q.answer):q.answer;
+ const answer=hasAnswer||q.reveal||q.explanation?
+  disclosure(q.example?'Câu trả lời mẫu':'Đáp án từ nguồn',
+   (q.reveal?'<div class="vi">'+esc(q.reveal)+'</div>':hasAnswer?'<p>'+esc(answerText)+'</p>':'')+
+   (q.explanation?'<div class="vi">'+esc(q.explanation)+'</div>':'')):
+  '';
+ return `<div class="card"><h3>${q.example?'Ví dụ':'Câu '+(i+1)}</h3><p class="ja" lang="ja">${esc(q.prompt)}</p>${options}${sourceImages(q.images)}${sourceClip(q.media)}${answer}${q.script.length?disclosure('Script và bản dịch',examples(q.script)):''}</div>`;
+}
+function sourceParagraph(p){
+ if(p.table){
+  const rows=p.table.map(row=>`<tr>${row.map(cell=>{
+   const tag=cell.heading?'th':'td';
+   return `<${tag} colspan="${Number(cell.colspan)||1}" rowspan="${Number(cell.rowspan)||1}">${sourceParagraph(cell)}</${tag}>`;
+  }).join('')}</tr>`).join('');
+  return `<div class="gridtable"><table>${rows}</table></div>`;
+ }
+ return `<div class="example"><p class="ja" lang="ja">${esc(p.ja)}</p>${p.vi?disclosure('Bản dịch',esc(p.vi)):''}${sourceClip(p.media)}</div>`;
+}
+function sourceActivity(doc){
+ let content='';
+ const items=doc.groups.flatMap(group=>group.items).filter(q=>!q.example);
+ if(items.some(q=>!hasSourceAnswer(q)&&!q.reveal&&!q.explanation)){
+  content+='<p class="note">Một số câu chưa lấy được đáp án từ VNJPClub.</p>';
+ }
+ if(doc.paragraphs.length){
+  content+=`<div class="panel">${doc.paragraphs.map(sourceParagraph).join('')}</div>`;
+ }
+ return content+doc.groups.map((group,i)=>{
+  let count=0;
+  return `<h2>${esc(group.title||'Nhóm '+(i+1))}</h2>${sourceImages(group.images)}${group.items.map(q=>sourceQuestion(q,q.example?0:count++)).join('')}`;
+ }).join('');
+}
 function skills(l,n){
- if(['shadowing','renshuu_c','kaiwa'].includes(n.kind))return speech(l,n.kind);
+ const spoken=['shadowing','renshuu_c','kaiwa'].includes(n.kind);
+ const family=['renshuu_c','kaiwa'].includes(n.kind)?'conversation':n.kind;
+ const source=l.source_skills?.[family];
+ if(source){
+  const content=spoken?speech(l,n.kind,source):sourceActivity(source);
+  if(content){
+   const questions=l.extra.reading_exercises?.[n.kind];
+   const sections=l.extra[n.kind+'_exercises'];
+   const supplement=questions?.length?questions.map(card).join(''):sections?.map(sectionView).join('');
+   return content+`<p class="dim"><a href="${esc(source.source_url)}" target="_blank" rel="noreferrer">Mở bài trên VNJPClub</a></p>`+
+    (supplement?disclosure('Bài luyện đã biên soạn',supplement):'');
+  }
+ }
+ if(spoken)return speech(l,n.kind);
  if(n.kind==='short_reading'||n.kind==='long_reading'){
   const ps=l.extra[n.kind];if(!ps)return '';
   const qs=l.extra.reading_exercises?.[n.kind]||[];
@@ -150,35 +198,24 @@ function skills(l,n){
  }
  if(n.kind==='assessment'||n.kind==='listening'){
   const ss=l.extra[n.kind+'_exercises'];if(!ss)return '';
-  return (n.kind==='listening'?'<p class="dim">Bài nghe biên soạn bổ sung · Audio có sẵn trong file.</p>':'')+ss.map((s,i)=>`<h2>${n.kind==='assessment'?'Mondai '+(i+1):'Bài nghe '+(i+1)}</h2>${sectionView(s,i)}`).join('');
+  return (n.kind==='listening'?'<p class="dim">Bài nghe biên soạn bổ sung · Audio có sẵn trong file.</p>':'')+ss.map((s,i)=>`<h2>${n.kind==='assessment'?'Mondai '+(i+1):'Bài nghe '+(i+1)}</h2>${sectionView(s)}`).join('');
  }
- if(n.kind==='templates')return l.extra.templates.map((s,i)=>disclosure(templateNames[s.kind],sectionView(s,i),i===0)).join('');
- if(n.kind==='pilot')return l.extra.pilot.filter(x=>x.kind==='grammar_practice').map((node,i)=>{
-  const lecture=l.extra.pilot.find(x=>x.id===node.after);
-  let content=lecture?`<p>${esc(lecture.lesson_vi)}</p>${examples([lecture.example],l)}`:'';
-  for(const group of node.groups){
-   content+='<h3>'+esc(group.title_vi)+'</h3>'+group.items.map((q,idx)=>card({id:q.id,prompt:q.prompt_ja,instruction:q.instruction_vi,choices:q.choices.map(x=>x.text),key:[q.choices.findIndex(x=>x.id===q.correct_choice_id)],why:q.explanation_vi},idx)).join('');
-  }
-  return disclosure(lecture?.pattern||node.id,content,i===0)
- }).join('');
  return '';
 }
 function nodePage(l,n){
- const group=n.grammar_ref&&groupsOf(l)[n.grammar_ref];
  let body='';
  if(n.kind==='vocabulary_learning')body=vocab(l);
- else if(n.kind==='grammar_video')body=grammar(l,group);
- else if(n.kind==='grammar_practice')body=practice(group);
- else if(isVideo(n))body=`<p class="note">Video đang chờ sản xuất.</p>${n.kind==='vocabulary_video'?vocab(l):''}`;
+ else if(n.kind==='grammar')body=grammar(articles.get(n.article_id));
+ else if(n.kind==='grammar_practice')body=n.items.map(card).join('');
  else body=skills(l,n);
  if(!body)body='<p class="note">Phần này đang chờ nội dung cho bài '+l.n+'.</p>';
  const nodes=visibleNodes(l),i=nodes.findIndex(x=>x.id===n.id);
- return `<h1>${esc(nodeTitle(n,l))}</h1>${body}<div id="media-status" role="status"></div><nav class="pages">${i>0?link(route(l.n,nodes[i-1].id),'← '+nodeTitle(nodes[i-1],l,true)):link(route(l.n),'← Mục lục bài')}${i+1<nodes.length?link(route(l.n,nodes[i+1].id),nodeTitle(nodes[i+1],l,true)+' →'):link(route(l.n),'Mục lục bài →')}</nav>`;
+ return `<h1>${esc(nodeTitle(n,true))}</h1>${body}<div id="media-status" role="status"></div><nav class="pages">${i>0?link(route(l.n,nodes[i-1].id),'← '+nodeTitle(nodes[i-1],true)):link(route(l.n),'← Mục lục bài')}${i+1<nodes.length?link(route(l.n,nodes[i+1].id),nodeTitle(nodes[i+1],true)+' →'):link(route(l.n),'Mục lục bài →')}</nav>`;
 }
 function libraryPage(id){
- const a=library.find(x=>x.id===id);
- if(a)return `<div class="crumb">${link('thu-vien','Thư viện ngữ pháp')} <span>/</span> ${esc(a.level)}</div><h1>${esc(a.name)}</h1><div class="article">${a.html}</div>`;
- return `<div class="crumb">Harumii</div><h1>Thư viện ngữ pháp</h1><p class="unit">180 bài giảng N5–N4</p><div class="tools"><input type="search" id="articles-q" placeholder="Tìm mẫu hoặc nghĩa…" aria-label="Tìm bài giảng"><select id="articles-level" aria-label="Cấp độ"><option value="">Cả hai cấp</option><option>N5</option><option>N4</option></select></div><div class="listbox" id="articles"></div>`;
+ const a=articles.get(id);
+ if(a)return `<div class="crumb">${link('thu-vien','Thư viện ngữ pháp')}</div><h1>${esc(a.name)}</h1>${grammar(a)}`;
+ return `<div class="crumb">Harumii</div><h1>Thư viện ngữ pháp</h1><p class="unit">${library.length} bài giảng trong lộ trình N5–N4</p><div class="tools"><input type="search" id="articles-q" placeholder="Tìm mẫu hoặc nghĩa…" aria-label="Tìm bài giảng"><select id="articles-level" aria-label="Cấp độ"><option value="">Cả hai cấp</option><option>N5</option><option>N4</option></select></div><div class="listbox" id="articles"></div>`;
 }
 function filterLibrary(){
  const search=fold($('#articles-q').value),level=$('#articles-level').value;
