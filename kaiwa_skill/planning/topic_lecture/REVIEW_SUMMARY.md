@@ -65,6 +65,7 @@
 | S-060 | đạt | 0 | 1 | 0 |  |
 | S-061 | đạt | 0 | 1 | 0 |  |
 | S-062 | đạt | 0 | 1 | 0 |  |
+| S-064 | đạt | 0 | 0 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -124,6 +125,9 @@
 | T-057 | đạt | 0 | 1 | 0 |  |
 | T-058 | đạt | 0 | 0 | 0 |  |
 | T-059 | đạt | 0 | 1 | 0 |  |
+| T-060 | đạt | 0 | 0 | 0 |  |
+| T-061 | đạt | 0 | 0 | 0 |  |
+| T-062 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -168,8 +172,10 @@
 | H-042 | đạt | 0 | 0 | 0 |  |
 | H-043 | đạt | 0 | 0 | 1 |  |
 | H-044 | đạt | 0 | 3 | 0 |  |
+| H-045 | đạt | 0 | 0 | 0 |  |
 | H-046 | đạt | 0 | 1 | 0 |  |
 | H-047 | đạt | 0 | 1 | 1 |  |
+| H-048 | đạt | 0 | 2 | 0 |  |
 
 ## S-001
 
@@ -562,6 +568,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tình huống (dòng 173):** Bản dịch giữ đúng người và bộ phận ở V11. Sau câu hỏi có phải Kato không, chữ Dạ đứng riêng dễ được nghe như lời xác nhận, trong khi いえ là lời phủ định nhẹ trước khi đính chính. Gợi ý: Có thể dịch là Dạ không, tôi có hẹn với chị Sato ở phòng kinh doanh ạ.
 
+## S-064
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-001
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -951,6 +963,24 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 93):** Bản dịch giữ ý hai người gửi cùng một nội dung, nhưng làm mờ thứ tự thống nhất nội dung rồi mới gửi mà そろえてから diễn đạt. Đây cũng là ý đang dạy ngay ở mục này. Gợi ý: Viết chẳng hạn ‘Vâng, mình thống nhất nội dung rồi em mới gửi cho họ hàng bên này nhé.’ Nếu đổi, giữ bản dịch nhất quán ở lần xuất hiện trong tình huống 10.
 
+## T-060
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-061
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-062
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 211):** Câu có thể khiến người đọc hiểu người phụ trách năm sau đã được xác định và đang chờ chốt một cái tên. V11 cho biết hiện người đi trước cùng nhóm hướng dẫn, còn chưa xác định ai phụ trách năm sau. Gợi ý: Đổi thành “Năm sau ai phụ trách thì vẫn chưa chốt.”
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1241,6 +1271,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Tình huống (dòng 309):** Ở lượt 3, Linh sẽ tự báo vào hôm khám về việc anh có cùng nghe hay không. Cách viết “nếu muốn” làm mờ việc chính Linh sẽ xác nhận lựa chọn và phạm vi vào hôm đó. Gợi ý: Viết “Hôm đó bạn sẽ tự báo có để anh cùng nghe hay không”.
 - **Nên xem · Tình huống (dòng 329):** Lượt 4 tách cách thực hiện bằng đầu dò trên bụng khỏi lý do đề xuất siêu âm trong trường hợp còn đau. Mô tả gộp hai ý, dễ khiến người đọc nghĩ bác sĩ đã giải thích vì sao riêng cách đặt đầu dò trên bụng được chọn. Gợi ý: Tách thành “Bác sĩ mô tả cách dùng đầu dò trên bụng và giải thích siêu âm nhằm kiểm điều gì trong trường hợp của bạn”.
 
+## H-045
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## H-046
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1253,3 +1289,10 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 89):** Trong ngữ cảnh Aya đang sửa cách hiểu thành lời trách, つらかった nêu điều khiến cô buồn hay khổ tâm. “Cái khó chịu” dễ gợi sự bực mình với Yuta hơn sắc thái ở lượt V11. Gợi ý: Dùng “điều khiến mình buồn khi ở cạnh người kia mà hai người chẳng nói được với nhau”, khớp câu ví dụ ngay dưới.
 - **Ghi chú · Lưu ý thực tế:** RESEARCH.md của V11 diễn giải nguồn MHLW theo điều kiện khó ngủ tiếp diễn và ảnh hưởng ban ngày. Ở trang thứ 11 của PDF, điều kiện khuyến nghị là đã áp dụng các nội dung hướng dẫn mà tình trạng ngủ chưa cải thiện đủ. Bài giảng và supports_vi giữ điều kiện chính xác, còn cảnh 14 dẫn điều kiện kia như dự định riêng của Aya.
+
+## H-048
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 315):** V11 dùng 予約するのは難しい, cách nói dè dặt khi nêu giới hạn thương lượng. ‘Không thể đặt’ có thể nghe như một trở ngại tuyệt đối, trong khi phần mô tả và phản hồi của Haru giữ cách nói mềm và hỏi cách kiểm âm thanh. Gợi ý: Có thể dùng ‘đặt chỗ khi hàng ghế sau vẫn nghe lời thoại không rõ thì tớ thấy khó chấp nhận’ để giữ sắc thái mà vẫn nêu được giới hạn.
+- **Nên xem · Tình huống (dòng 399):** Mô tả và câu ví dụ giữ đúng ý Aki, nhưng bối cảnh V11 còn ghi đây là phần Aki đã cho phép nói lại với nhóm. Nhắc rõ điều đó sẽ giữ mạch với giới hạn vừa chốt ở cảnh 23 và 24. Gợi ý: Có thể thêm rằng Mai chỉ nói lại với nhóm phần Aki đã đồng ý cho chia sẻ, rồi nêu các thông tin đã hỏi được.

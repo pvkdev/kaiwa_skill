@@ -902,3 +902,35 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 19 `afae1979`.
+
+## Mốc lấp slot 20 · 2026-11-29 21:25 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-045 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh: giữ riêng tư, giải thích đầu mối, giấy tờ cho từng bước và phạm vi lịch đã có. Kiểm nguồn #8008 đúng giờ tiếp nhận và 110 đúng phạm vi khẩn cấp. Có thể rà bổ sung cảnh 19 về yêu cầu không gọi về nhà.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc lại tổng quan, lưu ý và bảy cảnh. S003 phân biệt chỗ qua đêm, #8008 theo điều kiện an toàn và giờ trung tâm, và 110 khi nguy hiểm cận kề. S019 có lời không gọi về nhà và giờ chủ động gọi. Đối chiếu nguồn chính thức.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc lại tổng quan, lưu ý, tám cảnh và tổng kết dòng 325. Tổng kết yêu cầu xác nhận ai chủ động, giờ/cách liên hệ và thỏa thuận về số cần tránh, lời nhắn. Các cảnh 5/16/19 cùng giữ Lan chủ động, tình huống 3 và nguồn giữ đúng phạm vi.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- H-048 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan và sáu mô tả. Đúng hướng nói về ưu tiên khác nhau và giữ quan hệ, 5/15 quay lại đối chiếu theo mốc, 24 chia vai và giới hạn chia sẻ Aki, 30 hỏi trước khi bàn lại. Không có lưu ý thực tế vì hội trường và dữ kiện giả định.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-064 · codex-ra-100 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11. Giữ mốc phân biệt lời rủ, chốt giờ, hẹn giờ gọi để chốt và ngày đã đồng ý nhưng giờ chưa chốt. JR East hỗ trợ phân biệt cổng/vùng trong ngoài và lối ra làm điểm hẹn. Nhờ rà chú ý ID ở V11 khi hai vai cùng nhãn bạn cùng lớp.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-060 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 19 cảnh, 4 cụm, 13 nhánh, 8 mẫu, 37 cặp, 27 lượt riêng V11, 0 câu mới/cảnh báo. Một lưu ý Shinjuku, một vi_note, UTF-8 LF. Sửa R01–R04; thêm bằng chứng danh sách địa bàn Shinjuku, đối chiếu JF, 0 câu mới/cảnh báo. Đọc tổng quan, lưu ý và các cảnh 1, 5, 10, 15, 19. Giữ ý mẹ và quyền trực tiếp nói, phí hỏi cửa hàng và điều kiện hỏi quận. Hai suất đã xếp khác buổi thứ ba chưa quyết. Phạm vi tư vấn Shinjuku theo địa chỉ người chăm. Đọc lại tổng quan, lưu ý, năm cảnh và các đoạn sửa. Phân đúng Mai/mẹ, 5 giờ chiều nay so với chiều thứ Năm tuần sau, は nêu khung khoảng chờ.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-061 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 4 cụm, 19 cảnh, 11 nhánh, 8 mẫu, 40 cặp, 27 lượt riêng V11, 0 câu mới/cảnh báo. Kiểm まで/までに với hai nguồn Japan Foundation. Không có lưu ý thực tế riêng. Đọc tổng quan đủ bốn cụm, mục lưu ý để trống theo dữ kiện giả định, các cảnh 1, 5, 10, 15, 19. Giữ công việc cụ thể, hạn nội bộ, giờ xem nháp đã chọn và khác biệt giữa hướng đã thử và hướng muốn tìm hiểu.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-062 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 15 cảnh, 3 cụm, 9 nhánh, 9 mẫu, 36 cặp, 22 lượt riêng V11, 0 câu mới/cảnh báo. Không có lưu ý riêng. Đối chiếu Cục Văn hóa Nhật và Japan Foundation cho ngữ pháp. Đọc tổng quan, mục lưu ý trống theo tình huống giả định và cảnh 1, 5, 8, 11, 15. Giữ mẫu việc của người mới, phân công chờ, chiều thứ Ba đang hỏi và email chậm nhất trưa thứ Sáu.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
