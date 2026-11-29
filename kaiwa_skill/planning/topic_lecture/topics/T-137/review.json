@@ -1,0 +1,27 @@
+{
+  "code": "T-137",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "codex-ra-161 / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "34e108b768842e8502cf70f12be78b9906366062665b0320660d51c8c4ba94a5",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, ba sự kiện và phạm vi V10. Bài ở đúng vai người dự sự kiện và bao quát tìm cổng, kiểm vé, tìm ghế, hỏi thông báo, hẹn nhóm và hỏi đồ quên.",
+    "q2": "Đã đối chiếu tám mục ngữ pháp và ngữ cảnh sử dụng. Các mẫu hỏi cách làm, たら và と theo điều kiện của buổi diễn, ず／ずに, lời nhờ kiểm hộ, câu hỏi lồng, lời rủ, phỏng đoán và thứ tự xác nhận đều có ví dụ đúng.",
+    "q3": "Đã mở từng nguồn. e+ xác nhận suất do ban tổ chức không cho chuyển スマチケ có dòng cảnh báo trên vé và người đi cùng vào chung; trang Tokyo Dome nêu lon, chai PET đông lạnh và trên 1.000 ml trong danh sách cấm; FAQ Tokyo Dome City có tra qua LINE và các đầu mối riêng theo địa điểm. Các lưu ý giữ đúng tên nơi và điều kiện áp dụng.",
+    "q4": "Đã đối chiếu 15 cảnh và 10 mối nối V11. Giữ riêng các nhánh cổng Bắc do đông, vé ngày mai cần hỏi quầy và sự kiện có điều kiện vào cùng. Cảnh 5 giới hạn chính sách đồ uống vào suất hôm đó; cảnh 9 giờ diễn đổi 19:15 nhưng khu ghế đã mở; cảnh 10 cấm vào lại theo lời nhân viên của buổi đó. Không gộp nhánh đổi sang cổng Bắc với nhánh đã gặp ở đồng hồ cổng Đông; theo dõi túi từ nghi quên đến tìm thấy và còn phải gọi xác nhận quầy nhận. Trace tính lại ở chế độ đọc khớp đủ 23 câu V11 với bản lưu.",
+    "q5": "Đã đối chiếu tổng kết với phần trên và kiểm toàn bộ câu Nhật lặp có cùng bản Việt. Cổng, khu/hàng/ghế, thời điểm và trạng thái túi nhất quán trong từng nhánh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 25,
+      "excerpt": "Đằng kia cũng có hàng ghế tự do.",
+      "issue_vi": "自由席の列 ở cảnh 1 là dòng người xếp hàng theo loại vé trước cổng. Cụm hàng ghế tự do có thể gợi một dãy ghế trong sân khi đọc riêng bản dịch. Dòng 161 và 265 lặp câu.",
+      "suggest_vi": "Có thể làm rõ Đằng kia cũng có hàng dành cho vé ghế tự do ở cả ba chỗ."
+    }
+  ]
+}

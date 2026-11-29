@@ -214,9 +214,15 @@
 | T-128 | đạt | 0 | 2 | 0 |  |
 | T-129 | đạt | 0 | 1 | 0 |  |
 | T-130 | đạt | 0 | 2 | 0 |  |
+| T-131 | đạt | 0 | 0 | 0 |  |
 | T-132 | đạt | 0 | 2 | 0 |  |
 | T-133 | đạt | 0 | 1 | 0 |  |
+| T-134 | đạt | 0 | 1 | 0 |  |
+| T-135 | đạt | 0 | 2 | 0 |  |
 | T-136 | đạt | 0 | 1 | 0 |  |
+| T-137 | đạt | 0 | 1 | 0 |  |
+| T-138 | đạt | 0 | 3 | 0 |  |
+| T-139 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1624,6 +1630,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Mẫu ngữ pháp (dòng 119):** Sau buổi Chủ Nhật có thể bị hiểu là thời điểm giáo viên nhận xét. 日曜の教習で đặt việc nghe giáo viên trong buổi Chủ Nhật, còn 聞いてから đặt việc đăng ký đánh giá sau khi đã nghe. Gợi ý: Gắn trong buổi học Chủ Nhật với việc nghe giáo viên, rồi giữ mới đặt buổi đánh giá ở vế sau.
 - **Nên xem · Tình huống (dòng 321):** Bản Việt làm mờ trạng thái đã đặt xong trong 登録しました. Mô tả cảnh 25 và lời Nhật đều xác nhận quầy đã thực hiện việc đặt, giới hạn ở buổi thực hành. Gợi ý: Có thể nói Tôi đã đặt xong buổi thực hành lúc 15 giờ Chủ Nhật cho chị rồi ạ, và giữ từ chỉ để phân biệt với đăng ký buổi đánh giá.
 
+## T-131
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-132
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1637,11 +1649,45 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tình huống:** Mốc 13:40 trong V11 là giờ tới ga Nagoya. Cách đặt giờ sau cụm đi chuyến có thể được đọc là giờ khởi hành. S003 sau đó đã nói rõ giờ tới ga. Gợi ý: Nêu rõ đây là chuyến dự kiến đến ga Nagoya lúc 13 giờ 40.
 
+## T-134
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** Bản Việt bỏ lối ra phía Đông, là vế người nói trực tiếp sửa trong 東口じゃなくて. Người đọc vẫn hiểu chỗ hẹn, nhưng mất đối tượng bị phủ định trong câu đang minh họa じゃなくて. Bản Việt lặp ở dòng 271. Gợi ý: Có thể viết ‘À xin lỗi. Ý tớ là ngay ngoài cổng soát vé phía Đông, chứ không phải lối ra phía Đông. Chỗ đó vẫn còn trong ga, chưa ra đường ấy’ và đồng bộ hai bản Việt.
+
+## T-135
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 148):** Nội dung ưu tiên an toàn đúng hướng. JAF nêu cụ thể thứ tự trên cao tốc là ra chỗ an toàn rồi mới gọi cứu hộ, trong khi từ 'ưu tiên' để thứ tự đó ngầm. Cảnh 3 đã thể hiện đúng trình tự. Gợi ý: Có thể nói rõ 'Trên cao tốc, ra vị trí an toàn trước khi gọi. Chỉ báo các mốc đã biết hoặc nhìn thấy từ đó.'
+- **Nên xem · Tình huống (dòng 182):** Cụm 'xe kéo đã được bố trí tới xưởng' có thể làm lẫn nơi xe cứu hộ sẽ tới đón và nơi chiếc xe hỏng sẽ được kéo đến. Bối cảnh V11 còn nêu khách đã đồng ý giá trước khi tổng đài bố trí. Gợi ý: Có thể viết 'Sau khi bạn đồng ý với giá được báo, cứu hộ đã thu xếp kéo xe về xưởng Minamimachi. Xe kéo dự kiến tới chỗ bạn khoảng 15 giờ 30.'
+
 ## T-136
 
 Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Tình huống (dòng 311):** “Quanh viền” dễ gợi ý vẽ vòng quanh cả đĩa. V11 chỉ nói thử một nét trên viền và người hướng dẫn cho bắt đầu bằng đoạn ngắn, rồi mới xem có làm phần còn lại không. Gợi ý: Dùng “Tôi muốn thử cách vẽ một nét lượn trên viền.”
+
+## T-137
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 25):** 自由席の列 ở cảnh 1 là dòng người xếp hàng theo loại vé trước cổng. Cụm hàng ghế tự do có thể gợi một dãy ghế trong sân khi đọc riêng bản dịch. Dòng 161 và 265 lặp câu. Gợi ý: Có thể làm rõ Đằng kia cũng có hàng dành cho vé ghế tự do ở cả ba chỗ.
+
+## T-138
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 61):** Câu Việt đưa ý người bạn băn khoăn nhưng lược nhận định câu chuyện chưa khép mà người bạn đang điều chỉnh bằng 終わってないというより. Điều này làm mờ đúng chức năng mẫu. Gợi ý: Giữ cả hai vế điều chỉnh ý, chẳng hạn Tớ không hẳn thấy câu chuyện chưa khép, mà muốn biết thêm người em đã quyết làm gì; đồng bộ câu lặp ở cảnh 9.
+- **Nên xem · Mẫu ngữ pháp (dòng 87):** Không nêu tên nguồn là đặc điểm của ví dụ này. Nếu đọc câu này như quy tắc, người học có thể hiểu sai rằng らしい chỉ dùng khi nguồn chưa được nói. Gợi ý: Giới hạn nhận xét vào câu về tin miễn phí trong ví dụ, rồi nhắc tên nguồn có thể được nói riêng nếu biết.
+- **Nên xem · Tình huống (dòng 351):** Ở cảnh 24, điều kiện chốt phạm vi nói là một người chưa xem hết. Có việc giữa chừng là lý do người bạn nêu cho khả năng đó. Gợi ý: Nêu nếu một người còn xem dở hoặc nếu có việc giữa chừng nên không xem hết để giữ đúng điều kiện.
+
+## T-139
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 143):** Bản dịch của ví dụ dùng cho というより chỉ giữ ý tưởng nhớ bà. Vế 決まった作法 là cách hiểu được đặt cạnh ý này, nên người học khó thấy mẫu vừa giảng vận hành ra sao. Gợi ý: Có thể dịch “Đúng rồi. Với nhà tôi, đây là dịp để nhớ tới bà hơn là một nghi thức có sẵn.” Dùng cùng bản dịch ở phần mô tả cảnh 15.
+- **Nên xem · Mẫu ngữ pháp (dòng 147):** Công thức đang viết ở mức chung. Người học áp dụng trực tiếp vào tính từ thông dụng いい sẽ không có đúng dạng よさそう. Gợi ý: Có thể ghi “Với tính từ đuôi い, thường bỏ い rồi thêm そう, riêng いい thành よさそう.”
 
 ## H-001
 

@@ -1,0 +1,36 @@
+{
+  "code": "T-135",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "609e718cf36a08841dd42a151edf58b3dc65ee8a8477550d05ae6347d3699113",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, sáu sự kiện và phạm vi V10. Bài tập trung cung cấp tình hình, kể quan sát, xác định đầu mối và theo dõi lời hẹn.",
+    "q2": "Đã kiểm tám mục với các câu V11. Vị trí của ば, thể て trước もらえますか, mốc 14 giờ 02 sau khi dừng, mốc gần đúng ごろ và hạn chót までに đều được minh họa bằng đúng lượt.",
+    "q3": "Đã mở hai nguồn chính thức. JAF xác nhận việc tới chỗ an toàn trước khi gọi trên cao tốc và dùng tên đường, hướng, số cột kilômét khi không dùng được điện thoại khẩn cấp. Đã kiểm trang Toyota Rent a Car và HTML của địa chỉ index.html, xác nhận ba bước hỗ trợ người bị thương, báo cảnh sát và gọi cửa hàng nơi nhận xe.",
+    "q4": "Đã so đủ 30 cảnh, năm mối nối và ví dụ V11. Đã kiểm vị trí và tình trạng người, giờ xem đồng hồ so với giờ va, phí xe kéo đã được đồng ý ở cảnh 5, báo giá sơ bộ 60.000 yên ở cảnh 24, phí thuê còn chờ ở cảnh 28, và khoản tiền chưa xong khi đã chốt giờ lấy xe ở cảnh 30.",
+    "q5": "Đã so phần tổng kết và câu lặp với các phần trên. Mốc hạn và giờ dự kiến, điều đã trực tiếp thấy hoặc nghe, phần đã xử lý và phần còn chờ nhất quán. Hai cảnh báo từ chìa khóa ở cảnh 25 đều chỉ chìa khóa xe thật theo 鍵."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 148,
+      "excerpt": "Ưu tiên ở vị trí an toàn và nói cho người trực những mốc bạn đã biết hoặc nhìn thấy từ đó.",
+      "issue_vi": "Nội dung ưu tiên an toàn đúng hướng. JAF nêu cụ thể thứ tự trên cao tốc là ra chỗ an toàn rồi mới gọi cứu hộ, trong khi từ 'ưu tiên' để thứ tự đó ngầm. Cảnh 3 đã thể hiện đúng trình tự.",
+      "suggest_vi": "Có thể nói rõ 'Trên cao tốc, ra vị trí an toàn trước khi gọi. Chỉ báo các mốc đã biết hoặc nhìn thấy từ đó.'"
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 182,
+      "excerpt": "Xe kéo đã được bố trí tới xưởng, dự kiến đến chỗ bạn khoảng 15 giờ 30.",
+      "issue_vi": "Cụm 'xe kéo đã được bố trí tới xưởng' có thể làm lẫn nơi xe cứu hộ sẽ tới đón và nơi chiếc xe hỏng sẽ được kéo đến. Bối cảnh V11 còn nêu khách đã đồng ý giá trước khi tổng đài bố trí.",
+      "suggest_vi": "Có thể viết 'Sau khi bạn đồng ý với giá được báo, cứu hộ đã thu xếp kéo xe về xưởng Minamimachi. Xe kéo dự kiến tới chỗ bạn khoảng 15 giờ 30.'"
+    }
+  ]
+}

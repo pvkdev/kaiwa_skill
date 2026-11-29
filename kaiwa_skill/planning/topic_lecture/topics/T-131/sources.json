@@ -1,0 +1,498 @@
+{
+  "code": "T-131",
+  "stage_uid": "c184671f-e96f-5cd1-a356-a945f3a6f28e",
+  "title": "Sử dụng ô tô: bãi đỗ, gara và bảo dưỡng",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-131/dialogues.json",
+    "v11_sha256": "7b586a09089c1a840bc479584fe317c73adef8ad2eb88a2a1c5925003cec21fc",
+    "v13": "kaiwa_skill/planning/v13/stages/T-131/shadowing.json",
+    "v13_sha256": "c3703241c1b694399d83cf466a8f694df6ab34cd75901aaa248ab010c71657c9",
+    "bai_giang_sha256": "43047a0588d66cca779c536ee28d2398372a1af1996aaeee763b7bf7f4f7da8f"
+  },
+  "examples": [
+    {
+      "ja": "今日の午後に二時間ほど停めたいです。よければ来月から月極でも借りたいんですが、どちらも空きがありますか。",
+      "vi": "Chiều nay tôi muốn đỗ khoảng hai tiếng. Nếu hợp, tháng sau tôi muốn thuê theo tháng. Cả hai loại còn chỗ không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fcd0b16e-7644-5688-a660-c18edc145c96",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほど運んでいただいた車ですが、今日中に見ていただけますか。",
+      "vi": "Về chiếc xe vừa được đưa đến, hôm nay anh có kiểm giúp tôi được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b985be4-9833-5a1a-9401-d60c473a47ce",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "荷物を持って出るので、奥から建物まで車道を通らずに行けるか知りたいです。",
+      "vi": "Tôi phải xách đồ ra. Từ khu phía trong đến tòa nhà có đi được mà không qua làn xe không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cf3837ad-b581-5bd2-9d9c-302d62ff4857",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。管理室の前でお待ちください。十五分以内に、見つかったかどうかお伝えします。",
+      "vi": "Vâng. Chị đợi trước phòng quản lý. Trong vòng 15 phút tôi sẽ báo đã tìm được chủ xe kia hay chưa ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c52743cb-6258-57c1-95bf-994451e7389d",
+        "turn": 3
+      },
+      "source_vi": "Vâng. Chị đợi trước phòng quản lý. Trong vòng 15 phút tôi sẽ báo đã liên lạc được với chủ xe kia chưa ạ.",
+      "vi_note": "Dịch 見つかったかどうか là đã tìm được chủ xe hay chưa, giữ đúng việc sẽ báo trong 15 phút."
+    },
+    {
+      "ja": "三百円は一時間の料金です。本日は十八時までに出庫する場合、最大九百円です。",
+      "vi": "300 yên là tiền một giờ. Hôm nay, nếu rời bãi chậm nhất vào 18 giờ, tổng tối đa là 900 yên ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d03aab4c-0b93-5ae7-a820-9e0eb6640ba0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十七時には出られるので、今日はここを使います。入口のゲートが開かないときは、どちらに連絡すればいいですか。",
+      "vi": "Tôi có thể ra lúc 17 giờ nên hôm nay sẽ đỗ ở đây. Nếu cổng vào không mở, tôi liên hệ đâu ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d9e68b8f-d5f9-5225-a511-4fbfec80efc1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "時間貸しなら今は空いています。月極は満車で、次に空く日はまだ分かりません。",
+      "vi": "Chỗ tính theo giờ hiện còn ạ. Chỗ thuê theo tháng đã kín và chưa biết khi nào trống.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fcd0b16e-7644-5688-a660-c18edc145c96",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それなら大丈夫です。奥に停めて、その通路を使います。",
+      "vi": "Nếu vậy thì được ạ. Tôi sẽ đỗ phía trong và đi lối đó.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cf3837ad-b581-5bd2-9d9c-302d62ff4857",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日から、ゆっくり走ると右前のタイヤのあたりでカタカタ音がします。今は駐車場に停めています。",
+      "vi": "Từ hôm qua, khi chạy chậm tôi nghe tiếng lạch cạch gần bánh trước bên phải. Giờ xe đã đỗ trong bãi ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "041832a7-a731-51eb-a944-5bac427df8ea",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "もし原因まで分からなくても、何時までに連絡をいただけますか。",
+      "vi": "Dù chưa tìm ra nguyên nhân, chậm nhất mấy giờ tôi nhận được tin ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b985be4-9833-5a1a-9401-d60c473a47ce",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十七時までに、確認できたことと、次に必要な確認をお電話します。",
+      "vi": "Chậm nhất 17 giờ, tôi sẽ gọi báo điều đã xác nhận và việc cần kiểm tiếp ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b985be4-9833-5a1a-9401-d60c473a47ce",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "点検料は承知しました。点検だけで、修理は私が返事をするまで待ってください。",
+      "vi": "Tôi hiểu phí kiểm rồi ạ. Anh chỉ kiểm xe thôi. Việc sửa thì chờ tôi trả lời nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d19a8be5-4557-5871-8eb0-09b0c91d4242",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "バッテリーの交換を先にお願いします。ドアの傷は、今日はそのままで結構です。",
+      "vi": "Anh thay ắc quy trước giúp tôi. Vết xước ở cửa hôm nay cứ để nguyên ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1f665a9a-dbad-5dda-a728-3756343c0b30",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "段差を越えるときに音がするので、一度見てほしいです。修理は見積もりを見てから決めたいです。",
+      "vi": "Xe có tiếng khi qua gờ nên tôi muốn nhờ kiểm một lần. Tôi muốn xem báo giá rồi mới quyết sửa ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d19a8be5-4557-5871-8eb0-09b0c91d4242",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。見積もりが出たら、修理の前に私に電話してください。",
+      "vi": "Cảm ơn anh. Khi có báo giá, xin gọi cho tôi trước khi làm sửa chữa ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1378c8be-6366-5514-8c68-65d82c242c38",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ワイパーを交換すると伺いましたが、腕の部分も含めて全部取り替えるという意味ですか。",
+      "vi": "Tôi nghe nói thay gạt mưa. Có nghĩa là thay tất cả, cả tay gạt ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e0111652-d87d-55fc-9e2e-fa191ec64203",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前のゴムだけですね。モーターの作業も、この金額には入っていないということですか。",
+      "vi": "Chỉ cao su phía trước nhỉ. Thao tác liên quan mô-tơ cũng không nằm trong số tiền này đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e0111652-d87d-55fc-9e2e-fa191ec64203",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "屋根のバーを含めて、高さが一メートル八十三センチです。入れる区画はありますか。",
+      "vi": "Cả thanh trên nóc thì xe cao 1 mét 83. Có khu nào xe vào được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "662bdc37-89c4-5f56-aae0-19f0c1e2ac92",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "出口で駐車券を入れたら、そのまま戻ってきました。料金が画面に出ません。",
+      "vi": "Tôi đưa vé vào máy ở lối ra thì vé bị trả lại. Màn hình không hiện số tiền ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a880a820-35e4-55de-8a90-f1e51be8cd0a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私の車の前に別の車が止まっていて、出られません。係の方に来ていただけますか。",
+      "vi": "Có xe khác đứng chắn trước xe tôi nên tôi không ra được. Anh cử nhân viên đến giúp được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f359a024-c85a-501a-9db0-7ea3328b9c18",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "通路だと車が通るので、入口の管理室で待ってもいいですか。",
+      "vi": "Ở lối đi có xe qua, tôi đợi ở phòng quản lý tại lối vào được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c52743cb-6258-57c1-95bf-994451e7389d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "東口へ来る前に精算しました。この券のまま西口を使えますか。",
+      "vi": "Tôi đã trả tiền trước khi tới lối đông. Tôi dùng chính vé này ở lối tây được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a324ad23-1714-5817-848d-f7a1f8f8aba0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "西口から出られました。ありがとうございました。次は、どの出口が開いているかどこで確認できますか。",
+      "vi": "Tôi ra được qua lối tây rồi. Cảm ơn anh. Lần sau tôi xem lối nào mở ở đâu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f96ce1d6-ea55-546b-8f45-72ff68b6b939",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ではバスで帰ります。停留所までの道を、地図で教えていただけますか。",
+      "vi": "Vậy tôi đi buýt về. Anh chỉ đường tới điểm dừng trên bản đồ giúp tôi được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dcea1a6f-6cbd-54f8-93b7-eecd8e59565c",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "段差を越えるときの音を見てもらう件です。グレーのコンパクトカーですが、水曜の十時にお願いできますか。",
+      "vi": "Tôi hỏi việc kiểm tiếng lúc qua gờ cho xe cỡ nhỏ màu xám. Anh xếp giúp 10 giờ thứ Tư được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1378c8be-6366-5514-8c68-65d82c242c38",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "こちらのうち、早く対応したほうがいいものと、別の日に相談できるものを教えてください。",
+      "vi": "Anh cho tôi biết trong các mục này, mục nào nên xử lý sớm và mục nào có thể hẹn ngày khác để trao đổi ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "638dd65f-6aeb-5692-b6b5-f2ea3ce6203b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その確認まではお願いします。部品や金額が変わるときは、作業の前に連絡をいただけますか。",
+      "vi": "Tôi đồng ý kiểm tới phần đó. Nếu có thay đổi về phụ tùng cần dùng hoặc số tiền, anh gọi cho tôi trước khi làm được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "54168856-98ec-5b14-a188-1f7cb747c118",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認ですが、お願いしたのはバッテリー交換だけで、工賃と消費税を含めた見積もりが一万八千七百円ですね。",
+      "vi": "Tôi xác nhận lại nhé. Tôi chỉ yêu cầu thay ắc quy, báo giá dự toán 18.700 yên đã gồm công và thuế, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8d376fc8-4904-51fb-a945-cdc5882efddc",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "何をしたかと、どの条件で確認したかを、明細に書いてもらえますか。",
+      "vi": "Anh ghi giúp trong phiếu đã làm gì và kiểm ở điều kiện nào được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3896221a-4bf4-5be1-90ac-540ccb13bfe2",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "広場の駐車区画に停めています。音は前と似ていましたが、一度だけです。ここからどうしたらいいですか。",
+      "vi": "Tôi đã đỗ trong ô ở quảng trường. Tiếng giống lần trước, nhưng chỉ một lần. Từ đây tôi nên làm thế nào ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "85666e8d-dd06-5739-bb80-3c2cef0db4d7",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "金曜十時に運んでもらえるか確認します。当日は前回の作業明細も持って行けばいいですか。",
+      "vi": "Tôi sẽ kiểm có thể nhờ họ giao vào 10 giờ thứ Sáu không. Hôm đó tôi mang cả phiếu việc lần trước đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d7c08fd6-6081-56ef-9dfa-91617895cf83",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "帰りに段差を越えたとき、一度だけ左後ろから聞こえました。そのあと安全な場所に停めて電話しました。",
+      "vi": "Trên đường về qua một gờ, tôi nghe một lần ở phía sau bên trái. Sau đó tôi đỗ nơi an toàn và gọi ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9a0881c3-80fa-52e5-9633-039247549473",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。調整後に段差で確認した際は、音は出ていません。今回は前回の作業の再確認として、追加のお支払いはありません。",
+      "vi": "Vâng. Sau khi chỉnh, chúng tôi đã cho xe đi qua gờ để kiểm tra và không nghe thấy tiếng đó. Lần này tính là kiểm lại việc lần trước nên chị không phải trả thêm ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "925244f3-3116-564e-846f-5a1847baf6b2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜んですが và 〜ですが để mở lời trước khi hỏi",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_んです_v01.md"
+    },
+    {
+      "heading": "〜か知りたいです và 〜かどうか để nói điều cần xác nhận",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜場合 và 〜とき để đặt điều kiện cụ thể",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_場合は_v01.md"
+    },
+    {
+      "heading": "〜なら để hỏi hay đáp theo một lựa chọn",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜と音がします để nói lúc phát ra tiếng",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N5_Trợtừと_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに để hẹn thời hạn",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5_から〜まで_v01.md"
+    },
+    {
+      "heading": "〜だけ và そのままで結構です để giới hạn phần được làm",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜てから và 〜前に để chốt thứ tự trước khi sửa",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜という意味ですか khi muốn hỏi mình hiểu đúng chưa",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_という意味です_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Giá thường và giá tối đa ở bãi đỗ",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.repark.jp/parking_user/time/qa/",
+          "title": "時間貸し駐車場Q&A｜三井のリパーク",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 料金について Q1 định nghĩa mức tối đa theo khoảng được quy định, giải thích dòng áp dụng lặp và minh họa các cách ghi tính theo số giờ từ khi vào, khung giờ, ngày hoặc nhóm ngày."
+        }
+      ]
+    },
+    {
+      "point": "Loại chỗ và kích thước được nhận",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.repark.jp/parking_user/time/qa/",
+          "title": "時間貸し駐車場Q&A｜三井のリパーク",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục ご利用について Q4 xác nhận có bãi dạng cổng dùng cả chỗ tính theo giờ và chỗ thuê tháng. Q2 dặn kiểm giới hạn kích thước của chính bãi vì có khác biệt theo nơi."
+        },
+        {
+          "url": "https://times-info.net/monthly/faq/08/",
+          "title": "駐車場の契約の種類はどのようなものがありますか｜タイムズ駐車場検索",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 月極契約 nêu dạng hợp đồng chỉ định một ô, chú thích một số nơi không chỉ định ô và dùng ô đang trống trong bãi."
+        },
+        {
+          "url": "https://www.repark.jp/parking_user/time/usage/",
+          "title": "時間貸し駐車場のご利用方法｜三井のリパーク",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 営業時間・車両サイズ等の制限について hướng dẫn kiểm kích thước cho từng bãi và ghi bãi cơ khí của nhà vận hành loại trừ xe có phụ kiện như giá nóc ngay cả khi kích thước nằm trong giới hạn. Bài nhắc hỏi về phụ kiện và nêu chiều cao đầy đủ."
+        }
+      ]
+    },
+    {
+      "point": "Tiếng lạ gần bánh xe",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://jaf.or.jp/common/car-trouble-qa/engine-malfunction/noise/faq47",
+          "title": "走行中にタイヤ付近から異音がする場合の原因と対処方法｜JAF",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Các mục 原因・症状 và 解決・対処方法 nói tiếng lạ quanh bánh có nhiều nguyên nhân và cần người phụ trách kiểm. Mục JAFを呼ぶ hướng dẫn bảo đảm an toàn rồi gọi cứu hộ, mô tả tình trạng hiện tại."
+        }
+      ]
+    },
+    {
+      "point": "Kiểm tình trạng xe và kiểm định 車検",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://wwwtb.mlit.go.jp/tohoku/am/am-sub03-031.html",
+          "title": "自動車の点検整備｜東北運輸局青森運輸支局",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 検査と点検整備について định nghĩa 車検 là xác nhận đáp ứng tiêu chuẩn an toàn và môi trường tại thời điểm kiểm định, và giải thích 点検・整備 là kiểm xe và bảo dưỡng theo kết quả khi cần. Giá kiểm và mốc gọi lại là các câu hỏi với từng gara."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Đoạn mở và lời bình xưng mình là giọng nhân vật biên tập.",
+    "Đã đối chiếu 25 tình huống, 103 lượt V11, 6 nhánh nối ở 5 sự kiện. Giữ giới hạn mức trần đến đúng 18 giờ ở S004–S005 và chờ hướng dẫn từng cổng. S014–S015 chỉ hẹn kiểm 3.300 yên. S019–S020 chốt thay ắc quy theo dự toán 18.700 yên đã gồm công và thuế, chờ đồng ý trước việc khác. S021–S025 dùng hồ sơ tấm ốp sau bên trái, không nối việc thay ắc quy vào nhóm này.",
+    "Theo manifest catalog27, đã đọc B21 chương 15 dòng 22–40, chương 9 dòng 109–119 và B27 script bài 4 dòng 19–33. Đối chiếu sj-trung-32 lesson, practice b07-102-ex01 và b06-160-ex01/ex03. Dùng そのままで結構です cho việc giữ nguyên vết xước. Tham chiếu thêm N5_とき_v01.md cho cách nối với とき.",
+    "Điều kiện chỗ, phí, giờ, lối ra, dịch vụ giữ xe và lần kiểm lại không thu thêm thuộc các bãi, gara giả định. FAQ giá tối đa và vé trả của Times trả 403 khi mở trực tiếp ở lượt kiểm nên chỉ dẫn mức tối đa lấy từ trang chính thức của Mitsui Repark đã mở đầy đủ. Nút gọi và hướng đi ở E01–E02 là lời chỉ dẫn trong hội thoại tại bãi giả định.",
+    "R01. Theo lượt 3–4 tình huống 1, chủ xe chọn đỗ theo giờ và hỏi có thể được báo khi trống chỗ thuê tháng không. Nhân viên đề xuất đăng ký danh sách chờ và sẽ hướng dẫn hợp đồng khi có chỗ.",
+    "R02. Tiêu đề tình huống 9 nêu vé đã thanh toán trước khi tới lối đông và hỏi dùng vé ấy ở lối tây. Tình huống 6 giữ riêng trường hợp máy trả lại vé chưa thanh toán."
+  ]
+}

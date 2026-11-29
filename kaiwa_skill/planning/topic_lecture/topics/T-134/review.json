@@ -1,0 +1,27 @@
+{
+  "code": "T-134",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "c52260131e534bbb89fffa8fddd9f43c0e5c192cc87e31b6d81b5de5f7a368cc",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở bài và tổng quan với mục tiêu, hai trọng tâm, sáu sự kiện và coverage_note V10. S-14 ứng với S-011, V5P-041 ứng với S-012. Bài tập trung vào gián đoạn, đổi đường, phối hợp người chờ và lỡ chuyến cuối. Lịch sử chỉ ghi codex-viet-trung-150 viết, khác tác nhân rà.",
+    "q2": "Đã rà chín mẫu, ví dụ V11 và nguồn Bunpou, B27 bài 8, sj-trung-33. Gợi ý máy về 〜か確認していただけますか là khớp nhầm vì 使えるか và 確認していただけますか được ngăn bằng dấu phẩy. Có thể giữ rõ phần sửa nhầm trong bản Việt của じゃなくて.",
+    "q3": "Đã mở ba trang Tokyo Metro trong sources, so từng supports_vi và đối chiếu hướng nối Hanzōmon–Hibiya. Trang vận hành tách đoạn dừng hoặc chậm, còn cơ chế 振替輸送 do hãng công bố theo sự cố, tùy phạm vi và vé đủ điều kiện. Vé tháng đúng chặng khác với tiền nạp IC dùng ngoài chặng. Taxi và đường ngoài phạm vi do khách tự chi trả. Các mốc và mức giá trong cảnh là giả định.",
+    "q4": "Đã đối chiếu đủ 30/30 cảnh và sáu nhánh V11. S011–S015 và S029 giữ đúng trạng thái chờ kiểm, ga vào, thẻ IC, chặng vé tháng và vé đường mới. S021–S025 giữ khả năng đi tới đích, chỗ chờ, 9.000/8.800 yên, hạn 1 giờ và phương án báo người nhà. S026–S030 giữ đường thực tế, giờ đến và hủy rồi đặt bàn mới.",
+    "q5": "Đã so tổng kết, địa điểm, vai và bản Việt lặp. 33 mục truy vết đúng lượt V11 và khớp 47 cặp in. Dòng 239 khớp 定期の区間 và có source_vi, vi_note. SHA bài, V11 và V13 khớp hồ sơ, SHA V11 chuẩn hóa LF khớp trạng thái V11."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 111,
+      "excerpt": "Ý tớ là ngay ngoài cổng soát vé phía Đông, chỗ còn trong ga, chưa ra đường ấy.",
+      "issue_vi": "Bản Việt bỏ lối ra phía Đông, là vế người nói trực tiếp sửa trong 東口じゃなくて. Người đọc vẫn hiểu chỗ hẹn, nhưng mất đối tượng bị phủ định trong câu đang minh họa じゃなくて. Bản Việt lặp ở dòng 271.",
+      "suggest_vi": "Có thể viết ‘À xin lỗi. Ý tớ là ngay ngoài cổng soát vé phía Đông, chứ không phải lối ra phía Đông. Chỗ đó vẫn còn trong ga, chưa ra đường ấy’ và đồng bộ hai bản Việt."
+    }
+  ]
+}

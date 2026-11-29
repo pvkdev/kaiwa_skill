@@ -1,0 +1,466 @@
+{
+  "code": "T-134",
+  "stage_uid": "b7bc68ba-06d5-5295-a299-519d54acae44",
+  "title": "Tàu ngừng chạy, lỡ chuyến cuối và đổi đường",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-134/dialogues.json",
+    "v11_sha256": "9a776a678a3917570bda906c0b4df9dae13553f7043748fff8023b4a686ec188",
+    "v13": "kaiwa_skill/planning/v13/stages/T-134/shadowing.json",
+    "v13_sha256": "824fd66ef563e1ab181dcfff5483498287828492af4fa5dedca777b66fa5982d",
+    "bai_giang_sha256": "c52260131e534bbb89fffa8fddd9f43c0e5c192cc87e31b6d81b5de5f7a368cc"
+  },
+  "examples": [
+    {
+      "ja": "茅場町まで行きたいんですが、このホームから出る東西線は今どこまで行きますか。",
+      "vi": "Tôi muốn tới Kayabachō. Tàu Tozai từ sân ga này hiện chạy tới đâu ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "24b8a0be-ef71-521d-906c-90b3f1c7c399",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今は日本橋止まりです。茅場町まではまだ運転を再開していません。",
+      "vi": "Hiện tàu chỉ tới Nihombashi. Đoạn tới Kayabachō vẫn chưa chạy lại.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "24b8a0be-ef71-521d-906c-90b3f1c7c399",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "18時ごろというのは今の見込みです。再開できても、この駅からすぐ乗れるとは限りません。",
+      "vi": "Khoảng 18 giờ là dự kiến hiện tại ạ. Dù tàu chạy lại, cũng chưa chắc chị lên được tàu ngay tại ga này.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "42ff42ef-6afe-5471-a569-453d73440df5",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この経路だと２回乗り換えるんですね。荷物が大きいので、少し歩いても乗り換えが少ない行き方はありませんか。",
+      "vi": "Đường này phải đổi tàu hai lần nhỉ. Tôi mang va li lớn, có đường nào đổi ít hơn, đi bộ thêm một chút cũng được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "486b8eb0-ca02-5288-9d62-9bce679de8eb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "東西線を使わずに茅場町まで行くには、どこで乗り換えればいいですか。",
+      "vi": "Nếu tránh tuyến Tozai để tới Kayabachō, tôi đổi tàu ở đâu ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5fff7d1f-7a9d-5be8-a894-f5cd84039aba",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この切符で東西線に乗るつもりだったんですが、振替輸送で別の線に乗る場合も使えるか、確認していただけますか。",
+      "vi": "Tôi định dùng vé này đi tuyến Tozai. Anh kiểm tra giúp xem tôi có dùng được vé này khi đi tuyến khác theo phương án thay thế không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1985a9d9-9795-57f4-acfd-bd872c999786",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日、東西線が止まって別の線に乗りました。PASMOの履歴に引かれた分があるんですが、どの区間の運賃か確認してもらえますか。",
+      "vi": "Hôm qua Tozai dừng nên tôi đi tuyến khác. Lịch sử PASMO có khoản trừ, anh kiểm giúp đó là tiền đoạn nào được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1603642f-199a-58d4-9e98-5e35f64a7d12",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ごめん、東西線が止まっちゃって。私、まだ大手町の改札のそばにいるんだ。",
+      "vi": "Xin lỗi, tuyến Tozai ngừng chạy rồi. Tớ vẫn đang đứng gần cổng soát vé ga Ōtemachi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e089c065-db89-5323-93ef-51428aef6c5b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "大手町から乗れる半蔵門線は動いてるよ。水天宮前で降りて歩いて茅場町まで行くか、水天宮前まで迎えに来てもらうか、どっちが楽？",
+      "vi": "Tuyến Hanzōmon từ Ōtemachi vẫn chạy. Tớ xuống Suitengūmae rồi đi bộ tới Kayabachō, hoặc cậu ra Suitengūmae đón tớ. Cách nào tiện cho cậu?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2eae394e-978b-5d66-8fc2-3e60e46238ac",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あ、ごめん。東口じゃなくて、東改札の外のつもりだった。道路に出る前のほうね。",
+      "vi": "À xin lỗi. Ý tớ là ngay ngoài cổng soát vé phía Đông, chỗ còn trong ga, chưa ra đường ấy.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ac4299da-4741-545b-8ca2-24b87a19c1e5",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "終電に乗れなくて、今夜一人で泊まれる所を探しています。９千円以内で、今から入れる部屋はありますか。",
+      "vi": "Tôi lỡ chuyến tàu cuối nên đang tìm chỗ ngủ một mình đêm nay. Có phòng tối đa 9.000 yên và nhận khách giờ này không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "07149ad6-96e9-58ec-ab75-d22ef41adc68",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "禁煙のシングルなら、税込みで8,800円です。夜中の１時までにお越しいただけますか。",
+      "vi": "Phòng đơn không hút thuốc là 8.800 yên gồm thuế. Chị tới trước hoặc đúng 1 giờ sáng được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "07149ad6-96e9-58ec-ab75-d22ef41adc68",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "うん。乗り換えるには人形町まで歩くし、茅場町までも歩ける。というわけで、水天宮前からはずっと歩いてきたよ。",
+      "vi": "Ừ. Muốn đổi tàu thì cũng phải đi bộ tới Ningyōchō, mà Kayabachō cũng đi bộ tới được. Thế nên từ Suitengūmae tớ đi bộ một mạch luôn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "52f1ad89-bbd9-5125-99e2-b2c1cbd8c0d7",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今の放送、運転を見合わせているのは何線ですか。人が多くて、路線名が聞き取れなくて。",
+      "vi": "Thông báo vừa rồi nói tuyến nào đang ngừng chạy ạ? Đông quá nên tôi không nghe rõ tên tuyến.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "334fa5b5-aeb9-59e3-a433-1d5b1e6a0e23",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、そちらで待ちます。スマホで見るなら、東京メトロの東西線の運行情報で合っていますか。",
+      "vi": "Vậy tôi sẽ qua đó chờ. Nếu xem trên điện thoại thì vào mục thông tin vận hành tuyến Tozai của Tokyo Metro đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fb3415a8-2927-597b-acbb-27fc5dd48a0a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "わかりました。このホームで、次の１本は見送って、西船橋行きに乗るんですね。",
+      "vi": "Tôi hiểu rồi. Tôi đứng ở sân ga này, bỏ qua chuyến tới và lên chuyến đi Nishi-Funabashi nhỉ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5c97cb9-9377-53e9-82b5-6afb7ad7433c",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あと30分で受付が終わるので、先にタクシーの列を見ます。駅を出たら、どちらに進めばいいですか。",
+      "vi": "Còn 30 phút là hết giờ tiếp nhận, nên tôi sẽ xem chỗ xếp hàng taxi trước. Ra khỏi ga thì tôi đi hướng nào ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1b240bb6-b5ed-5048-9cfb-ab9a205cb7c3",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、10分ほど待って運行情報を見ます。表示が変わらなければ、またここで聞いてもいいですか。",
+      "vi": "Vậy tôi sẽ chờ khoảng 10 phút rồi xem thông tin. Nếu bảng vẫn vậy thì tôi quay lại đây hỏi được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "33207d15-ea83-530e-8c4f-1462a504d10e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "半蔵門線で水天宮前まで行って、そこで降りて歩くことにします。乗り換えはしないので、水天宮前までの運賃を確認すればいいですか。",
+      "vi": "Tôi sẽ đi Hanzōmon tới Suitengūmae rồi xuống đi bộ. Vì không đổi tàu nên tôi chỉ cần xem giá vé tới Suitengūmae phải không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e37e37e2-25d8-5da5-86f9-27b042c2996a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "さっきここの改札でPASMOをタッチして入ったんですが、電車が止まってしまって。出る前に、このカードを見てもらえますか。",
+      "vi": "Nãy tôi quẹt PASMO để vào qua cổng này, nhưng tàu ngừng chạy rồi. Trước khi ra, anh xem giúp thẻ này được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "257584b6-8f70-5343-81ff-4a08f92894f6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "茅場町までです。水天宮前で降りて日比谷線に乗り継ぐつもりなんですが、その経路も今日の案内に入っていますか。",
+      "vi": "Đến Kayabachō ạ. Tôi định xuống Suitengūmae rồi chuyển sang Hibiya. Đường đó có trong thông báo hôm nay không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1985a9d9-9795-57f4-acfd-bd872c999786",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いえ、入ったのは飯田橋です。東西線でここまで乗ってきて、大手町で降りるように案内されました。",
+      "vi": "Dạ không, tôi vào ở Iidabashi. Tôi đã đi Tozai tới đây rồi được hướng dẫn xuống ở Ōtemachi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bc8e79a2-ed17-56e3-bd02-74a4e653419e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "PASMOに定期券が入っているんですが、今日入った駅が定期の区間に入っているか自信がなくて。振替を使えるか調べてもらえますか。",
+      "vi": "PASMO có vé tháng nhưng tôi không chắc ga mình vào hôm nay có nằm trong đoạn đã đăng ký vé tháng không. Anh kiểm giúp tôi có dùng đường thay thế được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "89ff2bf4-f9a5-5117-8d22-8531896f4440",
+        "turn": 1
+      },
+      "source_vi": "PASMO có vé tháng nhưng tôi không chắc ga mình vào hôm nay có nằm trong chặng vé tháng không. Anh kiểm giúp tôi có dùng đường thay thế được không ạ?",
+      "vi_note": "Diễn đạt 定期の区間 thành ‘đoạn đã đăng ký vé tháng’ để nói rõ phạm vi ga, đúng quy ước dùng từ của bài. Các ý còn lại theo bản dịch V11."
+    },
+    {
+      "ja": "わかりました。まずここでカードを見てもらって、それから別の経路の運賃を払います。",
+      "vi": "Tôi hiểu rồi. Trước hết nhờ anh kiểm thẻ tại đây, sau đó tôi trả tiền vé cho đường đi mới.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ce864fa-9753-55d0-8f46-4af4f7317865",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "電車が順調でも18時55分着で、そこから出口まで歩くから、ぎりぎりかも。今日は迎えなしで行くね。",
+      "vi": "Tàu chạy suôn sẻ cũng 18 giờ 55 mới tới, rồi còn đi ra cửa ga, có khi sát giờ lắm. Hôm nay tớ tự đi nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a479b4b2-4512-584c-a908-e14747f8c1d7",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まだ出てない。間に合うか分からないから、もう待たないで。着いたら駅から一人で行くよ。",
+      "vi": "Chưa có. Tớ không biết có kịp không nên cậu đừng đợi nữa. Đến ga tớ sẽ tự đi tiếp.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8a481be8-17c6-5149-ae2c-8440ed648f75",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "北千住まで帰りたいんですが、乗るはずだった終電に間に合いませんでした。今から別の電車かバスで行けますか。",
+      "vi": "Tôi muốn về Kita-Senju mà lỡ chuyến tàu cuối định đi rồi. Bây giờ còn tàu khác hoặc xe buýt nào tới đó không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "481716e3-67a3-529d-9f21-758cdcd45c4a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "終電を逃してしまって、タクシーを探しています。雨なので、屋根のある所で待てると助かるんですが。",
+      "vi": "Tôi lỡ chuyến cuối và đang tìm taxi. Trời mưa, có chỗ có mái che để đợi thì tốt quá ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bd2b9753-151c-5a38-84bb-b526a0175c07",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、今夜中にバスで帰るのは難しそうですね。始発まで過ごせる場所を探すなら、駅のどちら側がいいですか。",
+      "vi": "Vậy đêm nay khó về bằng xe buýt rồi. Nếu tìm chỗ ở tới chuyến đầu sáng mai thì tôi nên qua phía nào của ga ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ff65db2f-f99c-5671-ab7e-099c06fd7711",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "終電は逃したけど、東口の近くのホテルが取れたよ。8,800円で、１時までに入ればいいって。今から歩いて向かうね。",
+      "vi": "Tớ lỡ tàu cuối nhưng đã đặt được khách sạn gần lối Đông. Giá 8.800 yên, họ nói nhận phòng tới 1 giờ sáng. Giờ tớ đi bộ sang đó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "df393625-00d3-55d1-a133-3a64acb7403a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "19時５分にやっと着いた。18時半の約束だったのに、外で待たせちゃってごめん。",
+      "vi": "Mãi 19 giờ 05 tớ mới tới. Hẹn 18 giờ 30 mà để cậu đợi ngoài trời, xin lỗi nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7cbcf39e-4ac8-53b6-ad0d-325788f0f4e2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "19時に２名で予約していた森です。電車が止まって、今夜は伺えそうにありません。予約の時間を過ぎてからですみません。別の日に変更できますか。",
+      "vi": "Tôi là Mori, có đặt bàn hai người lúc 19 giờ. Tàu dừng nên tối nay chắc tôi không đến được. Xin lỗi vì đã quá giờ hẹn mới gọi. Tôi có thể đổi sang ngày khác không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cae8f9bb-b09f-57c3-bc34-21951eeea412",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "連れが19時前には来られないので、20時でお願いします。名前は前と同じ森です。",
+      "vi": "Người đi cùng tôi không tới trước 19 giờ được, nên cho tôi bàn lúc 20 giờ. Tên vẫn là Mori ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f98a9700-7452-5674-8468-887833530de6",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜まで và 〜止まり: hỏi tàu đi tới ga nào",
+      "jlpt_hint": "N5 (〜まで), từ ghép chỉ điểm cuối chuyến tàu (〜止まり)",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜ても và 〜とは限りません: nghe mức chắc chắn của thông báo",
+      "jlpt_hint": "N5 và N2",
+      "bunpou_ref": "N5/N5_ても・〜でも（dù…vẫn…）_v01.md ; N2/N2_とは限らない_v01.md"
+    },
+    {
+      "heading": "〜ずに行くには、〜ばいいですか: hỏi đường khi cần tránh một tuyến",
+      "jlpt_hint": "N4–N3 (ước lượng cho cách kết hợp)",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜か確認していただけますか: nhờ kiểm vé hoặc khoản trừ",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md ; N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "Câu bỏ lửng ở 〜て và 〜ちゃって: nói lý do khi gọi báo",
+      "jlpt_hint": "N4 (lõi 〜てしまう)",
+      "bunpou_ref": "N4/N4_てしまいました_v01.md"
+    },
+    {
+      "heading": "〜か、〜か và どっち: đưa hai phương án để người kia chọn",
+      "jlpt_hint": "N4 (cách dùng khẩu ngữ)",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "Danh từ ＋ じゃなくて: sửa nhầm chỗ gặp",
+      "jlpt_hint": "N4 (cách dùng khẩu ngữ)",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜以内 và 〜までに: hỏi giới hạn khi tìm chỗ qua đêm",
+      "jlpt_hint": "N5 (〜までに), N3 (ước lượng cho 以内)",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "というわけで: chốt lại sau khi kể lý do",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_というわけだ_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Xem đoạn gián đoạn trên trang nhà tàu",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.tokyometro.jp/unkou/history/touzai.html",
+          "title": "東京メトロ — 東西線 運行情報",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang của hãng có nút 情報更新 và mục sơ đồ hiển thị đoạn dừng hoặc chậm. Trang cũng lưu ý thông tin trên web và tình trạng chạy thực tế có thể khác nhau. Xem điểm đến của chuyến định lên hoặc hỏi nhân viên là hướng dẫn giao tiếp trong bài."
+        }
+      ]
+    },
+    {
+      "point": "Hỏi cả vé lẫn đường được chỉ định",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.tokyometro.jp/ticket/guide/substitute/index.html",
+          "title": "東京メトロ — 運行支障時の振替輸送",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục hướng dẫn xác định hãng công bố việc triển khai và phạm vi theo mức độ gián đoạn. Người có vé thuộc diện áp dụng trình vé cho nhân viên. Chi phí taxi và đường ngoài phạm vi do hành khách chịu."
+        },
+        {
+          "url": "https://www.tokyometro.jp/ticket/guide/substitute/tozai.html",
+          "title": "東京メトロ — 東西線 振替輸送区間",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang Tozai nêu vé tháng PASMO hoặc Suica trong đúng chặng và một số vé đã có thuộc diện. Lượt dùng IC ngoài vé tháng hoặc ngoài chặng vé tháng thuộc diện loại trừ."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Đoạn mở và lời bình xưng mình là giọng nhân vật. Đối chiếu V10 và 30 cảnh V11, gồm 6 liên kết nối tiếp. Các giờ, mức giá, biến cố, thỏa thuận và vị trí cổng được nêu theo cảnh giả định. Phạm vi hỏi tàu thông thường và thẻ IC hằng ngày đối chiếu registry V10 theo stage_key S-14 và V5P-041.",
+    "Tệp V11 trong working tree có CRLF. SHA-256 sau chuẩn hóa về LF khớp dialogues_sha256 trong status V11 (7c630bed967c2d4f161f6ff04fbec8741ee2ef19d0e549fc6a21ef1528d5e379). Mục inputs lưu hash byte thực tế theo script trace.",
+    "Đọc RESEARCH.md, phạm vi V12 và B27 bài 8, dòng 26–38, 49–63 và 105–115 cho cách hỏi đích, xác nhận vé và điểm hẹn. Đối chiếu sj-trung-33 với câu bỏ lửng thể て ở S016 và というわけで ở S026. Tệp Bunpou của mục というわけで là căn cứ cho cách kết luận というわけだ, còn nối で có mẫu trực tiếp trong chuyên đề. Đối chiếu Minna bài 35 cho 〜ばいいですか.",
+    "Mở các trang Tokyo Metro về vận hành, quy định đi thay thế và ga nối Hanzōmon–Hibiya. Lưu ý thực tế dùng thông tin trực tiếp trên trang Tozai thay cho FAQ từng báo lỗi trong RESEARCH.md. Không lấy thời điểm chạy hiện hành từ trang vận hành để đưa vào ví dụ."
+  ]
+}

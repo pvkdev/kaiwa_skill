@@ -1465,3 +1465,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 37 `00a0641f`.
+
+## Mốc lấp slot 38 · 2026-11-29 23:37 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-131 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. R01 đúng lượt khách xin được báo và nhân viên đưa phương án chờ/hướng dẫn hợp đồng. R02 tách vé đã thanh toán cảnh 9 với vé máy trả khi chưa thanh toán cảnh 6. Tổng quan, bốn lưu ý và năm cảnh khớp V10/V11, hướng dẫn theo bãi/gara.
+  - Worker codex-viet-trung-153. Đọc kiểm của root thuong. Tổng quan đúng phạm vi dùng bãi và trao đổi với gara. Đọc 4 lưu ý và đối chiếu tận nguồn, gồm giới hạn bãi cơ khí và 車検. So 6 cảnh V11, nhất là xin đồng ý trước phát sinh, giữ vé ở cổng và không thu thêm riêng cho lượt kiểm lại.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-134 · codex-ra-138 · approved.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Tổng quan tách đường thường và quy định vé khỏi tình huống gián đoạn. So sáu cảnh hỏi tại ga, báo bạn, nơi chờ và đặt lại. Hai lưu ý do Tokyo Metro xác nhận cho tuyến Tozai và quy trình đi thay thế của hãng, bao gồm phạm vi vé, IC và khoản tự trả.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-135 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về lối/biển số, người lấy tài liệu, kể điều biết với cảnh sát, bổ sung mã sau và nhận xe/chi phí chưa chốt. Cảnh báo chìa khóa là nghĩa đen. Toyota web root timeout, nhờ reviewer xác minh URL trực tiếp.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-137 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan, ba lưu ý và năm cảnh khớp V10/V11 về xếp đúng vé, vào chung khi vé không chuyển được, tìm chỗ nghỉ, đổi điểm và nhận đồ ngày sau. Tokyo Dome xác nhận loại chai và các đầu mối riêng. e+ chuyển đúng URL nhưng web tìm chữ chưa ổn định, nhờ reviewer mở đoạn hướng dẫn trực tiếp.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-138 · codex-ra-147 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. 25/25 cảnh, 4 mối nối, 8 mục, 45 cặp, 30 câu V11 riêng, 0 câu mới, 2 vi_note. Lưu ý xác minh thông tin từ PDF Chính phủ Nhật trang in 81–82, 85. Check 0 cảnh báo. Root đọc tổng quan, lưu ý và cảnh 1/7/13/19/25. Đúng mạch hỏi phần người kia đã xem, đọc chi tiết, phân biệt ngày đăng với ngày diễn ra, giữ đối thoại khi khác ý và hỏi sau khi đã xem hết.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-139 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. 31/31 cảnh, 6 cụm V10, 8 mối nối, 9 dạng nhánh, 10 mẫu, 91 cặp, 64 lượt V11 riêng, 0 câu Nhật mới, 7 vi_note. 3 lưu ý dựa vào 5 nguồn Yamanashi/MAFF/Studio Alice. Check 0 cảnh báo. Rà độc lập đạt 0 lệch, 2 nên xem về đối chiếu というより và biến đổi いい → よさそう. Root đọc tổng quan, 3 lưu ý và cảnh 1/9/16/23/31. Đúng lịch lễ, luồng hỏi phần khách được tham gia, trải nghiệm hộ gia đình, tách gói nhập học/trưởng thành và mã đối chiếu ảnh. Rà độc lập kiểm lại 31 cảnh, 8 nối, 7 vi_note, đủ 5 nguồn. Check 91 cặp, 10 mục, validate 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 8 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
