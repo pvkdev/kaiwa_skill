@@ -767,3 +767,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 15 `35dd5932`.
+
+## Mốc lấp slot 16 · 2026-11-29 20:49 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-039 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan, một lưu ý và sáu cảnh, đối chiếu 90/50 phút, 9.000 yên, phần việc còn thiếu và phí chưa thống nhất. Lưu ý 188 theo mục hỗ trợ tìm đầu mối tư vấn gần người gọi của CAA. Cảnh 22 có thể cần làm rõ lượt hỏi mã và điều kiện khi rà.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc lại tổng quan, lưu ý và chín cảnh. Xác nhận cả bốn lượt diễn đạt hạn đúng, cảnh 22 có mã đặt và văn bản điều kiện, cảnh 25 chỉ nêu hai điểm khớp. S015 vẫn là trước thứ Sáu theo 金曜前. Lưu ý 188 giữ nguyên phạm vi chính thức.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-053 · codex-ra-103 · approved.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan, ba lưu ý về 110/#9110, mốc vị trí và cách hỏi hỗ trợ ngoại ngữ khớp nguồn NPA/Keishichō. Không bảo đảm tiếng Việt ở từng cuộc gọi. Năm cảnh khớp V10/V11 về xin gọi, báo vị trí và việc xảy ra, đổi chỗ, hẹn ở đồn và xác nhận liên hệ riêng. Nhờ rà xem cách dịch câu いつ、誰に話せばいいですか theo tình huống 15 giữ rõ ai là người cần trao đổi.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-054 · codex-ra-106 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan, ba lưu ý và năm cảnh đúng phạm vi gọi, báo điều quan sát được, điều phối lối vào, giới thiệu người nhà và bàn giao, khớp V11. FDMA nói mốc địa chỉ khi không biết địa chỉ, hệ thống thông dịch mới ở các đầu mối đã triển khai, Yokohama có tiếng Việt và hướng dẫn giữ máy. Nhờ rà PDF FDMA trang in 6 để xác nhận cách nêu đơn vị hành chính đầu địa chỉ.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-055 · codex-ra-100 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11: báo khói theo điều mắt thấy, cập nhật nơi an toàn, nói chưa biết người khác ở đâu, xác nhận không quay vào và chốt điểm đứng. Hai lưu ý đúng phạm vi gọi 119 và làm theo phụ trách, nguồn Tokyo/FDMA hỗ trợ rõ. Nhờ rà nguồn Kitakyushu cho phần ở ngoài/báo trường hợp chưa thoát.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-052 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 25 cảnh, 18 nhánh, 8 mẫu, 43 cặp, 30 lượt riêng V11, 0 câu mới/cảnh báo. Một lưu ý MHLW, 2 vi_note, UTF-8 LF. Sửa tổng quan/tổng kết bao quát chọn nơi sinh, buổi chuẩn bị và chuyển cơ sở, bổ sung giải thích か／かどうか. 44 cặp, 0 câu mới/cảnh báo. Đọc tổng quan, lưu ý, các cảnh 1, 7, 13, 19, 25. Giữ 28 tuần và lịch đã hẹn, người thay chờ nhận lời, thời gian nghỉ, giấy giới thiệu chưa hẹn và ngày trở lại làm chưa xác định. Đọc lại tổng quan, lưu ý, năm cảnh và mục か. Đã có việc chọn cơ sở và buổi phù hợp với người nhà, xác định ai đặt lịch hay chuẩn bị giấy. Các mốc mẫu vẫn bám 25 cảnh.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-053 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 19 cảnh, 13 nhánh, 9 mẫu, 40 cặp, 26 lượt riêng V11, 0 câu mới, 0 lỗi/cảnh báo, 1 vi_note. Ba lưu ý có nguồn MHLW và Shinjuku. Đọc tổng quan, ba lưu ý và các cảnh 1, 5, 10, 15, 19. Giữ giờ đưa đón từng người, phân theo dõi/tư vấn, đăng ký cho lần sau và việc đang chờ, kết quả hai giờ tuần này.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 4/6
+- Kết luận: trong ngưỡng

@@ -1,0 +1,36 @@
+{
+  "code": "S-054",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "dce870895f376db48a1b5b982ee9ff55cee56b45443a46ae5259cf62c33733e2",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, năm sự kiện và phạm vi V10. Bài tập gọi, mô tả, nhờ người đón, đối chiếu lối vào và bàn giao thông tin.",
+    "q2": "Đã rà cấu trúc, cách dùng và ví dụ của mười mục theo V11. 呼んでも có đúng mẫu 〜ても trong ví dụ scan gợi ý. Ghi một góp ý về cách giải thích vế điều kiện 呼びかけると.",
+    "q3": "Đã mở đủ bốn URL FDMA và Yokohama, so sáu dẫn chiếu với từng lưu ý. Đã mở ảnh mục 救急車の呼び方 ở trang in 6 (trang 31 của PDF 34 trang), xác nhận bắt đầu địa chỉ bằng 市町村名, dùng mốc khi chưa biết địa chỉ và trả lời trong phạm vi biết. Trang FDMA xác nhận có thể gọi lại để kiểm vị trí và thông dịch ba bên được triển khai theo đầu mối. Trang Yokohama xác nhận cuộc gọi 119 của thành phố có hỗ trợ tiếng Việt và cần giữ máy nếu chờ nối phiên dịch.",
+    "q4": "Đã so đủ 20 tên, mạch nối, mô tả và câu neo với V10, V11. Đã kiểm các mốc chứng kiến và nghe kể, thay đổi có đáp/không đáp/mở mắt, vai người đón và từng vị trí lối vào. Cảnh 20 chỉ báo mở mắt và đội sẽ kiểm tra.",
+    "q5": "Đã đối chiếu tổng kết với các phần giảng, kiểm mốc giờ, địa điểm, trạng thái quan sát và bản dịch lặp. Ghi góp ý nhắc lại điều kiện dùng mốc thay địa chỉ."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 83,
+      "excerpt": "呼びかけると đặt câu hỏi về điều xảy ra khi gọi người ấy.",
+      "issue_vi": "Câu ví dụ đúng. Cách giải thích có thể khiến người mới đọc 呼びかけると như phần tạo câu hỏi. Cụm này đưa ra tình huống khi gọi, còn 返事がありますか mới hỏi về phản ứng.",
+      "suggest_vi": "Có thể giải thích 呼びかけると là khi gọi người ấy, rồi chỉ phần 返事がありますか hỏi người ấy có đáp hay không."
+    },
+    {
+      "id": "R02",
+      "question": 5,
+      "severity": "nen_xem",
+      "line": 313,
+      "excerpt": "nói tên tòa, tầng hoặc mốc dễ thấy.",
+      "issue_vi": "Dòng tổng kết nêu đúng những chi tiết trong các cảnh. Nên nhắc lại điều kiện ở phần lưu ý để người học không hiểu tên tòa hay mốc luôn có thể thay địa chỉ đã biết.",
+      "suggest_vi": "Có thể nhắc ngắn rằng khi biết địa chỉ thì nêu thành phố, thị trấn hoặc làng trước, còn khi chưa biết thì nêu mốc, tên tòa và tầng nếu có."
+    }
+  ]
+}

@@ -54,6 +54,9 @@
 | S-050 | đạt | 0 | 0 | 0 |  |
 | S-051 | đạt | 0 | 0 | 0 |  |
 | S-052 | đạt | 0 | 0 | 0 |  |
+| S-053 | đạt | 0 | 1 | 0 |  |
+| S-054 | đạt | 0 | 2 | 0 |  |
+| S-055 | đạt | 0 | 0 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -104,6 +107,8 @@
 | T-048 | đạt | 0 | 1 | 0 |  |
 | T-049 | đạt | 0 | 1 | 0 |  |
 | T-050 | đạt | 0 | 1 | 0 |  |
+| T-052 | đạt | 0 | 1 | 0 |  |
+| T-053 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -142,6 +147,7 @@
 | H-036 | đạt | 0 | 0 | 0 |  |
 | H-037 | đạt | 0 | 1 | 1 |  |
 | H-038 | đạt | 0 | 3 | 0 |  |
+| H-039 | đạt | 0 | 2 | 0 |  |
 | H-040 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
@@ -462,6 +468,25 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 - Không có phát hiện.
 
 ## S-052
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-053
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 241):** Bản dịch hiện tại hợp ngữ cảnh hẹn ở đồn và theo V11. Động từ 話す cùng trợ từ に nhấn vào nói chuyện với ai. Cách dịch bằng đến và gặp làm điểm đó kém rõ đối với người học. Gợi ý: Có thể dịch là ‘Tôi nên trao đổi lúc nào và với ai ạ?’ Phần mô tả tình huống đã nói rõ việc tới đồn.
+
+## S-054
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 83):** Câu ví dụ đúng. Cách giải thích có thể khiến người mới đọc 呼びかけると như phần tạo câu hỏi. Cụm này đưa ra tình huống khi gọi, còn 返事がありますか mới hỏi về phản ứng. Gợi ý: Có thể giải thích 呼びかけると là khi gọi người ấy, rồi chỉ phần 返事がありますか hỏi người ấy có đáp hay không.
+- **Nên xem · Tổng kết, nhất quán (dòng 313):** Dòng tổng kết nêu đúng những chi tiết trong các cảnh. Nên nhắc lại điều kiện ở phần lưu ý để người học không hiểu tên tòa hay mốc luôn có thể thay địa chỉ đã biết. Gợi ý: Có thể nhắc ngắn rằng khi biết địa chỉ thì nêu thành phố, thị trấn hoặc làng trước, còn khi chưa biết thì nêu mốc, tên tòa và tầng nếu có.
+
+## S-055
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
@@ -800,6 +825,19 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 17):** Cách nói 'có thể giữ' dễ khiến người học hiểu だ tùy ý trong mọi mệnh đề đầy đủ có vị ngữ danh từ hoặc tính từ đuôi な. Câu ví dụ dùng cả cụm mốc hoặc lịch làm nội dung được nghe, nên cách nối đó dễ bị áp dụng quá rộng. Gợi ý: Nêu cách dùng thông thường của mệnh đề khẳng định hiện tại có vị ngữ danh từ hoặc tính từ đuôi な là だ＋と. Giữ ví dụ trích riêng cụm 金曜日の予定 trước と.
 
+## T-052
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 197):** Lượt 2 nói quản lý sẽ kiểm lịch của anh Mori trong hôm nay. Cụm 'sẽ hỏi anh Mori' có thể làm người học hiểu quản lý đã hẹn trực tiếp hỏi anh trong ngày. Mốc trả lời sáng mai vẫn đúng. Gợi ý: Có thể viết 'quản lý sẽ xem lịch của anh Mori trong hôm nay và trả lời vào sáng mai'.
+
+## T-053
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 66):** Bản dịch nêu việc sẽ kiểm tra nhưng làm mờ ý kiểm trước để còn thu xếp của 確認しておく, đúng ý mục đang giảng. Gợi ý: Có thể viết 'anh cũng sẽ kiểm trước lịch làm của mình' để làm rõ mục đích chuẩn bị.
+- **Nên xem · Tình huống (dòng 220):** Bản mô tả giữ đúng việc không còn khung 3 giờ. Lượt 2 V11 nói rõ các khung của phòng khám đã kín, nên học viên có thể hiểu rõ hơn vì sao nhân viên chuyển sang kiểm nơi khác. Gợi ý: Có thể nói phòng khám hôm đó đã kín, kể cả khung 3 giờ, rồi giữ nguyên việc họ kiểm xem có nơi khám khác không.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1047,6 +1085,13 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Mẫu ngữ pháp (dòng 65):** 〜てから nêu thứ tự hoàn tất bước trước rồi đến bước sau. Trong hai ví dụ của bài, người nói còn dùng kết quả bước trước để chốt, nhưng sắc thái dựa vào kết quả phát sinh từ tình huống, chưa nằm sẵn trong mẫu. Gợi ý: Giải thích mẫu nói làm xong bước trước rồi mới làm bước sau. Nêu riêng trong hai ví dụ, bước sau còn phụ thuộc vào thông tin nhận được.
 - **Nên xem · Tình huống (dòng 217):** 予約があります chỉ xác nhận có đặt chỗ. Có vé có thể khiến người học hiểu việc cấp vé đã được xác nhận. Chỗ dịch này lặp ở dòng 87 và 359, trong bài có dạy riêng trạng thái phát hành vé. Gợi ý: Dịch Tôi có đặt chỗ chuyến đi Seoul, rồi giữ cùng cách dịch ở cả ba chỗ.
 - **Nên xem · Tình huống (dòng 245):** Câu mô tả giữ ý có thể giữ tạm ở lượt 1 và việc chốt sau cấp vé ở lượt 3. Lượt 3 còn xác nhận chỗ hiện đã ở trạng thái giữ tạm. Nêu rõ bước này giúp phân biệt với cảnh 13, nơi còn chưa giữ chỗ. Gợi ý: Nêu nhân viên đề xuất chuyến 15 giờ dự kiến tới 18 giờ rồi xác nhận chỗ hiện đã giữ tạm, sẽ chốt sau khi cấp lại vé.
+
+## H-039
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 127):** Chỗ làm có thể bị hiểu là địa điểm hoặc nơi công tác. 作業枠 ở đây chỉ khung giờ còn đang giữ tạm để làm bù. Gợi ý: Dùng Cả khung giờ làm bù và phương án hoàn tiền đều chưa chốt.
+- **Nên xem · Mẫu ngữ pháp (dòng 259):** Cụm trước hết dễ đọc thành lời chuyển ý nghĩa là trước tiên, trong khi 木曜までに nêu hạn chót và vẫn tính thứ Năm. Mô tả tình huống dùng chậm nhất thứ Năm chính xác và dễ đọc hơn. Gợi ý: Dùng chậm nhất vào thứ Năm trong bản dịch để thống nhất với mô tả.
 
 ## H-040
 
