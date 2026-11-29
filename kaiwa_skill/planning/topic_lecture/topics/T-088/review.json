@@ -1,0 +1,45 @@
+{
+  "code": "T-088",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "1428474e6505cfa18fc2e191f83568eb57fd3e76292d3a0897705187fc6bba2f",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, bốn sự kiện và coverage_note V10. Bài dạy giữ cuộc gọi, xác minh và chuyển việc có đầu mối, đúng phạm vi ngoài quy trình khiếu nại chính thức.",
+    "q2": "Đã so cấu trúc, nghĩa và ví dụ của tám mục với lời thoại V11. Các ví dụ lần lượt minh họa đúng xác nhận cách hiểu, nhờ khách, báo lại lịch sự, mốc giờ, câu hỏi lồng, lịch dự kiến, phương án và thuật lời. Xem R01 về độ chính xác khi nhắc hạn giờ.",
+    "q3": "Đã mở trang chính thức Printpac và đối chiếu mục 納期（弊社からの発送日）について. Printpac định nghĩa 納期 của hãng là ngày hãng gửi sản phẩm và nêu riêng 商品到着日. Lưu ý và supports_vi giữ đúng phạm vi, gắn với câu hỏi khi khách cần tài liệu tới đúng hạn.",
+    "q4": "Đã so từng mô tả với 15 hội thoại V11 và 10 mối nối trong V10. Giữ đúng việc còn kiểm ở 15 giờ, lịch đến chưa xác nhận, hai phương án còn mở ở cảnh 11, thời hạn từng bên và thẩm quyền bố trí chuyến riêng so với quyền duyệt phí. Xem R02 và R03 về cách diễn đạt chi tiết.",
+    "q5": "Đã so các ý chốt và năm cặp câu tổng kết với phần trên. Câu lặp giữ cùng bản Việt, các nhánh lịch và mốc nhất quán, phần hứa báo tiến độ và phần mới nhận kiểm vẫn được phân biệt."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 124,
+      "excerpt": "lời hứa báo tình hình trước 16 giờ",
+      "issue_vi": "Cách nói trước 16 giờ dễ gợi hạn phải sớm hơn 16 giờ, trong khi 十六時までに cho phép báo đúng mốc. Ngay dưới, bản Việt và các cảnh dùng chậm nhất 16 giờ.",
+      "suggest_vi": "Dùng chậm nhất 16 giờ trong lời giảng để khớp cách giải thích までに và bản Việt của ví dụ."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 162,
+      "excerpt": "mẫu máy dự phòng anh gửi",
+      "issue_vi": "Có thể hiểu khách đã gửi mẫu hoặc máy dự phòng. Trong 送っていただいた型番の予備機, thứ khách gửi là mã kiểu máy, như lời cuối cảnh 3 đã xác định.",
+      "suggest_vi": "Nêu rõ máy dự phòng mang mã kiểu máy mà khách đã gửi."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 232,
+      "excerpt": "Trưởng nhóm đồng ý lấy phí và giờ đến dự kiến rồi xin khách xác nhận.",
+      "issue_vi": "Lấy phí có thể khiến người đọc hiểu là thu phí. Cảnh này trưởng nhóm mới lấy thông tin về chi phí và giờ đến dự kiến để xin khách xác nhận.",
+      "suggest_vi": "Dùng xác định chi phí và giờ đến dự kiến rồi xin khách xác nhận."
+    }
+  ]
+}

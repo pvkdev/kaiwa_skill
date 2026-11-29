@@ -1216,3 +1216,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 29 `320034d5`.
+
+## Mốc lấp slot 30 · 2026-11-29 22:32 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-064 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Bài phân biệt ngày dùng thử, phạm vi và người quyết, dữ liệu ví dụ, đổi phạm vi và chờ duyệt, nghiệm thu và hậu dự án. Kiểm IPA phần tổng quan xác nhận phạm vi khuyến nghị, H1 đúng V10.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc lại tổng quan, lưu ý và chín cảnh. S018 bên khách mới quyết sau phản hồi, S019/S020 Fujita có quyền duyệt, S036 chỉ ngừng kiểm bảng Tây đến 14 giờ. H1 đúng V10 và lưu ý IPA giữ phạm vi đã kiểm.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-084 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11: hỏi phạm vi, phân bản thử/bản phát, ưu tiên ngày sai, đã kiểm máy tính và còn thử điện thoại, chốt hạn và điều kiện kiểm lại. Cảnh 11 chỉnh bản Việt để giữ phân biệt thiết bị, hợp lượt. Không cần lưu ý riêng vì chi tiết là sản phẩm giả định.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-088 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về phân loại gấp, gọi lại khi nguyên nhân còn kiểm, nối người quyết, giữ hai phương án tới khi khách trả lời, hỏi quyền duyệt phí. Nguồn Printpac xác nhận 納期 trong dịch vụ của họ là ngày gửi. Nhờ rà câu cảnh 4 xem 'mẫu máy dự phòng anh gửi' có thể hiểu nhầm đã gửi máy thay vì cung cấp mã máy.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-089 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 15 cảnh, 11 nhánh, 8 mẫu, 35 cặp, 26 lượt V11, 0 câu mới/cảnh báo, 2 vi_note. Dữ kiện theo cơ sở giả định. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Giữ ngày, mã K82, yêu cầu khách đồng ý để đổi, bốn ghế nguyên, 15:10 quay lại và không phụ phí.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-090 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 15 cảnh, 9 nhánh, 9 mẫu, 54 cặp, 35 lượt V11, 0 câu mới/cảnh báo, 2 vi_note. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Giữ vai quầy/khách, hướng dẫn đã bàn và phần mẫu chưa giải thích, hiện Ono đã thử còn Suzuki mới xem ảnh.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-091 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 8 mối nối, 8 mẫu, 51 cặp, 33 lượt V11, 0 câu mới/cảnh báo, 5 vi_note. Kiểm いただく với 文化庁. Đọc tổng quan, mục lưu ý trống và cảnh 1/5/8/11/15. Giữ 30 phút, hai kho, giờ thử đề xuất, email chưa giữ lịch, ba máy/Endo và mốc vẫn chờ xác nhận.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

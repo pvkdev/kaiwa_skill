@@ -166,9 +166,14 @@
 | T-081 | đạt | 0 | 1 | 0 |  |
 | T-082 | đạt | 0 | 1 | 0 |  |
 | T-083 | đạt | 0 | 0 | 0 |  |
+| T-084 | đạt | 0 | 2 | 0 |  |
 | T-085 | đạt | 0 | 1 | 0 |  |
 | T-086 | đạt | 0 | 0 | 0 |  |
 | T-087 | đạt | 0 | 0 | 0 |  |
+| T-088 | đạt | 0 | 3 | 0 |  |
+| T-089 | đạt | 0 | 1 | 0 |  |
+| T-090 | đạt | 0 | 2 | 0 |  |
+| T-091 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -232,6 +237,7 @@
 | H-061 | đạt | 0 | 1 | 0 |  |
 | H-062 | đạt | 0 | 3 | 0 |  |
 | H-063 | đạt | 0 | 3 | 1 |  |
+| H-064 | đạt | 0 | 0 | 0 |  |
 
 ## S-001
 
@@ -1270,6 +1276,13 @@ Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - Không có phát hiện.
 
+## T-084
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 27):** 「先に確認したいのですが」 là lời mở nhẹ để hỏi rõ trước. “Mình thống nhất nhé” làm lời nghe như đã chuyển sang chốt việc, trong khi ví dụ đang dạy cách hỏi người làm muốn mình xem gì. Gợi ý: Cân nhắc “Trước hết cho tôi hỏi một chút. Hôm nay anh muốn tôi xem kỹ phần nào?” và dùng cùng bản dịch ở tình huống 1 và tổng kết.
+- **Nên xem · Tình huống (dòng 183):** Giờ và người gửi đúng. Mô tả để ngầm quan hệ giữa giới hạn hai điểm và khả năng kịp hạn, trong khi lượt 4 mở bằng 「それなら」 ngay sau khi hai bên thu hẹp phạm vi. Gợi ý: Có thể ghi rõ rằng với phạm vi hai điểm vừa chốt, người làm xác nhận có thể gửi liên kết chậm nhất ba giờ chiều thứ Tư.
+
 ## T-085
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1287,6 +1300,33 @@ Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân v�
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## T-088
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 124):** Cách nói trước 16 giờ dễ gợi hạn phải sớm hơn 16 giờ, trong khi 十六時までに cho phép báo đúng mốc. Ngay dưới, bản Việt và các cảnh dùng chậm nhất 16 giờ. Gợi ý: Dùng chậm nhất 16 giờ trong lời giảng để khớp cách giải thích までに và bản Việt của ví dụ.
+- **Nên xem · Tình huống (dòng 162):** Có thể hiểu khách đã gửi mẫu hoặc máy dự phòng. Trong 送っていただいた型番の予備機, thứ khách gửi là mã kiểu máy, như lời cuối cảnh 3 đã xác định. Gợi ý: Nêu rõ máy dự phòng mang mã kiểu máy mà khách đã gửi.
+- **Nên xem · Tình huống (dòng 232):** Lấy phí có thể khiến người đọc hiểu là thu phí. Cảnh này trưởng nhóm mới lấy thông tin về chi phí và giờ đến dự kiến để xin khách xác nhận. Gợi ý: Dùng xác định chi phí và giờ đến dự kiến rồi xin khách xác nhận.
+
+## T-089
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 37):** Công thức chỉ nêu dạng có も, trong khi ví dụ thứ hai dùng 変更してよろしいですか. Câu thứ hai vẫn là lời xin phép tự nhiên. Người đọc cần được chỉ ra hai cách xuất hiện trong chính phần này. Gợi ý: Ghi rõ 〜てよろしいですか cũng dùng được trong lời xin phép này, như ví dụ 変更してよろしいですか.
+
+## T-090
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Bám chủ đề (dòng 7):** Vì người đang được hướng dẫn cũng là người đón ở quầy, cụm ‘người đón’ có thể làm lẫn vai Miyake với Inoue. V11 cảnh 3 ghi Miyake sẽ báo Inoue và kiểm có thể mời cả hai vào phòng họp hay chưa. Gợi ý: Gọi Inoue là ‘người có hẹn với khách’ hoặc ‘người phụ trách buổi gặp’ trong câu này.
+- **Nên xem · Mẫu ngữ pháp (dòng 77):** Cách dịch truyền được giới hạn thời gian, nhưng ‘khoảng’ làm mờ なら. Câu Nhật nêu mức thêm 20 phút thì Inoue thu xếp được, đúng điểm mẫu này đang giảng. Gợi ý: Có thể viết ‘Tôi còn cuộc họp kế tiếp, nên hôm nay thêm 20 phút thì được.’
+
+## T-091
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 37):** Cụm “có thể giữ” dễ khiến người học hiểu だ tùy ý ngay cả khi danh từ hoặc tính từ đuôi な là vị ngữ của một mệnh đề khẳng định hiện tại đầy đủ. Câu kế tiếp đã phân biệt danh từ dùng như nhãn, nhưng hai ví dụ trong mục chỉ minh họa vị ngữ động từ. Gợi ý: Viết rõ dạng thông thường với vị ngữ danh từ hoặc tính từ đuôi な trong mệnh đề đầy đủ là だ＋ということ. Giữ ví dụ danh từ dùng như nhãn ở câu riêng.
 
 ## H-001
 
@@ -1705,3 +1745,9 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Tình huống (dòng 297):** Trong S019, いつまでに hỏi mốc muộn nhất có thể nhận trả lời. Câu Việt có thể hiểu là hỏi giờ dự kiến nói chung. Gợi ý: Giữ chậm nhất trong câu Việt để khớp mô tả tình huống và phần ngữ pháp về hạn liên hệ.
 - **Nên xem · Tình huống (dòng 325):** Cụm để lịch trống có thể gợi Linh sẽ giữ một khoảng rảnh. S024 nói rõ Linh sẽ không tự chọn và giữ một ngày hẹn mới. Gợi ý: Nêu cam kết Linh sẽ chưa chủ động chốt ngày hẹn lại với Aki.
 - **Ghi chú · Bám chủ đề (dòng 1):** Đây là H1 hiển thị đã được root Trung chốt cho mã này vì cụm từ trong tên V10 vướng bộ quét. Check báo đúng một cảnh báo dự kiến về chênh lệch tiêu đề. Tên V10 vẫn đúng trong trạng thái và hồ sơ nguồn, cùng lý do ở sources.notes. Gợi ý: Giữ phương án hiển thị và hồ sơ tên V10 theo quyết định đã ghi.
+
+## H-064
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
