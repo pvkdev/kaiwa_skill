@@ -68,7 +68,7 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 ##### このお皿から運べばいいですか。
 
-###### → Tôi mang đĩa này trước nhé?
+###### → Tôi nên mang đĩa này trước phải không ạ?
 
 ### 〜ませんか và 〜ましょうか: mời và ngỏ ý giúp
 
@@ -214,7 +214,7 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ### Đến nhà người ta
 
-**6. Chào lúc tới và hỏi chỗ để đồ.** Bạn chào khi bước vào, rồi hỏi giày và áo khoác để đâu.
+**6. Chào lúc tới và hỏi chỗ để đồ.** Khi bước vào nhà, bạn chào chủ nhà bằng お邪魔します, như một lời xin phép vào. Rồi bạn hỏi giày và áo khoác để đâu.
 
 ##### こんにちは。お邪魔します。靴とコートはどこに置けばいいですか。
 
@@ -310,7 +310,7 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ### Ra về và giữ liên lạc
 
-**21. Báo giờ phải về.** Đến giờ, bạn nói là phải về trước khi đứng dậy. Chủ nhà hỏi bạn ra ga được không.
+**21. Báo giờ phải về.** Đến giờ, bạn nói là phải về trước khi đứng dậy. Chủ nhà hỏi bạn ra ga được không. Lúc chào ra về, bạn nói お邪魔しました để cảm ơn chủ nhà đã đón tiếp.
 
 ##### そろそろ帰る時間になりました。今日はこの辺で失礼します。
 
