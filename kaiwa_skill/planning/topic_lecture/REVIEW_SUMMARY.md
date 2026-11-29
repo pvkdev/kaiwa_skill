@@ -59,6 +59,9 @@
 | S-055 | đạt | 0 | 0 | 0 |  |
 | S-056 | đạt | 0 | 2 | 0 |  |
 | S-081 | đạt | 0 | 1 | 0 |  |
+| S-057 | đạt | 0 | 0 | 0 |  |
+| S-058 | đạt | 0 | 1 | 0 |  |
+| S-059 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -113,6 +116,8 @@
 | T-052 | đạt | 0 | 1 | 0 |  |
 | T-053 | đạt | 0 | 2 | 0 |  |
 | T-054 | đạt | 0 | 2 | 0 |  |
+| T-055 | đạt | 0 | 0 | 0 |  |
+| T-057 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -155,6 +160,8 @@
 | H-040 | đạt | 0 | 3 | 0 |  |
 | H-041 | đạt | 0 | 1 | 1 |  |
 | H-042 | đạt | 0 | 0 | 0 |  |
+| H-043 | đạt | 0 | 0 | 1 |  |
+| H-044 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
 
@@ -510,6 +517,24 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Tình huống (dòng 227):** 横にいた人 chỉ vị trí người nói ở bên cạnh. Bản dịch bám V11, nhưng cụm người đi cạnh tôi có thể gợi người đi cùng. Mô tả cảnh chỉ nói đó là người ở cạnh. Gợi ý: Có thể dùng người ở cạnh tôi ở cả dòng 227 và câu lặp trong tổng kết ở dòng 289.
+
+## S-057
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-058
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 94):** Bản dịch theo V11 truyền được ý xác nhận hành động. ここで gắn với dừng công việc tại chỗ, còn すぐ gắn với sơ tán. Cách dịch bằng ‘ngay’ và ‘luôn’ làm mờ thông tin tại chỗ. Gợi ý: Có thể dịch ‘Tôi dừng việc ở đây rồi sơ tán ngay, đúng không ạ?’ và dùng cùng bản ở tình huống 4.
+
+## S-059
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tổng kết, nhất quán (dòng 258):** V11 cảnh 13 cho biết ứng viên cần tới gặp quản lý Tanaka. Cụm ai sẽ đón mình ở đây và ở tổng quan có thể gợi quán đã bố trí người ra đón. Gợi ý: Có thể dùng mình cần gặp ai ngày đầu ở cả tổng quan và tổng kết, theo mô tả và mẫu 誰に声をかければいいですか.
 
 ## T-001
 
@@ -870,6 +895,18 @@ Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân v�
 - **Nên xem · Mẫu ngữ pháp (dòng 113):** Cụm ‘đã vỗ tay’ có thể được hiểu là một lần đã xảy ra. Mẫu 手をたたくようになりました ở câu này nêu phản ứng mới của Haru khi nghe bài hát, như phần giải thích và mô tả cảnh 15 đã ghi. Gợi ý: Có thể dịch ‘Ở nhà, dạo này Haru bắt đầu vỗ tay khi nghe bài hát. Ở lớp thế nào ạ?’ Nếu đổi, cập nhật cả câu lặp ở dòng 251.
 - **Nên xem · Lưu ý thực tế (dòng 151):** Cơ quan Trẻ em và Gia đình hiện đăng bản hướng dẫn trên trang chính thức. Bìa bản sửa năm 2019 ghi Bộ Y tế, Lao động và Phúc lợi Nhật Bản. Cách gọi ‘hướng dẫn của’ có thể khiến người đọc hiểu cơ quan đăng tải cũng là cơ quan ban hành bản này. Gợi ý: Có thể viết ‘Hướng dẫn về ứng phó dị ứng tại nhà trẻ, đăng trên trang của Cơ quan Trẻ em và Gia đình Nhật Bản’ hoặc nêu rõ tên cơ quan ban hành bản 2019.
 
+## T-055
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-057
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 93):** Cụm 'có thể' dễ gợi rằng だ tùy ý trong dạng khẳng định hiện tại thông thường của một mệnh đề đầy đủ có vị ngữ danh từ hoặc tính từ đuôi な. Câu minh họa ở cảnh 11 dùng các cụm rút gọn, nên không tự làm rõ cách nối của mệnh đề đầy đủ. Gợi ý: Nêu dạng thông thường là だ＋ということ với vị ngữ danh từ hoặc gốc tính từ đuôi な ở khẳng định hiện tại. Có thể nói riêng câu mẫu đang nhắc lại hai cụm chỉ mục đích.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1145,3 +1182,17 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## H-043
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Ghi chú · Tình huống:** Ghi chú nguồn từ lượt rà trước vẫn còn. RESEARCH.md gọi 427 là đuôi hợp đồng ở phần phạm vi và S002. Hội thoại V11 S002 và câu V13 dùng 142 cho ba số cuối hợp đồng. V11 S011 và S016–S018 dùng 427 cho số tiếp nhận. Bài giữ đúng hai mã và sources.json đã ghi rõ chênh lệch ở hồ sơ V11.
+
+## H-044
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 291):** Lượt 2 nêu buổi khám thứ Sáu và việc dự kiến buổi tập đầu. Từ “cùng” có thể bị hiểu là buổi tập cũng đã có mốc thứ Sáu. Gợi ý: Viết “bác sĩ đề nghị giữ buổi khám thứ Sáu, dự kiến buổi tập đầu rồi theo dõi đau và vận động”.
+- **Nên xem · Tình huống (dòng 309):** Ở lượt 3, Linh sẽ tự báo vào hôm khám về việc anh có cùng nghe hay không. Cách viết “nếu muốn” làm mờ việc chính Linh sẽ xác nhận lựa chọn và phạm vi vào hôm đó. Gợi ý: Viết “Hôm đó bạn sẽ tự báo có để anh cùng nghe hay không”.
+- **Nên xem · Tình huống (dòng 329):** Lượt 4 tách cách thực hiện bằng đầu dò trên bụng khỏi lý do đề xuất siêu âm trong trường hợp còn đau. Mô tả gộp hai ý, dễ khiến người đọc nghĩ bác sĩ đã giải thích vì sao riêng cách đặt đầu dò trên bụng được chọn. Gợi ý: Tách thành “Bác sĩ mô tả cách dùng đầu dò trên bụng và giải thích siêu âm nhằm kiểm điều gì trong trường hợp của bạn”.

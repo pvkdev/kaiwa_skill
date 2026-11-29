@@ -830,3 +830,38 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 17 `86d3b5ac`.
+
+## Mốc lấp slot 18 · 2026-11-29 21:09 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-043 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan, một lưu ý và sáu cảnh. Bài tách mốc 19h với giờ ảnh, địa điểm va chạm và nơi chụp, tiến độ xác minh với quyết định. Lưu ý tài liệu đối chiếu đúng các dòng 167 và 180–182 của hiệp hội. Để người rà kiểm phân biệt 142/427 ở các cảnh có mã.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc lại tổng quan, lưu ý và tám cảnh. S013 nói rõ Minh chủ động gọi khi hãng khó gọi lại, S011 đã nhận tài liệu và còn đối chiếu hợp đồng, S016 ghi đúng số 427. Lưu ý giấy tờ khớp nguồn hiệp hội đã mở.
+  - Rà độc lập, 0 lech, 0 nen_xem, 1 ghi_chu.
+- H-044 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý, bảy cảnh. Lưu ý ý kiến thứ hai đúng MHLW. Các lựa chọn và hướng xử lý triệu chứng tình huống 28 là lời bác sĩ giả định, số khẩn cấp 119 khớp FDMA. Xác nhận giới hạn chia sẻ và chưa chọn xét nghiệm.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- S-057 · codex-ra-100 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về tiếp nhận có điều kiện, hỏi đồ và thông báo, xác nhận người trùng tên, đổi nơi đến và cập nhật chỗ ở. Hai nguồn chính thức khớp phân biệt nơi tránh nguy hiểm với nơi ở tạm, và ghi danh vào/ra trong bối cảnh mưa bão-ngập tại Hodogaya.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. R01 đúng bước chờ kiểm tra đường theo cảnh 3. R02 dùng câu hỏi về cả ba người trích nguyên cảnh 19 cho 〜人とも. R03 thêm bối cảnh buổi tối ở nơi mới theo brief. Tổng quan, hai lưu ý, năm cảnh khớp V10/V11 và nguồn đã kiểm.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-058 · codex-ra-103 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh đúng phạm vi báo khói, hỏi lối, báo người chưa xác nhận, hỏi giờ diễn tập và hỏi lại sơ đồ. Mục 6 tài liệu Tokyo hỗ trợ phần vai hướng dẫn, lối và kiểm người. URL PDF FDMA tháng 11/2024 hết thời gian trên web lần root mở, cần reviewer kiểm trực tiếp mục ② cho câu về người chưa sơ tán.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-059 · codex-ra-106 · approved.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về hỏi tuyển, nghe ví dụ công việc, đổi giờ, hỏi ca khác và từ chối nhận. Hai lưu ý hướng người học hỏi đầu mối chính thức, không tự kết luận quyền làm việc. URL ISA 001444852 bị 403 khi root mở trực tiếp, nhờ rà xác nhận bằng tìm kiếm tài liệu gốc hoặc trang ISA chính thức tương ứng. PDF ngôn ngữ hỗ trợ đã đối chiếu qua kết quả ISA.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-055 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 30 cảnh, 6 cụm, 19 nhánh, 8 mẫu, 79 cặp, 61 lượt riêng V11, 0 câu mới, 0 lỗi/cảnh báo. 6 vi_note. Ba lưu ý đối chiếu PDF MEXT chính thức (URL cũ 502) và Shinjuku. Sửa R01 cảnh 23, 30/30, 0 cảnh báo/câu mới. Mở lại MEXT và Shinjuku. Đọc tổng quan, ba lưu ý và các cảnh 1, 8, 15, 23, 30. Giữ tên/lớp, giờ, lời con kể và điều giáo viên trực tiếp thấy. Phân bữa dã ngoại và bữa thường ngày, giữ phạm vi trường/địa phương. Đọc lại tổng quan, lưu ý và năm cảnh. Riêng cảnh 23 mới đề nghị chiều thứ Năm, phụ huynh chưa xác nhận. Cảnh 4 có giờ đã nhận và là buổi khác.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-057 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 19 cảnh, 4 cụm, 15 nhánh, 8 mẫu, 58 cặp, 38 lượt riêng V11, 0 câu mới, 0 lỗi/cảnh báo. 6 vi_note, một lưu ý hai nguồn MEXT trên địa chỉ chính hoạt động. Sửa R01 lời dẫn, đề mục, tổng quan và mô tả 17, vẫn 0 câu mới/cảnh báo. Đọc tổng quan, lưu ý, các cảnh 1, 5, 10, 15, 19. Giữ người biết thông tin trước mắt và báo trước nếu mở rộng, tách quan sát với đánh giá, giữ mục đích thử, hạn theo dõi và tần suất ghi. Đọc lại tổng quan, lưu ý, năm cảnh và cụm 16–17. Bài nói một lần thử gặp khó, giữ tờ giấy chưa rõ có liên quan, sẽ tiếp tục thử báo đổi lịch trong điều kiện làm được.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 7 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 4/6
+- Kết luận: trong ngưỡng

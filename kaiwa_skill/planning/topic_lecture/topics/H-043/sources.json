@@ -1,0 +1,361 @@
+{
+  "code": "H-043",
+  "stage_uid": "33186026-5220-566b-b1b8-69c5262b821d",
+  "title": "Khai báo sự việc và hỏi hồ sơ bồi thường bảo hiểm",
+  "level": "Thượng",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/H-043/dialogues.json",
+    "v11_sha256": "8f34468bd03b9f5e4e5bd0fb7d56a2ed629e6dca34168b16499ccfe2c850119c",
+    "v13": "kaiwa_skill/planning/v13/stages/H-043/shadowing.json",
+    "v13_sha256": "a5caf3faed3c140b58245ab55f3d3ec4b01c28c92944b236ccafd41e2ee125a0",
+    "bai_giang_sha256": "2e35e3b993eca31a7f7c75f2ca1a5badbf38b2b69373b2c99e9128f667c82f95"
+  },
+  "examples": [
+    {
+      "ja": "車が曲がってきたところまでは見ました。ただ、合図を出していたかは見えていません。",
+      "vi": "Tôi thấy xe ô tô rẽ vào, nhưng không nhìn thấy họ có bật xi nhan hay không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "70e464df-dd36-51f0-b498-e1b1ec566888",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "追加でお伝えしたいことがあります。事故直後、店員の方が外に出てきたのを見ました。接触そのものを見たかどうかは聞いていません。",
+      "vi": "Tôi muốn bổ sung: ngay sau vụ việc tôi thấy nhân viên cửa hàng đi ra ngoài. Tôi chưa hỏi họ có thấy lúc va chạm không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0876418b-e080-5fb5-878f-76f014ec160b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、写真を見直したら違いました。接触は十九時ごろです。記録を訂正していただけますか。",
+      "vi": "Xin lỗi, tôi vừa xem lại ảnh và thấy giờ vừa nói chưa đúng. Vụ va chạm xảy ra khoảng 19 giờ. Chị sửa lại ghi nhận giúp tôi được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "89a589e1-db70-5b66-882e-ed0aa567cd9d",
+        "turn": 3
+      },
+      "source_vi": "Xin lỗi, tôi vừa xem lại ảnh, không phải vậy. Va chạm khoảng 19 giờ. Xin sửa ghi nhận giúp tôi.",
+      "vi_note": "Giữ sắc thái xin nhờ của 訂正していただけますか và mức khoảng trong 十九時ごろ."
+    },
+    {
+      "ja": "角の青い看板の店です。店名は写真で確認してから連絡します。",
+      "vi": "Tiệm có bảng màu xanh ở góc đường. Tôi sẽ xem ảnh rồi báo tên chính xác.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0876418b-e080-5fb5-878f-76f014ec160b",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "どちらのご契約についてのお申し出でしょうか。お名前だけでは特定できません。",
+      "vi": "Anh muốn báo theo hợp đồng nào ạ? Chỉ có tên thì chúng tôi chưa xác định được.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d4bb3c1c-5c63-5c23-be51-3d694e60f24b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この窓口では相談履歴だけです。契約番号を確認したうえで、損害保険の担当窓口をご案内します。",
+      "vi": "Đầu mối này chỉ lưu lịch sử tư vấn. Tôi sẽ kiểm số hợp đồng rồi chỉ cho anh đầu mối bảo hiểm phi nhân thọ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4af3596f-45fc-5c6a-ad36-13e68de03098",
+        "turn": 3
+      },
+      "source_vi": "Bộ phận tôi chỉ lưu thông tin cuộc gọi này. Tôi sẽ kiểm số hợp đồng rồi chỉ cho anh đầu mối bảo hiểm phi nhân thọ.",
+      "vi_note": "Dịch rõ 相談履歴だけ để phân biệt lịch sử tư vấn tại quầy này với tiếp nhận hồ sơ thiệt hại."
+    },
+    {
+      "ja": "事故の状況はお伝えしました。写真も手元にあります。この件で次に何を用意すればいいか、優先順位を教えていただけますか。",
+      "vi": "Tôi đã trình bày sự việc và có ảnh. Với hồ sơ của tôi, xin cho biết tiếp theo cần gì, theo thứ tự ưu tiên.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7bea94c5-491d-5a2f-a33e-6336e41019f4",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、担当の方から説明を伺えるのはいつ頃でしょうか。遅れる場合も一報いただけると助かります。",
+      "vi": "Vậy khoảng khi nào tôi có thể nghe giải thích từ người phụ trách? Nếu chậm, mong chị báo giúp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6afc13a1-d634-5635-bb09-19c41bf6a6af",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この案件では先に写真を受け取ります。見積もりが届くまで金額の判断は保留です。",
+      "vi": "Với hồ sơ này, tôi nhận ảnh trước. Phần xem xét số tiền sẽ chờ báo giá.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "39e5fdf4-04da-5735-af2b-f53ae947877c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週金曜日を目安に担当から連絡します。間に合わない場合も、その日に進捗をお伝えします。",
+      "vi": "Người phụ trách dự kiến liên hệ vào thứ Sáu tuần sau. Nếu chưa xong, hôm đó chúng tôi vẫn báo tiến độ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6afc13a1-d634-5635-bb09-19c41bf6a6af",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "資料は届いていて、契約内容の確認はまだ続いているんですね。今の時点で、私から追加で出すものはありますか。",
+      "vi": "Vậy bên chị đã nhận tài liệu và vẫn đang đối chiếu nội dung hợp đồng, đúng không ạ? Hiện phía tôi cần bổ sung gì không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "17196e95-9e67-5867-92db-a342c9efbc1b",
+        "turn": 3
+      },
+      "source_vi": "Tôi hiểu là đã nhận tài liệu và đang xem xét. Hiện còn thiếu tài liệu gì từ phía tôi không?",
+      "vi_note": "Nêu rõ nội dung hợp đồng vẫn đang được đối chiếu theo 契約内容の確認はまだ続いている và thể hiện giọng xác nhận lại của んですね. Câu sau hỏi rộng về những gì cần bổ sung."
+    },
+    {
+      "ja": "タイヤ交換費の説明は伺いました。車輪本体については、まだ審査中という理解で合っていますか。",
+      "vi": "Tôi đã nghe giải thích về phí thay lốp. Phần sửa bánh xe vẫn đang xét, đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "550a8201-0079-5ad4-8c90-83e0b31de715",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "無理に結論を求めているわけではありません。判断をした部署と、説明を依頼する方法を教えてください。",
+      "vi": "Tôi không yêu cầu chị tự kết luận. Xin cho biết bộ phận đã xét và cách đề nghị họ giải thích.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6dd3fc30-a7dc-5697-944e-f833fd5918e2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "見積書自体は届いたと伺っています。追加で必要なのは、どの部品についての情報でしょうか。",
+      "vi": "Tôi được báo là báo giá đã đến. Thông tin thêm còn thiếu liên quan bộ phận nào?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "057a7f32-ad18-5848-afaa-8c812629bf46",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "修理店からは月曜日に交換理由を送ったと聞きました。こちらでは未着とのことなので、送信先と時刻を一緒に照合できますか。",
+      "vi": "Tiệm sửa bảo đã gửi lý do thay vào thứ Hai. Bên chị vẫn ghi chưa nhận, ta cùng đối chiếu địa chỉ gửi và giờ gửi được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3c234d18-6888-5313-9afc-06570e2cfa54",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十一月十二日の夜、横浜で自転車が車と接触し、前輪が曲がりました。事故の連絡をしたいのですが。",
+      "vi": "Tối 12/11 ở Yokohama, xe đạp của tôi va chạm với ô tô, bánh trước bị cong. Tôi muốn báo sự việc.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c226fe25-12ec-5a7d-abe1-d6cd22947295",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二件あるので、手元の保険証券を確認します。自転車の件で確認したい契約は、番号の末尾が一四二です。",
+      "vi": "Tôi có hai hợp đồng nên để tôi xem lại giấy chứng nhận bảo hiểm. Hợp đồng tôi muốn kiểm tra cho vụ xe đạp có ba số cuối là 142.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d4bb3c1c-5c63-5c23-be51-3d694e60f24b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。先ほどの事故連絡はどこまで記録されていますか。改めて連絡すべき窓口を教えてください。",
+      "vi": "Tôi hiểu. Phần báo sự việc lúc nãy đã được ghi đến đâu? Xin cho biết đầu mối tôi cần liên hệ lại.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4af3596f-45fc-5c6a-ad36-13e68de03098",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "修理店の見積もりは金曜日まで出ません。写真を先に出し、見積もりだけ後から追加できますか。",
+      "vi": "Tiệm sửa đến thứ Sáu mới có báo giá. Tôi gửi ảnh trước rồi bổ sung báo giá sau được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "39e5fdf4-04da-5735-af2b-f53ae947877c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。私が待つ間にできることと、進捗を問い合わせる目安を教えてください。",
+      "vi": "Tôi hiểu. Trong lúc chờ, tôi có thể làm gì và khi nào nên hỏi tiến độ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "89158dd1-9307-52ed-92a1-d7040eed5ef5",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "接触したのは港通りの交差点です。前輪が曲がった自転車を安全な場所まで押して、一本先の信号のところで撮りました。",
+      "vi": "Va chạm ở ngã tư đường Minato. Tôi dắt chiếc xe bị cong bánh trước đến chỗ an toàn rồi chụp ở chỗ đèn tín hiệu kế tiếp.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0a7f6975-810c-5098-891f-e911531fec13",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "受付番号四二七の件で、確認の進み具合を伺いたいのですが。",
+      "vi": "Tôi muốn hỏi tiến độ của hồ sơ có số tiếp nhận 427 ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "17196e95-9e67-5867-92db-a342c9efbc1b",
+        "turn": 1
+      },
+      "source_vi": "Tôi muốn hỏi tiến độ hồ sơ số 427.",
+      "vi_note": "Gọi đúng 受付番号 là số tiếp nhận, để phân biệt với ba số cuối của hợp đồng ở tình huống 2."
+    },
+    {
+      "ja": "通知の「対象外」とある部分について伺います。前輪の修理費全体なのか、一部の部品だけなのか分かりません。",
+      "vi": "Tôi muốn hỏi dòng “ngoài phạm vi” trong thông báo. Đó là toàn bộ phí sửa bánh trước hay chỉ một bộ phận?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ff8bdb54-1f61-5ff0-872f-17976129d666",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認します。タイヤ交換費は今回の通知で対象外、車輪本体は審査中。次の説明は審査担当からですね。",
+      "vi": "Tôi xin xác nhận: phí thay lốp được báo là ngoài phạm vi, còn sửa bánh xe đang xét. Lần giải thích tiếp theo sẽ từ người phụ trách xét, đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a6d72e4e-caef-597d-be8b-b396fa14ddc7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "店は送ったと言っていますが、こちらの案件にはまだ付いていないんですね。店にどの情報を伝えれば照合できますか。",
+      "vi": "Tiệm bảo đã gửi, nhưng tài liệu vẫn chưa vào đúng hồ sơ của tôi nhỉ. Tôi cần đưa tiệm thông tin gì để đối chiếu?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d10413c2-a05d-5ca9-b084-94fba97ce69e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜か và 〜かどうか để giữ phần chưa biết ở đúng mức",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜たら và 〜てから để kể thứ tự kiểm lại",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜だけでは và 〜だけ để nói dữ kiện đủ tới đâu",
+      "jlpt_hint": "N5–N3",
+      "bunpou_ref": "N5/N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか và 〜いただけると助かります để xin hỗ trợ",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜を目安に để nói mốc còn phải chờ",
+      "jlpt_hint": "N5–N2",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜という理解で合っていますか và 〜んですね để nhắc lại trạng thái",
+      "jlpt_hint": "N4–N2",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜わけではありません để làm rõ điều mình đang yêu cầu",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md"
+    },
+    {
+      "heading": "〜と伺っています và 〜と聞きました để nhắc thông tin từ người khác",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Giấy tờ cần chuẩn bị.",
+      "basis": "organization",
+      "sources": [
+        {
+          "url": "https://soudanguide.sonpo.or.jp/basic/5_1.html",
+          "title": "損害保険Q&A — Ⅴ. 保険金の請求について | 日本損害保険協会",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục giải thích giấy tờ đề nghị chi trả nêu hồ sơ cần gì tùy nội dung yêu cầu, khuyên hỏi hãng hoặc đại lý. Mục giấy tờ xác nhận phí sửa liệt kê báo giá sửa chữa và ảnh cho thấy tình trạng thiệt hại."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình xưng mình là giọng nhân vật.",
+    "Registry V10 xác nhận V5P-040 là H-043. Phạm vi bài là báo sự việc, hỏi hồ sơ, hỏi tiến độ và xin giải thích. Xe đạp, mã và lịch hẹn thuộc tình huống giả định. Không diễn giải quyền chi trả hay kết luận căn cứ của hợp đồng.",
+    "Đã mở B07 mục 念のため để đối chiếu cách kiểm lại thông tin. Đã đọc nguồn của Hiệp hội Bảo hiểm Phi nhân thọ Nhật về giấy tờ và đầu mối ADR. Lưu ý thực tế chỉ dùng phần giấy tờ, vì các tình huống xin giải thích qua đầu mối của hãng. Không đưa quy tắc hay thủ tục tranh chấp vào bài.",
+    "RESEARCH.md gọi 427 là đuôi hợp đồng trong phần phạm vi và mục S002. V11 lượt 2 của S002 và V13 đều ghi 142 là ba số cuối hợp đồng. V11 dùng 427 cho số tiếp nhận ở S011 và S016–S018. Bài theo lời thoại và giữ riêng hai loại mã.",
+    "Đã đối chiếu 19 tình huống và các nhánh V10 với V11 đã rà độc lập. Phân biệt giờ va chạm khoảng 19 giờ với ảnh 19 giờ 05 ở 4, địa điểm thực và nơi chụp ở 10, ảnh nhận trước và việc xét số tiền ở 7. Giữ thứ Tư là mốc hỏi tiến độ ở 8, thứ Năm là mốc gọi nếu chưa có tin ở 15, và thứ Sáu là dự kiến sau gửi lại ở 19.",
+    "Ở 12–15, tách phí lốp ngoài phạm vi theo thông báo của hồ sơ và phí bánh xe còn xét. Ở 16–19, giữ đúng mục tiệm cần giải thích, số hãng tiệm báo qua điện thoại, mã nội bộ trong thư và trạng thái tệp đã vào hồ sơ trước khi xem nội dung. Mọi ví dụ Nhật là lượt đầy đủ V11.",
+    "R01–R03 của review.json đã được đối chiếu với V11. Ở S013, Minh xin ghi đầu mối để tự liên hệ nếu hãng khó gọi lại. Bản dịch lượt 3 của S011 nêu rõ phần hãng đang đối chiếu. Ở S016, nhân viên dặn Minh nhờ tiệm kèm số tiếp nhận 427 khi gửi phần giải thích."
+  ]
+}
