@@ -92,19 +92,21 @@ Mấy mẫu dưới đây giúp bạn nối một lời giới thiệu ngắn v�
 
 ### 〜てください
 
-**Cấu trúc:** Động từ thể て ＋ ください, như 来てください. Bạn cũng có thể nghe lời chỉ dẫn lịch sự お待ちください. Ở cụm này, 待ち là phần còn lại của 待ちます khi bỏ ます, nằm giữa お và ください.
+**Cấu trúc:** Động từ thể て ＋ ください, như 来てください.
 
-**Ý nghĩa:** Đề nghị hoặc hướng dẫn người nghe làm một việc. お待ちください nghĩa là “xin vui lòng chờ”.
+**Ý nghĩa:** Đề nghị hoặc hướng dẫn người nghe làm một việc.
 
-**Dùng khi nào:** Ở quầy, lễ tân có thể mời bạn ngồi chờ. Khi lịch đổi, người hướng dẫn có thể dùng 来てください để chỉ nơi bạn cần tới.
-
-##### こちらのいすでお待ちください。
-
-###### → Chị vui lòng đợi ở ghế bên này.
+**Dùng khi nào:** Khi lịch đổi, người hướng dẫn có thể dùng 来てください để bảo bạn đến phòng mới.
 
 ##### 仕事の説明は午後一時に変わりました。小さい会議室に来てください。
 
 ###### → Buổi hướng dẫn công việc đổi sang 1 giờ chiều. Chị đến phòng họp nhỏ nhé.
+
+Ở quầy, bạn cũng có thể nghe cách nói lịch sự お待ちください, nghĩa là “xin vui lòng chờ”. Cụm này ghép お với 待ち (bỏ ます trong 待ちます) rồi thêm ください.
+
+##### こちらのいすでお待ちください。
+
+###### → Chị vui lòng đợi ở ghế bên này.
 
 ### 〜てもいいですか
 
@@ -136,7 +138,7 @@ Có 13 tình huống, từ lúc báo tên ở quầy lễ tân đến lúc hẹn
 
 ###### → Tôi nên đợi ở đâu ạ?
 
-**3. Lễ tân đang xem lịch của công ty khác.** Nối tiếp tình huống 1. Ở một nhánh khác, lễ tân đang xem lịch của Aoba Service nên không thấy tên bạn. Bạn nói mình thuộc phòng kinh doanh của Aoba. Lễ tân xin lỗi và chuyển sang xem lịch của Aoba.
+**3. Lễ tân đang xem lịch của công ty khác.** Nối tiếp tình huống 1. Ở một nhánh khác, lễ tân đang xem lịch của Aoba Service nên không thấy tên bạn. Bạn nói mình thuộc phòng kinh doanh của Aoba. Lễ tân xin lỗi và nói sẽ xem lịch của Aoba.
 
 ##### 私は青葉の営業部です。サービスのほうではありません。
 

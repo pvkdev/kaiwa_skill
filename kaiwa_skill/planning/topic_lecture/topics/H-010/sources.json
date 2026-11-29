@@ -4,13 +4,13 @@
   "title": "Khai thác khách mới & chào bán",
   "level": "Thượng",
   "skill": "kaiwa-topic-lecture",
-  "status": "needs_fix",
+  "status": "draft_self_reviewed",
   "inputs": {
     "v11": "kaiwa_skill/planning/v11/stages/H-010/dialogues.json",
     "v11_sha256": "36efe07572f27bd55a3220fb7626b74f2422d24562ca1789918b23d781bddd63",
     "v13": "kaiwa_skill/planning/v13/stages/H-010/shadowing.json",
     "v13_sha256": "64907ba0e6f3b50f107d7156f8784e1272e43968a1b5cef828f34a01cab9ebb1",
-    "bai_giang_sha256": "da6fc009230373f855274b7eb7a2ecf47d9e38dc6c7fa33aa3db2941e19a465d"
+    "bai_giang_sha256": "969c7cd70c3c8ef47e679c1498f0343ac722ecc475f8a1245224378637a3e4f9"
   },
   "examples": [
     {
@@ -250,14 +250,15 @@
     },
     {
       "ja": "先週のように二つの部署が違う版を見る場面を使って、短く試し方をお見せしてもよろしいでしょうか。",
-      "vi": "Tôi dùng đúng tình huống tuần trước, khi hai bộ phận xem hai bản khác nhau, để trình diễn ngắn cách thử được không ạ?",
+      "vi": "Tôi có thể lấy một tình huống như tuần trước, khi hai bộ phận xem hai bản khác nhau, để trình diễn ngắn cách thử được không ạ?",
       "section": "Các tình huống có thể gặp",
       "origin": "v11",
       "ref": {
         "situation_uid": "99d1fc55-8e81-52cf-a621-1f6e286475ee",
         "turn": 1
       },
-      "vi_note": "giữ nguyên"
+      "source_vi": "Tôi dùng đúng tình huống tuần trước, khi hai bộ phận xem hai bản khác nhau, để trình diễn ngắn cách thử được không ạ?",
+      "vi_note": "先週のように nói về một tình huống tương tự tuần trước. Nam đề nghị tái hiện tình huống nên không hàm ý phải dùng lại đúng cảnh hoặc tài liệu thật."
     },
     {
       "ja": "承知しました。次に資料の運用を見直す機会があれば、その時期だけ伺ってもよろしいでしょうか。",
@@ -284,14 +285,15 @@
     },
     {
       "ja": "分かりました。デモより先に、今の閲覧権限をどう扱うかを技術担当と確認します。",
-      "vi": "Tôi hiểu. Trước buổi trình diễn, tôi sẽ hỏi chuyên viên kỹ thuật cách xử lý quyền xem hiện nay.",
+      "vi": "Tôi hiểu. Trước khi tính chuyện trình diễn, tôi sẽ cùng bên kỹ thuật xác nhận cách xử lý các quyền xem đang có.",
       "section": "Các tình huống có thể gặp",
       "origin": "v11",
       "ref": {
         "situation_uid": "15a08dfc-99e5-5c92-beda-29c8fe0ffc65",
         "turn": 3
       },
-      "vi_note": "giữ nguyên"
+      "source_vi": "Tôi hiểu. Trước buổi trình diễn, tôi sẽ hỏi chuyên viên kỹ thuật cách xử lý quyền xem hiện nay.",
+      "vi_note": "デモより先に đặt việc xác nhận trước khi tính chuyện trình diễn. 今の bổ nghĩa cho 閲覧権限, tức các quyền xem đang có. 技術担当と xác định Nam sẽ cùng bên kỹ thuật làm rõ cách xử lý."
     },
     {
       "ja": "承知しました。教えていただいた範囲だけで十分です。お時間をいただき、ありがとうございました。",
@@ -345,8 +347,8 @@
     },
     {
       "heading": "〜ても・〜でも khi việc sau vẫn làm được",
-      "jlpt_hint": "N4, dùng để giữ mốc hỏi ý kiến khi chưa có kết luận",
-      "bunpou_ref": ""
+      "jlpt_hint": "N5, dùng để giữ mốc hỏi ý kiến khi chưa có kết luận",
+      "bunpou_ref": "N5_ても・〜でも（dù…vẫn…）_v01.md"
     },
     {
       "heading": "〜に加えて・〜に加え để thêm một mối lo hoặc một người cần dự",
@@ -363,6 +365,7 @@
   "notes": [
     "Mở đầu và lời bình ở tổng quan là giọng nhân vật người Việt sống, đi làm ở Nhật, không phải lời kể trải nghiệm có thật.",
     "Đối chiếu 20 tình huống theo thứ tự V10 với V11 đã rà độc lập. Tình huống 18 và 19 là hai nhánh từ 17. Tình huống 20 nối 19 và phân biệt rõ việc có cách mô phỏng với khả năng dùng được trong môi trường khách chưa kiểm.",
-    "Không thêm Lưu ý thực tế: hồ sơ V11 có công ty, dịch vụ và cách triển khai hư cấu. Giới hạn sử dụng tài liệu thật và điều kiện liên hệ là lời của khách trong đúng cảnh, không khái quát lên ngoài đời. Toàn bộ câu Nhật lấy từ V11."
+    "Không thêm Lưu ý thực tế: hồ sơ V11 có công ty, dịch vụ và cách triển khai hư cấu. Giới hạn sử dụng tài liệu thật và điều kiện liên hệ là lời của khách trong đúng cảnh, không khái quát lên ngoài đời. Toàn bộ câu Nhật lấy từ V11.",
+    "Đã xử lý R01–R03: ghi rõ chỉ hỏi ý khách khi có thông tin mới phù hợp ở tình huống 19, sửa cả mô tả và bản Việt về quyền xem ở tình huống 15, giải thích cách nghe まだでも và cách nối なくても trong mục 〜ても・〜でも. Khi rà lại, làm rõ mốc hỏi người giới thiệu ở tình huống 4, sắc thái như tuần trước ở tình huống 11, điều kiện hỏi mốc xem lại ở tình huống 12 và cách lược だ trong ví dụ trích dẫn."
   ]
 }

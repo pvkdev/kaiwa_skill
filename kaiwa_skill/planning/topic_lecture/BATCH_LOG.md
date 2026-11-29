@@ -234,3 +234,26 @@ Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ m�
 - Vòng này duyệt 11 bài, 6 cần sửa và 0 blocked. Tổng số approved trong lượt là 41, gồm Sơ 18, Trung 13 và Thượng 10.
 - Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 1 lệch ở Sơ, 2 ở Trung và 3 ở Thượng.
 - Đã dựng lại ba preview và báo cáo rà cho 47 bài.
+- Commit vòng 8 `6ca8694b`.
+
+## Vòng 9 · 2026-11-29 18:25 +0900
+
+- **Sơ** · sua S-016, viet S-019/S-021, viet S-020/S-022.
+  - S-016 · codex-viet-so-73 · drafted. Sửa R01/R02, 31 cặp, 7 mẫu, 13/13, 0 cảnh báo, 0 câu Nhật mới. Đọc kiểm. Tổng quan giữ đủ ba sự kiện ngày đầu, không có lưu ý thực tế thuộc nội quy giả định. Năm mô tả mẫu tiếp tục khớp V11. Kiểm thêm tình huống 3 đã viết lễ tân nói sẽ xem lịch Aoba. Phần ngữ pháp đặt ví dụ 来てください trước, rồi giải thích riêng cách nói お待ちください.
+  - S-019 · codex-viet-so-76 · drafted. 33 cặp, 8 mẫu, 13/13, 0 cảnh báo, 0 câu Nhật mới. Đọc kiểm. Tổng quan bám ba sự kiện di chuyển công việc trong ngày. Năm mô tả khớp V11, gồm bối cảnh đến đúng giờ, vị trí Shinagawa và giờ đến dự kiến, chờ ở lễ tân, việc xem tài liệu sau khi về, trình bày hết trang một. Lưu ý JR East diễn đạt đúng mức trễ lớn nhất của tuyến và chỉ gợi ý hỏi nơi làm về cách gửi.
+  - S-021 · codex-viet-so-76 · drafted. 39 cặp, 9 mẫu, 15/15, 0 lỗi, 0 câu Nhật mới. Đọc kiểm. Tổng quan đủ bốn sự kiện, trọng tâm là hỏi lại chỉ thị văn phòng. Năm mô tả khớp hạn ba giờ chiều, chỉ dùng bố cục bìa, cấp có thẩm quyền, thứ tự khi thiếu giấy và việc đối chiếu bộ sửa trước khi bàn giao. Không có lưu ý ngoài đời riêng.
+  - S-020 · codex-viet-so-79 · drafted. 29 cặp, 7 mẫu, 12/12, 0 cảnh báo, 0 câu Nhật mới, ví dụ từ V11/V13. Đọc kiểm. Tổng quan đủ đầu ca, giữa ca và bàn giao, đúng giới hạn lịch ngày. Năm mô tả khớp mốc, thứ tự ưu tiên, việc còn chờ và việc mới dự định bàn giao, có giữ ba giờ chiều là mốc gồm đúng giờ. Công ty và thủ tục giả định nên không có mục thực tế riêng.
+  - S-022 · codex-viet-so-79 · drafted. 31 cặp, 8 mẫu, 16/16, 0 cảnh báo, 0 câu Nhật mới. Đọc kiểm. Tổng quan đủ bốn sự kiện, tập trung nhận chỉ dẫn, giữ ranh giới với vận hành và sơ tán. Năm mô tả khớp người hướng dẫn, xác nhận khu, việc máy chưa dùng, mười nhãn và ca sau hỏi Mori rồi mới làm. Hai lưu ý chỉ hướng cách hỏi và nguồn học tiếng Việt, MHLW xác nhận có bộ chung và theo ngành, worker đối chiếu ví dụ sự cố ở Nara trang in 64.
+- **Trung** · sua T-013, sua T-014, viet T-015/T-016.
+  - T-013 · codex-viet-trung-74 · drafted, đã xử lý 4 phát hiện, 25/25 cảnh, 7 mẫu, 47 cặp, 0 câu Nhật mới và 0 cảnh báo. Đọc kiểm. Đọc tổng quan và các cảnh 1, 7, 13, 19, 25. Cảnh 25 vẫn giữ thời hạn và việc báo nếu chưa có xác nhận. Phần ngữ pháp dùng đúng ví dụ 〜って聞いた và có thêm ví dụ V13 cho 〜ってことで合ってる？. Không có mục lưu ý thực tế.
+  - T-014 · codex-viet-trung-77 · drafted, 30/30 cảnh, 9 mẫu, 51 cặp, 0 câu Nhật mới và 0 cảnh báo. Xử lý R01–R02, ghi căn cứ giữ ghi chú R03, kiểm lại 4 nguồn MLIT. Đọc kiểm. Đọc tổng quan, ba lưu ý và các cảnh 1, 8, 15, 23, 30. Bản dịch cập nhật hạn chậm nhất vào chiều thứ Sáu và sắc thái ngay khi, khớp các mốc đã nêu ở cảnh 23.
+  - T-015 · codex-viet-trung-80 · drafted, 25/25 cảnh, 0 câu Nhật mới và 0 cảnh báo. Đọc kiểm. Đọc tổng quan, lưu ý hỏi nội quy theo từng căn và các cảnh 1, 7, 13, 19, 25. Cảnh 19 giữ phạm vi thử trong tuần, cảnh 25 phân thời điểm giao đèn và mang đồ riêng. Lưu ý nêu những câu nên hỏi quản lý, không nêu quy định chung cho mọi nhà.
+  - T-016 · codex-viet-trung-80 · drafted, 25/25 cảnh, 8 mẫu, 44 cặp, 0 câu Nhật mới và 0 cảnh báo. Metadata ghi sai lệch bản dịch ở V13-019, bài dùng câu từ V11. Đọc kiểm. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 25 phân rõ xác nhận của bên điện và việc hỏi riêng nước, gas. Lưu ý giới hạn theo Tokyo Gas và Cục Nước sạch Tokyo, cần rà từng điều kiện nguồn.
+- **Thượng** · sua H-009, sua H-010, sua H-011.
+  - H-009 · codex-viet-thuong-75 · drafted, xử lý R01–R03. 20/20 cảnh, 33 cặp, 7 mẫu, 0 câu Nhật mới. Giữ 1 cảnh báo có điều kiện. Đọc kiểm. Tổng quan bao quát đúng 5 sự kiện. Lưu ý tóm đúng tư vấn về nước dùng, xốt và thực đơn đặt sẵn của JNTO. Tám mô tả giữ đúng vai, điều kiện và mốc. Cảnh 19 đã tách báo nhận và báo mốc phản hồi, cảnh 20 chỉ xác nhận đã nghe quan tâm và không gán người quyết.
+  - H-010 · codex-viet-thuong-78 · drafted, R01–R03 đã xử lý. 20/20 cảnh, 39 cặp, 8 mẫu, 0 câu Nhật mới, 0 cảnh báo. Đọc kiểm. Tổng quan đủ 5 sự kiện, bài không có lưu ý thực tế. Bảy mô tả bám theo V11 về quyền quyết, mốc và điều kiện. Cảnh 19 giữ đúng thứ tự có thông tin phù hợp rồi mới hỏi ý khách. Cảnh 15 giữ phạm vi các quyền xem đang có, đã kiểm phần giải thích まだでも. check 0 cảnh báo.
+  - H-011 · codex-viet-thuong-81 · drafted, R01 và R02 đã xử lý. 20/20 cảnh, 36 cặp, 8 mẫu, 0 câu Nhật mới, 0 cảnh báo. Đọc kiểm. Tổng quan giữ đủ năm sự kiện, bài không có lưu ý thực tế. Sáu cảnh khớp mạch từ thăm dò tới quyết thử. Cảnh 1 giữ mức muốn trao đổi thử, cảnh 20 đã giữ nội dung xem lại kết quả. Đã thấy ví dụ V13 cho 差し支えなければ. check 0 cảnh báo.
+
+- Hai root phụ bàn giao đủ nhóm. Vòng có 12 drafted, gồm 6 bản đã sửa và 6 bài mới. Tổng cộng 41 approved, 0 blocked.
+- Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 1 lệch ở Sơ, 2 ở Trung và 3 ở Thượng. Vòng chưa có lượt rà mới.
+- Preview có 23 bài Sơ, 17 bài Trung và 13 bài Thượng. Báo cáo đánh dấu những phiếu rà cũ của 6 bản đã sửa.

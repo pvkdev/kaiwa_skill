@@ -6,7 +6,7 @@ Trong những buổi đầu gặp đối tác ở Nhật, mình hay để ý l�
 
 Bạn mở lời bằng cách hỏi phía đối tác muốn cải thiện việc gì, rồi tìm một phần hai bên có thể cùng làm. Nếu họ muốn thử nhỏ, bạn hỏi họ định nhìn vào kết quả nào, đang lo chuyện gì và ai nên tham gia. Bạn còn cần hỏi các bộ phận nào phải cho ý kiến và khi nào đầu mối bên kia có thể báo lại.
 
-Với đầu mối của công ty khác, bạn dùng です・ます và những cách nói như 御社 khi nhắc đến bên họ, 弊社 khi nói về bên mình. Khi báo lại cho đồng nghiệp, câu có thể ngắn hơn, nhưng vẫn cần gọi đúng bước hai bên đã thống nhất. Chẳng hạn, cùng mang điều kiện về kiểm là một bước, quyết thử ở một bộ phận là bước khác. Nếu phía đối tác chưa ưu tiên việc đó, bạn có thể hỏi họ chia sẻ được lý do nào, rồi kết thúc hoặc bàn sang một lĩnh vực họ đang quan tâm.
+Với đầu mối của công ty khác, bạn dùng です・ます và những cách nói như 御社 khi nhắc đến bên họ, 弊社 khi nói về bên mình. Khi báo lại cho đồng nghiệp, câu có thể ngắn hơn. Mình thường nhắc rõ hai bên mới mang điều kiện về kiểm hay đã quyết thử ở một bộ phận. Nếu phía đối tác chưa ưu tiên việc đó, bạn có thể hỏi họ chia sẻ được lý do nào, rồi kết thúc hoặc bàn sang một lĩnh vực họ đang quan tâm.
 
 Trọng tâm ở đây là tìm khả năng hai bên cùng làm và xác nhận mức cam kết qua từng cuộc trao đổi. Tìm khách mua và bàn chốt điều khoản sau khi đã rõ ý thuộc các chủ đề riêng.
 
@@ -68,15 +68,19 @@ Khi nói về hợp tác, bạn sẽ có lúc đề nghị một bước, có l�
 
 ### 差し支えない範囲で và 差し支えなければ
 
-**Cấu trúc:** 差し支えない ＋ 範囲で để giới hạn phần mình xin hỏi. Cũng có thể đặt 差し支えなければ ở đầu câu xin phép hỏi.
+**Cấu trúc:** Dùng 差し支えない ＋ 範囲で trước phần mình xin hỏi. Đổi ない thành なければ để có dạng điều kiện 差し支えなければ, thường đặt ở đầu câu xin phép hỏi.
 
-**Ý nghĩa:** Nhờ người kia chia sẻ trong mức họ thấy tiện. 差し支えない mang ý việc ấy không gây vướng mắc cho họ.
+**Ý nghĩa:** 差し支えない範囲で là “trong phạm vi có thể chia sẻ”. 差し支えなければ là “nếu tiện”. Cả hai cách đều để người kia tự cân nhắc có thể nói tới đâu.
 
-**Dùng khi nào:** Đối tác nói họ đã đổi thứ tự ưu tiên. Bạn có thể hỏi một lý do trong phần họ có thể nói. Khi đặt câu hỏi, nêu rõ mình cần biết điều gì, chẳng hạn vì sao ưu tiên thay đổi. Người nghe có thể chọn nói tới đâu.
+**Dùng khi nào:** Đối tác nói họ đã đổi thứ tự ưu tiên. Bạn có thể dùng 差し支えない範囲で khi xin họ nêu một lý do trong phần họ có thể nói. Nếu mở đầu bằng 差し支えなければ, bạn có thể hỏi vì sao việc chia sẻ tài liệu được xếp sau các việc khác.
 
 ##### 承知しました。差し支えない範囲で、優先順位が変わった理由を一つ伺えますか。
 
 ###### → Tôi hiểu. Trong phạm vi chị có thể nói, tôi xin hỏi một lý do khiến thứ tự ưu tiên thay đổi được không?
+
+##### 差し支えなければ、資料共有の優先順位が下がった理由だけ伺ってもよろしいでしょうか。
+
+###### → Nếu tiện, cho tôi hỏi vì sao việc chia sẻ tài liệu đang được xếp sau các việc khác, được không ạ?
 
 ### 〜のは控えます
 
@@ -106,9 +110,9 @@ Khi nói về hợp tác, bạn sẽ có lúc đề nghị một bước, có l�
 
 **Cấu trúc:** Động từ thể た ＋ だけです để giới hạn việc đã làm. Dùng danh từ ＋ まで hoặc động từ thể từ điển ＋ ところまで để nêu điểm dừng.
 
-**Ý nghĩa:** Nói cho rõ việc đi tới mức nào. 確認しただけです giới hạn phần đã làm ở việc xác nhận. 試行と見直しまで lấy việc thử và xem lại làm giới hạn của quyết định.
+**Ý nghĩa:** Nói cho rõ việc đi tới mức nào. 確認しただけです giới hạn phần đã làm ở việc xác nhận. Trong 試行と見直しまで, phạm vi quyết định gồm việc thử và việc xem lại kết quả.
 
-**Dùng khi nào:** Khi đồng nghiệp tưởng đã có thỏa thuận, dùng 確認しただけです để nói hai bên mới xác nhận từng bên sẽ về kiểm điều kiện. Đến khi đã quyết thử trong phạm vi hẹp, bạn có thể dùng 試行と見直しまで để báo rõ quyết định chỉ bao gồm việc thử và mốc xem lại.
+**Dùng khi nào:** Khi đồng nghiệp tưởng đã có thỏa thuận, dùng 確認しただけです để nói hai bên mới xác nhận từng bên sẽ về kiểm điều kiện. Đến khi đã quyết thử trong phạm vi hẹp, bạn có thể dùng 試行と見直しまで để báo lại phạm vi đã quyết. Trong tình huống cuối, hai bên sẽ xem kết quả sau hai tuần rồi mới quyết có tiếp tục hay không.
 
 ##### まだ合意ではありません。双方が条件を持ち帰って調べる、と確認しただけです。
 
@@ -116,7 +120,7 @@ Khi nói về hợp tác, bạn sẽ có lúc đề nghị một bước, có l�
 
 ##### 承知しました。今日決めたのは試行と見直しまで、と双方に共有します。
 
-###### → Tôi hiểu. Tôi sẽ báo hai bên rằng hôm nay chỉ quyết việc thử và mốc xem lại.
+###### → Tôi hiểu. Tôi sẽ báo hai bên rằng hôm nay chỉ quyết việc thử và việc xem lại kết quả.
 
 ## Các tình huống có thể gặp
 
@@ -124,17 +128,17 @@ Có 20 tình huống. Bạn sẽ đi từ lúc hỏi ý định của đối tá
 
 ### Mở lời về khả năng hợp tác
 
-**1. Hỏi ưu tiên của đối tác.** Bạn hỏi năm tài chính tới công ty đối tác muốn tập trung vào lĩnh vực nào để tìm chỗ hai bên có thể cùng làm. Đầu mối nói muốn cải thiện việc chia sẻ tài liệu nội bộ và chưa chọn cách cụ thể. Bạn đề nghị nghe vấn đề hiện tại rồi tìm phạm vi có thể phối hợp. Chị đồng ý trao đổi ở mức đó.
+**1. Hỏi ưu tiên của đối tác.** Bạn hỏi năm tài chính tới công ty đối tác muốn tập trung vào lĩnh vực nào để tìm chỗ hai bên có thể cùng làm. Đầu mối nói muốn cải thiện việc chia sẻ tài liệu nội bộ và chưa chọn cách cụ thể. Bạn đề nghị nghe vấn đề hiện tại rồi tìm phạm vi có thể phối hợp. Chị nói muốn trao đổi thử ở mức đó.
 
 ##### 来年度、御社が力を入れたい分野を伺えますか。弊社と接点がありそうなところから考えたいです。
 
 ###### → Tôi xin hỏi năm tài chính tới công ty chị muốn tập trung vào lĩnh vực nào. Tôi muốn bắt đầu từ chỗ hai bên có thể tìm được điểm chung.
 
-**2. Đưa ra một việc cụ thể để cùng bàn.** Bạn đề xuất cùng một bộ phận tìm cách báo khi tài liệu được cập nhật. Khi đối tác hỏi có phải hai bên sẽ cùng làm ra một sản phẩm, bạn nói trước hết sẽ cùng xác định vấn đề và các bước làm. Khi thấy cần thì mới bàn riêng về sản phẩm bàn giao và chi phí. Đối tác nói với cách chia bước ấy, bên họ có thể xem xét.
+**2. Đưa ra một việc cụ thể để cùng bàn.** Bạn đề xuất hai bên cùng tìm cách báo cập nhật tài liệu trong một bộ phận. Khi đối tác hỏi có phải hai bên sẽ cùng làm ra một sản phẩm, bạn nói trước hết sẽ cùng xác định vấn đề và các bước làm. Khi thấy cần thì mới bàn riêng về sản phẩm bàn giao và chi phí. Đối tác nói với cách chia bước ấy, bên họ có thể xem xét.
 
 ##### 一つの部署で、資料の更新をどう伝えるかを一緒に考えるところから始める案があります。
 
-###### → Tôi có ý tưởng bắt đầu bằng việc cùng một bộ phận nghĩ cách báo khi tài liệu được cập nhật.
+###### → Tôi có một ý tưởng. Bước đầu, hai bên có thể cùng bàn cách thông báo khi tài liệu được cập nhật, trong phạm vi một bộ phận.
 
 **3. Đối tác tưởng đề nghị có điều kiện độc quyền.** Nối tiếp tình huống 2. Đối tác hỏi nếu bắt đầu hợp tác thì có còn được trao đổi với công ty khác không. Bạn nói đề nghị hiện tại không có điều kiện đó và mới hỏi về khả năng cùng tìm hiểu một vấn đề. Đối tác nói hiểu như vậy thì dễ giải thích trong công ty hơn. Bạn sẽ nêu rõ và bàn riêng nếu sau này có ràng buộc nào cần cân nhắc.
 
@@ -246,7 +250,7 @@ Có 20 tình huống. Bạn sẽ đi từ lúc hỏi ý định của đối tá
 
 ###### → Tôi hiểu. Tôi sẽ gửi phương án bên tôi tổng hợp để họ có cơ sở xem xét. Vẫn chưa quyết sẽ thực hiện, đúng chứ?
 
-**20. Chốt người thiết kế phạm vi thử và mốc xem lại.** Nối tiếp tình huống 19. Đối tác báo đã hỏi trong công ty và quyết thử hai tuần ở một bộ phận. Bạn đề nghị để người phụ trách kỹ thuật bên mình và người phụ trách vận hành bên họ cùng thiết kế phạm vi. Chị đồng ý kết nối hai người và đề nghị sau hai tuần xem kết quả rồi quyết có tiếp tục không. Bạn nói sẽ báo hai bên rằng hôm nay mới quyết việc thử và mốc xem lại.
+**20. Chốt người thiết kế phạm vi thử và việc xem lại kết quả.** Nối tiếp tình huống 19. Đối tác báo đã hỏi trong công ty và quyết thử hai tuần ở một bộ phận. Bạn đề nghị để người phụ trách kỹ thuật bên mình và người phụ trách vận hành bên họ cùng thiết kế phạm vi. Chị đồng ý kết nối hai người và đề nghị sau hai tuần xem kết quả rồi quyết có tiếp tục không. Bạn nói sẽ báo hai bên rằng hôm nay chỉ quyết việc thử và việc xem lại kết quả.
 
 ##### ありがとうございます。範囲の設計は、弊社の技術担当と御社の運用担当で一緒に行う形でよろしいでしょうか。
 
@@ -259,7 +263,7 @@ Từ lúc mở lời tới lúc có một đề xuất thử, bạn sẽ nghe nh
 - Mở bằng một việc nhỏ với 〜ところから始める. Dùng 仮に〜としたら để hỏi kết quả họ muốn thấy nếu hai bên cùng thử.
 - Dùng 〜うえで với động từ thể từ điển khi hỏi điều cần lưu tâm trong lúc làm. Dùng 〜たうえで khi sẽ kiểm việc gì trước rồi mới trả lời.
 - Khi nghe 〜ようですが, giữ sắc thái “có vẻ” và nghe tiếp điều kiện để biết đối tác đã có thể quyết hay chưa.
-- Dùng 差し支えない範囲で để hỏi phần lý do đối tác có thể chia sẻ. Dùng 〜のは控えます khi bạn sẽ thôi đề nghị thêm buổi gặp về việc đó.
+- Dùng 差し支えない範囲で để hỏi trong phần đối tác có thể chia sẻ, hoặc mở lời bằng 差し支えなければ để nói “nếu tiện”. Dùng 〜のは控えます khi bạn sẽ thôi đề nghị thêm buổi gặp về việc đó.
 - Dùng 〜という理解でよろしいでしょうか để xác nhận mỗi bên sẽ làm gì. Dùng 〜ただけです hoặc 〜まで để nói đúng giới hạn của việc đã xác nhận hay đã quyết.
 
 Mấy câu nên nói được thật trôi.
@@ -282,4 +286,4 @@ Mấy câu nên nói được thật trôi.
 
 ##### 承知しました。今日決めたのは試行と見直しまで、と双方に共有します。
 
-###### → Tôi hiểu. Tôi sẽ báo hai bên rằng hôm nay chỉ quyết việc thử và mốc xem lại.
+###### → Tôi hiểu. Tôi sẽ báo hai bên rằng hôm nay chỉ quyết việc thử và việc xem lại kết quả.

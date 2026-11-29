@@ -16,7 +16,7 @@ Bạn có thể dùng các mẫu sau để nhắc lại điều đã nghe, nêu 
 
 ### 〜と聞きました・〜と伺いました
 
-**Cấu trúc:** Nội dung ở thể thường ＋ と ＋ 聞きました hoặc 伺いました. Nếu vế trích dẫn kết thúc bằng danh từ hay tính từ đuôi な ở dạng khẳng định hiện tại, thể thường có đuôi だ. Nếu trích nguyên lời, có thể đặt câu trong dấu 「 」 và giữ nguyên đuôi câu của người nói.
+**Cấu trúc:** Nội dung ở thể thường ＋ と ＋ 聞きました hoặc 伺いました. Với danh từ và tính từ đuôi な ở dạng khẳng định hiện tại, cách nối thông thường là だと. Bạn cũng có thể gặp cách lược だ như 大切と伺いました ở ví dụ dưới. Nếu trích nguyên lời, có thể đặt câu trong dấu 「 」 và giữ nguyên đuôi câu của người nói.
 
 **Ý nghĩa:** Cho người nghe biết đây là lời mình đã nghe từ ai đó. 伺いました là cách nói khiêm nhường của phía nghe hoặc hỏi chuyện.
 
@@ -90,7 +90,7 @@ Khi gọi lại vì đã có cách mô phỏng, bạn cũng có thể dùng 変�
 
 ### 〜ても・〜でも khi việc sau vẫn làm được
 
-**Cấu trúc:** Động từ thể て ＋ も, tính từ đuôi い đổi đuôi い thành くても. Tính từ đuôi な và danh từ dùng でも. Ví dụ dưới dùng 結論がまだでも, nghĩa là dù kết luận vẫn chưa có.
+**Cấu trúc:** Động từ thể て ＋ も. Tính từ đuôi い đổi đuôi い thành くても, riêng いい thành よくても. Tính từ đuôi な và danh từ dùng でも, chẳng hạn 便利でも.
 
 **Ý nghĩa:** Cho biết việc ở vế sau vẫn có thể làm trong hoàn cảnh được nêu ở vế trước.
 
@@ -99,6 +99,8 @@ Khi gọi lại vì đã có cách mô phỏng, bạn cũng có thể dùng 変�
 ##### では、定例会の翌日に状況を伺います。結論がまだでも、気になった点だけ教えてください。
 
 ###### → Vậy hôm sau buổi họp tôi xin hỏi tình hình. Dù chưa có kết luận, chị chỉ cần cho tôi biết những điểm họ băn khoăn là được.
+
+Ở đây, まだだ nói gọn ý “vẫn chưa có”. Đuôi だ đổi thành でも, nên 結論がまだでも mang nghĩa tương đương với 結論がまだ出ていなくても. Ở cách nói đầy đủ, 出ていない chuyển sang thể て là 出ていなくて rồi thêm も.
 
 ### 〜に加えて・〜に加え để thêm một mối lo hoặc một người cần dự
 
@@ -156,7 +158,7 @@ Có 20 tình huống, từ lúc hỏi người giới thiệu đến lần liên
 
 ###### → Vậy trước hết tôi hỏi Kato có tiện không, rồi nếu cần sẽ hỏi liệu Sato có thể tham gia cùng không.
 
-**4. Tôn trọng việc đầu mối chưa muốn gặp.** Nối tiếp tình huống 3. Người giới thiệu báo Kato hiện chưa muốn có thêm buổi gặp với người ngoài. Bạn nói sẽ chờ và hỏi khi nào có thể trao đổi lại với người giới thiệu. Chị ấy nói tháng sau bên kia sẽ xem lại cách làm và có thể hỏi được sau đó, nên bạn hẹn chỉ hỏi chị ấy một lần vào tháng sau.
+**4. Tôn trọng việc đầu mối chưa muốn gặp.** Nối tiếp tình huống 3. Người giới thiệu báo Kato hiện chưa muốn có thêm buổi gặp với người ngoài. Bạn nói sẽ tránh liên hệ trực tiếp với Kato và xin hỏi lại người giới thiệu khi biết lúc nào tình hình có thể đổi. Chị ấy nói tháng sau bên kia sẽ xem lại cách làm và có lẽ sau đó chị hỏi được, nên bạn hẹn đợi tới lúc ấy rồi chỉ hỏi chị một lần.
 
 ##### 承知しました。こちらから直接ご連絡するのは控えます。状況が変わる時期が分かれば、そのとき改めてご相談してもよいですか。
 
@@ -206,9 +208,9 @@ Có 20 tình huống, từ lúc hỏi người giới thiệu đến lần liên
 
 ##### 先週のように二つの部署が違う版を見る場面を使って、短く試し方をお見せしてもよろしいでしょうか。
 
-###### → Tôi dùng đúng tình huống tuần trước, khi hai bộ phận xem hai bản khác nhau, để trình diễn ngắn cách thử được không ạ?
+###### → Tôi có thể lấy một tình huống như tuần trước, khi hai bộ phận xem hai bản khác nhau, để trình diễn ngắn cách thử được không ạ?
 
-**12. Khách chưa có giờ xem thử, hỏi mốc xem lại.** Nối tiếp tình huống 11. Khách nói tháng này lịch kín. Bạn xin hỏi khi nào họ sẽ xem lại cách quản lý tài liệu. Khách dự định xem lại sau cuộc họp tháng sau và chưa quyết lúc đó có xem trình diễn không. Bạn chưa đặt lịch và nói chỉ hỏi tình hình một lần sau cuộc họp ấy.
+**12. Khách chưa có giờ xem thử, hỏi mốc xem lại.** Nối tiếp tình huống 11. Khách nói tháng này lịch kín. Nếu bên khách có dịp xem lại cách quản lý tài liệu, bạn xin hỏi mốc đó. Khách dự định xem lại sau cuộc họp tháng sau và chưa quyết lúc đó có xem trình diễn không. Bạn chưa chốt lịch trình diễn và nói sẽ hỏi tình hình một lần sau cuộc họp ấy.
 
 ##### 承知しました。次に資料の運用を見直す機会があれば、その時期だけ伺ってもよろしいでしょうか。
 
@@ -228,11 +230,11 @@ Có 20 tình huống, từ lúc hỏi người giới thiệu đến lần liên
 
 ###### → Vậy hôm sau buổi họp tôi xin hỏi tình hình. Dù chưa có kết luận, chị chỉ cần cho tôi biết những điểm họ băn khoăn là được.
 
-**15. Làm rõ quyền xem trước khi tính chuyện trình diễn.** Nối tiếp tình huống 14. Bạn hỏi lại sau cuộc họp định kỳ. Ngoài chuyện phải vào thêm chỗ, khách nói người dùng còn lo sẽ khó biết ai có quyền xem. Bạn nói sẽ hỏi kỹ thuật về cách xử lý quyền xem hiện tại trước khi tính tới trình diễn. Khách muốn rõ phần đó rồi mới tính tiếp.
+**15. Làm rõ quyền xem trước khi tính chuyện trình diễn.** Nối tiếp tình huống 14. Khi bạn hỏi lại sau cuộc họp định kỳ, khách nói người dùng còn lo sẽ khó biết ai có quyền xem, bên cạnh nỗi lo phải vào thêm chỗ. Bạn nói sẽ cùng bên kỹ thuật xác nhận cách xử lý các quyền xem đang có trước khi tính chuyện trình diễn. Khách muốn rõ phần đó rồi mới tính tiếp.
 
 ##### 分かりました。デモより先に、今の閲覧権限をどう扱うかを技術担当と確認します。
 
-###### → Tôi hiểu. Trước buổi trình diễn, tôi sẽ hỏi chuyên viên kỹ thuật cách xử lý quyền xem hiện nay.
+###### → Tôi hiểu. Trước khi tính chuyện trình diễn, tôi sẽ cùng bên kỹ thuật xác nhận cách xử lý các quyền xem đang có.
 
 **16. Xác nhận ai nên dự buổi sau.** Bạn hỏi có nên mời thêm người quản lý quyền xem ngoài người phụ trách vận hành không. Khách nói sẽ mời Sato bên quản lý thông tin và tự trình bày phần thực tế. Bạn nói bên mình cũng sẽ cử người phụ trách kỹ thuật và có thể chuẩn bị nếu được gửi trước câu hỏi. Khách sẽ gửi hai điểm chính.
 
@@ -254,7 +256,7 @@ Có 20 tình huống, từ lúc hỏi người giới thiệu đến lần liên
 
 ###### → Tôi hiểu. Những gì chị chia sẻ vậy là đủ rồi. Cảm ơn chị đã dành thời gian.
 
-**19. Hỏi điều kiện có thể liên hệ lại.** Nối tiếp tình huống 17. Ở nhánh này, bạn xin phép gửi thông tin khi khách xem lại cách quản lý tài liệu. Khách nói không muốn được liên hệ thường xuyên. Bạn xác nhận chỉ hỏi trước khi có thông tin mới phù hợp với điều kiện khách nêu.
+**19. Hỏi điều kiện có thể liên hệ lại.** Nối tiếp tình huống 17. Ở nhánh này, bạn xin phép gửi thông tin khi khách xem lại cách quản lý tài liệu. Khách nói không muốn được liên hệ thường xuyên và đề nghị chỉ liên hệ khi có chuyện mới. Bạn xác nhận chỉ khi có thông tin mới phù hợp với điều kiện khách nêu thì mới hỏi ý khách trước.
 
 ##### 承知しました。こちらから定期的には連絡せず、条件に合う新しい情報がある場合だけ先に伺います。
 

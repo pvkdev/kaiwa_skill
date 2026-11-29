@@ -84,11 +84,11 @@ Có hai việc bạn sẽ nói đi nói lại khi tìm nhà. Một là điều m
 
 ##### 確認でき次第、書面の該当箇所をご案内します。
 
-###### → Khi kiểm xong, tôi sẽ chỉ đúng phần trong giấy tờ.
+###### → Ngay khi kiểm xong, tôi sẽ chỉ đúng phần trong giấy tờ.
 
 ##### 承知しました。確認でき次第ご連絡します。
 
-###### → Vâng. Kiểm xong tôi báo chị.
+###### → Vâng. Ngay khi kiểm xong, tôi sẽ báo chị.
 
 ### 〜までに để hỏi hoặc nhắc hạn chót
 
@@ -144,7 +144,7 @@ Có hai việc bạn sẽ nói đi nói lại khi tìm nhà. Một là điều m
 
 ##### 今日、契約条件と費用の書面を送ります。今回のお返事は金曜の夕方までで、説明の時間は来週火曜を予定しています。
 
-###### → Hôm nay tôi gửi giấy tờ điều kiện và chi phí. Riêng lần này, xin chị trả lời trước chiều thứ Sáu; buổi giải thích dự kiến thứ Ba tuần sau.
+###### → Hôm nay tôi gửi giấy tờ điều kiện và chi phí. Riêng lần này, xin chị trả lời chậm nhất vào chiều thứ Sáu. Buổi giải thích dự kiến thứ Ba tuần sau.
 
 ##### 更新条件の件でお電話しました。木曜の午後にご連絡をいただく予定でしたが、貸主から返事はありましたか。
 

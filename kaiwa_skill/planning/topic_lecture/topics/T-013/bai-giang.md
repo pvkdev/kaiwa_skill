@@ -32,7 +32,7 @@ Bạn sẽ dùng mấy cách nói này để lấy ý kiến, cho biết mình n
 
 ##### Aを候補にしたいんだけど、ユウタはあまり乗り気じゃない？
 
-###### → Tớ muốn đưa A vào ứng viên, nhưng cậu có vẻ không thích?
+###### → Tớ muốn cân nhắc phòng A, mà cậu có vẻ không hào hứng lắm nhỉ?
 
 ### 〜のはどう？ để đưa ra một cách làm
 
@@ -84,19 +84,19 @@ Bạn sẽ dùng mấy cách nói này để lấy ý kiến, cho biết mình n
 
 ### 〜と聞いた và 〜って聞いた để nói mình nghe được gì
 
-**Cấu trúc:** Mệnh đề ở thể thường ＋ と聞いた hoặc って聞いた. Nếu mệnh đề kết thúc bằng danh từ hoặc tính từ đuôi な ở dạng khẳng định hiện tại, thường có だ. Với một lời trích nguyên văn, giữ cách nói của người được trích.
+**Cấu trúc:** Mệnh đề ở thể thường ＋ と聞いた hoặc って聞いた. Với danh từ và tính từ đuôi な ở dạng khẳng định hiện tại, giữ だ trước と聞いた. Trong lời nói thân mật, trước って聞いた có thể lược だ. Với một lời trích nguyên văn, giữ cách nói của người được trích.
 
 **Ý nghĩa:** Cho biết mình nghe điều đó từ người khác. Trong lời nói thân mật, って có thể thay と để dẫn nội dung đã nghe.
 
-**Dùng khi nào:** Dùng khi nói mình mới nghe về phụ thu hoặc cách kê bàn. Cụm 友達から聞いただけ nói thêm rằng mình chỉ nghe bạn kể. Khi chi tiết đó ảnh hưởng lựa chọn, hãy nói rõ mình đã kiểm hay mới nghe.
+**Dùng khi nào:** Bạn có thể dùng hai cách này khi nói mình mới nghe về phụ thu hoặc cách kê bàn. Nếu thông tin đó ảnh hưởng tới việc chọn phòng, bạn có thể nói thêm まだ確認してない để người kia biết mình chưa kiểm lại.
 
 ##### Aに追加料金があると聞いたけど、まだ確認してない。誰に聞けば確実かな。
 
 ###### → Tớ nghe A có khoản phụ thu, nhưng chưa kiểm. Hỏi ai thì chắc nhỉ?
 
-##### Bの広さは案内に書いてあるから確かだけど、音が響くって話は友達から聞いただけなんだ。
+##### 机を二列に置けるって聞いた。
 
-###### → Diện tích B có ghi trong tài liệu nên chắc, còn chuyện âm vang là tớ chỉ nghe bạn kể.
+###### → Tớ nghe có thể kê hai dãy bàn.
 
 ### 〜てから để nói phải đợi bước nào
 
@@ -116,11 +116,11 @@ Bạn sẽ dùng mấy cách nói này để lấy ý kiến, cho biết mình n
 
 ### 〜んだよね và 〜で合ってる？ để kiểm lại cách hiểu
 
-**Cấu trúc:** Động từ hoặc tính từ đuôi い ở thể thường ＋ んだよね. Với danh từ và tính từ đuôi な ở dạng khẳng định hiện tại, thay だ bằng な để thành 〜なんだよね. Với 〜で合ってる？, nêu điều mình hiểu rồi thêm で合ってる？.
+**Cấu trúc:** Động từ hoặc tính từ đuôi い ở thể thường ＋ んだよね. Với danh từ và tính từ đuôi な ở dạng khẳng định hiện tại, thay だ bằng な để thành 〜なんだよね. Bạn có thể nối で合ってる？ sau một danh từ hoặc cụm danh từ như 道案内. Khi nhắc lại nội dung của cả một câu, có thể dùng mệnh đề ở thể thường ＋ ってことで合ってる？. Cụm ってこと có nghĩa là “ý là…”.
 
 **Ý nghĩa:** Trong các câu hỏi dưới đây, người nói nhắc lại điều mình hiểu và hỏi người kia xem có đúng không.
 
-**Dùng khi nào:** Nhắc lại lý do người kia thích phòng B bằng 〜んだよね. Nếu đang chia việc, có thể nói ai làm gì trước rồi hỏi 〜で合ってる？ để người kia xác nhận.
+**Dùng khi nào:** Nhắc lại lý do người kia thích phòng B bằng 〜んだよね. Khi chia việc, bạn có thể gọi tên phần việc rồi dùng 〜で合ってる？ để người kia xác nhận. Ở ví dụ cuối, người lo chỉ đường nhắc lại phần việc của cả hai bằng 〜ってことで合ってる？.
 
 ##### ユウタは、Bなら写真を広げやすいし、見積もりも低いから選びたいんだよね。
 
@@ -129,6 +129,10 @@ Bạn sẽ dùng mấy cách nói này để lấy ý kiến, cho biết mình n
 ##### Bに決めた後の役割を確認したい。私は会場への連絡、ユウタは道案内で合ってる？
 
 ###### → Sau khi chọn B, để tớ kiểm việc nhé: tớ liên lạc nơi tổ chức, cậu làm chỉ đường, đúng không?
+
+##### 写真を見る会のために、僕は道案内を準備して、君はBの担当者に連絡するってことで合ってる？
+
+###### → Cho buổi xem ảnh, tớ chuẩn bị chỉ đường, còn cậu liên lạc người phụ trách phòng B, đúng không?
 
 ## Các tình huống có thể gặp
 
@@ -186,11 +190,11 @@ Có 25 tình huống, từ hỏi ưu tiên khi chọn phòng tới chốt lại 
 
 ###### → Tớ hiểu. Để tớ hỏi nơi tổ chức nếu rút ngắn một giờ thì báo giá có đổi không.
 
-**9. Hỏi điều người kia chưa thích ở A.** Bạn muốn cân nhắc A nhưng thấy người kia không mấy hào hứng. Họ lo phòng chật, mọi người có thể khó đi lại khi xem ảnh. Bạn nhắc lại rằng điều đó sẽ bất tiện, nhất là khi cần xem và so các tấm ảnh. Người kia xác nhận đó là điều họ lo nhất.
+**9. Dò ý người kia về phòng A.** Bạn muốn cân nhắc A. Thấy người kia có vẻ chưa mấy hào hứng, bạn hỏi lại. Họ lo phòng chật, mọi người có thể khó đi lại khi xem ảnh. Bạn nhắc lại rằng điều đó sẽ bất tiện, nhất là khi cần so các tấm ảnh. Người kia xác nhận đó là điều họ lo nhất.
 
 ##### Aを候補にしたいんだけど、ユウタはあまり乗り気じゃない？
 
-###### → Tớ muốn đưa A vào ứng viên, nhưng cậu có vẻ không thích?
+###### → Tớ muốn cân nhắc phòng A, mà cậu có vẻ không hào hứng lắm nhỉ?
 
 **10. Đề xuất B để có thêm chỗ đi lại.** Nối tiếp tình huống 9. Sau khi nghe người kia lo A chật, bạn đề xuất B và nói mình nghe là phòng này kê được hai dãy bàn. Người kia thấy như vậy có vẻ dễ so ảnh hơn rồi hỏi có xa ga không. Bạn nói theo thông tin được báo thì đi bộ khoảng mười lăm phút và muốn tính cách chỉ đường cho người mới. Người kia đề nghị xem lại B.
 
@@ -205,6 +209,8 @@ Có 25 tình huống, từ hỏi ưu tiên khi chọn phòng tới chốt lại 
 ##### Bの広さは案内に書いてあるから確かだけど、音が響くって話は友達から聞いただけなんだ。
 
 ###### → Diện tích B có ghi trong tài liệu nên chắc, còn chuyện âm vang là tớ chỉ nghe bạn kể.
+
+Ở đây, って話 là “chuyện…”, còn 友達から聞いただけ cho biết bạn chỉ mới nghe một người bạn kể.
 
 **12. Hỏi ai có thể xác minh phụ thu.** Bạn nghe phòng A có khoản phụ thu nhưng chưa kiểm. Người kia đề nghị hỏi thẳng người gửi báo giá xem đó là khoản gì. Bạn sẽ hỏi thêm giá đã bao gồm những gì. Người kia đề nghị có hồi âm rồi so lại hai phòng.
 
@@ -248,7 +254,7 @@ Có 25 tình huống, từ hỏi ưu tiên khi chọn phòng tới chốt lại 
 
 ###### → Nếu chọn A, điều gì cần thay đổi thì cậu mới có thể thấy ổn?
 
-**18. Dừng đề xuất khi A chưa đáp ứng điều kiện.** Bạn báo nghe nói A không đủ bàn và giá vẫn không đổi. Người kia nói vậy thì không thể đồng ý chọn A. Bạn thôi đề xuất A và rủ kiểm tra xem B còn chỗ không, đi tới đó thế nào. Người kia đồng ý.
+**18. Dừng đề xuất khi A chưa đáp ứng điều kiện.** Bạn báo nghe nói A không đủ bàn. Giá cũng không đổi. Người kia nói vậy thì không thể đồng ý chọn A. Bạn thôi đề xuất A và rủ kiểm tra xem B còn chỗ không, đi tới đó thế nào. Người kia đồng ý.
 
 ##### 分かった。もうAを勧めないよ。Bの空きと行き方を確認しよう。
 

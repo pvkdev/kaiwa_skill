@@ -98,11 +98,11 @@ Lời mời ở đầu buổi và lời đề nghị bàn tiếp về giá đề
 
 **Ý nghĩa:** Nói rõ việc đã làm mới đến mức nào. 伺っただけです có nghĩa là mới chỉ nghe hoặc tiếp nhận ý kiến.
 
-**Dùng khi nào:** Khi đồng nghiệp hỏi khách đã chốt chuyện mở rộng chưa, nói mình mới nghe khách bày tỏ quan tâm. Sau đó có thể nêu bước kế tiếp, ở đây là nghe cách bộ phận đó đang làm rồi mới xét khả năng thực hiện.
+**Dùng khi nào:** Khi đồng nghiệp hỏi việc mở rộng đã được quyết chưa, bạn có thể nói mình mới nghe khách bày tỏ quan tâm. Sau đó, bạn nói sẽ tìm hiểu cách bộ phận đó đang làm rồi mới xét khả năng thực hiện.
 
 ##### いいえ、関心を伺っただけです。まず現場のやり方を聞き、可否はその後に考えます。
 
-###### → Chưa, mới là lời quan tâm thôi. Trước hết ta nghe cách hiện trường đang làm, rồi mới xét có thể thực hiện không.
+###### → Chưa, tôi mới chỉ nghe khách bày tỏ quan tâm thôi. Trước hết ta nghe cách hiện trường đang làm, rồi mới xét có thể thực hiện không.
 
 ## Lưu ý thực tế
 
@@ -230,7 +230,7 @@ Có 20 tình huống, từ lời mời đầu tiên tới cuộc gọi ngày hô
 
 ###### → Cảm ơn chị đã rủ. Hôm nay tôi còn việc sau đó nên xin phép dừng ở đây. Tôi rất vui vì được trò chuyện.
 
-**19. Gọi lại để xác nhận việc hôm qua.** Nối tiếp tình huống 17. Hôm sau bạn gọi lại để xác nhận bên bạn sẽ xem xét giá sau khi nhận điều kiện, còn việc mở rộng mới ở bước tìm hiểu hiện trạng. Khách nói hôm nay sẽ gửi điều kiện giá và chị chưa trao đổi nội bộ về chuyện mở rộng. Bạn sẽ báo khi nhận được điều kiện, rồi kiểm lịch trước khi báo về kết quả xem xét.
+**19. Gọi lại để xác nhận việc hôm qua.** Nối tiếp tình huống 17. Hôm sau bạn gọi lại để xác nhận bên bạn sẽ xem xét giá sau khi nhận điều kiện, còn việc mở rộng mới ở bước tìm hiểu hiện trạng. Khách nói hôm nay sẽ gửi điều kiện giá và chị chưa trao đổi nội bộ về chuyện mở rộng. Khi nhận được điều kiện, bạn sẽ báo đã nhận trước, rồi kiểm lịch để báo khi nào có thể phản hồi về kết quả xem xét.
 
 ##### 昨日はありがとうございました。お仕事の件を確認します。価格は条件をいただいてから社内検討、別部署への展開はまず現状を伺う段階でしたね。
 
@@ -240,7 +240,7 @@ Có 20 tình huống, từ lời mời đầu tiên tới cuộc gọi ngày hô
 
 ##### いいえ、関心を伺っただけです。まず現場のやり方を聞き、可否はその後に考えます。
 
-###### → Chưa, mới là lời quan tâm thôi. Trước hết ta nghe cách hiện trường đang làm, rồi mới xét có thể thực hiện không.
+###### → Chưa, tôi mới chỉ nghe khách bày tỏ quan tâm thôi. Trước hết ta nghe cách hiện trường đang làm, rồi mới xét có thể thực hiện không.
 
 ## Tổng kết
 
