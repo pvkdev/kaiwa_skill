@@ -1,0 +1,445 @@
+{
+  "code": "T-020",
+  "stage_uid": "5233493d-b3ac-5039-ae0f-ba13ffbd5019",
+  "title": "Làm việc với ban quản lý tòa nhà",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "draft_self_reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-020/dialogues.json",
+    "v11_sha256": "f53cb13023f7119249b570e086ea2ec227230ba57a6fd7e764b57b3e924fc72a",
+    "v13": "kaiwa_skill/planning/v13/stages/T-020/shadowing.json",
+    "v13_sha256": "31ef9f765a4d11102a2e8cbab9e42b9c7f3d6cab7a8712d8c41c698017b6e375",
+    "bai_giang_sha256": "f4613452474ae689f0d843c22397f388d550d94bcb741eca91875164844179a0"
+  },
+  "examples": [
+    {
+      "ja": "一台しか動かない日は、大きい荷物の配達はどうしたらいいですか。",
+      "vi": "Ngày chỉ một thang hoạt động, người giao đồ lớn nên làm thế nào?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0afc3ad8-ea13-5917-af53-526806be4b0a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "点検の日は一台だけ動き、大きい荷物は管理室に時間と経路を相談するんですね。",
+      "vi": "Ngày kiểm chỉ một thang chạy; đồ lớn thì hỏi phòng quản lý về giờ và lối đi, đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "66e1278f-a824-517b-bd1c-0da2f6317035",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その間は西側の出口を使えばいいですか。",
+      "vi": "Trong khoảng đó, tôi dùng lối ra phía tây là được, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6b5d127f-1d0e-5612-ada2-fa5cc7298225",
+        "turn": 3
+      },
+      "source_vi": "Trong lúc đó tôi dùng cửa phía tây được không?",
+      "vi_note": "使えばいいですか hỏi cách xử lý đúng khi lối đông đóng; bản Việt cũ nghe như chỉ xin phép dùng lối phía tây."
+    },
+    {
+      "ja": "いつものごみ置き場が閉まっています。今週はどこに出せばいいですか。",
+      "vi": "Chỗ để rác thường dùng đang đóng. Tuần này tôi nên mang rác ra đâu ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dd3257cb-7d9d-5ed1-b7e4-6878e21c0627",
+        "turn": 1
+      },
+      "source_vi": "Chỗ để rác thường đang đóng. Tuần này tôi mang rác ra đâu?",
+      "vi_note": "Đưa ý hỏi nên làm thế nào của 〜ばいいですか vào bản dịch."
+    },
+    {
+      "ja": "いいえ、九時開始で、十一時終了の予定です。",
+      "vi": "Không, dự kiến bắt đầu chín giờ và kết thúc mười một giờ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6a0d2e6-79b7-54f9-86b8-9b26087ace9b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この工事はいつまで続く予定ですか。",
+      "vi": "Công trình này dự kiến kéo dài đến khi nào?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2795f270-299c-5830-abf8-31ac42f9c59e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "掲示では九時開始ですが、今朝七時十分ごろに工事のような音がしました。確認していただけますか。",
+      "vi": "Thông báo ghi bắt đầu lúc chín giờ, nhưng sáng nay khoảng bảy giờ mười tôi nghe thấy tiếng như thi công. Anh kiểm tra giúp tôi được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cf72192f-246a-5b08-84bb-8ba99e885fb3",
+        "turn": 1
+      },
+      "source_vi": "Bảng ghi bắt đầu chín giờ, nhưng khoảng bảy giờ mười sáng nay tôi nghe tiếng như thi công. Anh kiểm giúp được không?",
+      "vi_note": "Giữ ý gần đúng của ごろ và nhận định chưa chắc chắn của ような. いただけますか là lời nhờ lịch sự."
+    },
+    {
+      "ja": "当日、担当者の名前も事前に教えていただけますか。",
+      "vi": "Anh có thể cho tôi biết trước tên người phụ trách sẽ đến hôm đó không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fe7d3900-3a5c-5f23-8bdc-8f1a80c0e11b",
+        "turn": 3
+      },
+      "source_vi": "Trước hôm đó anh cho tôi biết tên người phụ trách được không?",
+      "vi_note": "事前に là trước khi người phụ trách đến, không nhất thiết trước ngày hẹn. 当日 chỉ người phụ trách của hôm đó trong ngữ cảnh."
+    },
+    {
+      "ja": "今朝七時十分ごろの音について、工事担当の方へ時刻を伝えていただけましたか。",
+      "vi": "Về tiếng lúc khoảng bảy giờ mười sáng nay, anh đã báo giờ đó cho bên thi công chưa?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a6f21af5-fa57-5c52-988d-29f4790f9c31",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "一階の掲示に、決まり次第出します。",
+      "vi": "Chốt được ngày là chúng tôi sẽ đăng lên bảng tin tầng một.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3c57bbc6-563e-5437-9fe6-b8d6485de08f",
+        "turn": 3
+      },
+      "source_vi": "Khi chốt, chúng tôi sẽ dán ở tầng một.",
+      "vi_note": "Làm rõ 決まり次第 là cập nhật ngay khi ngày mở lại được chốt, còn 一階の掲示 là bảng tin ở tầng một."
+    },
+    {
+      "ja": "はい。正しい時間が分かり次第、掲示を更新します。",
+      "vi": "Vâng. Ngay khi biết giờ đúng, chúng tôi sẽ cập nhật bảng tin.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "12ea14de-b894-5662-b86b-12ba1613e858",
+        "turn": 4
+      },
+      "source_vi": "Vâng. Khi rõ giờ đúng, chúng tôi sẽ cập nhật bảng.",
+      "vi_note": "Giữ ý làm ngay khi điều kiện thành sự thật của 〜次第 để minh họa mẫu."
+    },
+    {
+      "ja": "管理室の新しい掲示を見たよ。点検は火曜日の午後二時からだって。",
+      "vi": "Tớ xem bảng mới của phòng quản lý rồi. Bảng ghi là buổi kiểm tra bắt đầu lúc hai giờ chiều thứ Ba đấy.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "081cf5fa-aa4b-5131-9f40-bb87b6b0d549",
+        "turn": 1
+      },
+      "source_vi": "Tớ xem bảng mới của phòng quản lý rồi. Kiểm thang bắt đầu hai giờ chiều thứ Ba.",
+      "vi_note": "Thêm 'bảng ghi là … đấy' để giữ tác dụng thuật lại từ bảng của だって; câu Nhật ở lượt này chỉ dùng 点検."
+    },
+    {
+      "ja": "掲示に設備点検とありますが、私の三〇二号室も対象ですか。それとも三階の共用部だけですか。",
+      "vi": "Thông báo ghi kiểm thiết bị. Căn 302 của tôi cũng thuộc diện kiểm hay chỉ khu chung tầng ba?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "774487f7-1222-5884-979d-3817e590f688",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "失礼しました。九時から十一時ですね。私の部屋の順番は分かりますか。",
+      "vi": "Xin lỗi, từ chín đến mười một nhỉ. Anh biết lượt căn tôi lúc nào không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6a0d2e6-79b7-54f9-86b8-9b26087ace9b",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "三〇二号室に来る点検の方は、どちらの会社ですか。何を確認しますか。",
+      "vi": "Người đến kiểm căn 302 thuộc công ty nào? Họ kiểm gì?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fe7d3900-3a5c-5f23-8bdc-8f1a80c0e11b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "九時半は仕事で不在です。三〇二号室の点検時間を変更できますか。",
+      "vi": "Chín rưỡi tôi đi làm. Có thể đổi giờ kiểm căn 302 không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4780fd77-58a9-58e2-9995-e8f019b32d49",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別の時間が難しければ、代理の人が立ち会う方法は、この建物で認められていますか。",
+      "vi": "Nếu khó sắp xếp một giờ khác, tòa này có chấp nhận để người đại diện có mặt thay tôi trong buổi kiểm tra không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d169cf96-f122-57bf-b90d-d66a8b25b3a0",
+        "turn": 1
+      },
+      "source_vi": "Nếu khó đổi giờ, tòa này có cho người đại diện có mặt giúp không?",
+      "vi_note": "認められていますか hỏi quy định của tòa này; 立ち会う là có mặt trong buổi kiểm."
+    },
+    {
+      "ja": "返事はいつごろ分かりますか。仕事の調整が必要です。",
+      "vi": "Khoảng khi nào tôi biết câu trả lời ạ? Tôi cần sắp xếp lại lịch làm việc.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2d850964-c496-5d26-adc9-ae1db2e1daae",
+        "turn": 2
+      },
+      "source_vi": "Khoảng khi nào có trả lời? Tôi cần xếp lại việc.",
+      "vi_note": "返事はいつごろ分かりますか hỏi khi nào người học biết được câu trả lời; 仕事の調整 là điều chỉnh lịch làm."
+    },
+    {
+      "ja": "今日の四時までにご連絡します。",
+      "vi": "Tôi sẽ báo trước bốn giờ chiều nay.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2d850964-c496-5d26-adc9-ae1db2e1daae",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "三〇二号室の点検時間の件です。午後に変更できましたか。担当者のお名前も確認したいです。",
+      "vi": "Về giờ kiểm căn 302: đã đổi sang chiều được chưa? Tôi cũng muốn xác nhận tên người đến.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d2f2a20-bbe8-5bbc-ba0e-2ae483429c2d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "午後二時に変更できました。担当は佐藤です。",
+      "vi": "Đã đổi sang hai giờ chiều. Người phụ trách là Sato.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d2f2a20-bbe8-5bbc-ba0e-2ae483429c2d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "駐輪場の東側の扉が、私のカードで開きません。今朝からです。",
+      "vi": "Cửa phía đông khu để xe đạp không mở bằng thẻ của tôi. Từ sáng nay.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "31bfa3dd-e368-5270-97f4-e09f36f8ef4a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "土曜日からは元の場所に戻りますか。それとも連絡を待つべきですか。",
+      "vi": "Từ thứ Bảy trở lại chỗ cũ hay nên chờ thông báo?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5f8a9bc9-fafd-502e-93b6-83e04e712963",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ごみ置き場は今日から再開と聞いていましたが、まだ閉まっています。予定が変わりましたか。",
+      "vi": "Tôi nghe chỗ rác mở lại từ hôm nay, nhưng vẫn đóng. Lịch đổi rồi ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "080a40d7-bf7e-5078-894f-d00ba6bc2ee1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今日のごみは北側へ出します。再開日はどこで分かりますか。",
+      "vi": "Tôi hiểu. Rác hôm nay tôi đưa phía bắc. Tôi xem ngày mở lại ở đâu?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3c57bbc6-563e-5437-9fe6-b8d6485de08f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日と今日、午前十時から正午ごろまで大きな音が続き、在宅の会議に影響しています。",
+      "vi": "Hôm qua và hôm nay đều có tiếng ồn lớn kéo dài từ mười giờ sáng đến khoảng trưa, ảnh hưởng đến các cuộc họp tôi tham gia từ nhà.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "89ca37e8-4ffa-53eb-9e32-22aaa209ad37",
+        "turn": 1
+      },
+      "source_vi": "Hôm qua và hôm nay tiếng ồn lớn kéo dài từ khoảng mười giờ đến trưa, ảnh hưởng cuộc họp tôi làm tại nhà.",
+      "vi_note": "午前十時 là mười giờ sáng; ごろ chỉ bổ nghĩa 正午. Giữ tác động lên việc họp từ nhà."
+    },
+    {
+      "ja": "分かりました。大きな音が出る作業だけでも、前日に分かるようにできますか。",
+      "vi": "Tôi hiểu. Có cách nào để chúng tôi biết từ hôm trước, ít nhất là về những việc gây tiếng ồn lớn không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "09452577-3d92-59da-a26e-69ef6b94ecc9",
+        "turn": 2
+      },
+      "source_vi": "Tôi hiểu. Ít nhất có thể báo trước một ngày phần việc gây tiếng lớn không?",
+      "vi_note": "前日に分かるようにできますか hỏi có thể bố trí để cư dân biết từ hôm trước; だけでも nêu phạm vi tối thiểu là phần việc gây tiếng lớn."
+    },
+    {
+      "ja": "ケンタさんにも、来週のエレベーター点検の案内が届いた？",
+      "vi": "Kenta có nhận thông báo kiểm thang máy tuần sau không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e119c276-961c-5251-8e36-cdbd1900b19a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私の紙は午後一時、ケンタさんのは午後二時だね。どちらが新しいか分からない。",
+      "vi": "Tờ của tớ ghi một giờ chiều, của Kenta ghi hai giờ chiều nhỉ. Tớ chưa biết tờ nào mới hơn.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4ba7e918-2454-594b-a383-18ccb4654a21",
+        "turn": 1
+      },
+      "source_vi": "Giấy của tớ ghi một giờ chiều, của Kenta ghi hai giờ. Không biết cái nào mới.",
+      "vi_note": "Giữ đối chiếu hai tờ đều là giờ buổi chiều và ý so bản nào mới hơn của どちらが新しいか."
+    },
+    {
+      "ja": "みんなに同じ情報が伝わるよう、掲示も直していただけますか。",
+      "vi": "Anh có thể sửa bảng để mọi người nhận cùng thông tin không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "12ea14de-b894-5662-b86b-12ba1613e858",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "時間が確定したら、管理室から掲示と連絡をお願いします。私は三階の方に掲示を見るよう伝えます。",
+      "vi": "Khi giờ được chốt, xin phòng quản lý đăng lên bảng tin và thông báo cho cư dân. Tôi sẽ nhắc mọi người ở tầng ba xem bảng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6b4c692f-dd0f-55d8-ab06-6bf192b724fb",
+        "turn": 1
+      },
+      "source_vi": "Khi chốt giờ, xin phòng quản lý dán bảng và báo cư dân. Tôi sẽ nhắc người tầng ba xem bảng.",
+      "vi_note": "Giữ hai việc của quản lý là cập nhật bảng và liên hệ, cùng phạm vi riêng tầng ba của phần người học."
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜しか〜ない (chỉ có từng ấy)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_しか〜ない_v01.md"
+    },
+    {
+      "heading": "〜ばいいですか (hỏi cách làm phù hợp)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜予定です (lịch dự kiến)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_予定です_v01.md"
+    },
+    {
+      "heading": "〜ような (nghe giống tiếng gì)",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "bunpou_skill/source/N3/N3_ような・ように_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか (nhờ làm giúp)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜次第 (ngay khi có kết quả)",
+      "jlpt_hint": "N2",
+      "bunpou_ref": "bunpou_skill/source/N2/N2_次第_v01.md"
+    },
+    {
+      "heading": "〜って (thuật lại với người quen)",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "bunpou_skill/source/N3/N3_って_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Khu chung và lịch kiểm thiết bị",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/pm_portal/faq.html",
+          "title": "よくある質問 | 賃貸住宅管理業法ポータルサイト — 国土交通省",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục hỏi đáp về bảo trì nhà thuê liệt kê việc kiểm tra và bảo trì khu dùng chung như lối đi, cầu thang, thiết bị trong và ngoài căn (ví dụ thiết bị điện, nước), và thiết bị như thang máy. Danh mục này cho thấy cả khu chung và trong căn đều có thể liên quan, không xác định khu vực của một đợt kiểm cụ thể."
+        }
+      ]
+    },
+    {
+      "point": "Khi vướng lịch kiểm trong căn",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://faq.tokyu-com.co.jp/%E5%AE%A4%E5%86%85%E3%81%AE%E6%B6%88%E9%98%B2%E8%A8%AD%E5%82%99%E7%82%B9%E6%A4%9C%E3%82%84%E6%8E%92%E6%B0%B4%E7%AE%A1%E6%B4%97%E6%B5%84%E6%99%82%E3%81%AB%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%82%82%E5%9C%A8%E5%AE%85%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84-654ded1ed05c04001c42d084",
+          "title": "室内の消防設備点検や排水管洗浄時にどうしても在宅できない — 東急コミュニティー",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ của Tokyu Community nói nếu bất khả kháng vắng nhà vào lịch kiểm thiết bị phòng cháy hoặc làm sạch ống thoát nước trong căn, hoặc muốn chỉ định giờ, hãy trao đổi theo đầu mối ghi trên thông báo."
+        },
+        {
+          "url": "https://www.mitsui-kanri.co.jp/faq/mansion/209.html",
+          "title": "消防設備点検・排水管清掃の日程はどこから変更できますか？ — 三井不動産レジデンシャルサービス",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ công ty cho thấy hai loại công việc là kiểm thiết bị phòng cháy và làm sạch ống thoát nước có mục nhận đổi lịch qua web. Chú thích nói chức năng này có ở một số tòa và dành cho việc kiểm cần vào phần sử dụng riêng."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình xưng mình dùng giọng nhân vật Việt ở Nhật.",
+    "Giữ lịch, chỗ đặt rác tạm, việc có thể nhờ người đại diện, khung tiếng ồn và kênh thông báo theo từng cuộc trao đổi ở Sakura Heights. Mục Lưu ý thực tế dùng FAQ nhà thuê của MLIT và ví dụ riêng cho hai đơn vị quản lý, không chuyển hướng dẫn của họ sang buổi kiểm thông gió trong tình huống.",
+    "Ở tình huống 19 và 20 chưa xác định tiếng đến từ công trình, dù quản lý đã chuyển giờ quan sát. Tình huống 24 mới phân công đăng và báo khi chốt, đến tình huống 25 người học mới thuật lại giờ đã xem trên bảng mới."
+  ]
+}

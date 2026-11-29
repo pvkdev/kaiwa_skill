@@ -284,3 +284,35 @@ Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ m�
 - Vòng này duyệt 9 bài, 3 cần sửa và 0 blocked. Tổng số approved trong lượt là 50, gồm Sơ 21, Trung 16 và Thượng 13.
 - Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 2 lệch ở Sơ, 1 ở Trung và 0 ở Thượng.
 - Đã dựng lại ba preview và báo cáo rà cho 53 bài.
+- Commit vòng 10 `0023a9a9`.
+
+## Mốc lấp slot 1 · 2026-11-29 18:46 +0900
+
+Chuyển vòng 11 sang rolling-v1 với cùng run_id. Các nhóm cũ giữ mã, vai và owner. Các nhóm mới vào slot ngay sau bàn giao.
+
+- H-015 · codex-viet-thuong-93 · drafted.
+  - codex-viet-thuong-93 · Đọc kiểm. Tổng quan đúng sáu sự kiện và giữ phạm vi sau cam kết. Không có lưu ý thực tế. Bảy mô tả giữ đúng vai khách/kỹ thuật, mốc chưa chốt và quyền chỉ xem. Cảnh 5 dựa lời Nhật V11 và cảnh 24 giữ việc chờ trưởng bộ phận xác nhận cuối. check 0 cảnh báo.
+- H-016 · codex-viet-thuong-96 · drafted.
+  - codex-viet-thuong-96 · Đọc kiểm. Đã đọc tổng quan và đối chiếu hai lưu ý với Japan Customs 1101/1107. Bảy mô tả giữ đúng mốc cập cảng, giao tới cửa hàng, tình trạng thông quan và suất xuất hàng. Gửi người rà xác minh câu cuối tổng quan nói việc tổ chức thực hiện sau khi chốt thuộc chủ đề khác: coverage_note dùng khóa H-24 là chính mã nội bộ của H-016. Bài có nhiều cảnh vận hành và bàn giao sau chốt. check 0 cảnh báo.
+- H-017 · codex-viet-thuong-99 · drafted.
+  - codex-viet-thuong-99 · Đọc kiểm. Tổng quan giữ phạm vi lời trao đổi trong dự án cá nhân, không đưa tư cách pháp lý hay quy trình hợp đồng. Không có lưu ý thực tế. Sáu mô tả giữ đúng phạm vi trả tiền, bước giao riêng, nhánh 10 nối 7, phần bản đồ và người duyệt trước khi đăng. check 0 cảnh báo.
+- S-020 · codex-ra-100 · approved.
+  - codex-viet-so-91 · Đọc kiểm. Tổng quan đã chuyển thành hỏi có cần báo ca tối rồi xác nhận người được chỉ định, đúng cảnh 12. Kiểm thêm cảnh 2 đã phân biệt nhầm việc gắn với giờ và đổi lịch. Năm cảnh còn lại khớp với lượt V11, phạm vi lịch trong công ty giả định không có lưu ý thực tế riêng.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-022 · codex-ra-103 · approved.
+  - codex-viet-so-94 · Đọc kiểm. Tổng quan và hai lưu ý tiếp tục bám nhận/chuyển chỉ dẫn ở xưởng. Năm mô tả khớp V11 về người nói, điều kiện và thứ tự kiểm. Đã đọc lại mẫu まで sau sửa: thể từ điển hoặc danh từ chỉ mốc thời gian, khớp ví dụ 終わるまで.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-023 · codex-ra-106 · approved.
+  - codex-viet-so-97 · Đọc kiểm. Tổng quan đủ bốn sự kiện và tách quy trình bưu kiện sâu. Năm mô tả khớp V11, gồm kệ lạnh, ai mời hâm, chỉ hâm cơm, nhân viên chỉ quầy và xác nhận đủ hàng. Lưu ý giới hạn FamilyMart và cách mã vạch, nội dung chính thức xác nhận mốc 30 phút và lựa chọn máy.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-015 · codex-ra-101 · approved.
+  - codex-ra-101 đọc kiểm. drafted, xử lý R01–R04, 25/25 cảnh, 7 mẫu, 44 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai nguồn Oakhouse đã đối chiếu. Đọc tổng quan, lưu ý và các cảnh 1, 7, 13, 19, 25. Đọc thêm cảnh 5 đã đặt tiêu đề theo yêu cầu vào ngày mùng năm. Mô tả giữ việc quản lý chủ động báo mình sẽ hướng dẫn khu chung.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-020 · codex-viet-trung-98 · drafted.
+  - codex-viet-trung-98 đọc kiểm. drafted, 25/25 cảnh, 7 mẫu, 46 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý có căn cứ MLIT, Tokyu Community và Mitsui. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 19 giữ mức chưa chắc về tiếng thi công. Hai lưu ý giới hạn theo đơn vị và hạng mục, chờ lượt rà xác nhận nguồn.
+
+- Chốt 8 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 4/6
+- Thượng: 6 lượt rà gần nhất · 5 lệch · trung bình 0.8/bài · đạt 4/6
+- Kết luận: trong ngưỡng

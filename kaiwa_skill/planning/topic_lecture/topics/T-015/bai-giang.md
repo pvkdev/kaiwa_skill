@@ -60,7 +60,7 @@ Bạn sẽ nghe cách nói về quy tắc từ quản lý, rồi dùng những c
 
 ##### この数日、夜十一時ごろに台所から話し声が聞こえて、寝つきにくいんだ。少し相談できる？
 
-###### → Mấy hôm nay khoảng mười một giờ đêm tớ nghe tiếng nói chuyện từ bếp, khó ngủ. Mình bàn chút được không?
+###### → Mấy hôm nay khoảng mười một giờ đêm tớ nghe tiếng nói chuyện từ bếp nên khó vào giấc. Mình bàn chút được không?
 
 ### 〜ない？: rủ cùng làm
 
@@ -92,7 +92,7 @@ Bạn sẽ nghe cách nói về quy tắc từ quản lý, rồi dùng những c
 
 ##### 自分の部屋に入れてもらえると助かる。
 
-###### → Cậu mang vào phòng riêng thì tốt.
+###### → Cậu cất túi vào phòng riêng thì tớ dễ đi qua hơn.
 
 ### 〜たら: nếu … hoặc khi đã …
 
@@ -116,7 +116,7 @@ Bạn sẽ nghe cách nói về quy tắc từ quản lý, rồi dùng những c
 
 **Ý nghĩa:** Chuẩn bị một việc từ trước, hoặc để một thứ ở tình trạng hiện tại vì sau đó còn cần tới.
 
-**Dùng khi nào:** Bạn cùng nhà có thể đánh dấu đồ của mình trước lúc dọn. Trong lúc chờ hỏi quản lý về chiếc nồi, cả hai có thể nói 動かさないでおこう để thống nhất tạm thời chưa chuyển nó đi.
+**Dùng khi nào:** Bạn cùng nhà có thể đánh dấu đồ của mình trước lúc dọn. Trong lúc chờ hỏi quản lý, Kenta đổi おく thành おこう trong cụm 動かさないでおこう để đề nghị hai người cứ để nguyên nồi.
 
 ##### 土曜の午前にまとめるつもり。どれが僕のものか、先に印を付けておく。
 
@@ -124,7 +124,7 @@ Bạn sẽ nghe cách nói về quy tắc từ quản lý, rồi dùng những c
 
 ##### そうしよう。確認するまで動かさないでおこう。
 
-###### → Ừ. Chưa rõ thì đừng chuyển.
+###### → Ừ. Mình cứ để nguyên cái nồi đến khi xác nhận xong nhé.
 
 ## Lưu ý thực tế
 
@@ -160,7 +160,7 @@ Có 25 tình huống, đi từ xem phòng đến lúc đón người mới hoặ
 
 ###### → Tôi đã đọc điều kiện ở qua đêm. Không hợp sinh hoạt của tôi nên lần này tôi không chọn phòng.
 
-**5. Nói ngày muốn vào và hỏi ai sẽ chỉ khu chung.** Nối tiếp tình huống 3. Bạn đã xem phòng vào chiều muộn và thấy tiếng ồn không làm mình ngại, nên nói muốn thuê và xin vào ngày mùng năm. Quản lý nói ngày đó vào được và hôm ấy chính họ sẽ hướng dẫn bạn. Bạn vẫn đợi thông tin về điều kiện thuê và đồ cần mang trước khi trả lời cuối cùng.
+**5. Xin vào ở ngày mùng năm.** Nối tiếp tình huống 3. Bạn đã xem phòng vào chiều muộn và thấy tiếng ồn không làm mình ngại, nên nói muốn thuê và xin vào ngày mùng năm. Quản lý nói ngày đó vào được và hôm ấy chính họ sẽ chỉ bạn khu dùng chung. Bạn hỏi điều kiện thuê và đồ cần mang, rồi chờ quản lý báo lại trước khi trả lời cuối cùng.
 
 ##### 夕方にも部屋を見て、音は気にならなかったので、この部屋で進めたいです。入居日は五日を希望します。
 
@@ -252,7 +252,7 @@ Có 25 tình huống, đi từ xem phòng đến lúc đón người mới hoặ
 
 ##### この数日、夜十一時ごろに台所から話し声が聞こえて、寝つきにくいんだ。少し相談できる？
 
-###### → Mấy hôm nay khoảng mười một giờ đêm tớ nghe tiếng nói chuyện từ bếp, khó ngủ. Mình bàn chút được không?
+###### → Mấy hôm nay khoảng mười một giờ đêm tớ nghe tiếng nói chuyện từ bếp nên khó vào giấc. Mình bàn chút được không?
 
 **19. Người cùng nhà cần gọi điện trước ca đêm.** Kenta giải thích mình cần gọi cho gia đình lúc mười một giờ trước ca đêm. Bạn nói từ bếp gọi thì phòng mình vẫn nghe thấy, rồi hỏi cậu ấy có thể gọi trong phòng riêng và hạ giọng không. Kenta đồng ý thử trong tuần này, bạn sẽ báo nếu vẫn bị ảnh hưởng.
 
@@ -320,7 +320,7 @@ Mấy câu mình muốn nói cho quen miệng:
 
 ##### この数日、夜十一時ごろに台所から話し声が聞こえて、寝つきにくいんだ。少し相談できる？
 
-###### → Mấy hôm nay khoảng mười một giờ đêm tớ nghe tiếng nói chuyện từ bếp, khó ngủ. Mình bàn chút được không?
+###### → Mấy hôm nay khoảng mười một giờ đêm tớ nghe tiếng nói chuyện từ bếp nên khó vào giấc. Mình bàn chút được không?
 
 ##### 新しい人がスタンドを使いたいって。直接渡してもらえる？
 

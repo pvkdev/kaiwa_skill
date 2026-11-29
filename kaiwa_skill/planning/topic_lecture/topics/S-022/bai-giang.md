@@ -64,7 +64,7 @@ Mấy câu dưới đây dùng từ lúc hỏi ai hướng dẫn đến lúc nó
 
 ### 〜前に・〜てから・〜まで để nói trước sau
 
-**Cấu trúc:** Động từ thể từ điển ＋ 前に hoặc danh từ ＋ の前に. Động từ thể て ＋ から rồi nói việc tiếp theo. Động từ thể thường, như 終わる, hoặc danh từ chỉ mốc thời gian ＋ まで để nêu điểm kết thúc.
+**Cấu trúc:** Động từ thể từ điển ＋ 前に hoặc danh từ ＋ の前に. Động từ thể て ＋ から rồi nói việc tiếp theo. Để nêu mốc kết thúc, dùng động từ thể từ điển ＋ まで (như 終わるまで) hoặc danh từ chỉ mốc thời gian ＋ まで.
 
 **Ý nghĩa:** 前に đặt một việc trước một mốc. てから nói xong việc đầu rồi mới làm việc sau. まで cho biết việc đang nói sẽ kéo dài đến khi nào.
 

@@ -4,7 +4,7 @@ Hồi mới đi làm ở Nhật, mình hay ghi giờ ngay khi nghe người ph�
 
 ## Tổng quan chủ đề
 
-Đầu ca, bạn nghe người phụ trách giao việc, nhắc lại giờ và hỏi việc nào làm trước khi hai việc cùng hạn. Giữa ca, bạn hỏi đồng nghiệp dùng phòng đến mấy giờ, chia việc theo thứ tự rồi báo lại nếu phòng còn bận hoặc số liệu chưa tới. Đến cuối ca, bạn báo việc đã xong, nói rõ phần còn chờ và hỏi ai sẽ nhận bàn giao. Việc nào chưa chốt thì có thể hỏi lại vào sáng hôm sau.
+Đầu ca, bạn nghe người phụ trách giao việc, nhắc lại giờ và hỏi việc nào làm trước khi hai việc cùng hạn. Giữa ca, bạn hỏi đồng nghiệp dùng phòng đến mấy giờ, chia việc theo thứ tự rồi báo lại nếu phòng còn bận hoặc số liệu chưa tới. Cuối ca, bạn báo việc đã xong và phần còn chờ. Khi bàn giao, bạn hỏi có cần báo người ca tối không rồi xác nhận sẽ chuyển tài liệu cho người được chỉ định. Việc nào chưa chốt thì có thể hỏi lại vào sáng hôm sau.
 
 Với người phụ trách và đồng nghiệp, các câu ngắn có đuôi です・ます dùng được trong những trao đổi này. Khi họ giao liền mấy việc, mình thấy nhắc lại tên từng việc bên cạnh giờ dễ nghe hơn hẳn một câu đáp chung chung.
 
@@ -52,7 +52,7 @@ Khi nghe lịch, để ý mốc giờ đi với trợ từ nào. Khi phải đ�
 
 ### 〜ですね khi nhắc lại lịch
 
-**Cấu trúc:** Danh từ hoặc tính từ đuôi な bỏ な ＋ ですね. Với tính từ đuôi い, giữ nguyên đuôi い rồi thêm ですね. Khi câu kết thúc bằng động từ ở thể lịch sự, dùng 〜ますね.
+**Cấu trúc:** Danh từ hoặc tính từ đuôi な bỏ な ＋ ですね. Với tính từ đuôi い, giữ nguyên đuôi い rồi thêm ですね. Khi câu đã kết thúc bằng 〜ます, thêm ね ngay sau đó thành 〜ますね.
 
 **Ý nghĩa:** Khi người kia vừa giao việc, ね ở cuối lời nhắc lại giúp bạn kiểm tra xem hai bên có hiểu cùng một lịch hay không.
 
@@ -134,7 +134,7 @@ Có 12 tình huống, đi từ lúc nhận lịch đầu ca đến lúc phối h
 
 ###### → 9 giờ xem danh sách, 11 giờ nhận hàng, 2 giờ họp, đúng không ạ?
 
-**2. Hỏi lại khi lẫn giờ họp với giờ nhận hàng.** Nối tiếp tình huống 1. Bạn hỏi lại xem mười một giờ có phải là giờ họp không. Người phụ trách nói mười một giờ là giờ nhận hàng, còn cuộc họp bắt đầu lúc hai giờ chiều. Bạn đọc lại hai mốc vừa được sửa.
+**2. Hỏi lại khi lẫn giờ họp với giờ nhận hàng.** Nối tiếp tình huống 1. Bạn hỏi lại xem mười một giờ có phải là giờ họp không. Người phụ trách nói mười một giờ là giờ nhận hàng, còn cuộc họp bắt đầu lúc hai giờ chiều. Bạn nhắc lại đúng giờ nhận hàng và giờ họp.
 
 ##### 念のため、十一時は会議ですか。
 

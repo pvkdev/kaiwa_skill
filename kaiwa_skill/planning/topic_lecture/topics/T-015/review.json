@@ -4,51 +4,14 @@
   "reviewed_on": "2026-11-29",
   "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
   "independence": "khác tác nhân với người viết",
-  "bai_giang_sha256": "a26fb56c3f566251979b336a5c0febfe4ac605c19c3d5ffdcea399b0d67a41cf",
-  "verdict": "can_sua",
+  "bai_giang_sha256": "8af3068dbdc6ecc44428c3a8557b1abb14ad563cfbb109a34db6fbde4f54d6b0",
+  "verdict": "dat",
   "checked": {
-    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, năm sự kiện và phạm vi V10. Phần chọn phòng dừng ở điều kiện sinh hoạt và việc trao đổi với quản lý.",
-    "q2": "Đã kiểm cách nối, chức năng và ví dụ của bảy mẫu. 動かさないでおこう là dạng rủ cùng làm của 〜ないでおく. Một số bản dịch làm mờ sắc thái đang được dạy.",
-    "q3": "Đã mở bài hướng dẫn và FAQ của Oakhouse, đối chiếu từng supports_vi. Bài hướng dẫn khuyên xác nhận nội quy trước khi vào ở và rà quy định giờ yên tĩnh, vệ sinh, khách ghé. FAQ hướng dẫn xem khách có thể ngủ lại ở căn hoặc phòng cụ thể hay không. Nguồn là trực tiếp từ nhà vận hành, phù hợp basis official.",
-    "q4": "Đã so 25 mô tả, tên và sáu nhánh nối tiếp với V10 và V11, gồm người nói, ngày giờ, điều kiện và mức chắc chắn. Tiêu đề tình huống 5 gán thêm một câu hỏi người thuê không nói.",
-    "q5": "Đã so các ý tổng kết với phần thân và các bản dịch câu lặp. Điều kiện ở đêm, giờ dùng bếp và lịch dọn giữ đúng phạm vi của từng tình huống."
+    "q1": "Đã đối chiếu mở đầu và tổng quan với mục tiêu, trọng tâm, năm sự kiện và phạm vi V10. Phần chọn phòng tập trung vào điều kiện sinh hoạt và việc trao đổi với quản lý.",
+    "q2": "Đã kiểm cách nối, công dụng và ví dụ của bảy mẫu. 動かさないでおこう minh họa dạng đề nghị cùng làm của 〜ないでおく. Ba bản dịch từng được góp ý nay thể hiện đúng khó vào giấc, lợi ích cho người nhờ và đề nghị cùng để nguyên nồi.",
+    "q3": "Đã mở hai trang Oakhouse và so với từng supports_vi. Bài hướng dẫn khuyên kiểm nội quy trước khi vào ở, rà giờ yên tĩnh, dọn vệ sinh và khách ghé. FAQ chỉ cách kiểm quyền cho khách ngủ lại ở phòng cụ thể. Cả hai là nguồn trực tiếp từ nhà vận hành, phù hợp basis official.",
+    "q4": "Đã so tên, mô tả, câu then chốt và sáu nhánh nối tiếp của 25 tình huống với V10 và V11. Tình huống 5 đã thể hiện đúng người thuê xin vào ngày mùng năm và quản lý chủ động báo sẽ chỉ khu chung.",
+    "q5": "Đã đối chiếu phần tổng kết với bảy mẫu đã giảng và kiểm các câu Nhật lặp. Các bản dịch lặp thống nhất, trong đó ba lần xuất hiện của 寝つきにくい đều dùng khó vào giấc."
   },
-  "findings": [
-    {
-      "id": "R01",
-      "question": 4,
-      "severity": "lech",
-      "line": 163,
-      "excerpt": "Nói ngày muốn vào và hỏi ai sẽ chỉ khu chung.",
-      "issue_vi": "Tiêu đề nói người thuê hỏi ai sẽ chỉ khu chung. Trong V11 tình huống 5, người thuê xin vào mùng năm rồi hỏi điều kiện thuê và đồ cần mang. Người quản lý tự báo ở lượt 2 rằng chính họ sẽ hướng dẫn.",
-      "suggest_vi": "Có thể đặt tên “Đề nghị ngày vào ở, quản lý nhận chỉ khu chung”. Phần mô tả đã khớp với lời thoại."
-    },
-    {
-      "id": "R02",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 63,
-      "excerpt": "tớ nghe tiếng nói chuyện từ bếp, khó ngủ",
-      "issue_vi": "“Khó ngủ” rộng hơn 寝つきにくい, trong khi giải thích ngay trước ví dụ dạy cụ thể là khó vào giấc.",
-      "suggest_vi": "Dùng “nên tớ khó vào giấc” ở cả ba lần câu xuất hiện để giữ cùng bản dịch."
-    },
-    {
-      "id": "R03",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 95,
-      "excerpt": "Cậu mang vào phòng riêng thì tốt.",
-      "issue_vi": "“Thì tốt” dễ được hiểu là người nói đánh giá phương án chung. Mẫu てもらえると助かる vừa là lời nhờ, vừa nói việc đó sẽ giúp người nói.",
-      "suggest_vi": "Có thể dịch “Cậu cất túi vào phòng riêng giúp tớ thì tớ dễ đi qua hơn.”"
-    },
-    {
-      "id": "R04",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 127,
-      "excerpt": "Ừ. Chưa rõ thì đừng chuyển.",
-      "issue_vi": "Lời dịch nghe như dặn người kia, làm mờ おこう là đề nghị hai bên cùng tạm để nguyên chiếc nồi đến khi xác nhận xong.",
-      "suggest_vi": "Có thể dịch “Ừ. Mình cứ để nguyên cái nồi đến khi xác nhận xong nhé.”"
-    }
-  ]
+  "findings": []
 }

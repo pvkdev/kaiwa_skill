@@ -21,9 +21,10 @@
 | S-017 | đạt | 0 | 2 | 0 |  |
 | S-018 | đạt | 0 | 1 | 0 |  |
 | S-019 | đạt | 0 | 1 | 0 |  |
-| S-020 | cần sửa | 1 | 2 | 0 |  |
+| S-020 | đạt | 0 | 0 | 0 |  |
 | S-021 | đạt | 0 | 1 | 0 |  |
-| S-022 | cần sửa | 1 | 0 | 0 |  |
+| S-022 | đạt | 0 | 0 | 0 |  |
+| S-023 | đạt | 0 | 1 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -39,7 +40,7 @@
 | T-012 | đạt | 0 | 0 | 0 |  |
 | T-013 | đạt | 0 | 0 | 0 |  |
 | T-014 | đạt | 0 | 2 | 1 |  |
-| T-015 | cần sửa | 1 | 3 | 0 |  |
+| T-015 | đạt | 0 | 0 | 0 |  |
 | T-016 | đạt | 0 | 1 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
@@ -178,9 +179,7 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Bám chủ đề (dòng 7):** Tổng quan nêu việc hỏi danh tính người nhận, trong khi tình huống 12 lượt 1 hỏi có cần báo người ca tối không. Người phụ trách nêu tên Tanaka ở lượt 2 và nhân viên xác nhận sẽ chuyển tài liệu ở lượt 3. Gợi ý: Đổi thành hỏi có cần báo người ca tối không và xác nhận người nhận bàn giao.
-- **Nên xem · Mẫu ngữ pháp (dòng 55):** Cách gọi thể lịch sự có phạm vi rộng hơn 〜ます. Người mới học có thể hiểu cần đổi cả các dạng như 〜ました hoặc 〜ません sang 〜ます trước khi thêm ね. Gợi ý: Giới hạn câu giải thích vào động từ đang ở dạng 〜ます, rồi nêu rằng dạng này thêm ね thành 〜ますね.
-- **Nên xem · Tình huống (dòng 137):** V11 giữ hai giờ của tình huống 1. Người phụ trách sửa chỗ bạn gán nhầm 11 giờ cho cuộc họp, nên cách nói ‘hai mốc vừa được sửa’ dễ gợi ý lịch đã đổi. Gợi ý: Viết rằng bạn nhắc lại đúng giờ nhận hàng và giờ họp.
+- Không có phát hiện.
 
 ## S-021
 
@@ -192,7 +191,13 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Mẫu ngữ pháp (dòng 67):** Công thức ‘động từ thể thường’ bao gồm cả dạng quá khứ, khiến người học có thể tạo 終わったまで cho nghĩa ‘đến khi kết thúc’. Mẫu thời gian trong ví dụ 確認が終わるまで nối với thể từ điển theo Irodori Sơ cấp 2, bài 12. Gợi ý: Ghi ‘Động từ thể từ điển ＋ まで’ cho mốc kết thúc một hành động, giữ cách nối ‘danh từ chỉ mốc thời gian ＋ まで’ và giữ ví dụ hiện có.
+- Không có phát hiện.
+
+## S-023
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 55):** Câu minh họa được cách đáp khi nhận lời hâm cơm. Người học còn thiếu ví dụ ngay dưới mục này để thấy cách dùng お願いします sau số lượng như cấu trúc đã nêu. Gợi ý: Có thể thêm câu それを一つお願いします。 ở lượt 5 của tình huống 5 và giữ câu đáp ngắn để minh họa cả hai cách dùng.
 
 ## S-049
 
@@ -297,10 +302,7 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Tình huống (dòng 163):** Tiêu đề nói người thuê hỏi ai sẽ chỉ khu chung. Trong V11 tình huống 5, người thuê xin vào mùng năm rồi hỏi điều kiện thuê và đồ cần mang. Người quản lý tự báo ở lượt 2 rằng chính họ sẽ hướng dẫn. Gợi ý: Có thể đặt tên “Đề nghị ngày vào ở, quản lý nhận chỉ khu chung”. Phần mô tả đã khớp với lời thoại.
-- **Nên xem · Mẫu ngữ pháp (dòng 63):** “Khó ngủ” rộng hơn 寝つきにくい, trong khi giải thích ngay trước ví dụ dạy cụ thể là khó vào giấc. Gợi ý: Dùng “nên tớ khó vào giấc” ở cả ba lần câu xuất hiện để giữ cùng bản dịch.
-- **Nên xem · Mẫu ngữ pháp (dòng 95):** “Thì tốt” dễ được hiểu là người nói đánh giá phương án chung. Mẫu てもらえると助かる vừa là lời nhờ, vừa nói việc đó sẽ giúp người nói. Gợi ý: Có thể dịch “Cậu cất túi vào phòng riêng giúp tớ thì tớ dễ đi qua hơn.”
-- **Nên xem · Mẫu ngữ pháp (dòng 127):** Lời dịch nghe như dặn người kia, làm mờ おこう là đề nghị hai bên cùng tạm để nguyên chiếc nồi đến khi xác nhận xong. Gợi ý: Có thể dịch “Ừ. Mình cứ để nguyên cái nồi đến khi xác nhận xong nhé.”
+- Không có phát hiện.
 
 ## T-016
 
