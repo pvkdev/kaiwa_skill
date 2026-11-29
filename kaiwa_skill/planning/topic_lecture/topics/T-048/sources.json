@@ -1,0 +1,389 @@
+{
+  "code": "T-048",
+  "stage_uid": "6baf1e4c-71cc-5976-ad7f-89af5f19e9e8",
+  "title": "Khám sức khỏe định kỳ và trao đổi kết quả",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-048/dialogues.json",
+    "v11_sha256": "fb41d9b6d8330b5f5d93ffb9284ac4ee4dbdb2fdccaebeefc7201278288c371e",
+    "v13": "kaiwa_skill/planning/v13/stages/T-048/shadowing.json",
+    "v13_sha256": "d735f677580e949aa7a28452d910c6c32c9c0e57a8d1242603dba10f9fc87b1f",
+    "bai_giang_sha256": "a53d06fa7b015022e441ae5fb08994060644d909333c4e73a3bb11734a1f92c8"
+  },
+  "examples": [
+    {
+      "ja": "会社の紙には二十四日、こちらの案内には二十六日とあります。今の予約日はどちらですか。",
+      "vi": "Giấy công ty ghi ngày 24, còn hướng dẫn của cơ sở ghi ngày 26. Lịch hiện tại là ngày nào?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dc2563f2-13f9-5865-b0db-9ab2830ebb7d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "結果表に「要相談」とあります。これはどういう意味ですか。",
+      "vi": "Trên phiếu kết quả ghi «cần trao đổi». Mục này nghĩa là gì ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8c4fe7b5-f271-53e2-be91-2470cdcd527a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "九時に健康診断を予約したグエンです。最初にどちらへ行けばいいですか。",
+      "vi": "Tôi là Nguyễn, có lịch khám sức khỏe lúc 9 giờ. Tôi đến quầy nào trước?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "533c0572-6327-5aa6-82bb-36ee425b1190",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "火曜日の二時でお願いします。結果表を持ってくればいいですか。",
+      "vi": "Cho tôi hẹn lúc 2 giờ chiều thứ Ba ạ. Tôi mang phiếu kết quả đến là được chứ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c1251c64-652f-580e-9e74-eb12b81944dc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この健診は午後枠がありません。二十六日の午前九時なら空いています。",
+      "vi": "Loại khám này không có ca chiều. Sáng ngày 26 lúc 9 giờ còn lịch.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2202244e-8150-5b94-919c-7ebf4091a230",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "もし健診の時間が変わったら、どこから連絡が来ますか。私の連絡先も確認したいです。",
+      "vi": "Nếu giờ khám thay đổi, bên nào sẽ liên hệ với tôi ạ? Tôi cũng muốn kiểm lại thông tin liên hệ của mình.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b0c9158b-d242-5430-adb3-2efd6aad9187",
+        "turn": 1
+      },
+      "source_vi": "Nếu giờ khám thay đổi, ai sẽ liên hệ tôi? Tôi cũng muốn kiểm thông tin liên lạc.",
+      "vi_note": "Dịch どこから là hỏi bên nào sẽ liên hệ. 連絡先 ở đây là thông tin liên hệ đã đăng ký cần kiểm lại."
+    },
+    {
+      "ja": "では、二十六日の予約を確認できるものを送っていただけますか。会社にも伝えます。",
+      "vi": "Vậy anh/chị gửi giúp tôi thông tin xác nhận lịch ngày 26 được không ạ? Tôi sẽ báo công ty.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dc2563f2-13f9-5865-b0db-9ab2830ebb7d",
+        "turn": 3
+      },
+      "source_vi": "Vậy anh gửi giúp xác nhận lịch ngày 26 được không? Tôi sẽ báo công ty.",
+      "vi_note": "Làm rõ 予約を確認できるもの là thông tin dùng để xác nhận lịch ngày 26, không tự giới hạn ở một loại giấy. Giữ lời nhờ lịch sự."
+    },
+    {
+      "ja": "結果の詳しいことは、まず医師に相談してからにさせてください。水曜日は午後二時半から四時まで席を外してもよろしいですか。",
+      "vi": "Chi tiết kết quả thì cho tôi trao đổi với bác sĩ trước nhé. Chiều thứ Tư, tôi xin phép vắng mặt từ hai giờ rưỡi đến bốn giờ được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1c8fe20-8c05-5ee4-a6ac-3891afcdde03",
+        "turn": 2
+      },
+      "source_vi": "Chi tiết kết quả thì cho tôi trao đổi với bác sĩ trước nhé. Chiều thứ Tư, tôi xin vắng từ 2 giờ rưỡi đến 4 giờ được không ạ?",
+      "vi_note": "Làm rõ 〜てもよろしいですか là lời xin phép vắng. Giữ đúng hai mốc từ hai giờ rưỡi đến bốn giờ chiều thứ Tư."
+    },
+    {
+      "ja": "分かりました。前回の結果と今の体調を確認してから、再検査が必要か説明します。",
+      "vi": "Tôi hiểu. Tôi sẽ kiểm kết quả lần trước và tình trạng hiện tại, rồi giải thích có cần xét nghiệm lại không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8c4fe7b5-f271-53e2-be91-2470cdcd527a",
+        "turn": 4
+      },
+      "source_vi": "Tôi hiểu. Tôi sẽ so với kết quả trước và tình trạng hiện nay rồi giải thích có cần xét nghiệm lại không.",
+      "vi_note": "Giữ bác sĩ kiểm cả kết quả lần trước và tình trạng hiện tại rồi mới giải thích có cần xét nghiệm lại."
+    },
+    {
+      "ja": "金曜日に健診センターへ確認します。その日のうちに、予約が取れたかどうかをお知らせします。",
+      "vi": "Thứ Sáu tôi sẽ hỏi trung tâm khám. Trong ngày hôm đó, tôi sẽ báo anh xem tôi đã đặt được lịch hay chưa.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bf3c41a4-b025-584f-ab28-f3d8761ec935",
+        "turn": 3
+      },
+      "source_vi": "Thứ Sáu tôi sẽ hỏi trung tâm khám. Trong ngày hôm đó tôi sẽ báo anh đã đặt được lịch hay chưa.",
+      "vi_note": "Nêu rõ người học tự báo quản lý về việc mình đã đặt được lịch hay chưa. Giữ mốc báo trong cùng ngày thứ Sáu."
+    },
+    {
+      "ja": "分かりました。ここで待ちます。名前も確認してから入ります。",
+      "vi": "Tôi hiểu. Tôi đợi ở đây. Khi được gọi tôi sẽ xác nhận cả tên rồi vào.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0f8ac1a7-4da0-5616-a435-96aaafeac10f",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "了解です。森さんが引き受けられるか分かってから、予定を調整しましょう。",
+      "vi": "Được. Khi biết anh Mori có nhận được không, ta sẽ điều chỉnh lịch.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "139bfd29-b258-5162-ab54-8709a1a68821",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "健診の結果について医師と話す予約を取る予定です。日付はまだ決まっていませんが、決まったら半日ほど外したいです。",
+      "vi": "Tôi định đặt lịch hỏi bác sĩ về kết quả khám. Ngày chưa chốt, nhưng khi có lịch tôi xin vắng khoảng nửa ngày.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "139bfd29-b258-5162-ab54-8709a1a68821",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "追加の結果がまだ届いていないため、次の受診日は決まっていません。勤務予定が変わる可能性があります。",
+      "vi": "Kết quả bổ sung vẫn chưa đến nên tôi chưa chốt được ngày khám tiếp. Lịch làm có thể cần đổi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bf3c41a4-b025-584f-ab28-f3d8761ec935",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "医師との相談が来週火曜日の午後二時に決まりました。午後一時から四時まで外したいです。",
+      "vi": "Lịch trao đổi với bác sĩ đã chốt lúc 2 giờ chiều thứ Ba tuần sau. Tôi xin vắng từ 1 đến 4 giờ chiều.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f36ae30c-1d28-51b0-b2e4-98e3d95d8a8c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。一時以降にこの番号札を見せてください。",
+      "vi": "Đúng rồi. Từ một giờ chiều trở đi, chị đưa phiếu số này ở quầy nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "17d63cce-0035-56b8-bb37-8ee76b8eddeb",
+        "turn": 4
+      },
+      "source_vi": "Đúng rồi. Từ 1 giờ chiều, chị mang phiếu số này ra quầy nhé.",
+      "vi_note": "Dùng “từ một giờ chiều trở đi” cho 一時以降, bao gồm chính mốc một giờ. Tại quầy là nơi đã nói ở lượt trước."
+    },
+    {
+      "ja": "会社の定期健康診断を予約したいです。今月、空いている日はありますか。",
+      "vi": "Tôi muốn đặt lịch khám sức khỏe định kỳ của công ty. Tháng này còn ngày nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ebf2a721-6e17-509a-a699-ba421af631c8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "案内の『飲食については検査ごとの指示に従う』という部分が分かりません。私の予約ではどうすればいいですか。",
+      "vi": "Tôi chưa rõ chỗ hướng dẫn 'ăn uống theo chỉ dẫn từng xét nghiệm'. Với lịch của tôi thì cần làm gì?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dc95947c-d288-58e7-b4b8-f9e849113f6a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二十四日の九時には行けなくなりました。午後か別の日に変更できますか。",
+      "vi": "Tôi không đến được 9 giờ ngày 24. Có thể đổi sang buổi chiều hoặc ngày khác không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2202244e-8150-5b94-919c-7ebf4091a230",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "採血が終わりました。次はどこへ行けばいいですか。",
+      "vi": "Tôi đã lấy máu xong. Tiếp theo tôi đến đâu?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3c02f07a-6f08-5ec6-999a-dee43dfca000",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "検査前に、今飲んでいる薬と体調について医療担当の方に個別に話せますか。",
+      "vi": "Trước khi làm xét nghiệm, tôi trao đổi riêng với nhân viên y tế về thuốc đang uống và tình trạng sức khỏe được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8a22b771-14a5-5da7-b3a4-7b47585cbd90",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今、三十二番と聞こえました。私は二十三番なんですが、まだですよね。",
+      "vi": "Tôi vừa nghe gọi số 32. Tôi cầm số 23, vậy tôi chưa đến lượt phải không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0f8ac1a7-4da0-5616-a435-96aaafeac10f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "診察だけ午後に変更になったと聞きました。何時に戻ればいいですか。計測はやり直しですか。",
+      "vi": "Tôi nghe nói chỉ phần bác sĩ khám chuyển sang buổi chiều. Tôi quay lại lúc mấy giờ ạ? Có cần đo lại không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "17d63cce-0035-56b8-bb37-8ee76b8eddeb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "結果表に『要相談』とあるので、医師と直接話せる時間を取りたいです。個別に相談できますか。",
+      "vi": "Phiếu kết quả ghi 'cần trao đổi', nên tôi muốn đặt giờ nói trực tiếp với bác sĩ. Có buổi riêng được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9c12f9ca-d1ce-5f4b-9231-7385c20ee414",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "結果表にある数値について、今こちらで教えていただくことはできますか。",
+      "vi": "Anh có thể giải thích trước cho tôi một chỉ số trên phiếu kết quả được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "00e94a10-5506-5f43-80a8-9ff81439e5c8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "午後二時半から四時までです。水曜日の予定を戻して、木曜日だけ空けていただけますか。",
+      "vi": "Từ 2 giờ rưỡi đến 4 giờ chiều. Anh bỏ giúp tôi phần xin vắng thứ Tư và chuyển sang thứ Năm được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "afc4096c-8395-5754-8d8c-df3cf4475265",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜とあります: đọc nội dung ghi trên giấy",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_と読みます・と書いてあります_v01.md"
+    },
+    {
+      "heading": "〜ばいいですか: hỏi phải làm gì ở bước tiếp theo",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜なら và 〜たら: nói theo một điều kiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md ; N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか và 〜てもよろしいですか",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md ; N5/N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "Lồng điều cần biết với 〜か và 〜かどうか",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜てから: xong một bước rồi mới làm bước tiếp",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜予定です và 〜可能性があります: báo việc còn dự kiến",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_予定です_v01.md"
+    },
+    {
+      "heading": "〜から〜まで và 〜以降: nêu khung giờ",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Hỏi theo đúng hạng mục đã hẹn",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.saiseikai-toyama.jp/departments/center/health-management/prepare.html",
+          "title": "済生会富山病院 健康管理センター — 予約・準備する",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 受診前の注意事項 nói chuẩn bị thay đổi theo gói khám, hạng mục, và đề nghị hỏi cơ sở khi còn thắc mắc. Mục 飲食・内服薬の確認 yêu cầu kiểm hướng dẫn khám và theo chỉ dẫn của bác sĩ điều trị về thuốc."
+        },
+        {
+          "url": "https://nankai.jcho.go.jp/kenkan/wp-content/uploads/sites/2/2021/01/situmon.pdf",
+          "title": "JCHO 南海医療センター 健康管理センター — 健康診断Q＆A",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Câu hỏi 6–7 xác nhận có thể hỏi bác sĩ điều trị về cách dùng thuốc trong ngày khám và chuẩn bị sổ thuốc hoặc giấy có tên thuốc. Chỉ dùng căn cứ cho việc hỏi và chuẩn bị tên thuốc, không dẫn quy định uống hay ngừng từng loại."
+        }
+      ]
+    },
+    {
+      "point": "Hỏi đầu mối khi cần trao đổi thông tin sức khỏe ở chỗ làm",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.check-roudou.mhlw.go.jp/qa/roudousya/sonota/q17.html",
+          "title": "厚生労働省 — 健康診断やストレスチェックの情報管理は大丈夫？",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 健康情報の取扱規程で定めること liệt kê mục đích, người xử lý, thẩm quyền và phạm vi thông tin sức khỏe mà quy định công ty cần xác định. Lưu ý chỉ dạy cách hỏi đầu mối và phạm vi trong tình huống cụ thể."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình dùng giọng nhân vật. Tờ thông báo, kết quả, số điện thoại và khung giờ đều theo hội thoại giả định.",
+    "Đối chiếu đủ 19 tình huống và 11 mối nối theo brief với V11 đã rà độc lập. Tình huống 4 chỉ nói giấy công ty có thể cũ. Tình huống 10 phân biệt giờ quay lại từ một giờ chiều với giờ bác sĩ khám lúc hai giờ. Tình huống 13–15 giữ trạng thái xác nhận của lịch và bàn giao riêng.",
+    "Không dùng giờ nhịn ăn, uống nước, liều thuốc hay chỉ số cụ thể từ tài liệu. Lưu ý hướng về hỏi đúng cơ sở khám, bác sĩ hoặc người xử lý thông tin sức khỏe. Không biến việc xin chia sẻ giờ vắng thành quy định chung về quyền truy cập kết quả.",
+    "Mục 〜とあります đối chiếu chức năng dẫn chữ trên giấy của 〜と書いてあります. Mục xin phép dùng 〜てもよろしいですか là dạng lịch sự hơn của 〜てもいいですか. Việc dùng 可能性があります và 一時以降 được giải thích trực tiếp theo lượt V11."
+  ]
+}

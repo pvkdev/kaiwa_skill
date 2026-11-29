@@ -51,6 +51,7 @@
 | S-047 | đạt | 0 | 0 | 0 |  |
 | S-048 | đạt | 0 | 0 | 1 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
+| S-051 | đạt | 0 | 0 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -96,6 +97,9 @@
 | T-043 | đạt | 0 | 2 | 0 |  |
 | T-044 | đạt | 0 | 1 | 0 |  |
 | T-045 | đạt | 0 | 1 | 0 |  |
+| T-046 | đạt | 0 | 2 | 0 |  |
+| T-047 | đạt | 0 | 2 | 0 |  |
+| T-048 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -131,6 +135,8 @@
 | H-033 | đạt | 0 | 2 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 | H-035 | đạt | 0 | 1 | 1 |  |
+| H-036 | đạt | 0 | 0 | 0 |  |
+| H-038 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
 
@@ -437,6 +443,12 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân 
 
 - **Nên xem · Tình huống (dòng 231):** Hạn chót trong cảnh và bản dịch cả lượt lời đều đúng. Khi trích riêng 午後五時までに, người học có thể hiểu nhầm “nay” nằm trong cụm này. Ý đó đến từ 今日の ngay trước cụm được trích. Gợi ý: Trích cả 今日の午後五時までに, hoặc giảng riêng 午後五時までに là “chậm nhất 5 giờ chiều” và 今日の chỉ ngày hôm nay.
 
+## S-051
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-001
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -738,6 +750,26 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 125):** 出発前に lấy lúc xuất phát làm mốc. ‘Trước ngày đi’ có thể khiến người đọc hiểu là phải hỏi từ một ngày trước, trong khi lời giải thích và tình huống chỉ nói cần hỏi trước khi đi. Gợi ý: Có thể dùng ‘Trước khi đi tôi nên hỏi nơi nào?’ để giữ đúng mốc.
 
+## T-046
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 62):** Bản Việt giữ đúng điều kiện thông báo nhưng chưa làm rõ sắc thái ‘ngay khi’ của 決まり次第, phần đang được minh họa. Gợi ý: Dùng ‘Ngay khi chốt được ngày, chị báo cho những quầy cần thông tin đó.’
+- **Nên xem · Tình huống (dòng 160):** しばらく để mở độ dài cụ thể. ‘Một thời gian dài’ mạnh hơn cách nói trong câu Nhật và phần mô tả cùng cảnh, dù phù hợp phạm vi của chủ đề. Gợi ý: Dùng ‘để sống ở nước ngoài một thời gian’ để giữ cách nói còn mở của người học.
+
+## T-047
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 34):** Tiêu đề chỉ nêu mẫu tần suất, trong khi phần dưới có thêm 倒れたことはありません để nói chưa trải qua việc ngã. Hai ví dụ đều minh họa đúng cấu trúc đã giải thích, nhưng phạm vi của tiêu đề dễ làm người học xếp chúng chung một nghĩa. Gợi ý: Có thể ghi cả hai cách dùng ở tiêu đề hoặc giới thiệu câu thứ hai ngay trước ví dụ là cách nói chưa từng ngã.
+- **Nên xem · Tình huống (dòng 208):** Lượt 4 của V11 nêu thứ Năm là ngày ứng viên cho khám chuyên khoa. Lời kể mới nói ‘ngày có thể xem xét’, dễ khiến người đọc chưa biết mốc đi với hướng nào trong hai hướng đang so. Gợi ý: Nêu rõ ‘Với lịch khám chuyên khoa, bác sĩ gợi ý thứ Năm tuần sau và nhờ bạn hỏi quầy xem còn giờ nào trống.’
+
+## T-048
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** 引き受けられるか ở cảnh 13 hỏi Mori có thể đảm nhận các yêu cầu buổi chiều hay không. “Nhận được” có thể được hiểu là Mori có nhận được lời nhắn hoặc yêu cầu hay chưa, làm mờ điều kiện để điều chỉnh lịch. Gợi ý: Có thể dịch “Khi biết anh Mori có thể nhận phần việc đó hay không, ta sẽ điều chỉnh lịch.”
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -964,3 +996,17 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 123):** Câu dịch cho biết trạng thái còn chờ. わけではありません ở đây còn chặn suy diễn rằng khách nhận mười chiếc tức là đã duyệt cả 100 chiếc. Đây là chức năng đang giảng. Gợi ý: Có thể dịch “Tôi nhận mười chiếc này. Việc đó không có nghĩa là tôi đã chấp thuận cả 100 chiếc” và giữ cùng bản dịch ở dòng 293, 354.
 - **Ghi chú · Lưu ý thực tế:** RESEARCH.md và trường nguồn B15 trong dialogues.json của V11 dẫn 06-bai-06.md, bài tiếp nhận cuộc gọi. Đã mở nguồn thật và xác nhận 07-bai-07.md dòng 1–42 mới có phần báo cấp trên và chia việc với nhà máy. Metadata bài giảng H-035 đã ghi đúng file và tách dữ kiện giả định của V11 khỏi sách.
+
+## H-036
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## H-038
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 65):** 〜てから nêu thứ tự hoàn tất bước trước rồi đến bước sau. Trong hai ví dụ của bài, người nói còn dùng kết quả bước trước để chốt, nhưng sắc thái dựa vào kết quả phát sinh từ tình huống, chưa nằm sẵn trong mẫu. Gợi ý: Giải thích mẫu nói làm xong bước trước rồi mới làm bước sau. Nêu riêng trong hai ví dụ, bước sau còn phụ thuộc vào thông tin nhận được.
+- **Nên xem · Tình huống (dòng 217):** 予約があります chỉ xác nhận có đặt chỗ. Có vé có thể khiến người học hiểu việc cấp vé đã được xác nhận. Chỗ dịch này lặp ở dòng 87 và 359, trong bài có dạy riêng trạng thái phát hành vé. Gợi ý: Dịch Tôi có đặt chỗ chuyến đi Seoul, rồi giữ cùng cách dịch ở cả ba chỗ.
+- **Nên xem · Tình huống (dòng 245):** Câu mô tả giữ ý có thể giữ tạm ở lượt 1 và việc chốt sau cấp vé ở lượt 3. Lượt 3 còn xác nhận chỗ hiện đã ở trạng thái giữ tạm. Nêu rõ bước này giúp phân biệt với cảnh 13, nơi còn chưa giữ chỗ. Gợi ý: Nêu nhân viên đề xuất chuyến 15 giờ dự kiến tới 18 giờ rồi xác nhận chỗ hiện đã giữ tạm, sẽ chốt sau khi cấp lại vé.

@@ -703,3 +703,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 13 `8eb8b126`.
+
+## Mốc lấp slot 14 · 2026-11-29 20:31 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-036 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan phân biệt báo sự cố cấp trực tiếp và báo cáo cấp cao. Sáu mô tả khớp 88/100, 12 lịch cần kiểm, ba lịch thứ Bảy, 16 giờ kiểm khả năng và 17 giờ phản hồi, cuối cùng xác nhận nhận file tách khỏi duyệt nội dung. Để người rà xem cảnh 5 có cần nêu rõ khách chịu bước kiểm riêng hay không. Không có lưu ý thực tế.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan và bảy cảnh đã đọc lại. Cảnh 5 đúng chủ thể phía khách nếu cần lịch thứ Bảy, cảnh 4 đúng lời hẹn trong một giờ, cảnh 15 phân biệt giờ chính xác của lịch với thời điểm liên hệ, cảnh 12 bản sửa chưa làm và bản sai chưa gửi. Không có lưu ý thực tế.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- H-038 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan đúng vai công tác gấp. Sáu cảnh giữ quyền quyết, mốc dự kiến và đã xác nhận, hướng xử lý hành lý sau hủy chuyến. Đã mở và so hai lưu ý với hướng dẫn chính thức. Đầu mối cho vé mua qua đại lý được nói dưới dạng câu hỏi, nguồn JAL trực tiếp nêu đại lý ở luồng hoàn vé.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- S-051 · codex-ra-103 · approved.
+  - Worker codex-viet-so-91. Đọc kiểm của root so. Tổng quan và 5 cảnh khớp V10/V11 từ gọi hẹn, chỉ răng, xin tạm nghỉ, đổi lịch tới chuyển câu hỏi. Lưu ý hỏi nha sĩ khi nào ăn, không đưa mốc thuốc tê áp dụng chung. Đối chiếu Q8 mục 歯科治療 của Bệnh viện Nha khoa Showa, nhờ rà mở thêm trang in 28 tài liệu Osaka vì bản trích web tìm chữ không ổn định.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-046 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 16 cảnh, 10 nhánh, 8 mẫu, 36 cặp, 21 lượt riêng từ V11, 0 câu Nhật mới, 0 lỗi. Một cảnh báo giữ có căn cứ chữ “chìa khóa” ở nghĩa đồ vật trong S006.3, 3 vi_note, ba nguồn Minato/ISA. Đọc tổng quan, hai lưu ý và các cảnh 1, 5, 9, 12, 16. Chia đúng quận/lưu trú và hợp đồng. Hạn Minato giữ phạm vi, lời hướng dẫn thẻ nêu điều kiện. Cảnh 9/12 giữ ngày 25 và mã 742, hóa đơn cuối còn chờ.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-047 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 20 cảnh, 14 nhánh, 10 mẫu, 40 cặp, 25 lượt riêng từ V11, 0 câu Nhật mới, 0 lỗi/cảnh báo. Hai lưu ý đối chiếu MHLW, 8 vi_note, UTF-8 LF. Đọc tổng quan, hai lưu ý và cảnh 1, 6, 11, 15, 20. Phân hỏi bác sĩ/quầy, triệu chứng báo lại và diễn tiến chưa biết. Giữ mốc, số lần choáng và thứ Năm đã chốt ở cảnh 20. Lưu ý bám giao tiếp, đúng phạm vi.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-048 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 19 cảnh, 11 nhánh, 8 mẫu, 40 cặp, 26 lượt riêng V11, 0 câu Nhật mới, 0 cảnh báo. 6 vi_note, ba nguồn y tế chính thức, UTF-8 LF. V11 checkout CRLF, hash LF khớp hồ sơ gốc và trace ghi hash raw. Đọc tổng quan, hai lưu ý và các cảnh 1, 5, 10, 15, 19. Nội dung giữ phạm vi giao tiếp, chuẩn bị và dùng thuốc hỏi riêng nhân viên y tế. Giữ 5821, hai giờ chiều với thứ tự quay lại quầy, khung vắng tạm ở cảnh 15 và lịch đổi cảnh 19.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Kết luận: trong ngưỡng

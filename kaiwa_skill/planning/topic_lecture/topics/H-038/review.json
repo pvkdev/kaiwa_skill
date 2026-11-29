@@ -1,0 +1,45 @@
+{
+  "code": "H-038",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "f6d5312d653659e4698af174dab9a0fd371ae91d804a481526a34006dfbd706d",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bảy sự kiện và phạm vi V10. H-03 là key của H-038; T-66 là T-133 về công tác có kế hoạch. Bài giữ trọng tâm xử lý chuyến gấp, các thay đổi và bàn giao.",
+    "q2": "Đã kiểm cách nối, chức năng, độ khó và ví dụ của chín mục, đối chiếu sáu tham chiếu Bunpou và V11. Các ví dụ tách đúng giờ dự kiến, giữ chỗ tạm, cấp lại vé và chốt giờ gặp.",
+    "q3": "Đã mở Japan Customs 7205 và hai trang chính thức của JAL, đối chiếu cả hai lưu ý với supports_vi. Japan Customs nói về xuất hàng thương mại từ Nhật, giấy thể hiện hàng, lượng và giá trị, và hỏi trước tại sân bay khởi hành. JAL nêu giới hạn đổi trên web khi đã gửi hành lý và đặt chỉ dẫn liên hệ đại lý trong phần hủy hoặc hoàn vé. Bài chỉ đề nghị hỏi đầu mối theo trường hợp. Sora Air và các điều kiện trong hội thoại là giả định.",
+    "q4": "Đã đối chiếu đủ 28 mô tả, câu then chốt và các nhánh với V10/V11, kiểm từng người nói, mốc, điều kiện, quyền quyết và mức xác nhận. Đã kiểm riêng việc chờ công chức, các mốc 15/18/20/22 giờ, ba trạng thái đặt chỗ và các bước 16 giờ, 19 giờ 30, trưa hôm sau và liên hệ sau khi về.",
+    "q5": "Đã so tổng kết với ngữ pháp và cảnh, kiểm năm cặp Nhật–Việt nhắc lại và các mốc đã chốt hay đang chờ. SHA bài, V11 và V13 khớp hồ sơ truy vết."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 245,
+      "excerpt": "Nhân viên nói có thể giữ tạm chuyến 15 giờ dự kiến tới 18 giờ, chỗ sẽ chốt sau khi cấp vé lại.",
+      "issue_vi": "Câu mô tả giữ ý có thể giữ tạm ở lượt 1 và việc chốt sau cấp vé ở lượt 3. Lượt 3 còn xác nhận chỗ hiện đã ở trạng thái giữ tạm. Nêu rõ bước này giúp phân biệt với cảnh 13, nơi còn chưa giữ chỗ.",
+      "suggest_vi": "Nêu nhân viên đề xuất chuyến 15 giờ dự kiến tới 18 giờ rồi xác nhận chỗ hiện đã giữ tạm, sẽ chốt sau khi cấp lại vé."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 65,
+      "excerpt": "Việc sau sẽ dựa vào kết quả của bước trước.",
+      "issue_vi": "〜てから nêu thứ tự hoàn tất bước trước rồi đến bước sau. Trong hai ví dụ của bài, người nói còn dùng kết quả bước trước để chốt, nhưng sắc thái dựa vào kết quả phát sinh từ tình huống, chưa nằm sẵn trong mẫu.",
+      "suggest_vi": "Giải thích mẫu nói làm xong bước trước rồi mới làm bước sau. Nêu riêng trong hai ví dụ, bước sau còn phụ thuộc vào thông tin nhận được."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 217,
+      "excerpt": "Tôi có vé đi Seoul",
+      "issue_vi": "予約があります chỉ xác nhận có đặt chỗ. Có vé có thể khiến người học hiểu việc cấp vé đã được xác nhận. Chỗ dịch này lặp ở dòng 87 và 359, trong bài có dạy riêng trạng thái phát hành vé.",
+      "suggest_vi": "Dịch Tôi có đặt chỗ chuyến đi Seoul, rồi giữ cùng cách dịch ở cả ba chỗ."
+    }
+  ]
+}

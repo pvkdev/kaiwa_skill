@@ -1,0 +1,36 @@
+{
+  "code": "T-047",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "26add91062de9930f33e52f3c2e048fc0bb2b43225ecd9efb72b7c95fdd176dd",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so phần mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn nhóm sự kiện và phạm vi V10. Bài bám việc kể triệu chứng, nghe giải thích và hỏi bước sau trong khám ngoại trú.",
+    "q2": "Đã đối chiếu mười mục ngữ pháp và ví dụ với V11. それまで dùng cho thời gian tiếp tục ghi triệu chứng, いつまでに hỏi hạn trả lời. Mục こと đã giải thích riêng thể từ điển chỉ việc đôi lúc xảy ra và thể た phủ định trải nghiệm. Có thể phản ánh cả hai trong tiêu đề.",
+    "q3": "Đã mở hai trang official của Bộ Y tế Nhật đối chiếu supports_vi. Hướng dẫn đi khám xác nhận việc dùng お薬手帳 để báo thuốc đã được kê. Mục 3 và mục 6 điểm ⑤ của hướng dẫn thông tin khám chữa bệnh xác nhận giải thích dễ hiểu và nội dung, mặt lợi, mặt bất lợi của phương án thay thế nếu có. Bài chuyển các điểm đó thành cách hỏi, không chỉ định khám hay điều trị.",
+    "q4": "Đã so 20 tình huống và 14 mối nối với từng hội thoại V11. Thứ Tư là đề nghị của người học ở cảnh 8 và 10, còn cảnh 13 có lịch thứ Tư đã hẹn từ đầu. Cảnh 17 xác nhận đặt ba giờ chiều hôm sau và cảnh 20 chốt mười giờ sáng thứ Năm ở nơi được giới thiệu. Các cảnh giữ đúng dữ kiện còn chờ và chưa có chẩn đoán xác định.",
+    "q5": "Đã so năm ý tổng kết và năm cặp câu nhắc lại với phần đã dạy. Các mốc diễn tiến, bước ghi và tái khám, yêu cầu xác nhận lịch và vai bác sĩ/quầy giữ đúng từng nhánh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 34,
+      "excerpt": "〜ことがあります, nói triệu chứng đôi lúc xuất hiện",
+      "issue_vi": "Tiêu đề chỉ nêu mẫu tần suất, trong khi phần dưới có thêm 倒れたことはありません để nói chưa trải qua việc ngã. Hai ví dụ đều minh họa đúng cấu trúc đã giải thích, nhưng phạm vi của tiêu đề dễ làm người học xếp chúng chung một nghĩa.",
+      "suggest_vi": "Có thể ghi cả hai cách dùng ở tiêu đề hoặc giới thiệu câu thứ hai ngay trước ví dụ là cách nói chưa từng ngã."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 208,
+      "excerpt": "Bác sĩ nêu thứ Năm tuần sau là ngày có thể xem xét",
+      "issue_vi": "Lượt 4 của V11 nêu thứ Năm là ngày ứng viên cho khám chuyên khoa. Lời kể mới nói ‘ngày có thể xem xét’, dễ khiến người đọc chưa biết mốc đi với hướng nào trong hai hướng đang so.",
+      "suggest_vi": "Nêu rõ ‘Với lịch khám chuyên khoa, bác sĩ gợi ý thứ Năm tuần sau và nhờ bạn hỏi quầy xem còn giờ nào trống.’"
+    }
+  ]
+}
