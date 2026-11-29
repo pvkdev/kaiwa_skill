@@ -1545,3 +1545,22 @@ Commit ngoài lượt điều phối `a588d2f9` có cả nội dung ngoài phạ
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 40 `a0a6bd57`.
+
+
+## Hoàn tất 293 bài
+
+- Lượt `kaiwa-topic-lecture-20261129-1659-jst`, vòng tương thích 11, chốt lúc 2026-11-29T23:50:37+09:00.
+- Tất cả nhóm Sơ, Trung và Thượng đã bàn giao. Hai chat phụ đã chuyển sang viết, sửa hoặc rà các mã Trung sau khi hoàn tất cấp của mình.
+- Đối chiếu danh mục chủ đề V10, trạng thái và lịch sử owner, SHA-256 bài và hồ sơ rà độc lập, ba preview, tổng hợp và đầu ra trong Git.
+- Số bài duyệt trong lượt là 293/293. Lúc bắt đầu lượt có 0 bài được duyệt.
+- Sơ · 81 approved · 0 blocked.
+- Trung · 148 approved · 0 blocked.
+- Thượng · 64 approved · 0 blocked.
+- Không có mã blocked.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
+- Commit đầu ra cuối `a0a6bd57`. Preview có đủ chủ đề theo cấp và REVIEW_SUMMARY.md khớp số bài đã duyệt.
+- Hai tiêu đề hiển thị T-066 và H-063 được điều chỉnh để qua bộ quét từ nội bộ. Tên V10 giữ trong hồ sơ. Một số cảnh báo từ khóa dùng nghĩa đen đã được ghi trong từng mốc QA.
