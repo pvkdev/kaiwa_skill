@@ -199,3 +199,38 @@ Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ m�
 - Preview có 19 bài Sơ, 15 bài Trung và 13 bài Thượng. Báo cáo đánh dấu phiếu rà cũ của H-006.
 - Staged diff ghi nhận thêm một dòng trống cuối bài ở H-008, H-010, S-014, S-017, T-011 và T-014. Các bản đã qua check, giữ byte bàn giao để rà đúng hash.
 - S-015 và S-018 có một kết thúc dòng CRLF trong mỗi bản bàn giao. Staged diff đối chiếu nội dung khớp sau chuẩn hoá LF của Git. Hash của status khớp các bản trên checkout chung.
+- Commit vòng 7 `8c24e6dc`.
+
+## Vòng 8 · 2026-11-29 18:14 +0900
+
+- **Sơ** · ra S-013/S-017, ra S-014/S-018, ra S-015/S-016.
+  - S-013 · codex-ra-64 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - S-017 · codex-ra-64 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - S-014 · codex-ra-67 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - S-018 · codex-ra-67 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-015 · codex-ra-70 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - S-016 · codex-ra-70 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 139. Lượt 3 của V11 dừng ở 失礼しました。青葉の予定を見ますね, tức lễ tân xin lỗi và báo sẽ xem lịch Aoba. Mô tả kể việc chuyển sang xem như hành động đã được thực hiện trong cảnh.
+- **Trung** · ra T-009/T-013, ra T-010/T-014, ra T-011/T-012.
+  - T-009 · codex-ra-65 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - T-013 · codex-ra-65 · needs_fix. 1 lech, 3 nen_xem, 0 ghi_chu.
+    - Dòng 97. Trong ví dụ thứ hai của mục 〜と聞いた／〜って聞いた, って dẫn vào danh từ 話. Động từ 聞く xuất hiện sau 友達から, nên ví dụ không có cấu trúc 〜って聞いた mà đề mục cần minh họa.
+  - T-010 · codex-ra-68 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - T-014 · codex-ra-68 · needs_fix. 1 lech, 1 nen_xem, 1 ghi_chu.
+    - Dòng 147. 金曜の夕方まで ở lượt 3 tình huống 23 đặt hạn trả lời đến chiều thứ Sáu. ‘Trước chiều thứ Sáu’ khiến người học hiểu phải trả lời trước khi tới buổi chiều, lệch với hạn trong câu Nhật và mô tả ‘chậm nhất chiều thứ Sáu’ ở dòng 307.
+  - T-011 · codex-ra-71 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - T-012 · codex-ra-71 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+- **Thượng** · ra H-006/H-010, ra H-008/H-011, ra H-009.
+  - H-006 · codex-ra-66 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - H-010 · codex-ra-66 · needs_fix. 1 lech, 2 nen_xem, 0 ghi_chu.
+    - Dòng 257. Cụm “chỉ hỏi trước khi có thông tin mới” dễ được đọc theo nghĩa hỏi vào thời điểm chưa có thông tin mới. Ở lượt 3 V11 S019, 条件に合う新しい情報がある場合だけ đặt việc có thông tin mới phù hợp làm điều kiện bắt buộc để Nam hỏi ý khách trước.
+  - H-008 · codex-ra-69 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - H-011 · codex-ra-69 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 69. Tiêu đề và phần cấu trúc dạy cả hai cách. Câu mẫu duy nhất ở dòng 77 chỉ cho thấy 差し支えない範囲で. Người học chưa có ví dụ dùng 差し支えなければ như cách hỏi có điều kiện ‘nếu tiện’.
+  - H-009 · codex-ra-72 · needs_fix. 1 lech, 2 nen_xem, 0 ghi_chu.
+    - Dòng 101. Câu dẫn đặt phía khách vào vai chủ thể chốt chuyện mở rộng. Tình huống 20, lượt 2, là Yuki hỏi Nam trong cuộc trao đổi nội bộ xem việc dùng ở bộ phận khác đã được quyết chưa. Lượt này để mở ai quyết, và lượt 3 xác nhận Nam mới nghe khách bày tỏ quan tâm.
+
+- Root Trung đối chiếu 17 trạng thái, hash và xác nhận rà độc lập. Hai root phụ bàn giao đủ nhóm đúng vòng.
+- Vòng này duyệt 11 bài, 6 cần sửa và 0 blocked. Tổng số approved trong lượt là 41, gồm Sơ 18, Trung 13 và Thượng 10.
+- Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 1 lệch ở Sơ, 2 ở Trung và 3 ở Thượng.
+- Đã dựng lại ba preview và báo cáo rà cho 47 bài.

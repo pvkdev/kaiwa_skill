@@ -1,0 +1,45 @@
+{
+  "code": "T-014",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "eea5f3daf7fadf4b24289a8abf99e53ac81d33885829c9d8e83a2f9d910cd2c2",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, sáu sự kiện và phạm vi V10.",
+    "q2": "Đã rà cấu trúc, cách dùng và từng ví dụ của chín mẫu, gồm mốc までに, nhận định với そう và bước tiếp với 次第.",
+    "q3": "Đã mở cả bốn nguồn MLIT, đối chiếu sáu mục supports_vi và căn cứ official. Trang 007, 008, 017 của hướng dẫn tiếng Việt, mục phí khi thuê, trang liệt kê các điểm quan trọng và Q&A 1–2 xác nhận đúng phạm vi của ba lưu ý.",
+    "q4": "Đã đối chiếu 30 mô tả và câu then chốt với các lượt V11, gồm sáu nhánh nối, người phụ trách, khoản phí, ngày bàn giao và trạng thái hồ sơ.",
+    "q5": "Đã so tổng kết với phần giảng, bản dịch câu lặp và các mốc trong ví dụ với mô tả tương ứng."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 5,
+      "severity": "lech",
+      "line": 147,
+      "excerpt": "xin chị trả lời trước chiều thứ Sáu",
+      "issue_vi": "金曜の夕方まで ở lượt 3 tình huống 23 đặt hạn trả lời đến chiều thứ Sáu. ‘Trước chiều thứ Sáu’ khiến người học hiểu phải trả lời trước khi tới buổi chiều, lệch với hạn trong câu Nhật và mô tả ‘chậm nhất chiều thứ Sáu’ ở dòng 307.",
+      "suggest_vi": "Đổi thành ‘xin chị trả lời chậm nhất vào chiều thứ Sáu’ để khớp mốc trong câu Nhật và mô tả tình huống."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 87,
+      "excerpt": "Khi kiểm xong, tôi sẽ chỉ đúng phần trong giấy tờ.",
+      "issue_vi": "Cả hai bản dịch ở dòng 87 và 91 dùng ‘khi kiểm xong’, làm mờ sắc thái ‘ngay khi’ mà phần giảng phân biệt với 〜てから.",
+      "suggest_vi": "Dùng ‘ngay khi kiểm xong’ trong hai ví dụ để làm rõ chức năng của 次第."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "ghi_chu",
+      "line": 301,
+      "excerpt": "Môi giới định tiến hành với cách hiểu bạn đã đồng ý toàn bộ điều kiện căn C.",
+      "issue_vi": "Tên tình huống 22 trong V10 nhắc đến đặt cọc, còn V11 dựng hiểu nhầm quanh việc tiến hành đơn. Tình huống trong bài bám đúng các lượt V11.",
+      "suggest_vi": "Giữ diễn biến theo V11 khi đối chiếu với nhãn V10."
+    }
+  ]
+}

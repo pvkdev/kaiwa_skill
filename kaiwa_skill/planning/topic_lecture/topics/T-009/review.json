@@ -1,0 +1,36 @@
+{
+  "code": "T-009",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "1b4927ecea56fd24e882bbf3277c980053fc3d87779ae924c11ecd259bb37a1d",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn sự kiện và phạm vi V10.",
+    "q2": "Đã đọc cấu trúc, cách dùng và đối chiếu ví dụ của bảy mục mẫu. Các mẫu đều có chỗ dùng trong tình huống.",
+    "q3": "Bài không có mục Lưu ý thực tế. Các cuộc trao đổi xoay quanh thỏa thuận riêng trong gia đình, không có dữ kiện thực tế cần kiểm nguồn.",
+    "q4": "Đã đối chiếu 19 mô tả với tên, các nhánh nối tiếp V10 và lời thoại V11, gồm vai, thời điểm, điều kiện và mức chắc chắn.",
+    "q5": "Đã so tổng kết với các mẫu và tình huống đã dạy, kiểm câu Nhật lặp lại và cách xưng hô trong bài."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 65,
+      "excerpt": "Thể ở cuối câu cho biết việc sau đã xảy ra hay mới là dự định.",
+      "issue_vi": "Câu dễ bị hiểu thành chỉ cần nhìn thể cuối câu là phân được việc đã xảy ra hay mới dự định. Hai ví dụ ở đây lần lượt là lời đề nghị và lời báo trước theo ngữ cảnh.",
+      "suggest_vi": "Giới hạn hướng dẫn vào hai ví dụ: 決めよう là lời đề nghị cùng quyết sau khi kiểm hóa đơn, còn 伝えるね báo việc sẽ làm sau khi chốt."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 139,
+      "excerpt": "báo trước một giờ chiều mai",
+      "issue_vi": "一時までに đặt hạn muộn nhất là một giờ, còn “trước một giờ” có thể khiến người đọc hiểu phải báo sớm hơn mốc đó. Cách dịch này cũng lặp ở ví dụ mẫu và câu then chốt.",
+      "suggest_vi": "Dùng “chậm nhất là một giờ chiều mai” ở phần mô tả, bản dịch câu mẫu và ý tổng kết tương ứng."
+    }
+  ]
+}

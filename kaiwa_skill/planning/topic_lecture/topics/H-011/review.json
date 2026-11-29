@@ -1,0 +1,36 @@
+{
+  "code": "H-011",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (Codex, reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "740a2eef72e187b7f3517e769ac3bcb8d7a9ad8f02884017f5d3c0c2031dc6d3",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, năm sự kiện và phạm vi V10. Bài dạy thăm dò hợp tác giữa hai bên, giữ ranh giới với tìm khách mua và chốt điều khoản.",
+    "q2": "Đã rà cách nối, cách dùng và ví dụ trong tám mục. Cả hai cách hỏi lý do ở mục 差し支え phù hợp với tình huống, nhưng ví dụ của mục chỉ minh họa một cách. Đã tìm câu minh họa cách còn lại trong V13.",
+    "q3": "Bài không có mục Lưu ý thực tế và practical_notes rỗng. Tên bộ phận, điều kiện thử và trình tự hỏi ý kiến đều thuộc các công ty trong tình huống, không được trình bày như thủ tục chung cần dẫn nguồn.",
+    "q4": "Đã đối chiếu đủ 20 mô tả và câu chọn với V10 và lời thoại V11. Đã kiểm các nhánh nối tiếp, điều kiện phát sinh chi phí, các mốc thứ Tư, thứ Năm, thứ Hai và thứ Ba, cùng phạm vi thử hai tuần trong một bộ phận.",
+    "q5": "Đã so lời tổng kết với các mẫu và tình huống, kiểm người phụ trách, phạm vi cam kết và bản dịch câu lặp. Có một cách dịch thu hẹp việc xem lại thành mốc xem lại."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "lech",
+      "line": 69,
+      "excerpt": "差し支えない範囲で và 差し支えなければ",
+      "issue_vi": "Tiêu đề và phần cấu trúc dạy cả hai cách. Câu mẫu duy nhất ở dòng 77 chỉ cho thấy 差し支えない範囲で. Người học chưa có ví dụ dùng 差し支えなければ như cách hỏi có điều kiện ‘nếu tiện’.",
+      "suggest_vi": "Giữ câu V11 cho 差し支えない範囲で và thêm H-011-V13-016 cho 差し支えなければ, hoặc chỉ đặt 差し支えない範囲で làm mẫu của mục này."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 119,
+      "excerpt": "chỉ quyết việc thử và mốc xem lại",
+      "issue_vi": "見直し trong 試行と見直しまで chỉ việc xem lại, không chỉ thời điểm xem lại. Cách dịch bằng ‘mốc’ làm mờ phạm vi của まで, trong khi lượt trước đã nói sẽ xem kết quả sau hai tuần rồi mới quyết có tiếp tục hay không.",
+      "suggest_vi": "Dịch ‘hôm nay chỉ quyết việc thử và việc xem lại kết quả’, rồi dùng nhất quán ở giải thích, tình huống 20 và câu lặp ở tổng kết."
+    }
+  ]
+}

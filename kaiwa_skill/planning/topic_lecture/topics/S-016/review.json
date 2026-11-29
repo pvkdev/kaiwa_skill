@@ -1,0 +1,36 @@
+{
+  "code": "S-016",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "a8e291f5e9844e809e7031ff379ece45a24df7aba9548964d77e548e9eac78b7",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, ba sự kiện và coverage_note. Bài bao quát quầy lễ tân, ra mắt đội và xác nhận lịch ngày đầu.",
+    "q2": "Đã đối chiếu bảy mục cấu trúc và ví dụ với V11. 来てください minh họa trực tiếp 〜てください, còn お待ちください là cấu trúc được giải thích thêm bên cạnh.",
+    "q3": "Đã kiểm bài và practical_notes. Các giờ và bước đón người mới là tình tiết của công ty hư cấu; các lời bình hướng vào cách nói, chưa có dữ kiện thực tế thuộc loại cần nguồn.",
+    "q4": "Đã so cả 13 cảnh và các câu chọn với V10/V11. Sáu nối tiếp là 2→1, 3→1, 4→2, 9→8, 12→11 và 13→12. Cảnh 3 cần giữ rõ bước lễ tân nói sẽ thực hiện.",
+    "q5": "Đã so tổng kết với phần đã giảng, kiểm các câu Nhật lặp lại, tên người, hai tên công ty và các mốc thời gian trong từng cảnh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "lech",
+      "line": 139,
+      "excerpt": "Lễ tân xin lỗi và chuyển sang xem lịch của Aoba.",
+      "issue_vi": "Lượt 3 của V11 dừng ở 失礼しました。青葉の予定を見ますね, tức lễ tân xin lỗi và báo sẽ xem lịch Aoba. Mô tả kể việc chuyển sang xem như hành động đã được thực hiện trong cảnh.",
+      "suggest_vi": "Viết rằng lễ tân xin lỗi và nói sẽ xem lịch của Aoba."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 101,
+      "excerpt": "こちらのいすでお待ちください。",
+      "issue_vi": "Dòng ví dụ đầu tiên dưới mục 〜てください dùng お＋thân động từ＋ください. Phần cấu trúc có giới thiệu cách nói thêm này, nhưng hai ví dụ đặt liên tiếp dưới cùng tiêu đề khiến người học dễ tìm thể て trong お待ちください.",
+      "suggest_vi": "Đặt câu có 来てください trước và ghi nhãn cách nói thêm ngay trước ví dụ お待ちください."
+    }
+  ]
+}

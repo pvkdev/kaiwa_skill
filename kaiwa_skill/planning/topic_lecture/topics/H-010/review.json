@@ -1,0 +1,45 @@
+{
+  "code": "H-010",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "da6fc009230373f855274b7eb7a2ecf47d9e38dc6c7fa33aa3db2941e19a465d",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, năm sự kiện và coverage_note V10. Bài giữ mạch tìm đúng người, nghe nhu cầu, nêu cách thử có giới hạn, hỏi thêm người dùng và tôn trọng điều kiện liên hệ lại.",
+    "q2": "Đã đối chiếu tám mục ngữ pháp với các câu trong hội thoại V11. Các mẫu gắn với chủ đề và đúng cấp. Ví dụ 結論がまだでも nên nói rõ cách rút gọn để người học nối được với cấu trúc đã giảng.",
+    "q3": "Bài không có Lưu ý thực tế và practical_notes rỗng. Các giới hạn về tài liệu thật, quyền xem và việc liên hệ là điều kiện của các bên trong hội thoại. Không thấy dữ kiện ngoài đời cần thêm nguồn.",
+    "q4": "Đã so đủ 20 tiêu đề, mô tả, câu trích và các quan hệ nối tiếp với V10/V11, gồm người nói, trình tự, phạm vi và mức chắc chắn. Tình huống 19 có cách diễn đạt đảo điều kiện liên hệ lại. Tình huống 15 có bản dịch dễ gợi một buổi trình diễn đã định.",
+    "q5": "Đã so từng ý tổng kết với phần đã giảng, kiểm vai, thời điểm và bản Việt của câu Nhật lặp lại. Tổng kết giữ đúng điều kiện liên hệ và bám các mẫu trong bài."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "lech",
+      "line": 257,
+      "excerpt": "Bạn xác nhận chỉ hỏi trước khi có thông tin mới phù hợp với điều kiện khách nêu.",
+      "issue_vi": "Cụm “chỉ hỏi trước khi có thông tin mới” dễ được đọc theo nghĩa hỏi vào thời điểm chưa có thông tin mới. Ở lượt 3 V11 S019, 条件に合う新しい情報がある場合だけ đặt việc có thông tin mới phù hợp làm điều kiện bắt buộc để Nam hỏi ý khách trước.",
+      "suggest_vi": "Viết rõ “Bạn xác nhận chỉ khi có thông tin mới phù hợp với điều kiện khách nêu thì mới hỏi ý khách trước.” Có thể lấy trật tự câu ở bản dịch ngay dưới làm chuẩn."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 235,
+      "excerpt": "Trước buổi trình diễn, tôi sẽ hỏi chuyên viên kỹ thuật cách xử lý quyền xem hiện nay.",
+      "issue_vi": "“Trước buổi trình diễn” dễ gợi một buổi trình diễn đã được dự kiến. Trong V11 S015, Nam ưu tiên xác nhận sẽ xử lý các quyền xem đang có thế nào, rồi Kato mới tính bước tiếp theo. “Cách xử lý quyền xem hiện nay” cũng dễ được hiểu là hỏi về cách làm hiện tại.",
+      "suggest_vi": "Dịch theo hướng “Tôi hiểu. Trước khi tính chuyện trình diễn, tôi sẽ xác nhận với phụ trách kỹ thuật xem sẽ xử lý các quyền xem hiện có thế nào.”"
+    },
+    {
+      "id": "R03",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 93,
+      "excerpt": "Ví dụ dưới dùng 結論がまだでも, nghĩa là dù kết luận vẫn chưa có.",
+      "issue_vi": "Nghĩa tiếng Việt đúng. Ví dụ duy nhất lại dùng まだでも, trong khi phần trên chỉ nêu でも sau danh từ hoặc tính từ đuôi な. Người học có thể khó áp dụng cấu trúc vào một câu tương tự.",
+      "suggest_vi": "Giải thích đây là cách nói gọn của ý 結論がまだ出ていなくても, hoặc thêm dạng đầy đủ ngay sau ví dụ để nối với quy tắc động từ thể て ＋ も."
+    }
+  ]
+}

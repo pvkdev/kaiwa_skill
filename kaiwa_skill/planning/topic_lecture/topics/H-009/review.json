@@ -1,0 +1,45 @@
+{
+  "code": "H-009",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (Codex, reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "fc4099fcd6fa0ecf52526ab0918543486569fc00bf0555a5911b79d757a5ba9b",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, năm sự kiện và phạm vi V10. Bài tập trung vào tiếp đối tác, từ mời, chọn quán và điều phối tại bàn đến xử lý đề nghị và liên hệ lại sau bữa.",
+    "q2": "Đã so bảy cụm ngữ pháp với cách nối, ví dụ V11/V13 và thao tác nói trong chủ đề. Ví dụ 〜たうえで có ở V13-017 và khớp với trình tự kiểm dữ liệu trước khi bàn giá. Phần dẫn vào 〜ただけです gán sai chủ thể quyết định và bản Việt làm mờ việc người nói mới chỉ nghe.",
+    "q3": "Đã mở trang hướng dẫn ăn chay của JNTO, nguồn official, và đối chiếu với lưu ý cùng supports_vi. Trang xác nhận món không thấy thịt/cá vẫn có thể có nguyên liệu động vật, cho ví dụ xốt chứa dashi và khuyên hỏi thành phần nước dùng cũng như báo yêu cầu khi đặt chỗ, nhất là với thực đơn định sẵn.",
+    "q4": "Đã so 20 tên, mô tả và lượt lời trích với V10/V11, gồm tám chỗ nối tiếp. Đã kiểm vai nói, thời điểm, điều kiện và mức chắc chắn. Câu «cứ nói» ở tình huống 8 có điều kiện nếu khách muốn đồ uống khác. Ở tình huống 19, nên diễn đạt rõ thời điểm phản hồi theo bản Việt của V11.",
+    "q5": "Đã đối chiếu các ý tổng kết với phần đã dạy, bốn câu Nhật lặp lại và bản Việt tương ứng, cách xưng hô, giờ hẹn, vai của Yuki và Mai, cùng trạng thái giá và mở rộng."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "lech",
+      "line": 101,
+      "excerpt": "Khi đồng nghiệp hỏi khách đã chốt chuyện mở rộng chưa",
+      "issue_vi": "Câu dẫn đặt phía khách vào vai chủ thể chốt chuyện mở rộng. Tình huống 20, lượt 2, là Yuki hỏi Nam trong cuộc trao đổi nội bộ xem việc dùng ở bộ phận khác đã được quyết chưa. Lượt này để mở ai quyết, và lượt 3 xác nhận Nam mới nghe khách bày tỏ quan tâm.",
+      "suggest_vi": "Viết «Khi đồng nghiệp hỏi việc mở rộng đã được quyết chưa» để bám câu hỏi của Yuki và giữ đúng trạng thái của việc đang xem xét."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 105,
+      "excerpt": "Chưa, mới là lời quan tâm thôi.",
+      "issue_vi": "Bản Việt cho biết đây mới là sự quan tâm nhưng lược động tác 伺った, điểm cần thấy khi học cách nói mình mới chỉ tiếp nhận ý khách bằng 〜ただけです. Bản dịch này cũng xuất hiện ở tình huống 20.",
+      "suggest_vi": "Có thể dịch «Chưa, tôi mới chỉ nghe khách bày tỏ quan tâm thôi» ở cả hai chỗ và cập nhật truy vết bản dịch."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 233,
+      "excerpt": "rồi kiểm lịch trước khi báo về kết quả xem xét.",
+      "issue_vi": "Cụm này có thể được đọc là Nam sẽ báo ngay kết quả sau khi kiểm lịch. Bản Việt V11, tình huống 19 lượt 3, xác định điều Nam sẽ báo sau khi kiểm lịch là thời điểm phản hồi về kết quả.",
+      "suggest_vi": "Ghi rõ Nam sẽ xác nhận đã nhận điều kiện trước, rồi kiểm lịch để báo khi nào có thể phản hồi về kết quả."
+    }
+  ]
+}
