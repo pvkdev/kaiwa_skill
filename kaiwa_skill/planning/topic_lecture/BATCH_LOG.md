@@ -1340,3 +1340,36 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 33 `bc014e81`.
+
+## Mốc lấp slot 34 · 2026-11-29 23:06 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-108 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Đọc lại tổng quan, lưu ý và năm cảnh. R01 tách cảnh 11 từ 15 giờ trở đi với cảnh 7 sau 15 giờ. R02 diễn đạt tới bước so sánh ở cả ba bản Việt lặp và mô tả, đúng giới hạn xin thử. Phần còn lại và nguồn phiếu đánh giá giữ đúng phạm vi.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Đúng thành tựu cá nhân/nhóm, mốc 14:40/15:00 và chốt thử lấy ý kiến. Nguồn MHLW §§1, 3, 4 xác nhận cách dùng phiếu và khác biệt đánh giá.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-111 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11, phân biệt đã thấy với chưa rõ, giờ ước chừng/giờ tiếp nhận, đúng người tiếp quản, đầu mối bảo hiểm và phương án làm trở lại theo chỉ dẫn riêng. Nhờ reviewer mở đủ bốn URL, nhất là nội dung giới hạn chia sẻ/ai quyết chi trả vì kết quả tìm chữ web không ổn định.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. R01 đã bỏ riêng lưu ý ngoài phạm vi và metadata của nguồn. Còn lưu ý về đầu mối bảo hiểm đã xác nhận ở lượt trước. Tổng quan và năm cảnh vẫn khớp V10/V11, giờ và cách bố trí trở lại chỉ là ví dụ từng tình huống.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-113 · codex-ra-138 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 28 cảnh, 22 nhánh, 9 mẫu, 49 cặp, 33 lượt V11, 0 câu mới/cảnh báo, 1 vi_note. Ba lưu ý từ ba nguồn chính thức. Đọc tổng quan, ba lưu ý và cảnh 1/8/15/21/28. Giữ nghỉ đã quyết khác lịch đang bàn, đầu mối sau khi nghỉ, hồi tưởng, ngày làm 26 so với thôi việc 30 và người bàn giao.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Đọc lại tổng quan, ba lưu ý và sáu cảnh. Công thức chỉ nêu động từ thể thường, S028 nhân sự báo khi lịch đổi và là đầu mối hỏi trước. Hướng dẫn thực tế giữ nguyên theo MHLW.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-114 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về ngày làm cuối vs hợp đồng, giữ thông tin, hỏi bảo hiểm chưa biết điều kiện, chọn ca và ngày đầu. MHLW xác nhận ngoài giờ chỉ tư vấn tìm việc ở một số nơi, Hello Work nêu thủ tục tại quầy phụ trách nơi cư trú.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-115 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Phân biệt mốc và người phụ trách, tên chưa công bố và đơn còn chờ. MEXT can-do 491 xác nhận cách cảm ơn khi có buổi tiễn.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-146 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 20 cảnh độc lập, 5 cụm, 9 mẫu, 41 cặp, 26 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Ba lưu ý năm nguồn chính thức. Đọc tổng quan, ba lưu ý và cảnh 1/6/11/15/20. Giữ phòng nghỉ và hỗ trợ, bảng công 20:00/20:35, ca thứ Bảy chưa rõ, nghe riêng và mốc 7:40 so với 7:50.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

@@ -190,9 +190,15 @@
 | T-105 | đạt | 0 | 3 | 0 |  |
 | T-106 | đạt | 0 | 2 | 0 |  |
 | T-107 | đạt | 0 | 0 | 0 |  |
+| T-108 | đạt | 0 | 0 | 0 |  |
 | T-109 | đạt | 0 | 1 | 0 |  |
 | T-110 | đạt | 0 | 1 | 0 |  |
+| T-146 | đạt | 0 | 1 | 1 |  |
+| T-111 | đạt | 0 | 0 | 0 |  |
 | T-112 | đạt | 0 | 0 | 0 |  |
+| T-113 | đạt | 0 | 0 | 0 |  |
+| T-114 | đạt | 0 | 1 | 0 |  |
+| T-115 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1449,6 +1455,12 @@ Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - Không có phát hiện.
 
+## T-108
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-109
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1461,11 +1473,43 @@ Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 109):** Lời giảng có thể khiến người học hiểu mẫu ở đây hẹp hơn câu V11. Lời hỏi ở cảnh 15 áp dụng nếu vẫn gặp sau khi đã bố trí lệch ca. Cảnh 16 minh họa lúc ra về khoảng 11:55, ngay trước lúc hết ca của Anh. Gợi ý: Có thể đổi thành nếu vẫn chạm mặt người liên quan dù đã đổi ca, hoặc thêm ví dụ như ở lối ra về.
 
+## T-146
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 95):** Lời giải thích dễ được hiểu là Yến muốn hoãn mọi việc liên quan đến phòng thay đồ. Ví dụ và cảnh 20 giới hạn ở việc cô chưa muốn vào một mình và vẫn đề nghị Abe dẫn đi. Gợi ý: Nêu rõ “Yến chưa muốn vào phòng thay đồ một mình trong lúc chờ xác nhận.”
+- **Ghi chú · Bám chủ đề (dòng 7):** Danh sách trọng tâm V10 có nhắc đến nắm tay. Hai mươi cảnh V11 triển khai xô đẩy, chặn lối, lời đe dọa và các cách tìm hỗ trợ, nên hành vi này không có cảnh tương ứng để mô tả. Gợi ý: Tiếp tục bám các sự việc được triển khai trong V11.
+
+## T-111
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-112
 
 Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## T-113
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-114
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 59):** Trong 金曜まではご連絡を待てばよいでしょうか, thứ Sáu là mốc kéo dài của việc chờ. Vị trí tới thứ Sáu sau anh báo khiến mốc đó dễ bị hiểu là bổ nghĩa cho việc báo. Gợi ý: Đưa mốc tới thứ Sáu ngay sau động từ chờ để người học nhận ra 〜まで chỉ thời gian chờ.
+
+## T-115
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Bám chủ đề (dòng 3):** ‘Đã lỡ hẹn’ gợi một cuộc hẹn đã bị bỏ lỡ. Câu sau và cảnh 3 nói về buổi báo cáo đã có lịch, sắp trùng ngày đầu ở chi nhánh mới và đang được thu xếp. Gợi ý: Có thể đổi thành ‘những việc đã có lịch ở nhóm cũ’ để câu mở giữ đúng thời điểm của tình huống.
+- **Nên xem · Mẫu ngữ pháp (dòng 123):** Trong 担当が決まるまでに, thời điểm xác định người phụ trách là hạn chuẩn bị xong. ‘Trước khi’ hợp với ý chuẩn bị trước của まとめておきます, nhưng dễ làm mờ vai trò hạn hoàn thành của までに. Gợi ý: Có thể viết ‘Đến lúc chốt người phụ trách, tôi sẽ chuẩn bị xong tài liệu và các câu khách hỏi lần trước.’
 
 ## H-001
 
