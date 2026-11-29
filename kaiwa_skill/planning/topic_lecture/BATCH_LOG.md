@@ -672,3 +672,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 3 lệch · trung bình 0.5/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 12 `f0d59818`.
+
+## Mốc lấp slot 13 · 2026-11-29 20:23 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-033 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan bám báo cáo cho giám đốc để ra quyết định. Bảy cảnh khớp mốc, mẫu số, mức chắc và phần còn chờ phê duyệt. Cảnh 12 cần rà theo tiếng Nhật cho chủ thể 私から. Không có lưu ý thực tế vì dự án giả định.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc lại tổng quan và bảy cảnh, cảnh 10 nói rõ tiếp tục đợt thử, cảnh 12 phân công Nam chuẩn bị và Aki kiểm/gửi, cảnh 19 duy trì hàm ý chưa đến cuộc gặp. Ví dụ 見込み chuyển về cảnh 1. Không có lưu ý thực tế.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-046 · codex-ra-106 · approved.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan đủ ngân hàng, bưu điện, Yamato, konbini và giữ phạm vi quầy/gửi trong nước. Đọc bốn lưu ý theo nguồn vận hành. Năm mô tả khớp thủ tục hỏi, giờ, phí và kiện đã bàn giao. Câu cuối cảnh 30 «hướng dẫn liên hệ … và báo cả số vận đơn» có thể mơ hồ chủ thể, V11 yêu cầu khách đọc số cho Yamato.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-047 · codex-ra-103 · approved.
+  - Worker codex-viet-so-91. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện, giữ phạm vi định tuyến/hỏi đơn giản. Năm mô tả khớp tầng hai, nhắc chậm, tên giấy chỉ là gợi ý, hẹn quầy số 3 và việc đã gọi. Lưu ý ghi lịch tư vấn tùy nơi, Shinjuku và Yokohama xác nhận lịch và phiên dịch gọi quận.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-048 · codex-ra-103 · approved.
+  - Worker codex-viet-so-94. Đọc kiểm của root so. Tổng quan đủ tư vấn, chọn đầu mối, đặt/chờ và theo dõi, giữ giới hạn trung tâm định tuyến. Năm mô tả đúng tiếng Việt hôm nay, thông báo hạn thứ Năm, lịch thứ Ba/Thứ Năm và gọi trước thứ Tư. Hai lưu ý đúng hướng giao tiếp, PDF ISA trả 403 qua web và curl khi root thử. Cần người rà xác minh trực tiếp hoặc căn cứ cùng nội dung đã truy cập ở nguồn địa phương.
+  - Rà độc lập, 0 lech, 0 nen_xem, 1 ghi_chu.
+- T-044 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 25 cảnh, 6 nhánh, 8 mẫu, 47 cặp, 34 lượt riêng từ V11 pilot đã root_review complete. 0 cảnh báo, 0 câu Nhật mới, 6 vi_note. Bốn lưu ý nguồn Japan Post và Canada Post. Đọc tổng quan, bốn lưu ý, các cảnh 1, 7, 13, 19, 25. Kiện đi và kiện đến được phân theo đầu phụ trách. Cảnh 7 giữ tổng 6.000 yên và thời gian ước tính; 13/19 giữ tình trạng xử lý; 25 giữ mốc gọi lại và bồi thường còn chờ kiểm.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-045 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 25 cảnh, 7 nhánh, 9 mẫu, 48 cặp, 29 lượt riêng từ V11, 0 câu Nhật mới, 0 lỗi/cảnh báo. Một lưu ý đọc trực tiếp ISA, 5 vi_note, UTF-8 LF. Đọc tổng quan, một lưu ý và các cảnh 1, 7, 13, 19, 25. Giữ tạm về Việt Nam và giữ nhà, nghỉ đúng lần giao nước, phân phạm vi hạn tái nhập cảnh, người thay từ thứ Sáu và tiền thuê/hợp đồng vẫn tiếp tục.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Kết luận: trong ngưỡng

@@ -1,0 +1,27 @@
+{
+  "code": "S-048",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "e851e988d82d3c1be44bf432749ca10872bc4064fc7c639765374dc77b40e069",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn sự kiện và phạm vi V10. Bài tập trung vào nghe, giải thích ban đầu và tìm đầu mối.",
+    "q2": "Đã so cả tám mục với cấu trúc và ví dụ V11. Đã kiểm riêng sự khác nhau giữa hạn chót với thời gian kéo dài, khả năng còn lịch với hẹn đã chốt và lời gợi ý với câu hỏi về nghĩa vụ.",
+    "q3": "Đã mở tài liệu ISA qua kết quả tìm kiếm của chính URL PDF và đọc mục 2, xác nhận cả ba trung tâm nêu tiếng Việt và hỗ trợ thay đổi theo ngày. Trang chính thức của Shinjuku xác nhận lịch tiếng Việt theo ngày. Trang Yokohama xác nhận việc nối máy với văn phòng quận. Hai lưu ý và supports_vi phù hợp.",
+    "q4": "Đã đối chiếu cả 16 tình huống với V10 và từng lượt tương ứng trong V11, gồm vai, câu trích, quan hệ nối tiếp, quầy và tầng, ngày giờ, trạng thái lịch và mức chắc chắn của lời tư vấn.",
+    "q5": "Đã so tổng kết với các phần trên và kiểm các câu dịch lặp. Hai cảnh báo tự động về từ bắt buộc nằm trong câu hỏi, còn câu trả lời giữ rõ sự chưa chắc chắn."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 3,
+      "severity": "ghi_chu",
+      "line": 138,
+      "excerpt": "Một số trung tâm công bố ngôn ngữ hỗ trợ theo ngày trong tuần.",
+      "issue_vi": "Truy cập thẳng URL PDF của ISA trả HTTP 403 ở cả công cụ web và curl. Khi mở từ kết quả tìm kiếm của đúng URL đó, mục 2 đọc được và xác nhận nội dung trích. Bảng lịch của Shinjuku cũng xác nhận có ngày hỗ trợ tiếng Việt cụ thể.",
+      "suggest_vi": "Có thể thêm trang lịch chính thức của Shinjuku để người duyệt mở trực tiếp: https://www.foreign.city.shinjuku.lg.jp/jp/kurashi/sogosodanshiensenta/."
+    }
+  ]
+}

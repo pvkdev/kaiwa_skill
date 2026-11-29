@@ -47,6 +47,9 @@
 | S-043 | đạt | 0 | 0 | 0 |  |
 | S-044 | đạt | 0 | 0 | 0 |  |
 | S-045 | đạt | 0 | 1 | 0 |  |
+| S-046 | đạt | 0 | 2 | 0 |  |
+| S-047 | đạt | 0 | 0 | 0 |  |
+| S-048 | đạt | 0 | 0 | 1 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -91,6 +94,8 @@
 | T-041 | đạt | 0 | 3 | 0 |  |
 | T-042 | đạt | 0 | 2 | 0 |  |
 | T-043 | đạt | 0 | 2 | 0 |  |
+| T-044 | đạt | 0 | 1 | 0 |  |
+| T-045 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -123,6 +128,7 @@
 | H-030 | đạt | 0 | 2 | 0 |  |
 | H-031 | đạt | 0 | 1 | 0 |  |
 | H-032 | đạt | 0 | 1 | 0 |  |
+| H-033 | đạt | 0 | 2 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 | H-035 | đạt | 0 | 1 | 1 |  |
 
@@ -405,6 +411,25 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Tổng kết, nhất quán (dòng 288):** S020 là lượt gọi riêng trong đó một số cửa vẫn chưa có lịch. Bài đặt cảnh ngay sau S019 vừa xác nhận lịch 9 giờ thứ Bảy cho phần còn lại. Do thiếu điều kiện mở đầu, người học có thể tưởng vẫn đang theo lịch đó và phải đặt lần nữa. Gợi ý: Nêu ngay ở S020 rằng đây là trường hợp sau buổi lau mà một số cửa còn lại vẫn chưa có lịch.
+
+## S-046
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 51):** Các ví dụ về số tiền minh họa đúng mẫu ở quầy. Người mới có thể chưa rõ tính từ đuôi な đứng trước ですね ở dạng bỏ な. Gợi ý: Có thể ghi rõ với tính từ đuôi な thì bỏ な rồi thêm ですね, hoặc giữ cấu trúc ở phạm vi số tiền và danh từ đang minh họa.
+- **Nên xem · Tình huống (dòng 341):** Câu có thể đọc thành nhân viên konbini báo số vận đơn. Ở lượt 4 của V11, nhân viên dặn người gửi liên hệ bộ phận hỗ trợ Yamato và chính người gửi báo số vận đơn cho bộ phận đó. Gợi ý: Có thể viết: Nhân viên dặn bạn liên hệ bộ phận hỗ trợ Yamato và đọc cho họ số vận đơn trên biên nhận.
+
+## S-047
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-048
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Ghi chú · Lưu ý thực tế (dòng 138):** Truy cập thẳng URL PDF của ISA trả HTTP 403 ở cả công cụ web và curl. Khi mở từ kết quả tìm kiếm của đúng URL đó, mục 2 đọc được và xác nhận nội dung trích. Bảng lịch của Shinjuku cũng xác nhận có ngày hỗ trợ tiếng Việt cụ thể. Gợi ý: Có thể thêm trang lịch chính thức của Shinjuku để người duyệt mở trực tiếp: https://www.foreign.city.shinjuku.lg.jp/jp/kurashi/sogosodanshiensenta/.
 
 ## S-049
 
@@ -701,6 +726,18 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 90):** Trong ví dụ này 入管 chỉ đúng cơ quan quản lý xuất nhập cảnh. “Bên quản lý cư trú” có thể bị hiểu rộng thành quầy tư vấn về cư trú của thành phố, đầu mối xuất hiện trong tình huống tới nhầm quầy. Bản dịch lặp ở tình huống 4 và tổng kết. Gợi ý: Có thể dùng “để hỏi cơ quan quản lý xuất nhập cảnh” ở cả ba chỗ.
 - **Nên xem · Mẫu ngữ pháp (dòng 138):** Bản dịch truyền đạt đúng sự việc dùng làm mốc, nhưng “kể từ khi” kém cụ thể hơn 知った日から trong câu Nhật. Lưu ý thực tế đã dùng đúng mốc ngày. Gợi ý: Dùng “kể từ ngày biết mất” ở bản dịch và lời dẫn tình huống 5 để giữ cùng cách nói mốc theo ngày ở cả hai hạn.
 
+## T-044
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 299):** 同じ荷物 nói đến chính kiện hàng đã quay về. “Chính hộp này” dễ gợi người gửi định dùng lại nguyên vỏ hộp, trong khi nhân viên ở cảnh 22 còn yêu cầu xem lại cách đóng gói và tạo nhãn mới. Gợi ý: Có thể dịch “rồi gửi lại kiện hàng này” để giữ ý gửi lại hàng mà chưa khẳng định sẽ dùng lại vỏ hộp.
+
+## T-045
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 125):** 出発前に lấy lúc xuất phát làm mốc. ‘Trước ngày đi’ có thể khiến người đọc hiểu là phải hỏi từ một ngày trước, trong khi lời giải thích và tình huống chỉ nói cần hỏi trước khi đi. Gợi ý: Có thể dùng ‘Trước khi đi tôi nên hỏi nơi nào?’ để giữ đúng mốc.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -907,6 +944,13 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 107):** Bản dịch giữ điều kiện なら nhưng ‘có thể làm được’ dễ được đọc thành nói về năng lực sẵn có. できそうです là đánh giá còn dè dặt. Phần giải thích ngay trên cũng nêu cần nghe mức chắc chắn sau điều kiện. Gợi ý: Dùng ‘Nếu chỉ là cập nhật gấp thì phía tiếp nhận có vẻ xử lý được.’
+
+## H-033
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 91):** Mục này giải thích đúng cách nói về ý định của Nam. Tham chiếu Bunpou hiện có lại giới hạn bài của nó vào sự việc không mang ý chí, như sắp sáng hoặc sắp kết thúc. Người đọc tra theo tham chiếu dễ dùng nghĩa sắp xảy ra để hiểu câu báo cáo. Gợi ý: Ghi tham chiếu chỉ dùng để tra cách nối, hoặc bỏ tham chiếu nếu không có bài tương ứng với cách nói về ý định.
+- **Nên xem · Mẫu ngữ pháp (dòng 131):** Câu Việt dùng nếu nên sắc thái nhượng bộ của 調査中でも trong mẫu đang học chưa rõ. Nam hỏi có báo đúng giờ ngay cả khi chưa rõ nguyên nhân hay không. Gợi ý: Có thể dịch Dù nguyên nhân vẫn đang được điều tra, tôi vẫn báo đúng trạng thái đó chứ ạ?
 
 ## H-034
 

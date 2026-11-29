@@ -1,0 +1,36 @@
+{
+  "code": "S-046",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "7830c673baf290b958a2e9de12ded6a38ed9926ddbcce77f0f4bc56740f0b883",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, sáu sự kiện và phạm vi V10. Bài dừng ở giao tiếp tại quầy, gửi trong nước và hỏi đúng đầu mối khi vướng.",
+    "q2": "Đã kiểm tám mục, cách nối và ví dụ với các lượt V11. Có một góp ý làm rõ cách dùng ですね với tính từ đuôi な.",
+    "q3": "Đã mở sáu trang chính thức của Yūcho, Japan Post và Yamato để so với supports_vi. Đã xác nhận giấy tờ đối với hai tư cách lưu trú, giờ chốt từng bưu cục, phạm vi và phụ phí 速達, quy định Yu-Pack, điểm gửi lạnh, cách chuẩn bị và mốc làm lạnh trong cảnh 24.",
+    "q4": "Đã so đủ 30 mô tả, câu neo và các quan hệ nối tiếp với V10 và lượt V11. Đã kiểm số tiền, phí, ngày dự kiến, khung giờ, bên trả cước và trạng thái bàn giao. Ở lượt cuối cảnh 30, nhân viên konbini dặn người gửi đọc số vận đơn cho bộ phận hỗ trợ Yamato.",
+    "q5": "Đã so từng ý tổng kết với phần giảng và các cảnh, kiểm cách nhắc lại số tiền, ngày dự kiến, số phòng và bản dịch của các câu lặp."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 51,
+      "excerpt": "Với số tiền, danh từ hoặc tính từ đuôi な dùng ですね.",
+      "issue_vi": "Các ví dụ về số tiền minh họa đúng mẫu ở quầy. Người mới có thể chưa rõ tính từ đuôi な đứng trước ですね ở dạng bỏ な.",
+      "suggest_vi": "Có thể ghi rõ với tính từ đuôi な thì bỏ な rồi thêm ですね, hoặc giữ cấu trúc ở phạm vi số tiền và danh từ đang minh họa."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 341,
+      "excerpt": "Nhân viên hướng dẫn liên hệ bộ phận hỗ trợ Yamato và báo cả số vận đơn trên biên nhận.",
+      "issue_vi": "Câu có thể đọc thành nhân viên konbini báo số vận đơn. Ở lượt 4 của V11, nhân viên dặn người gửi liên hệ bộ phận hỗ trợ Yamato và chính người gửi báo số vận đơn cho bộ phận đó.",
+      "suggest_vi": "Có thể viết: Nhân viên dặn bạn liên hệ bộ phận hỗ trợ Yamato và đọc cho họ số vận đơn trên biên nhận."
+    }
+  ]
+}
