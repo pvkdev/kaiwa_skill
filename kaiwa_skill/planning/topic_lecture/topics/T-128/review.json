@@ -1,0 +1,36 @@
+{
+  "code": "T-128",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "5adb52c96c18dd9be962fc03de7883ad555af182e7d01851b96d107005da577f",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mục tiêu, bốn trọng tâm, ba sự kiện và phạm vi V10. Bài đi từ sau khi đã đặt tới trả phòng, chỉ hỏi quy tắc tắm cần cho kỳ lưu trú. Ghi nhận coverage_note dùng mã cũ: T-74 ứng với T-123; T-67 hiện ứng với T-127 về du lịch cùng người thân, nên tham chiếu onsen ở brief cần được hiểu theo nghĩa nội dung. Lịch sử chỉ ghi codex-viet-trung-158 viết và chưa có người sửa.",
+    "q2": "Đã rà chín mục mẫu, cách nối, ví dụ V11 và refs Bunpou. Phân biệt なるそうです với なりそうです, hạn までに với khoảng tới まで và lời xin phép với lời nhờ.",
+    "q3": "Đã mở KAI Hakone, FAQ lưu trú Tenseien và hai hướng dẫn JNTO. Ba lưu ý bám đúng lượt và nơi ăn, giờ nhận phòng theo gói, dép trên chiếu tatami, thứ tự tắm và để khăn ngoài nước. Mốc thao tác, phụ phí và lịch cụ thể của hội thoại thuộc ryokan giả định. Đã mở các đoạn B08 và B05 mà hồ sơ V11 dẫn.",
+    "q4": "Đã so 15 cảnh và 10 mối nối, giữ các nhánh riêng S002–S005 và S012–S013. Đã kiểm vai, phòng chưa xác nhận, số khách, lý do tránh cá sống, các mốc 18:30, 18:40, 19:00, 19:10, giá tắm riêng, hạn trả phòng và tình trạng đồ thất lạc. Hai chỗ có thể diễn đạt rõ hơn mốc kiểm bữa và giờ bắt đầu lượt tắm.",
+    "q5": "Đã so tổng kết, giờ, phòng, vai và bản Việt lặp. Cả 35 mục nguồn đúng lượt V11 và khớp 57 cặp trong bài. SHA bài, V11 và V13 khớp. Cả 13 cảnh báo máy là ‘chìa khóa’ dùng theo nghĩa đen, đúng ngữ cảnh bài."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 246,
+      "excerpt": "Khi giờ đến sẽ qua 19 giờ, nhân viên sẽ kiểm ngay lúc đó xem còn phục vụ được không.",
+      "issue_vi": "‘Lúc đó’ có thể được hiểu là đợi qua 19 giờ mới kiểm. S006 nói khách gọi lễ tân khi dự kiến đến muộn, và S010 cho thấy nhân viên kiểm ngay khi nhận tin dự kiến đến sau 19 giờ rồi hẹn gọi lại trước hoặc đúng 18 giờ 40. Câu Việt trích ở dòng 254 còn cùng chỗ mơ hồ.",
+      "suggest_vi": "Có thể nói nếu khách báo dự kiến đến sau 19 giờ, nhân viên sẽ kiểm khả năng phục vụ ngay khi nhận tin. Giữ cùng ý ở bản dịch lời lễ tân."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 318,
+      "excerpt": "Lượt tắm được đặt lúc 20 giờ dưới tên Yamamoto",
+      "issue_vi": "‘Được đặt lúc 20 giờ’ có thể chỉ thời điểm thao tác đặt. S013 lượt 4 dùng 二十時から cho giờ bắt đầu lượt tắm, dưới tên Yamamoto.",
+      "suggest_vi": "Có thể viết ‘Lượt tắm bắt đầu lúc 20 giờ, đặt dưới tên Yamamoto’ để tách giờ sử dụng khỏi thời điểm đặt."
+    }
+  ]
+}

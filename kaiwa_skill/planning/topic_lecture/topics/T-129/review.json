@@ -1,0 +1,27 @@
+{
+  "code": "T-129",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "codex-ra-152 / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "51345ce1180ed938a5fa8588d6e281afae0dfcec85c6f8d603cc6a7d45314635",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, năm cụm sự kiện và phạm vi V10. Bài đi từ chọn xe, xác nhận hợp đồng và nhận xe đến gọi hỗ trợ, trả xe và đối chiếu phí. Phần gọi trên đường giữ điều kiện xe đã dừng.",
+    "q2": "Đã so chín mục và 19 cặp câu ngữ pháp với cấu trúc, lời giảng và ngữ cảnh V11. Cảnh 24 dùng までに cho hạn gửi chi tiết hoặc báo tiến độ của chi nhánh và まで cho thời gian khách chờ, cùng mốc 17 giờ hôm sau. Cách đặt mốc trong một bản dịch có thể rõ hơn.",
+    "q3": "Đã mở trang của Cơ quan Cảnh sát Quốc gia Nhật và Toyota Rent a Car, đối chiếu lưu ý với supports_vi. Nguồn NPA giới hạn hình thức dùng bằng nội địa nước ngoài kèm bản dịch đủ thẩm quyền cho các nước và vùng được chỉ định, trong đó không có Việt Nam. Yêu cầu mang giấy phép của mọi người dự định lái được ghi đúng phạm vi Toyota.",
+    "q4": "Đã đối chiếu 25 cảnh, bốn mối nối và 26 cặp câu trích theo cảnh với V11. Giữ đúng chi nhánh, loại và mốc chốt từng khoản, tình trạng vết xước, mốc đón hỗ trợ và các điều kiện gọi lại. Mốc 17 giờ 30 ở cảnh 21 chỉ áp dụng cho hợp đồng hiện tại và phí gia hạn còn phụ thuộc giờ đến thực tế. Cảnh 24 phân biệt đã trả xe với phí ETC còn đối chiếu.",
+    "q5": "Đã so sáu ý và năm cặp câu tổng kết với phần đã giảng. Câu Nhật lặp giữ cùng bản dịch. Đã đối chiếu SHA-256 của bài, V11, V13 và xác nhận 35 ví dụ phân biệt trong 50 cặp câu của bài có chỉ dẫn đúng lượt lời V11."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 129,
+      "excerpt": "Tôi rõ rồi. Tôi sẽ đợi tin từ chi nhánh đã trả xe đến 17 giờ ngày mai ạ.",
+      "issue_vi": "Mốc đến 17 giờ ngày mai đứng sau chi nhánh đã trả xe, nên quan hệ giữa mốc và hành động đợi chưa rõ ngay khi đọc phần minh họa まで.",
+      "suggest_vi": "Đưa mốc thời gian sát động từ chờ, chẳng hạn “Tôi rõ rồi. Tôi sẽ chờ đến 17 giờ ngày mai để nghe tin từ chi nhánh nơi tôi trả xe ạ.”"
+    }
+  ]
+}

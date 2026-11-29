@@ -205,6 +205,12 @@
 | T-120 | đạt | 0 | 0 | 0 |  |
 | T-121 | đạt | 0 | 1 | 0 |  |
 | T-122 | đạt | 0 | 1 | 0 |  |
+| T-123 | đạt | 0 | 1 | 0 |  |
+| T-124 | đạt | 0 | 1 | 0 |  |
+| T-126 | đạt | 0 | 1 | 0 |  |
+| T-127 | đạt | 0 | 2 | 0 |  |
+| T-128 | đạt | 0 | 2 | 0 |  |
+| T-129 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1554,6 +1560,44 @@ Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân v�
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 149):** Bản dịch giữ thứ tự nhưng làm mờ việc báo ngay khi đã chốt được lịch, là sắc thái 次第 mà mục này đang dạy. Câu lặp ở cảnh 19 cũng dùng cách dịch đó. Gợi ý: Ở cả hai chỗ, có thể dịch “Ngay khi chốt được lịch cho lần sau, anh báo giúp số người và giờ muốn kết thúc nhé.”
+
+## T-123
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 343):** Câu tóm tắt đúng trình tự, nhưng 'báo lại' dễ được hiểu là cập nhật cho khách đang chờ. Lượt cuối cho biết lễ tân chuyển thông tin tình huống cho quản lý trước khi quản lý ra gặp khách. Gợi ý: Có thể ghi 'Bạn sẽ báo tình hình cho quản lý trước. Sau đó quản lý sẽ ra gặp khách.'
+
+## T-124
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống:** Mô tả đúng người chuyển lời nhưng chưa nói nhân viên cửa Nam được nhờ ở cạnh người thứ hai, đúng chi tiết phân công của lượt 4 V11. Gợi ý: Có thể viết bạn vẫn ở phía Bắc và chuyển ngay lời trưởng ca nhờ nhân viên phía Nam ở cạnh người thứ hai.
+
+## T-126
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 59):** Bản dịch có thể được hiểu là 3.000 yên chỉ gồm tàu và bữa trưa. V11 xem đây là ngân sách tổng cho buổi đi, gồm cả phí hoạt động, tiền tàu và ăn trưa. Câu lặp ở cảnh 2 và tổng kết có cùng cách dịch. Gợi ý: Ghi rõ “Tớ muốn thử, nhưng nếu tổng chi lần này, tính cả tiền tàu và bữa trưa, không quá khoảng 3.000 yên thì vừa với tớ.”
+
+## T-127
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 116):** Câu Việt có thể gợi đây là hạn báo số người nói chung. Câu S012 đang nhắc lại hạn gọi để đổi số người của gói đặt trực tiếp. Gợi ý: Viết rõ đổi số người thì gọi chậm nhất 17 giờ hôm trước, rồi đồng bộ các lần lặp.
+- **Nên xem · Tình huống (dòng 306):** Cách nói trước khi tách có thể khiến người nghe tưởng việc tách đã chốt. Lượt Nhật nhắc đừng tự tách và nói với bố mẹ trước khi hai chị em quyết. Gợi ý: Nêu ý đừng tự tách ở đây, mình bàn với bố mẹ trước nhé và đồng bộ câu lặp trong mục 〜てから.
+
+## T-128
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 246):** ‘Lúc đó’ có thể được hiểu là đợi qua 19 giờ mới kiểm. S006 nói khách gọi lễ tân khi dự kiến đến muộn, và S010 cho thấy nhân viên kiểm ngay khi nhận tin dự kiến đến sau 19 giờ rồi hẹn gọi lại trước hoặc đúng 18 giờ 40. Câu Việt trích ở dòng 254 còn cùng chỗ mơ hồ. Gợi ý: Có thể nói nếu khách báo dự kiến đến sau 19 giờ, nhân viên sẽ kiểm khả năng phục vụ ngay khi nhận tin. Giữ cùng ý ở bản dịch lời lễ tân.
+- **Nên xem · Tình huống (dòng 318):** ‘Được đặt lúc 20 giờ’ có thể chỉ thời điểm thao tác đặt. S013 lượt 4 dùng 二十時から cho giờ bắt đầu lượt tắm, dưới tên Yamamoto. Gợi ý: Có thể viết ‘Lượt tắm bắt đầu lúc 20 giờ, đặt dưới tên Yamamoto’ để tách giờ sử dụng khỏi thời điểm đặt.
+
+## T-129
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 129):** Mốc đến 17 giờ ngày mai đứng sau chi nhánh đã trả xe, nên quan hệ giữa mốc và hành động đợi chưa rõ ngay khi đọc phần minh họa まで. Gợi ý: Đưa mốc thời gian sát động từ chờ, chẳng hạn “Tôi rõ rồi. Tôi sẽ chờ đến 17 giờ ngày mai để nghe tin từ chi nhánh nơi tôi trả xe ạ.”
 
 ## H-001
 

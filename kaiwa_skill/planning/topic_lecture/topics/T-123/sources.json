@@ -1,0 +1,495 @@
+{
+  "code": "T-123",
+  "stage_uid": "30c05b26-5871-550c-890c-87f254c63535",
+  "title": "Khách sạn: đón khách và xử lý yêu cầu lưu trú",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-123/dialogues.json",
+    "v11_sha256": "b1f6bb1141f2e6fa4da208a4ce804c19773a457c71483b6e0d19924dc2159df4",
+    "v13": "kaiwa_skill/planning/v13/stages/T-123/shadowing.json",
+    "v13_sha256": "1b057ae6883834f9c1bad9b01f9e21419dde2554cb3d430b8cc59c73ce36f1a9",
+    "bai_giang_sha256": "a1a9679ca5c71507b0105a31ca869530eed191eb4569a64e297a8fe5551d6bda"
+  },
+  "examples": [
+    {
+      "ja": "いらっしゃいませ。ご予約のお名前をフルネームでお願いできますか。",
+      "vi": "Xin chào quý khách. Anh cho tôi xin họ tên đầy đủ trên đơn đặt phòng được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e45c1fec-07d6-5e55-b67c-6466f54acb44",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "似たお名前のご予約が別の日にもございます。念のため、メールにあるチェックインの日付を教えていただけますか。",
+      "vi": "Có đơn tên gần giống ở một ngày khác ạ. Để chắc chắn, anh cho tôi biết ngày nhận phòng ghi trong email nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5ea5f3a7-204c-5489-a15e-2fce03afc082",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。画面の予約番号も拝見してよろしいでしょうか。",
+      "vi": "Cảm ơn anh. Tôi xem cả mã đặt phòng đang hiện trên màn hình được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5ea5f3a7-204c-5489-a15e-2fce03afc082",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "港側のツインに空きがございます。ただ、今のご予約と料金が異なりますので、先に差額をご説明してもよろしいですか。",
+      "vi": "Chúng tôi còn phòng twin hướng cảng ạ. Giá khác với đặt phòng hiện tại, tôi giải thích phần chênh trước được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "33151d43-d7e5-51f2-8778-d220e853b7c2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お部屋は禁煙のツインで、チェックインは十五時からです。",
+      "vi": "Phòng của anh là phòng twin không hút thuốc. Bắt đầu nhận phòng từ 15 giờ ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e65ba675-bbf0-5da1-85a8-0f5c3505878d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、ベッドは二台です。お帰りの日は十一時までにチェックアウトをお願いいたします。",
+      "vi": "Vâng, phòng có hai giường. Ngày rời khách sạn, anh trả phòng chậm nhất lúc 11 giờ giúp tôi ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e65ba675-bbf0-5da1-85a8-0f5c3505878d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十八時四十分までに、私からお部屋へお電話します。その時点で確認できたことをお伝えします。",
+      "vi": "Chậm nhất lúc 18 giờ 40, tôi sẽ gọi vào phòng anh và báo những gì đã xác nhận được ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6030febe-8c75-53ab-b59b-aaf52ef3cfdc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "申し訳ございません。禁煙のシングルは二泊続けてお取りできませんが、禁煙のダブルなら二泊続けて空いています。",
+      "vi": "Xin lỗi anh, chúng tôi không xếp được phòng đơn không hút thuốc liền hai đêm. Phòng double không hút thuốc thì còn trống liền hai đêm ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a29ff2f8-7403-5470-906a-e5606788b523",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "禁煙のシングルは、今夜一泊でしたらご用意できます。明日の夜は満室です。今夜一泊は税込み八千二百円ですが、一泊だけでもよろしいですか。",
+      "vi": "Nếu ở một đêm tối nay thì chúng tôi có phòng đơn không hút thuốc. Tối mai đã kín. Riêng một đêm tối nay là 8.200 yên đã gồm thuế. Anh lấy một đêm có được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "380187eb-61c7-5739-847d-f2dd4ca57c9a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知いたしました。三〇二号室に枕を一つお持ちします。係の者がお部屋をノックいたしますね。",
+      "vi": "Vâng. Chúng tôi sẽ mang một chiếc gối lên phòng 302. Nhân viên sẽ gõ cửa phòng anh ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3b00966e-d022-570c-b51f-a23b682310b4",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知いたしました。飲み物の伝票をレストランに確認いたします。",
+      "vi": "Tôi hiểu rồi ạ. Tôi sẽ hỏi nhà hàng và đối chiếu phiếu đồ uống.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9f37f628-b895-5437-9fa3-67bd1199a4b8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今夜から二泊、禁煙のシングルですね。続けてお取りできるか確認いたします。",
+      "vi": "Hai đêm từ tối nay, phòng đơn không hút thuốc ạ. Tôi xem có thể xếp phòng liền hai đêm không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2dfe581b-6d77-51a9-a4c4-61295222c0f5",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十九時より前に担当が伺えるか調べています。時間が合わない場合に備えて、別のお部屋の空きも確認いたします。",
+      "vi": "Tôi đang kiểm tra xem nhân viên kỹ thuật có lên trước 19 giờ được không. Tôi cũng sẽ xem còn phòng khác không để có phương án nếu kỹ thuật không lên kịp ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6030febe-8c75-53ab-b59b-aaf52ef3cfdc",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "左へ進むと「朝食会場」の札が見えます。その札の下のガラス扉です。",
+      "vi": "Anh đi về bên trái sẽ thấy biển 朝食会場, tức phòng ăn sáng. Cửa kính ở ngay dưới biển đó ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c9121fd5-0271-519c-bbc9-8e971a0402d3",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。フロントでお名前と五〇六号室にお泊まりだったことをお伝えください。傘の特徴を確認してからお渡しします。",
+      "vi": "Vâng. Tại lễ tân, anh cho biết tên và đã ở phòng 506. Chúng tôi đối chiếu đặc điểm ô rồi giao lại ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8d956945-f70d-5453-885d-b681e3980c2a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お部屋番号とご注文の記録を照らし合わせます。お支払いは確認が取れるまでお待ちください。",
+      "vi": "Tôi sẽ đối chiếu số phòng và thông tin gọi món. Anh khoan thanh toán cho đến khi có kết quả ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9f37f628-b895-5437-9fa3-67bd1199a4b8",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "空調の不具合でご迷惑をおかけして申し訳ありません。今、お部屋でお待ちいただけそうですか。暑さはどの程度でしょうか。",
+      "vi": "Chúng tôi xin lỗi vì trục trặc điều hòa gây bất tiện cho anh. Giờ anh có thể chờ trong phòng một lúc được không ạ? Trong phòng nóng đến mức nào ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d9cec75c-ccc6-54e6-a8fc-c8b40b760875",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お待たせしました。お飲み物の六百円は別のお部屋の分と分かり、取り消しました。ご迷惑をおかけして申し訳ありません。",
+      "vi": "Cảm ơn anh đã chờ. Khoản đồ uống 600 yên là của phòng khác nên chúng tôi đã xóa. Xin lỗi vì đã làm phiền anh ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "31b427ae-cb74-5866-a64c-efe7651c45e9",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お部屋はまだ清掃中で、チェックインは十五時からです。ロビーでお待ちになるか、先にお荷物をお預けになりますか。",
+      "vi": "Phòng vẫn đang dọn và từ 15 giờ mới nhận phòng. Anh muốn chờ ở sảnh hay gửi hành lý trước ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "101905cd-2510-59aa-8d61-7db651bae9af",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お一人様でよろしいでしょうか。何泊で、どのお部屋をご希望ですか。",
+      "vi": "Anh ở một người phải không ạ? Anh muốn ở mấy đêm và loại phòng nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2dfe581b-6d77-51a9-a4c4-61295222c0f5",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お名前が載っていないときは、そのまま鍵をお渡しせず、もう一度ご相談していいですか。",
+      "vi": "Nếu không có tên, em chưa giao chìa khóa và quay lại hỏi anh được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aefbc016-f733-5c51-aef0-3a5e04293b36",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "どの時間なら、設備の担当がお部屋に伺ってもよろしいですか。",
+      "vi": "Nhân viên kỹ thuật có thể lên phòng anh vào lúc nào thì tiện ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d9cec75c-ccc6-54e6-a8fc-c8b40b760875",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今回は同じタイプですので追加料金はございません。点検をお待ちになるか、お移りになるか、いかがなさいますか。",
+      "vi": "Lần này cùng loại phòng nên không tính thêm ạ. Anh muốn chờ kiểm điều hòa hay chuyển phòng?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "31198b4e-bba9-5ee3-9e69-d03c10661ed7",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二階です。ロビーの青い案内板の横にあるエレベーターで、二階にお上がりください。",
+      "vi": "Ở tầng hai ạ. Anh đi thang máy cạnh bảng chỉ dẫn màu xanh ở sảnh lên tầng hai.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c9121fd5-0271-519c-bbc9-8e971a0402d3",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "エレベーターは合っています。朝食会場は三階ではなく二階です。ボタンの「２」を押してください。",
+      "vi": "Anh đi đúng thang rồi ạ. Phòng ăn ở tầng hai, không phải tầng ba. Anh bấm nút số 2 nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f8b57876-cc34-56ba-86d4-e26b6aed2ca5",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それでしたら、桜木町と新港地区を結ぶ汽車道はいかがですか。時間に合わせて途中で引き返せます。",
+      "vi": "Vậy anh thử đường dạo Kishamichi nối Sakuragicho với khu Shinko nhé. Anh có thể quay lại giữa đường tùy thời gian.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ca7e5f77-633b-5a33-99ab-af5976bf284e",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "展示によって最終入場が違うことがあります。今日の時間は、こちらではまだ確認できておりません。",
+      "vi": "Giờ vào cuối có thể khác tùy triển lãm. Quầy chúng tôi chưa xác nhận được giờ hôm nay ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0cdac350-aedf-5212-8638-fbc2e61bdd59",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お部屋代はお支払い済みです。追加の明細には、ご朝食が千八百円、お飲み物が六百円とございます。",
+      "vi": "Tiền phòng anh đã thanh toán rồi. Phiếu phát sinh có bữa sáng 1.800 yên và đồ uống 600 yên ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0a37559a-5db4-5182-852c-461b3bd05d4f",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ご朝食代だけで、合計千八百円です。訂正した明細もこちらにございます。",
+      "vi": "Chỉ còn tiền bữa sáng, tổng cộng 1.800 yên. Phiếu đã sửa ở đây ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "31b427ae-cb74-5866-a64c-efe7651c45e9",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。お部屋とお預かり品を確認して、フロントから折り返します。ご連絡先をお願いできますか。",
+      "vi": "Cảm ơn anh. Chúng tôi sẽ kiểm phòng và đồ đang giữ, rồi lễ tân gọi lại. Anh cho xin số liên lạc được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fb13581c-37e7-566d-b95e-6417740606db",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "どの点がご希望と違いましたか。ベッドの数でしょうか、それとも眺めでしょうか。",
+      "vi": "Điểm nào khác với mong muốn của anh ạ? Số giường hay tầm nhìn từ phòng?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "38c66c69-4631-5349-b686-527eca4fb0f2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "写真には「港側ツイン」とございますが、確認画面のご予約は「スタンダードツイン」になっています。",
+      "vi": "Ảnh ghi “twin hướng cảng”, còn đơn trên màn hình xác nhận ghi “twin tiêu chuẩn” ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "906c29b2-3b5f-5bde-920c-aef4a92ddcd9",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今夜一泊分で、一部屋につき税込み二千円の追加です。ご了承いただければ、今からお移りいただけます。",
+      "vi": "Cho một đêm tối nay, mỗi phòng thêm 2.000 yên đã gồm thuế. Nếu anh đồng ý, anh có thể chuyển ngay ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "33151d43-d7e5-51f2-8778-d220e853b7c2",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "かしこまりました。お部屋は今のままで、変更の手続きはいたしません。予約の表示について、責任者をお呼びしてもよろしいでしょうか。",
+      "vi": "Tôi hiểu rồi. Anh vẫn giữ phòng hiện tại, tôi sẽ không làm thủ tục đổi. Tôi mời quản lý đến trao đổi về phần hiển thị đặt phòng được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "59bd7d71-f8cf-5470-824d-e08420977806",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜をお願いできますか và 〜ていただけますか khi cần khách cho thông tin",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜てもよろしいですか để xin phép trước khi làm",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "〜から và 〜までに để đọc giờ bắt đầu và hạn chót",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5_から〜まで_v01.md"
+    },
+    {
+      "heading": "〜なら và 〜でしたら khi nêu phương án còn có thể đáp ứng",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "承知いたしました và cách nói việc mình sẽ làm",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N4_CáchsửdụngKhiêmNhườngNgữtrongTiếngNhật_v01.md"
+    },
+    {
+      "heading": "〜かを確認します khi cần kiểm một điều cụ thể",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜と để chỉ mốc khách sẽ thấy trên đường",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N5_Trợtừと_v01.md"
+    },
+    {
+      "heading": "〜てから để nói thứ tự đối chiếu và giao lại",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5_てから〜_v01.md"
+    },
+    {
+      "heading": "ご迷惑をおかけして申し訳ありません khi xin lỗi vì sự bất tiện",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Giờ nhận, trả phòng và nơi gửi hành lý",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.apahotel.com/resort/yokohama/faq/",
+          "title": "よくあるご質問｜アパホテル＆リゾート〈横浜ベイタワー〉",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 宿泊・客室について nêu giờ nhận thường, hạng thành viên có giờ khác, giờ trả thường và ngoại lệ theo gói. Cơ sở này nhận hành lý tại quầy thông tin tầng một vào ngày nhận hoặc trả phòng và liệt kê các nhóm đồ không nhận, gồm đồ quý."
+        }
+      ]
+    },
+    {
+      "point": "Số giường và hướng nhìn",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.apahotel.com/resort/yokohama/guestroom/",
+          "title": "客室・部屋｜アパホテル＆リゾート〈横浜ベイタワー〉",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Bảng スタンダードツインルーム liệt kê cùng loại twin tiêu chuẩn với nhiều lựa chọn trong cột 眺望, gồm không có tầm nhìn, hướng Bay Bridge và hướng Minato Mirai."
+        },
+        {
+          "url": "https://www.toyoko-inn.com/eng/feature/room/",
+          "title": "Rooms & Services｜Toyoko Inn",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục Room Types liệt kê Twin Room có hai giường, Double Room có một giường, và sức chứa twin thay đổi theo khách sạn. Dùng để kiểm cách gọi số giường, không gán điều kiện Toyoko Inn cho khách sạn giả định."
+        }
+      ]
+    },
+    {
+      "point": "Giờ của triển lãm hoặc sự kiện",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.yokohama-akarenga.jp/faq/",
+          "title": "よくあるご質問｜横浜赤レンガ倉庫",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Câu hỏi giờ mở cửa ghi giờ của hội trường và không gian ở tòa số 1 khác theo sự kiện, hướng dẫn xem trang tương ứng. Bài nhắc hỏi mốc vào cuối theo từng sự kiện, không nêu giờ chung."
+        },
+        {
+          "url": "https://www.welcome.city.yokohama.jp/tic/",
+          "title": "横浜市内の観光案内所｜横浜市観光情報サイト",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Giới thiệu chức năng cung cấp thông tin sự kiện, điểm tham quan và bản đồ. Mục 桜木町駅観光案内所 ghi địa điểm đối diện cổng soát vé nam ga JR Sakuragicho."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Đoạn mở và lời bình xưng mình là giọng nhân vật biên tập.",
+    "Đã đối chiếu 25 cảnh, 119 lượt V11 và 13 cạnh V10 qua sáu sự kiện. S006–S007 là hai nhánh riêng từ S005. S011 hẹn gọi chậm nhất 18:40, S012 báo kỹ thuật 18:50 hoặc chuyển 512 cùng loại trong lần đó. S018 giữ chưa thu, S019 đã xác minh và xóa đúng khoản 600 yên. S023 và S024 rẽ độc lập từ S022, S025 nối S024 khi khách đã từ chối phụ thu.",
+    "Theo manifest catalog27, đã đọc B05 chương 5 các đoạn ngày/số đêm/hạng phòng, lễ tân, chỉ đường, điều hòa, đổi phòng và B05 chương 8 mục đồ bỏ quên. Đối chiếu sj-trung-31 lesson/practice, trực tiếp dùng 承知いたしました và ご迷惑をおかけして申し訳ありません trong ngữ cảnh hiện hành. Practice S014 về giao nhầm đồ, còn V11 S014 là đường tới phòng ăn nên dùng cảnh hiện hành.",
+    "Địa danh thật S015 kiểm ở trang 汽車道 của Thành phố Yokohama ngày 2026-11-29, https://www.city.yokohama.lg.jp/kanko-bunka/minato/taikan/zentai/kisyamiti.html. Trang nêu tuyến đi dạo nối Sakuragicho và khu Shinko. Giờ, tiền, phòng, cách giữ hành lý, cách trao lại ô và lộ trình trong tòa nhà thuộc khách sạn giả định.",
+    "Giữ ba cảnh báo văn phong cho chữ ‘chìa khóa’. Hai lần ở S008 và một lần ở S012 đều chỉ vật thật trong cảnh, trong đó một lần thuộc bản dịch V11 nguyên văn."
+  ]
+}

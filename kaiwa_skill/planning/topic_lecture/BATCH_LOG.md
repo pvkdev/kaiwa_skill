@@ -1403,3 +1403,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 35 `a767ba47`.
+
+## Mốc lấp slot 36 · 2026-11-29 23:22 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-123 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-153. Đọc kiểm của root thuong. Tổng quan giữ đúng vai lễ tân, tách đặt phòng qua điện thoại và biểu mẫu. Đối chiếu các cảnh trùng tên, phòng thay, mốc chỉ đường, phí 600 yên và trình quản lý với V11. Ba ghi chú giới hạn theo từng cơ sở/gói/sự kiện, không đánh đồng quy định ở Nhật.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-124 · codex-ra-144 · approved.
+  - Worker codex-viet-trung-156. Đọc kiểm của root thuong. Đọc tổng quan, hai lưu ý, sáu cảnh. Giữ hai vị trí, 119 là gọi trợ giúp, 17:30 chỉ kỹ thuật tới và các mốc gọi lại đúng. NPA xác nhận nơi nhặt trong cơ sở giao quản lý, FDMA nêu địa chỉ hoặc mốc gần.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-126 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Tổng quan khoanh đúng nhóm bạn cuối tuần, có đổi cách nói khi gọi quán. Đối chiếu kế hoạch ban ngày, số người mua đồ, dừng nghỉ, gọi trà và lịch Chủ Nhật với V11. Ba lưu ý về sấm, đổi đặt bàn và mời đồ uống đều đúng phạm vi của nguồn trực tiếp.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-127 · codex-ra-147 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về ưu tiên, ngân sách, chỉ đặt phòng, chọn nơi nghỉ thay lúc điểm đóng, và lưu hạn/mã. Lưu ý giữ điều kiện theo kênh/gói và loại vé, nhờ reviewer mở đúng ba đường dẫn và mốc tại ga lên.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-128 · codex-ra-138 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. 15 cảnh, 3 cụm V10, 10 mối nối, 9 mẫu, 57 cặp, 35 dòng Nhật V11, 4 vi_note, 3 lưu ý từ 4 nguồn chính thức, check 0 lỗi. Giữ 13 cảnh báo vì khóa phòng được dùng theo nghĩa đen. Root đọc tổng quan, lưu ý và cảnh 1/5/8/11/15. Phân biệt giờ nhận và trả phòng, giờ bữa tối, yêu cầu thử sưởi và xử lý quên đồ. Cảnh đổi phòng và trả phòng có chìa khóa vật lý, đúng ngữ cảnh.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-129 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. 25 cảnh, 5 cụm, 4 mối nối, 9 mẫu, 50 cặp, 35 lượt V11, 0 câu Nhật mới, vi_note まで/までに, lưu ý Cảnh sát Nhật và Toyota Rent a Car, check 0 cảnh báo. Rà đạt 0 lệch, 1 nên xem đặt hạn 17 giờ cạnh động từ chờ trong mẫu まで. Root đọc tổng quan, lưu ý và cảnh 1/7/13/19/25. Các điều kiện thuê xe, giấy tờ của từng người lái, hạn trả và gọi lại, số tiền ETC và hẹn cập nhật được tách rõ. Rà kiểm đủ 25 cảnh, 4 nối, phân biệt phạm vi chính sách NPA và yêu cầu riêng của Toyota.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
