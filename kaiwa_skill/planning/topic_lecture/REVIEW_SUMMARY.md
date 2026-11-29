@@ -174,6 +174,12 @@
 | T-089 | đạt | 0 | 1 | 0 |  |
 | T-090 | đạt | 0 | 2 | 0 |  |
 | T-091 | đạt | 0 | 1 | 0 |  |
+| T-092 | đạt | 0 | 1 | 0 |  |
+| T-093 | đạt | 0 | 2 | 0 |  |
+| T-094 | đạt | 0 | 0 | 0 |  |
+| T-095 | đạt | 0 | 0 | 0 |  |
+| T-096 | đạt | 0 | 0 | 0 |  |
+| T-097 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1327,6 +1333,43 @@ Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân v�
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 37):** Cụm “có thể giữ” dễ khiến người học hiểu だ tùy ý ngay cả khi danh từ hoặc tính từ đuôi な là vị ngữ của một mệnh đề khẳng định hiện tại đầy đủ. Câu kế tiếp đã phân biệt danh từ dùng như nhãn, nhưng hai ví dụ trong mục chỉ minh họa vị ngữ động từ. Gợi ý: Viết rõ dạng thông thường với vị ngữ danh từ hoặc tính từ đuôi な trong mệnh đề đầy đủ là だ＋ということ. Giữ ví dụ danh từ dùng như nhãn ở câu riêng.
+
+## T-092
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 179):** Câu trích và bản dịch ở dưới đúng với lời nhân viên. Trong phần mô tả, ‘dùng cùng mã’ chưa làm nổi sự khác biệt giữa lượt khách hỏi có trình mã như ở quầy cũ được không và lượt nhân viên dặn đọc mã, nói mình đến nhận thiết bị. Gợi ý: Có thể ghi rõ khách hỏi về trình cùng mã đặt; sau đó nhân viên dặn đọc mã và nêu mục đích tại quầy Tổng hợp.
+
+## T-093
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** Phần giải thích có thể khiến người đọc hiểu là bên kế hoạch chưa chốt bất kỳ ngày mở đăng ký nào. Cảnh 12 chỉ cho khách biết thời điểm dự kiến phát hướng dẫn và làm rõ chưa có xác nhận rằng có thể đăng ký từ tháng sau. Gợi ý: Viết sát câu Nhật và bản dịch ví dụ hơn, chẳng hạn “xác nhận lại rằng chưa có thông tin chốt việc đăng ký sẽ mở từ tháng sau”.
+- **Nên xem · Tình huống (dòng 257):** Nội dung đúng lượt 2. Cụm “sẽ báo rằng” bỏ ngỏ người nhận lời báo và làm nhịp mô tả nghe như lần cập nhật kế tiếp của Sakurai. Ngữ cảnh V11 cho biết Inoue chuyển tình trạng này cho người phụ trách nhận hàng. Gợi ý: Có thể ghi “Chị Inoue nói sẽ báo người phụ trách nhận hàng rằng vẫn chưa chốt được ngày nhận đủ 20 thùng một lượt.”
+
+## T-094
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-095
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-096
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-097
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 19):** すぐ見つかって nói Mori tìm thấy mã ngay. ‘Mã hiện ra ngay’ dễ nghe như nhận xét về mức phản hồi của màn hình. Chỗ này đang dạy cách gắn cảm nhận dễ dùng với việc người thử đã làm. Gợi ý: Có thể viết ‘Mori tìm thấy mã đơn ngay nên thấy phần đó dễ dùng.’
 
 ## H-001
 

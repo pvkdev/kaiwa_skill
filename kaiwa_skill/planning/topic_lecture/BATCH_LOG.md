@@ -1247,3 +1247,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 30 `28cd16b8`.
+
+## Mốc lấp slot 31 · 2026-11-29 22:38 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-092 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về ngày thuê, hai mức giá mỗi giờ, quầy thay thế, chưa xác nhận việc mở loa, báo hai chi tiết trước khi nối. Lưu ý riêng bỏ do cơ sở giả định. Nhờ rà xem cách nói đọc/trình mã ở cảnh 6 giữ đúng hai lượt và sắc thái báo điều chưa chắc.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-093 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về hỏi khách đến, phân mục đích bữa tối, chỉ nhận bữa trưa đến 13 giờ, hẹn kiểm phạm vi công bố, báo số đã có và điều kiện giao. Không cần lưu ý riêng vì quy trình/mốc thuộc cảnh. Cảnh 15 có cụm 'Chị Inoue sẽ báo rằng' hơi gãy khi toàn đoạn tường thuật hiện tại, nhờ reviewer xem diễn đạt cùng nghĩa.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-094 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 9 nhánh, 8 mẫu, 54 cặp, 34 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Phân người trình bày/chủ trì/kho/duyệt, đợt thử ba khách cũ, mười phút và đủ mục để duyệt 14:30 trước chia sẻ 15:00.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-095 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 8 nhánh, 9 mẫu, 52 cặp, 33 lượt V11, 0 câu mới/cảnh báo. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống và cảnh 1/5/8/11/15. Giữ năm phút tính hỏi, số 60/40 cho mười đơn, hai nhóm 18.000 chưa thuế/cài đặt, đề nghị thử thêm một nhóm.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-096 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về 40 được hỏi/24 trả lời, phân nhóm hỗ trợ, B còn điều kiện nhân lực, hỏi riêng nhóm cũ và thử quy mô ba công ty trước khi mở rộng. Không có lưu ý riêng vì số liệu thuộc cuộc họp giả định.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-097 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 9 nhánh, 9 mẫu, 36 cặp, 25 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Không lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Tách mẫu thử và hệ thống kho, quan sát và lời kể, giữ ba người, sáng thứ Năm/thứ Sáu và hai tiêu chí.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
