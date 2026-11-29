@@ -1,0 +1,385 @@
+{
+  "code": "S-049",
+  "stage_uid": "ab1e1d2e-4c1e-5ca4-8ee3-8f570ee5549e",
+  "title": "Nói về sức khỏe & đi bệnh viện",
+  "level": "Sơ",
+  "skill": "kaiwa-topic-lecture",
+  "status": "draft_self_reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/S-049/dialogues.json",
+    "v11_sha256": "5a2becaa523390163ddcf8c80cb107c3a544f0d3983ddd01f03c508d64c6dc0e",
+    "v13": "kaiwa_skill/planning/v13/stages/S-049/shadowing.json",
+    "v13_sha256": "2c2266033327ad0e47952fd4aa5038e52c172a133ab1338148b6d7b713545c97",
+    "bai_giang_sha256": "25c1cd1792c56f964ce6109a54743d93ae24d0259d81f01d8c073bdd76b4706e"
+  },
+  "examples": [
+    {
+      "ja": "昨日から熱があります。",
+      "vi": "Từ hôm qua tôi bị sốt.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f2516f08-c7b5-5e99-a97b-07d1dcf3d75a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日の夜から、お腹の右側が痛いです。",
+      "vi": "Từ tối qua tôi đau bên phải bụng ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9207ac27-7cfa-57cd-b157-6f1aea48e397",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日から熱があります。今日はそちらで診てもらえますか。",
+      "vi": "Từ hôm qua tôi bị sốt. Hôm nay phòng khám có tiếp nhận trường hợp như tôi không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f2516f08-c7b5-5e99-a97b-07d1dcf3d75a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "歩くと痛みます。",
+      "vi": "Đi lại thì tôi thấy đau.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9207ac27-7cfa-57cd-b157-6f1aea48e397",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "食べると、吐きそうになります。",
+      "vi": "Cứ ăn vào là tôi thấy buồn nôn ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c945c7a7-a99d-507c-8f1c-32d8adc6cfa3",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "簡単な言葉で教えてください。",
+      "vi": "Bác sĩ giải thích bằng từ dễ hiểu giúp tôi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e39b7b35-eb9a-5847-9b6e-6740c13e5542",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "指で場所を教えてください。",
+      "vi": "Bạn chỉ chỗ đau bằng ngón tay giúp tôi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9207ac27-7cfa-57cd-b157-6f1aea48e397",
+        "turn": 2
+      },
+      "source_vi": "Bên phải ạ. Bạn chỉ vị trí đau giúp tôi.",
+      "vi_note": "Trích chỉ dẫn của bác sĩ và thể hiện rõ 指で, tức dùng ngón tay để chỉ chỗ đau."
+    },
+    {
+      "ja": "明日もお腹の痛みがよくならなかったら、いつ連絡すればいいですか。",
+      "vi": "Nếu ngày mai vẫn chưa đỡ đau bụng, tôi nên liên hệ lúc nào ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb272fd4-964e-5c64-a830-97c98a184450",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いつ電話すればいいですか。",
+      "vi": "Tôi cần gọi khi nào ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9e886675-7a34-5c19-9340-e85cfc2b095b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "後で予約の電話をしてもいいですか。",
+      "vi": "Tôi gọi đặt lịch sau được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2e1dd2e7-b90a-5b80-9c61-060c93498755",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あおい医療センターの代表電話にかけて、予約のことを聞くんですね。",
+      "vi": "Vậy tôi gọi số tổng đài của Trung tâm Y tế Aoi để hỏi chuyện đặt lịch, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "17c25138-5c8f-5d0c-af81-4ded6ce90d23",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今は、歩くときの痛みが前より弱くなりました。",
+      "vi": "Giờ khi đi lại, tôi đỡ đau hơn trước ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bd005ef3-0055-54dc-9b54-9e1047578420",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いちばん早い時間はいつですか。今日診てもらえるところも探せますか。",
+      "vi": "Sớm nhất thì khi nào còn lịch ạ? Tôi có thể tìm nơi khám được trong hôm nay không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6fccf7ed-b499-55dd-81ad-f608958d9569",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "診察の受付はどこですか。",
+      "vi": "Quầy tiếp nhận khám bệnh ở đâu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "62e71a2c-4254-595e-89f3-45c194e6277c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "午後三時に予約したリンです。間に合いそうにないのですが、時間を変えられますか。",
+      "vi": "Tôi là Linh, có lịch lúc 3 giờ chiều. Có lẽ tôi không đến kịp. Tôi đổi giờ được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6d21bb55-02ed-5f10-a1d8-f33cb09fd568",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "歩くと、立ち止まりたくなるくらい痛いです。座ると少し楽です。",
+      "vi": "Khi đi lại thì tôi đau đến mức muốn dừng lại. Ngồi xuống thì đỡ một chút ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7fd9e227-8b8e-56cf-9fa3-7a868f7fefa7",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、昨日の夜からです。",
+      "vi": "Không, từ tối qua ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5626d12-ed15-5155-9b2c-68e4eade5ff3",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません。「検査」って何ですか。簡単な言葉で教えてください。",
+      "vi": "Xin lỗi bác sĩ, “kiểm tra” ở đây là làm gì ạ? Bác sĩ giải thích bằng từ dễ hiểu giúp tôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e39b7b35-eb9a-5847-9b6e-6740c13e5542",
+        "turn": 1
+      },
+      "source_vi": "Xin lỗi bác sĩ, “kensa” là làm gì ạ? Bác sĩ giải thích bằng từ dễ hiểu giúp tôi.",
+      "vi_note": "Dịch 検査 thành “kiểm tra” thay cho phiên âm và thêm “ở đây” để giữ ý hỏi từ vừa nghe trong buổi khám."
+    },
+    {
+      "ja": "同じ痛みが明日も続いたら、診療時間にここへ電話してください。急に激しく痛くなったら、救急車を呼んでください。",
+      "vi": "Nếu ngày mai vẫn đau như hôm nay, chị gọi phòng khám trong giờ khám. Nếu đột ngột đau dữ dội, chị gọi xe cấp cứu nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb272fd4-964e-5c64-a830-97c98a184450",
+        "turn": 2
+      },
+      "source_vi": "Nếu ngày mai vẫn đau như hôm nay, chị gọi phòng khám trong giờ làm việc. Nếu đột ngột đau dữ dội, chị gọi xe cấp cứu nhé.",
+      "vi_note": "Dịch 診療時間 là “giờ khám” để giữ đúng mốc trong lời dặn của bác sĩ."
+    },
+    {
+      "ja": "次に来る日は、まだ決められません。後で予約の電話をしてもいいですか。",
+      "vi": "Tôi chưa chọn được ngày tái khám. Tôi gọi đặt lịch sau được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2e1dd2e7-b90a-5b80-9c61-060c93498755",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "検査は、体のことを調べるんですね。何をするか先に聞いてもいいですか。",
+      "vi": "Vậy là kiểm tra tình trạng cơ thể, đúng không ạ? Tôi có thể hỏi trước xem bác sĩ sẽ kiểm tra những gì không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb10aaa1-abc3-5afd-bd11-b0a55793cc9f",
+        "turn": 1
+      },
+      "source_vi": "Vậy “kensa” là kiểm tra tình trạng cơ thể. Tôi có thể nghe trước sẽ kiểm tra những gì không ạ?",
+      "vi_note": "Bỏ phiên âm, thể hiện rõ lời nhắc lại ở đuôi んですね bằng “đúng không ạ?” và làm rõ 聞いて là hỏi bác sĩ về nội dung trước khi làm kiểm tra."
+    },
+    {
+      "ja": "診察後の紙に「再連絡」とあります。いつ電話すればいいですか。",
+      "vi": "Tờ dặn sau khám ghi “liên hệ lại”. Tôi cần gọi khi nào ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9e886675-7a34-5c19-9340-e85cfc2b095b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "何時ごろ連絡をいただけますか。",
+      "vi": "Khoảng mấy giờ tôi sẽ nhận được tin ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "338725d9-c0d9-584f-82ce-1a9df05c11f1",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の午後五時までに、この番号にお電話します。",
+      "vi": "Tôi sẽ gọi cho chị vào số này chậm nhất 5 giờ chiều nay ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "338725d9-c0d9-584f-82ce-1a9df05c11f1",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前にお腹が痛くて来ました。今は、歩くときの痛みが前より弱くなりました。",
+      "vi": "Lần trước tôi đến vì đau bụng. Giờ khi đi lại, tôi đỡ đau hơn trước ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bd005ef3-0055-54dc-9b54-9e1047578420",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その名前をもう一度お願いします。予約はどうしますか。",
+      "vi": "Xin nhắc lại tên nơi đó ạ. Tôi đặt lịch thế nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "17c25138-5c8f-5d0c-af81-4ded6ce90d23",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜から và 〜が痛いです để nói lúc bắt đầu và chỗ đau",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_から〜まで_v01.md"
+    },
+    {
+      "heading": "〜てもらえますか để nhờ người khác làm giúp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md"
+    },
+    {
+      "heading": "〜と để kể lúc nào triệu chứng xuất hiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てください để nhờ nói rõ và nghe ra lời chỉ dẫn",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てください_v01.md"
+    },
+    {
+      "heading": "〜たら và 〜ばいいですか để hỏi bước tiếp theo",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md ; N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜てもいいですか để xin phép",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "〜んですね để nhắc lại điều vừa hiểu",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_んです_v01.md"
+    },
+    {
+      "heading": "前より và 〜くなりました để báo tình trạng đã thay đổi",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_のほうが〜より〜_v01.md ; N5/N5_なります_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Khi cần tìm một nơi khác đang khám",
+      "basis": "official",
+      "scope": "Cơ sở y tế trong hệ thống 医療情報ネット ở Nhật Bản. Dùng kết quả tra cứu để tìm đầu mối gọi; hỏi trực tiếp nơi đó về tiếp nhận triệu chứng và lịch hẹn.",
+      "sources": [
+        {
+          "url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2320/initialize",
+          "title": "厚生労働省 医療情報ネット（ナビイ） 現在診療中の医療機関",
+          "checked_on": "2026-11-29"
+        },
+        {
+          "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/nabii.html",
+          "title": "厚生労働省 医療情報ネット（ナビイ）の使い方",
+          "checked_on": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "point": "Khi nghe bác sĩ dặn về cấp cứu",
+      "basis": "official",
+      "scope": "Tại Nhật Bản, đau bụng dữ dội đột ngột ở người lớn thuộc các dấu hiệu cần gọi xe cấp cứu theo hướng dẫn của 消防庁. Mốc ngày mai và giờ liên hệ phòng khám chỉ là lời dặn trong tình huống.",
+      "sources": [
+        {
+          "url": "https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_english.pdf",
+          "title": "総務省消防庁 救急車利用ガイド (bản tiếng Anh)",
+          "checked_on": "2026-11-29",
+          "locator": "Bìa (số 119) và mục Adult / Stomach, trang in 4 (đau bụng dữ dội đột ngột)"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở bài dùng ngôi mình của người kể hư cấu, theo giọng một người Việt sống ở Nhật.",
+    "Mẫu V辞書形＋と đối chiếu bài 23 tại kaiwa_skill/reference/grammar/MINNA_01_50_GRAMMAR.md; trường bunpou_ref dành cho tên file nguồn bunpou."
+  ]
+}
