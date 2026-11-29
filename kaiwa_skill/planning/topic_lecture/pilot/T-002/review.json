@@ -2,53 +2,98 @@
   "code": "T-002",
   "skill": "kaiwa-topic-lecture-review",
   "reviewed_on": "2026-11-29",
-  "reviewer": "Claude Opus 5.5 (Cowork)",
-  "independence": "cùng phiên với người viết",
-  "bai_giang_sha256": "9db78fff5ec1ffd4593d9b07ec76273f2b8bcf299ec0c2c072595d2a2fb20f83",
+  "reviewer": "GPT-6.2 Sol (Codex, reasoning high)",
+  "independence": "khác phiên với người viết",
+  "bai_giang_sha256": "a2ad235420ed0b5a27101ea3ae569404f6e5559c5199eef9ab2e708115b570a5",
   "verdict": "can_sua",
   "checked": {
-    "q1": "So mở đầu, tổng quan với mục tiêu, 2 trọng tâm, 5 sự kiện và coverage_note (loại tổ chức tiệc). Khớp.",
-    "q2": "Đọc 9 mẫu; ví dụ đều lấy từ tình huống của chủ đề và chứa mẫu. Gợi ý máy cho mục câu bỏ lửng là báo nhầm (あって có て).",
-    "q3": "6 lưu ý đều liên quan thăm nhà, viết ở mức thường/nhiều người; phần dị ứng có nguồn FARE kế thừa từ V11.",
-    "q4": "Đối chiếu 25 mô tả với tên V10 và hội thoại V11; 4 nhánh nối tiếp đều ghi. Không thấy kể thêm sự việc hay nhầm người nói.",
-    "q5": "Tổng kết đối chiếu với phần trên: cặp お邪魔します / お邪魔しました chưa được giảng ở đâu trước đó. Tên, giờ, quan hệ thống nhất."
+    "q1": "So mục tiêu, hai trọng tâm, năm sự kiện và phạm vi V10. Bài có cả vai khách lẫn vai chủ nhà, giữ phạm vi thăm nhà và đón khách.",
+    "q2": "So chín mục ngữ pháp với ngữ cảnh và ví dụ V11. Các ví dụ có mẫu đang giảng. Có chỗ diễn giải cách dùng quá rộng, nhất là lời mời ăn.",
+    "q3": "Đọc sáu lưu ý và đối chiếu practical_notes. Kiểm lại nội dung FARE và phạm vi nhà riêng, cùng yêu cầu nguồn chính thức cho dữ kiện y tế của skill soạn.",
+    "q4": "So đủ 25 tình huống theo thứ tự V10 với lời thoại V11 và kiểm bốn chỗ nối tiếp. Câu Nhật đều thuộc đúng cảnh. Hai mô tả của phần hẹn thêm hoặc đổi dữ kiện V11.",
+    "q5": "So sáu ý và năm câu ở Tổng kết với phần trên. Cặp お邪魔します và お邪魔しました đã có giải thích ở cảnh 6 và 21. Kiểm mốc giờ và vai theo các cảnh."
   },
   "findings": [
     {
       "id": "R01",
-      "question": 5,
+      "question": 2,
       "severity": "lech",
-      "line": 349,
-      "excerpt": "Vào nhà nói お邪魔します, ra về nói お邪魔しました",
-      "issue_vi": "Tổng kết dạy cặp お邪魔します / お邪魔しました, nhưng phần trên của bài chưa hề giải thích cặp này: お邪魔します chỉ xuất hiện trong câu ví dụ của tình huống 6, còn お邪魔しました không có ở đâu.",
-      "suggest_vi": "Thêm giải thích ngắn ở mô tả tình huống 6 (lúc vào) và 10 hoặc 21 (lúc về), hoặc thêm một đoạn trong mục kính ngữ hay lưu ý thực tế. Nếu muốn có câu ví dụ お邪魔しました, V11 tình huống 21 có câu はい、道は分かります。お邪魔しました。"
+      "line": 161,
+      "excerpt": "Mời thì luôn dùng 召し上がってください.",
+      "issue_vi": "Lời giảng biến một cách mời kính ngữ thành cách duy nhất. V11 S009 mời ăn tối bằng 食べていきませんか, cũng là ví dụ tại dòng 81. S008 mời dùng món bằng よかったらどうぞ.",
+      "suggest_vi": "Giới thiệu 召し上がってください như một cách mời lịch sự trong cảnh đưa bánh S007. Giữ phân biệt với いただく khi nói mình dùng món và thừa nhận các cách mời đã xuất hiện trong bài."
     },
     {
       "id": "R02",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 71,
-      "excerpt": "Tôi mang đĩa này trước nhé?",
-      "issue_vi": "Mục 〜ばいいですか vừa giảng nghĩa \"nên … thì được?\", nhưng bản dịch V11 của ví dụ thứ hai (\"Tôi mang đĩa này trước nhé?\") không thể hiện sắc thái đó, người học khó thấy mẫu.",
-      "suggest_vi": "Dịch sát hơn như \"Tôi nên mang đĩa này trước phải không ạ?\" và ghi vi_note, hoặc chọn ví dụ khác."
+      "question": 3,
+      "severity": "lech",
+      "line": 173,
+      "excerpt": "Nhớ hỏi luôn món đó có nấu chung dụng cụ với thứ bạn dị ứng không.",
+      "issue_vi": "Lưu ý an toàn dị ứng phù hợp V11 S008. Nguồn duy nhất trong practical_notes có mục Smart Cooking at Home, nhưng FARE tự xác định là tổ chức phi lợi nhuận và được gắn nhãn official. Skill soạn yêu cầu nguồn chính thức với phạm vi áp dụng cho dữ kiện y tế. [FARE – About Us](https://www.foodallergy.org/about-us) · [FARE – Avoiding Cross-Contact](https://www.foodallergy.org/resources/avoiding-cross-contact).",
+      "suggest_vi": "Bổ sung nguồn y tế công cộng trực tiếp nói về món do bạn bè hoặc người thân nấu và nguy cơ tiếp xúc chéo, ghi phạm vi trong practical_notes. FARE có thể giữ làm căn cứ bổ sung. [NSW Food Authority – Safe eating](https://www.foodauthority.nsw.gov.au/consumer/food-allergies/living-food-allergy/safe-eating)."
     },
     {
       "id": "R03",
-      "question": 4,
-      "severity": "ghi_chu",
-      "line": 235,
-      "excerpt": "Được mời ở lại ăn tối trong khi bạn có hẹn",
-      "issue_vi": "Mô tả \"Chủ nhà mời bạn uống trà trước\" hơi khác sắc thái câu gốc 今あるお茶だけでも (\"ít ra thì dùng trà đang có\"). Không làm sai diễn biến.",
-      "suggest_vi": ""
+      "question": 3,
+      "severity": "lech",
+      "line": 175,
+      "excerpt": "Làm chủ nhà, nghe khách nói vậy thì bạn cứ mời thêm một lần.",
+      "issue_vi": "Dặn cứ mời thêm khi nghe お構いなく biến một phản ứng có thể có thành quy tắc, trái trọng tâm V10 là hỏi mà không suy diễn và không dạy phép tắc cứng. V11 S012 hỏi khách chọn gì, S013 đổi đồ uống khi nghe khách nêu điều cần tránh.",
+      "suggest_vi": "Giải thích câu có thể là lời khách sáo. Hướng người học dựa vào hoàn cảnh và lời khách nói để hỏi nhẹ hoặc để khách tự chọn, nhất là khi họ đã nêu lý do hoặc từ chối rõ."
     },
     {
       "id": "R04",
-      "question": 5,
-      "severity": "ghi_chu",
-      "line": 83,
-      "excerpt": "Nếu tiện, chị ở lại ăn tối nhé?",
-      "issue_vi": "Bản dịch giữ nguyên V11 nên người kia gọi người học là \"chị\"/\"cô\" (vai nữ), trong khi lời bài gọi người học là \"bạn\". Không sai, nhưng người duyệt nên biết đây là chủ ý giữ nguyên bản dịch gốc.",
-      "suggest_vi": ""
+      "question": 4,
+      "severity": "lech",
+      "line": 185,
+      "excerpt": "Bạn đã nhận lời, giờ cần chốt giờ.",
+      "issue_vi": "V11 S001 mở khi người học dự định qua thăm anh Mori lần đầu và gọi hỏi giờ nào tiện. Lời đầu 土曜日に伺うなら đặt việc qua thăm vào dạng điều kiện. Cảnh này chưa có việc người học đã nhận lời mời; lời mời có sẵn thuộc V11 S002.",
+      "suggest_vi": "Mô tả người học đang tính ghé thăm và hỏi giờ nào chủ nhà tiện. Giữ chi tiết báo sẽ không ngồi lâu theo lời thoại."
+    },
+    {
+      "id": "R05",
+      "question": 4,
+      "severity": "lech",
+      "line": 191,
+      "excerpt": "Chủ nhà bảo không cần, họ đã chuẩn bị trà và bánh.",
+      "issue_vi": "V11 S002 lượt 2 nói 何もいりませんよ。お茶とお菓子は用意します。 Đây là lời chủ nhà sẽ lo trà bánh. Bài chuyển thành trà bánh đã chuẩn bị xong.",
+      "suggest_vi": "Đổi thành chủ nhà bảo không cần mang gì vì họ sẽ chuẩn bị trà và bánh."
+    },
+    {
+      "id": "R06",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 63,
+      "excerpt": "còn ばいいですか là mình chưa biết nên làm sao.",
+      "issue_vi": "Cách đối chiếu dễ khiến người học nghĩ 〜ばいいですか chỉ dùng để xin phương án khi chưa biết phải làm gì. Chính ví dụ tiếp theo lấy V11 S018 nêu sẵn phương án mang đĩa này trước, rồi hỏi có đúng thứ tự không.",
+      "suggest_vi": "Nói thêm mẫu cũng dùng để xác nhận một cách làm đang tính, như câu mang đĩa ở ngay dưới."
+    },
+    {
+      "id": "R07",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 133,
+      "excerpt": "bắt được đuôi câu bỏ lửng là bạn hiểu ý rồi, không cần đợi người ta nói hết.",
+      "issue_vi": "Câu dễ khiến người học suy ý từ đuôi câu riêng lẻ. Trong hai ví dụ liền kề, V11 S004 khéo từ chối vì bận, còn S003 chỉ nêu khung giờ hẹp và đồng ý cho ghé trong khung đó.",
+      "suggest_vi": "Hướng người học nghe lý do hoặc giới hạn cùng đuôi câu. Nếu giới hạn chưa rõ, có thể xác nhận giờ như trong S003."
+    },
+    {
+      "id": "R08",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 151,
+      "excerpt": "dùng dạng お＋động từ＋する",
+      "issue_vi": "Hai ví dụ dùng đúng お持ちする và お伝えする nhưng công thức bỏ phần chia động từ và dễ bị áp dụng cho mọi việc của mình. V11 S013 dùng お持ちします khi mang trà cho khách. Hướng dẫn kính ngữ của Cơ quan Văn hóa Nhật nêu dạng theo gốc từ và điều kiện hành động hướng tới người cần tôn trọng. [文化庁 – 敬語の指針, 謙譲語Ⅰ・補足イ](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93927001_09.pdf).",
+      "suggest_vi": "Nêu rõ phần sau お là thân động từ thể ます trong hai ví dụ, và giới hạn mẫu ở hành động phù hợp hướng tới người nghe hoặc người được tôn trọng."
+    },
+    {
+      "id": "R09",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 337,
+      "excerpt": "Người kia nói tháng sau mới rảnh",
+      "issue_vi": "V11 S025 dùng 来月なら予定が落ち着きそうです, tức sang tháng có lẽ lịch sẽ nhẹ hơn. Mô tả hiện tại làm khả năng thành một thông tin đã chắc, trong khi hai người mới hẹn để tháng sau bàn ngày.",
+      "suggest_vi": "Giữ sắc thái dự kiến của lịch tháng sau."
     }
   ]
 }

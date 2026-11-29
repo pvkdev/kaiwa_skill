@@ -1,0 +1,72 @@
+{
+  "code": "T-033",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "GPT-6.2 Sol (Codex, reasoning high)",
+  "independence": "khác phiên với người viết",
+  "bai_giang_sha256": "433462dcf386ef89f8bef590222139137157038229158ea88d4be4dcca12cd61",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "So mục tiêu, bốn trọng tâm, năm sự kiện và coverage_note V10. Bài mượn chủ đề Sơ để ôn câu mở lời và tập trung vào việc theo hồ sơ nhiều bước.",
+    "q2": "Kiểm bảy mẫu và ví dụ V11. Ví dụ minh họa đúng mẫu và phù hợp tình huống tại quầy. Bản Việt của ví dụ dẫn lời ở S017 có thể tách rõ hơn bước tiếp nhận.",
+    "q3": "Kiểm cả ba nguồn chính thức Shinjuku trong practical_notes, gồm chuyển đến, hai loại giấy cư trú và quốc bảo. Bài giới hạn dữ kiện ở Shinjuku và ghi Aoba là giả định.",
+    "q4": "So đủ 20 tình huống và 16 chỗ nối tiếp với V10, đối chiếu lượt nói và kết quả với V11. Bài giữ đúng lời thoại ở S017–S020 về trạng thái từng quầy.",
+    "q5": "So năm ý và năm câu ở Tổng kết với phần trên. Kiểm tính nhất quán của mốc 3 và 5 tháng 10, phòng 302 và 320, tên Nguyễn Anh và trạng thái hồ sơ."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "lech",
+      "line": 141,
+      "excerpt": "Nhân viên hướng dẫn bạn làm việc với quầy địa chỉ trước, rồi mang kết quả sang quầy số 5",
+      "issue_vi": "Câu gộp việc mang kết quả vào hướng dẫn của nhân viên. V11 S002 lượt 2 và 4 chỉ dặn hỏi khai địa chỉ ở quầy 3 trước rồi tới quầy 5 để kiểm riêng bảo hiểm. Lượt 5 mới là người học nói sẽ mang kết quả quầy 3 theo.",
+      "suggest_vi": "Tách thứ tự do nhân viên hướng dẫn với việc người học chủ động nói sẽ mang kết quả theo."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 99,
+      "excerpt": "Quầy địa chỉ nói đã nhận sửa thành phòng 302.",
+      "issue_vi": "Cụm «đã nhận sửa» cũng xuất hiện ở dòng 243 và dễ bị hiểu là đã sửa xong. V11 S017 lượt 1 dùng 訂正を受け付けた và S018 lượt 2 phân biệt rõ tiếp nhận yêu cầu với cập nhật dữ liệu. Phần giải thích ở dòng 95 và mô tả dòng 239 đều giữ đúng trạng thái.",
+      "suggest_vi": "Dùng cùng cách gọi «đã tiếp nhận yêu cầu sửa thành phòng 302» ở hai bản dịch của câu."
+    },
+    {
+      "id": "R03",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 123,
+      "excerpt": "có định khai cho người đi cùng không",
+      "issue_vi": "«Người đi cùng» có thể được hiểu là người cùng tới quầy. V11 S008 đặt câu hỏi cho người chuyển nhà cùng ngày nhưng đang vắng mặt ở quầy, đúng điểm cần nói rõ để nhân viên kiểm trường hợp.",
+      "suggest_vi": "Dùng «người chuyển nhà cùng mình» và nói rõ có thể hỏi về việc khai thay khi người đó vắng mặt."
+    },
+    {
+      "id": "R04",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 219,
+      "excerpt": "rồi xem thư của công ty để nói rõ quầy có thể cấp loại nào.",
+      "issue_vi": "Mô tả nghe như nhân viên đã xem thư ngay trong cảnh. Ở V11 S014 lượt 3–5, người học xin cho xem email, nhân viên đồng ý sẽ xem để giải thích và người học nói sẽ xác nhận lại với công ty.",
+      "suggest_vi": "Viết nhân viên đồng ý xem email để giải thích, rồi giữ bước xác nhận cuối với công ty nếu cần nêu kết quả của cảnh."
+    },
+    {
+      "id": "R05",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 257,
+      "excerpt": "Bạn đã gọi theo số tiếp nhận rồi quay lại.",
+      "issue_vi": "«Gọi theo số» có thể khiến người học hiểu số tiếp nhận là số điện thoại. V11 S019 lượt 2 yêu cầu gọi quầy bảo hiểm và đọc số tiếp nhận. V11 S020 lượt 1 nhắc đã liên hệ dùng số hồ sơ hôm trước.",
+      "suggest_vi": "Nói rõ đã gọi quầy bảo hiểm, báo số tiếp nhận hôm trước, rồi quay lại quầy."
+    },
+    {
+      "id": "R06",
+      "question": 1,
+      "severity": "ghi_chu",
+      "line": 15,
+      "excerpt": "chủ đề đến quầy hành chính và xin giải thích dễ hiểu.",
+      "issue_vi": "Tên chủ đề ở bài đúng với coverage_note. Trong chang_registry.json của V10, S-44 là stage_key của chủ đề hiển thị S-047, còn mã hiển thị S-044 chỉ chủ đề điện thoại công sở.",
+      "suggest_vi": ""
+    }
+  ]
+}

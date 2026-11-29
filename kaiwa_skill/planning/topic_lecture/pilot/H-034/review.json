@@ -1,0 +1,45 @@
+{
+  "code": "H-034",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "GPT-6.2 Sol (Codex, reasoning high)",
+  "independence": "khác phiên với người viết",
+  "bai_giang_sha256": "880285e7fd8cd2ac6eeb040784bef88eeb69f7fa0bebaa40191ee4a56e3716dd",
+  "verdict": "dat",
+  "checked": {
+    "q1": "So tổng quan với mục tiêu, bốn trọng tâm, sáu sự kiện và phạm vi trao đổi với khách trong coverage_note V10.",
+    "q2": "Đọc bảy mục cùng câu ví dụ V11. Mẫu とは言えません xuất hiện dưới dạng có まだ chen vào ở S021. Mục か（どうか）確認します có câu hỏi gián tiếp đứng trước dấu phẩy ở S016.",
+    "q3": "So hai lưu ý phối hợp với khách với practical_notes và RESEARCH.md V11. Mốc báo lại và cách xác nhận ảnh trước xuất đều có tình huống minh họa.",
+    "q4": "So 24 cảnh với tên, thứ tự, điểm nối V10 và lời thoại V11. Kiểm nhánh nhận hay từ chối phương án, trách nhiệm của đầu mối và điều kiện cam kết lại.",
+    "q5": "So từng ý tổng kết với ngữ pháp hoặc tình huống đã giảng, kể cả 〜という扱いでよろしいですか ở S024. Kiểm vai Nam–Mai, các số lượng theo từng nhánh và mốc báo."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 215,
+      "excerpt": "Mai hỏi cách kiểm 100 chiếc và ai chịu chi phí.",
+      "issue_vi": "V11 S013 lượt 6 ghi 費用については, tức Mai hỏi còn chuyện chi phí thì sao. Mô tả thu hẹp câu hỏi thành ai gánh khoản này, trong khi lượt đáp chỉ nói cách phân định chi phí còn được xem xét riêng.",
+      "suggest_vi": "Viết Mai hỏi cách kiểm 100 chiếc và hỏi thêm về chi phí. Giữ câu tiếp theo giải thích phần chi phí đang được xem xét riêng."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 247,
+      "excerpt": "Bạn nhận phụ trách xử lý và báo tiến độ",
+      "issue_vi": "Cụm «phụ trách xử lý» có thể khiến người học hiểu Nam nhận trách nhiệm xử lý toàn bộ vụ việc. V11 S018 lượt 2 giới hạn trách nhiệm của Nam ở vai đầu mối và báo tiến độ, còn quyền quyết ở cấp công ty được làm rõ tại lượt 4.",
+      "suggest_vi": "Ghi rõ Nam chịu trách nhiệm làm đầu mối xử lý và báo tiến độ. Có thể giữ nguyên phần sau về trưởng bộ phận tham gia quyết."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 279,
+      "excerpt": "Mai hỏi ai có mặt và liệu có lại được 120 chiếc.",
+      "issue_vi": "Ở V11 S023 lượt 4, Mai hỏi có thể cam kết lại 120 chiếc không. Lượt 5 từ chối hứa khi còn phải kiểm lịch sản xuất và giao. Mô tả nói về khả năng có hàng nhưng chưa thể hiện điểm then chốt là chỉ hẹn báo lại, chưa chốt số lượng.",
+      "suggest_vi": "Nêu Mai hỏi có thể cam kết lại 120 chiếc không, rồi ghi rõ Nam cần kiểm lịch sản xuất và giao trước khi hứa."
+    }
+  ]
+}
