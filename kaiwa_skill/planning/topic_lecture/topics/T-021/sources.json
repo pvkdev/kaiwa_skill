@@ -1,0 +1,438 @@
+{
+  "code": "T-021",
+  "stage_uid": "394abfbc-1058-5cab-81b3-a7d251a69f00",
+  "title": "Nhận hàng tại nhà và xử lý giao nhầm",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-021/dialogues.json",
+    "v11_sha256": "2b03bfd256975b2db3d6ff08d2951f45102cc2fb327c155c91d2cfdca48ce72f",
+    "v13": "kaiwa_skill/planning/v13/stages/T-021/shadowing.json",
+    "v13_sha256": "0e5fd829ae80eec3723d2edf2a382567a28e20b013b07f419acd1a4872504228",
+    "bai_giang_sha256": "3f830ea7083856a4d714952e8438976195b2a627b9933487f52f8b2cf18f53a2"
+  },
+  "examples": [
+    {
+      "ja": "今日の午後に受け取る予定でしたが、帰宅が遅れます。今から変更できますか。",
+      "vi": "Ban đầu tôi định nhận hàng chiều nay, nhưng tôi sẽ về muộn. Giờ còn đổi được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "95fc1e50-305c-534f-bc02-f9086cdc8541",
+        "turn": 1
+      },
+      "source_vi": "Tôi dự định nhận chiều nay nhưng sẽ về muộn. Giờ đổi được không?",
+      "vi_note": "Dùng ‘ban đầu tôi định’ để làm rõ 予定でした nhắc lại dự định đã có từ trước. Dùng cùng bản dịch ở mục ngữ pháp, tình huống 11 và tổng kết."
+    },
+    {
+      "ja": "受取人の名前を確認してもいいですか。",
+      "vi": "Cho tôi kiểm tên người nhận được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "189f5be8-d597-5236-996b-217b5128ef33",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、私は三〇二号室です。ラベルの部屋番号を確認していただけますか。",
+      "vi": "Xin lỗi, tôi ở phòng 302. Anh xem số phòng trên nhãn giúp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "29881b92-02e2-5f23-830c-53bd93ffa5a0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "どんな荷物？配達の人が代理の受け取りを認めるか、先に確認してくれる？",
+      "vi": "Kiện gì vậy? Cậu kiểm trước người giao có cho nhận thay không nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aff5601f-b3a5-5135-a448-525280160b62",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私の三〇二号室の荷物があるか、伝票でもう一度見てください。",
+      "vi": "Xin xem lại phiếu có kiện của phòng 302 không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ab05878a-a136-57be-b7fe-3d934f509457",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。できない場合は、私がいる日に再配達をお願いします。",
+      "vi": "Tôi hiểu. Nếu không được, xin giao lại vào ngày tôi có nhà.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "07f90e1f-3887-53b6-a31e-4a9a48801786",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "受け取れたとしても、今日は八時までしか家にいないよ。",
+      "vi": "Dù có nhận được thì hôm nay tớ cũng chỉ ở nhà đến tám giờ thôi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "25048c8a-3149-51d6-b89d-b07da57caed2",
+        "turn": 1
+      },
+      "source_vi": "Nếu có nhận được thì hôm nay tớ chỉ ở nhà đến tám giờ.",
+      "vi_note": "Dùng “dù … cũng” để giữ sắc thái nhượng bộ của としても. Giữ phạm vi hôm nay và mốc tám giờ."
+    },
+    {
+      "ja": "明日は午前中しか選べません。",
+      "vi": "Ngày mai chỉ chọn được buổi sáng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a957fbf9-233d-55ee-8b02-428735abec72",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "開けてないよ。受け取って、このまま部屋に置いただけ。",
+      "vi": "Chưa. Tớ chỉ nhận rồi để nguyên trong phòng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "81c24fbd-2711-5c11-9958-da4e2148db89",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いつまでに結果を教えていただけますか。小さい箱、五八一三の件です。",
+      "vi": "Chậm nhất khi nào anh báo kết quả cho tôi được ạ? Tôi hỏi về thùng nhỏ mã 5813.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "24a45d40-6297-512c-971d-39a759e135e3",
+        "turn": 2
+      },
+      "source_vi": "Anh báo kết quả đến khi nào? Là thùng nhỏ mã 5813.",
+      "vi_note": "Dùng “chậm nhất khi nào” để nêu đúng ý hạn chót của いつまでに, đồng thời làm rõ lời nhờ lịch sự 〜ていただけますか."
+    },
+    {
+      "ja": "今日の六時までにこちらから電話します。",
+      "vi": "Chúng tôi sẽ gọi chậm nhất là sáu giờ hôm nay.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "24a45d40-6297-512c-971d-39a759e135e3",
+        "turn": 3
+      },
+      "source_vi": "Chúng tôi sẽ gọi trước sáu giờ hôm nay.",
+      "vi_note": "Dịch 六時までに là “chậm nhất là sáu giờ” để giữ ý hạn chót, bao gồm chính mốc sáu giờ."
+    },
+    {
+      "ja": "分かりました。六時まで待ちます。",
+      "vi": "Tôi hiểu. Tôi chờ đến sáu giờ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "24a45d40-6297-512c-971d-39a759e135e3",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の午後は家にいます。配達をその時間帯に変更できますか。",
+      "vi": "Chiều mai tôi ở nhà. Có thể đổi giao vào khung đó không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "da53d0da-1194-5818-83a8-607451bf4536",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "建物の入口は大通り側ではなく、南の細い道にあります。青い看板が目印です。",
+      "vi": "Cửa vào tòa không ở đường lớn mà ở hẻm nhỏ phía nam, có bảng xanh làm mốc.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c14be67c-b2e9-5bd9-9bff-25d5dcf756c8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "午前は不在です。明後日の午後に変更できますか。",
+      "vi": "Sáng tôi vắng. Có thể đổi sang chiều ngày kia không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a957fbf9-233d-55ee-8b02-428735abec72",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二個の配達時間はまだ決まっていないんですね。番号は五八一二と五八一三です。決まったら、どうやって分かりますか。",
+      "vi": "Giờ giao hai kiện vẫn chưa chốt nhỉ. Mã là 5812 và 5813. Khi chốt tôi sẽ biết qua cách nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "92386ce5-218e-51c1-ad47-67ab1d86ca94",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほどの五八一二と五八一三です。明後日の午後に配達できると連絡をいただきました。杉並区南町二丁目、さくらハイツ三〇二号室の二個とも、その枠で受け付けられましたか。",
+      "vi": "Tôi gọi về hai mã 5812 và 5813 lúc nãy. Bên anh đã báo có thể giao chiều ngày kia. Cả hai kiện đến Sakura Heights phòng 302, Minamimachi 2, Suginami đều đã được nhận vào khung đó chứ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e1971e18-2726-5143-a4bd-dcbefa02ca25",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二個の予定です。大きい箱と小さい箱、両方ありますか。",
+      "vi": "Tôi chờ hai kiện. Có cả thùng lớn và thùng nhỏ không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "64c8e835-f9e3-5c3a-bf66-0ebead757b60",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この荷物は三〇三号室の別の方宛てです。私は受け取れません。",
+      "vi": "Kiện này gửi người khác ở phòng 303. Tôi không nhận được.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ab05878a-a136-57be-b7fe-3d934f509457",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "名前と部屋番号、両方合っています。受け取ります。",
+      "vi": "Tên và số phòng đều đúng. Tôi nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "330790ec-8bc3-5ba4-b46a-f6102b507896",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "午後二時以降なら在宅です。選べる枠を教えてください。",
+      "vi": "Từ hai giờ chiều trở đi tôi có nhà. Xin cho biết khung nào chọn được.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c30e0b2e-5b0d-5446-84ca-0f712459ce8d",
+        "turn": 3
+      },
+      "source_vi": "Sau hai giờ chiều tôi ở nhà. Xin cho biết khung nào chọn được.",
+      "vi_note": "以降 bao gồm mốc được nêu, nên dùng “từ hai giờ chiều trở đi”."
+    },
+    {
+      "ja": "隣のケンタさんが、今回だけ受け取りを手伝えると言っています。この荷物は代理の人に渡せますか。",
+      "vi": "Kenta ở phòng bên nói có thể giúp tôi nhận hàng riêng lần này. Kiện này có thể giao cho người nhận thay không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "07f90e1f-3887-53b6-a31e-4a9a48801786",
+        "turn": 1
+      },
+      "source_vi": "Kenta ở cạnh đồng ý giúp nhận lần này. Kiện này có thể giao cho người nhận thay không?",
+      "vi_note": "Dịch 手伝えると言っています theo lời Kenta nói có thể giúp, giữ giới hạn “riêng lần này” của 今回だけ."
+    },
+    {
+      "ja": "不在票が入っていました。もう担当の方は出たようです。再配達をお願いできますか。",
+      "vi": "Tôi thấy giấy báo vắng. Có vẻ người giao đã rời. Tôi xin giao lại được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ee5b7649-e387-592f-8a43-af1bff16861e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "不在票の五八一二です。明日の午後の再配達は受け付けられましたか。",
+      "vi": "Tôi gọi về mã 5812 trên giấy báo vắng. Giao lại chiều mai đã được nhận chưa?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f422fa2f-be9f-5ec4-a391-bbabc9dc4bfb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほど受け取った箱に、別の方の名前が書いてあります。まだ開けていません。",
+      "vi": "Thùng tôi vừa nhận ghi tên người khác. Tôi chưa mở.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49dcb816-0d12-561a-917e-aa3422464b16",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二個届く予定ですが、今受け取ったのは大きい箱だけです。小さい箱がありません。",
+      "vi": "Dự kiến hai kiện nhưng tôi mới nhận thùng lớn. Còn thiếu thùng nhỏ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cad977a4-c187-5135-a0a8-94f70015adc4",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "五八一三の小さい箱について、六時までにご連絡いただく予定でした。今の状況を教えてください。",
+      "vi": "Về thùng nhỏ mã 5813, bên anh hẹn báo chậm nhất là sáu giờ. Xin cho biết tình hình hiện giờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1313b13f-354e-5604-b153-3a666f4a6760",
+        "turn": 1
+      },
+      "source_vi": "Về thùng nhỏ mã 5813, bên anh hẹn báo trước sáu giờ. Xin cho biết tình hình hiện giờ.",
+      "vi_note": "Dịch 六時までに là “chậm nhất là sáu giờ”, thống nhất với lời hẹn của nhân viên ở cảnh trước."
+    },
+    {
+      "ja": "見つかってよかったです。三〇二号室宛ての小さい箱ですね。午後三時以降にできますか。",
+      "vi": "Tìm thấy rồi tốt quá. Là thùng nhỏ gửi phòng 302 nhỉ. Có giao từ ba giờ chiều trở đi được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0717c3f5-d839-5b85-9b40-3c637d8310c9",
+        "turn": 2
+      },
+      "source_vi": "Tìm thấy rồi tốt quá. Là thùng nhỏ gửi phòng 302 nhỉ. Có giao sau ba giờ được không?",
+      "vi_note": "以降 bao gồm mốc được nêu, nên dùng “từ ba giờ chiều trở đi”."
+    },
+    {
+      "ja": "これが預かっていた一箱だよ。名前と部屋番号を一緒に見て。",
+      "vi": "Đây là thùng tớ giữ hộ. Cậu xem cùng tớ tên và số phòng nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f89b7184-1104-5144-a6fa-6c38f13147c6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それなら安心した。また頼むときは先に都合を聞いてね。",
+      "vi": "Vậy tớ yên tâm. Lần sau muốn nhờ thì hỏi tớ trước nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "03fd3d4d-b27f-5e24-b9a4-f8a751aa9213",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜予定です, 〜予定でした",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_予定です_v01.md"
+    },
+    {
+      "heading": "〜てもいいですか, 〜ていただけますか",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md ; N4/N4_ていただけませんか_v01.md ; N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md"
+    },
+    {
+      "heading": "〜か nằm trong câu hỏi dài hơn",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜場合は",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_場合は_v01.md"
+    },
+    {
+      "heading": "〜としても",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_としても_v01.md"
+    },
+    {
+      "heading": "〜しか…ない và 〜だけ",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N4/N4_しか〜ない_v01.md ; N5/N5_だけ_v01.md"
+    },
+    {
+      "heading": "Mốc giờ với までに và まで",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Đổi giờ trước khi nhận",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://faq.kuronekoyamato.co.jp/app/answers/detail/a_id/1357/c/44",
+          "title": "Yamato Transport — 受け取る前に、荷物のお届け日と時間を変更する方法を教えてください",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ gọi mã cần có là 送り状番号, cho biết không thể đổi sang trước ngày hoặc khung đã được chỉ định từ trước, và liệt kê một số loại kiện nằm ngoài diện đổi ngày giờ."
+        }
+      ]
+    },
+    {
+      "point": "Xin giao lại",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/redelivery/",
+          "title": "Yamato Transport — 再配達依頼",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Chú thích sau bảng khung giờ giao lại tại nhà ghi rõ các khung có thể chỉ định tùy lúc yêu cầu hoặc khu vực giao. Tình trạng kiện, chẳng hạn đã giao xong, có thể khiến người nhận không chọn được khung."
+        }
+      ]
+    },
+    {
+      "point": "Nhờ thu hồi kiện giao nhầm",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://faq.kuronekoyamato.co.jp/app/answers/detail/a_id/1587/",
+          "title": "Yamato Transport — 前の住人など、他人の荷物（郵便物）が配達された場合、どうしたらいいですか？",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ dành cho kiện của người khác giao đến người đọc hướng dẫn yêu cầu thu hồi, quy định cần mã vận đơn và ghi người giao sẽ đến lấy kể cả khi kiện đã mở."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Đoạn mở đầu và lời bình dùng giọng nhân vật, không ghi nhận trải nghiệm cá nhân có thật.",
+    "Đối chiếu đủ 25 tình huống ở hội thoại V11 đã qua rà độc lập và các lượt nối. Cảnh 20 chỉ nêu chiều có thể giao và đề nghị từ ba giờ, chưa có khung chốt.",
+    "Mục câu nhờ dùng dạng khẳng định 〜ていただけますか của cấu trúc 〜ていただく. Bài bunpou đối chiếu dạy biến thể 〜ていただけませんか; ngữ liệu V11 dùng dạng khẳng định. Mục câu hỏi lồng dùng か trong ví dụ và ghi かどうか là biến thể đầy đủ cho câu hỏi có–không.",
+    "Các lưu ý thủ tục giới hạn ở Yamato. Việc nhận thay vẫn được trình bày là câu hỏi theo điều kiện từng kiện trong hội thoại.",
+    "R01: Đặt lời dẫn câu hỏi lồng tại cửa sau khi từ chối kiện phòng 303, theo lượt 3 tình huống 9. R02: Làm rõ dự định ban đầu trong bản dịch 予定でした ở cả ba lần xuất hiện.",
+    "Đã mở lại ba trang Yamato và đối chiếu từng lưu ý. FAQ 1587 dùng URL có dấu gạch chéo cuối đã mở được."
+  ]
+}

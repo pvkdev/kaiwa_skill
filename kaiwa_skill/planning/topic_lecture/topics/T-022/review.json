@@ -1,0 +1,36 @@
+{
+  "code": "T-022",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "c058ed82b428e3d37923eaebafcb44fdae527c546aa05d2cb7d8f0a2f91c1892",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, năm sự kiện và phạm vi V10. Bài bao quát từ chọn gói, chuyển dịch vụ, hẹn lắp đến báo lỗi và hỏi khoản phí.",
+    "q2": "Đã đối chiếu cách nối, chức năng và các ví dụ của tám mẫu với lượt V11. Mẫu 場合 có cả ví dụ điều kiện 場合は và biến thể bổ nghĩa 場合の đã được giải thích.",
+    "q3": "Đã mở mục ひとこと助言 của 国民生活センター, お手続き方法 của Docomo và mục 1-2-2 của NTT東日本. Ba lưu ý có căn cứ official phù hợp với nội dung và supports_vi. Ví dụ MNP có thể nói rõ hướng chuyển sang Docomo.",
+    "q4": "Đã đối chiếu tên và diễn biến 25 tình huống với V10 và từng hội thoại V11, gồm các nhánh 3→5, 9→10, 14→15, 19→20 và 24→25. Các mốc, đầu mối và điều kiện đều khớp. Một bản dịch có thể giữ rõ hơn thứ tự hai hành động.",
+    "q5": "Đã so năm ý tổng kết và các cặp câu nhắc lại với phần ngữ pháp và tình huống. Mã 421, tên Mori, phòng 205 và những mốc ở các nhánh nối giữ đúng phạm vi."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 141,
+      "excerpt": "Docomo có cách đăng ký trên web theo diện ワンストップ",
+      "issue_vi": "Trang Docomo và supports_vi đang nói cụ thể về chuyển từ nhà mạng khác sang Docomo. Câu trong bài nêu Docomo là ví dụ nhưng để người đọc tự suy ra Docomo là bên nhận chuyển.",
+      "suggest_vi": "Viết rõ ‘Chẳng hạn, khi chuyển sang Docomo, bạn có thể đăng ký trên web theo diện ワンストップ…’ để giữ đúng phạm vi của trang."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 231,
+      "excerpt": "Tôi sẽ hỏi người phụ trách. Tôi cần trả lời anh trước khi nào?",
+      "issue_vi": "Bản Việt giữ được hai ý nhưng tách thành hai câu nên quan hệ ‘hỏi xong rồi mới trả lời’ của 聞いてから kém rõ.",
+      "suggest_vi": "Có thể dịch ‘Sau khi hỏi người phụ trách, tôi cần trả lời anh chậm nhất khi nào?’ để giữ cả trình tự và hạn trả lời."
+    }
+  ]
+}

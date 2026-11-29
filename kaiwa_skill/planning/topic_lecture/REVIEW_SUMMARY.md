@@ -26,6 +26,9 @@
 | S-022 | đạt | 0 | 0 | 0 |  |
 | S-023 | đạt | 0 | 1 | 0 |  |
 | S-024 | đạt | 0 | 1 | 0 |  |
+| S-025 | đạt | 0 | 1 | 0 |  |
+| S-026 | đạt | 0 | 0 | 1 |  |
+| S-028 | đạt | 0 | 1 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -46,6 +49,9 @@
 | T-017 | đạt | 0 | 0 | 0 |  |
 | T-018 | đạt | 0 | 1 | 0 |  |
 | T-019 | đạt | 0 | 0 | 0 |  |
+| T-020 | đạt | 0 | 1 | 0 |  |
+| T-021 | đạt | 0 | 1 | 0 |  |
+| T-022 | đạt | 0 | 2 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -58,8 +64,11 @@
 | H-009 | đạt | 0 | 2 | 0 |  |
 | H-010 | đạt | 0 | 0 | 0 |  |
 | H-011 | đạt | 0 | 0 | 0 |  |
+| H-012 | đạt | 0 | 0 | 0 |  |
+| H-013 | đạt | 0 | 0 | 0 |  |
 | H-014 | đạt | 0 | 2 | 0 |  |
 | H-015 | đạt | 0 | 2 | 0 |  |
+| H-016 | đạt | 0 | 1 | 0 |  |
 | H-020 | đạt | 0 | 1 | 1 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
@@ -211,6 +220,24 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 19):** Quy tắc đúng với ví dụ 白い và các tính từ biến đổi đều. Cách diễn đạt bao quát cũng có thể khiến người học áp dụng máy móc cho いい, từ thông dụng ở cấp Sơ. Gợi ý: Có thể thêm một nhắc ngắn rằng いい có dạng nối よくて hoặc khoanh quy tắc vào nhóm tính từ biến đổi đều. Cùng phạm vi này cũng áp dụng ở dòng 279.
 
+## S-025
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 125):** Ví dụ đầu đặt この服には ở đầu câu ngay sau công thức có dạng chỗ có chữ ＋ に. Người học Sơ có thể đọc nhầm この服には là nơi có dòng chữ. Gợi ý: Chỉ rõ この服にはベルトも付く là toàn bộ nội dung ghi trên nhãn ở ví dụ này và nơi có dòng chữ được lược trong câu Nhật.
+
+## S-026
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Ghi chú · Tình huống (dòng 276):** Câu trích khớp lượt 2 của tình huống 20 trong V11 hiện hành. Hồ sơ V11 vẫn ghi tình huống này ở trạng thái drafted vì lời cảm ơn được bổ sung sau bản có SHA đã xác nhận.
+
+## S-028
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 102):** Bản Việt dễ được hiểu là xin phép đặt ghế cho nhân viên xem, làm mờ ý nhờ người kia thực hiện hành động của 〜てもらえますか. Gợi ý: Có thể dùng ‘Chị xem giúp tôi ở đây được không ạ?’ để làm rõ người thực hiện việc xem. Nếu đổi, đồng bộ bản dịch trong tình huống 12 và hồ sơ nguồn.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -340,6 +367,25 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - Không có phát hiện.
 
+## T-020
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 195):** Chữ 'trước' dễ được hiểu là chưa tới bốn giờ. Lượt 3 dùng 四時までに, lấy bốn giờ làm hạn chót, như phần mô tả đã nêu. Gợi ý: Có thể dịch 'Tôi sẽ báo chậm nhất lúc bốn giờ chiều nay' để thống nhất với mô tả.
+
+## T-021
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 189):** Trong câu then chốt của tình huống 9, 「私は受け取れません」 là lời từ chối nhận ngay tại cửa. Cụm “không nhận được” có thể được đọc thành báo rằng kiện chưa đến, dù mô tả ngay trên đã xác định đúng tình huống. Gợi ý: Có thể dịch “Tôi không thể nhận kiện này” để người học nghe rõ lời từ chối.
+
+## T-022
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 141):** Trang Docomo và supports_vi đang nói cụ thể về chuyển từ nhà mạng khác sang Docomo. Câu trong bài nêu Docomo là ví dụ nhưng để người đọc tự suy ra Docomo là bên nhận chuyển. Gợi ý: Viết rõ ‘Chẳng hạn, khi chuyển sang Docomo, bạn có thể đăng ký trên web theo diện ワンストップ…’ để giữ đúng phạm vi của trang.
+- **Nên xem · Tình huống (dòng 231):** Bản Việt giữ được hai ý nhưng tách thành hai câu nên quan hệ ‘hỏi xong rồi mới trả lời’ của 聞いてから kém rõ. Gợi ý: Có thể dịch ‘Sau khi hỏi người phụ trách, tôi cần trả lời anh chậm nhất khi nào?’ để giữ cả trình tự và hạn trả lời.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -415,6 +461,18 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân 
 
 - Không có phát hiện.
 
+## H-012
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## H-013
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## H-014
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -428,6 +486,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 75):** Mở đầu nêu đây là hai phương án, nhưng bản dịch vế sau làm mờ sắc thái đề xuất của 〜する案です. Người học có thể hiểu mốc kiểm đã được chọn. Gợi ý: Có thể dùng “phương án là dời buổi kiểm sang nửa sau tuần kế tiếp” và đồng bộ các lần lặp ở dòng 195 và 311.
 - **Nên xem · Mẫu ngữ pháp (dòng 115):** Vế “chúng tôi chưa đổi thiết lập” dễ được hiểu là báo tình trạng hiện tại. Câu Nhật còn cam kết sẽ đợi bên khách xác nhận rồi mới bắt đầu phần thay đổi, đúng điểm đang dạy ở 〜までは. Gợi ý: Có thể dịch “Chúng tôi sẽ đợi bên chị xác nhận cho bắt đầu rồi mới triển khai phần thay đổi” và đồng bộ câu lặp ở dòng 319.
+
+## H-016
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Bám chủ đề (dòng 9):** Cụm “khi bắt đầu giao” có thể được hiểu là lúc bắt đầu vận chuyển. Tình huống 17 đặt câu hỏi sau khi phần hàng giao trước đã tới và cửa hàng đã bắt đầu dùng. Gợi ý: Nếu cần làm rõ mốc trong tổng quan, viết ‘Khi lô đầu đã tới cửa hàng, bạn hỏi khách dùng có ổn không’.
 
 ## H-020
 

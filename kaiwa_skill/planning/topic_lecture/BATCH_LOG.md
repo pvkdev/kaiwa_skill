@@ -345,3 +345,48 @@ Chuyển vòng 11 sang rolling-v1 với cùng run_id. Các nhóm cũ giữ mã, 
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 5 lệch · trung bình 0.8/bài · đạt 4/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 2 `3c8f2869`.
+
+## Mốc lấp slot 3 · 2026-11-29 19:05 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-012 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-93. Đọc kiểm của root thuong. Đã đọc tổng quan, xác nhận không có mục lưu ý thực tế và đối chiếu sáu mô tả. Ranh giới ở câu cuối tổng quan cần người rà xác minh: “vận động qua nhiều người để thay đổi một quyết định” đang bị giao cho chủ đề khác, song khóa V10 H-22 là mã nội bộ của chính H-012 và coverage_note nêu đó là điểm phân biệt của bài. Sáu cảnh đã kiểm giữ đúng vướng nhân lực, giới hạn mẫu thử, mốc hỏi lại và việc đồng ý xem dữ liệu. check 0 cảnh báo.
+  - Worker codex-viet-thuong-111. Đọc kiểm của root thuong. Tổng quan đã giữ việc đi qua người cân nhắc, người dùng và người có quyền quyết. Không có lưu ý thực tế. Bảy tình huống khớp, gồm cảnh 19 chỉ đồng ý nghe, cảnh 20 đồng ý sẽ nhận tài liệu trong điều kiện không suy rộng. Mục と見込んでいます giữ ví dụ đúng mẫu. check 0 cảnh báo.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan bám phạm vi cả ba vai và giới hạn bằng chứng, không có lưu ý thực tế. Bảy mô tả được kiểm. Tên và nội dung cảnh 20 ghi đúng số đo của một cuộc họp, cảnh 19 giữ mức chỉ nghe tóm tắt. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- H-013 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-96. Đọc kiểm của root thuong. Tổng quan bao quát đủ sáu sự kiện và phân biệt hợp đồng chung với báo giá bán buôn, thương lượng mức vừa và thay đổi yêu cầu sau cam kết. Không có mục lưu ý thực tế. Bảy mô tả khớp mức giá, điều kiện, mốc và thẩm quyền. Cảnh 21 giữ đủ bốn điểm mở, cảnh 24 chỉ chốt hỗ trợ hai tuần trong phạm vi câu hỏi quy trình. check 0 cảnh báo.
+  - Worker codex-viet-thuong-114. Đọc kiểm của root thuong. Tổng quan giữ 6 sự kiện, không có lưu ý thực tế. Bảy mô tả đã đối chiếu. Cảnh 2 đã để rõ Nam đề nghị tách điểm để kiểm. Ngữ pháp làm rõ hạn đến hết tháng Sáu, cảnh 21 giữ bốn điểm còn mở và cảnh 24 chỉ chốt hỗ trợ câu hỏi quy trình. check 0 cảnh báo.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan đủ sáu sự kiện, không có lưu ý thực tế. Bảy cảnh đã đối chiếu. Cảnh 1 nêu giá, lịch và hỗ trợ trước khi hỏi mục tiêu. Cảnh 24 giữ từng lượt hỏi, phạm vi hỗ trợ hai tuần và các điều kiện còn chờ xác nhận. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- H-016 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-96. Đọc kiểm của root thuong. Đã đọc tổng quan và đối chiếu hai lưu ý với Japan Customs 1101/1107. Bảy mô tả giữ đúng mốc cập cảng, giao tới cửa hàng, tình trạng thông quan và suất xuất hàng. Gửi người rà xác minh câu cuối tổng quan nói việc tổ chức thực hiện sau khi chốt thuộc chủ đề khác: coverage_note dùng khóa H-24 là chính mã nội bộ của H-016. Bài có nhiều cảnh vận hành và bàn giao sau chốt. check 0 cảnh báo.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan giữ đúng vận hành sau chốt và tách thương lượng giá. Hai lưu ý đối chiếu nội dung FAQ 1101/1107. Bảy cảnh đúng mốc. Cảnh 1 nói xác nhận ngày đến rồi mới tổng hợp, cảnh 16 giữ hàng sẽ tới trước, mốc dự kiến và lần kiểm 4 giờ chiều. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-025 · codex-ra-124 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện, giữ phạm vi cửa hàng quần áo thường. Năm mô tả khớp tình huống V11: loại dày, phòng bên phải, L/M, giá gồm thuế, bộ áo và thắt lưng. Lưu ý nhãn giá dùng căn cứ cơ quan thuế và lưu ý tồn kho nêu nhà vận hành, không hứa luôn có hàng.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-026 · codex-ra-139 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện, đúng phạm vi định vị và phối hợp dịch vụ. Năm mô tả khớp tòa, tầng, mốc hẹn, hạn nhận và việc sẽ đi hỏi. Ba lưu ý nêu đúng từng trung tâm và không mặc định mọi nơi cùng quy trình, worker mở các nguồn vận hành.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. Đã đọc lại tổng quan, ba lưu ý đúng phạm vi từng trung tâm, và năm mô tả mẫu. Tình huống 16 sau sửa chỉ nói người mua xác nhận đúng hóa đơn. Việc đang cầm hóa đơn đã bỏ, đúng V11.
+  - Rà độc lập, 0 lech, 0 nen_xem, 1 ghi_chu.
+- S-028 · codex-ra-145 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan đủ mua, giao hàng, bán và liên hệ sau giao dịch. Năm mô tả đúng tình trạng đèn, phí giao còn chờ, lỗi loa, việc kiểm rồi xin giấy và nơi nhận dây. Lưu ý giới hạn 2nd STREET, FAQ xác nhận thủ tục và xác minh danh tính tại shop.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-020 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-131. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 7 mẫu, 46 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý có căn cứ MLIT, Tokyu Community và Mitsui. Bản sửa xử lý R01–R02 và làm rõ tiêu đề cảnh 11, check 0 cảnh báo. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 19 giữ mức chưa chắc về tiếng thi công. Hai lưu ý giới hạn theo đơn vị và hạng mục, chờ lượt rà xác nhận nguồn. Đọc lại sau sửa. Cảnh 19 giữ mức không chắc chắn và nói rõ hướng phát tiếng nghe được.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-021 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 7 mẫu, 42 cặp, 0 câu Nhật mới, 0 cảnh báo và 7 vi_note. Ba nguồn Yamato đã đối chiếu. Bản sửa đặt lời nhờ kiểm phiếu đúng tại cửa, sửa sắc thái dự định cũ và cập nhật URL Yamato. Đọc tổng quan, ba lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 13 giữ việc còn chờ kiểm loại kiện trước khi nhận thay. Cảnh 19 giữ mã, hạn và lời hẹn sáng mai. Lượt rà kiểm phạm vi Yamato của từng lưu ý. Đọc lại sau sửa. Cảnh 25 vẫn phân việc trao kiện và lần sau hỏi trước.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-022 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 5 nhánh, 8 mẫu, 43 cặp, 0 câu Nhật mới, 0 cảnh báo và 6 vi_note. Đọc tổng quan, ba lưu ý và các cảnh 1, 7, 13, 19, 25. Ghi cho lượt rà hai cách diễn đạt trước 3 và 4 giờ so với 三時までに và 四時までに trong V11. Metadata ghi phần nào của tài liệu ngữ pháp đã dùng.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 9 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

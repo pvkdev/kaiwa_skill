@@ -8,7 +8,7 @@ Bạn là đầu mối bán túi cho một cửa hàng ở Nhật. Lúc đầu, 
 
 Đến lúc theo hàng từ xưởng nước ngoài, bạn hỏi bên giao nhận về chứng từ, tình trạng thông quan và ngày tới cửa hàng. Khi bắt đầu giao, bạn hỏi khách dùng lô đầu có ổn không và xin thông tin nếu có lỗi. Với lô sau, bạn có thể hỏi điều khách ưu tiên khi họ chọn bên khác, hoặc xin phép liên hệ lại khi có phương án đúng nhu cầu.
 
-Với khách, mình dùng です・ます và thường xác nhận lại bằng 〜という理解でよろしいですか khi điều kiện còn mở. Nói với đồng nghiệp thì câu có thể ngắn hơn, miễn là chỉ rõ ai giữ phần việc nào. Chủ đề tập trung vào lời trao đổi để tiến tới chốt đơn và giữ liên lạc sau đó. Phần thương lượng giá và việc tổ chức thực hiện sau khi đã chốt có các chủ đề riêng. Với thông quan, bạn tập hỏi tình trạng và tìm đúng đầu mối phụ trách.
+Với khách, mình dùng です・ます và thường xác nhận lại bằng 〜という理解でよろしいですか khi điều kiện còn mở. Nói với đồng nghiệp thì câu có thể ngắn hơn, miễn là chỉ rõ ai giữ phần việc nào. Qua chủ đề này, bạn tập phân biệt lời đồng ý có điều kiện với đơn đã được duyệt. Bạn cũng tập chia việc sau khi chốt, báo khách khi lịch giao thay đổi và hỏi thăm sau giao. Phần thương lượng giá có chủ đề riêng. Với thông quan, bạn tập hỏi tình trạng và tìm đúng đầu mối phụ trách.
 
 ## Mẫu ngữ pháp cần nắm
 
@@ -44,7 +44,7 @@ Bạn sẽ cần những câu cho biết một việc đang ở bước nào, kh
 
 ### 〜ても・〜でも (dù vậy vẫn làm)
 
-**Cấu trúc:** Động từ thể て ＋ も, ở phủ định đổi ない thành なくても. Với tính từ đuôi い, đổi い thành くても, như よくても từ いい. Danh từ và tính từ đuôi な ở khẳng định hiện tại dùng でも, bỏ だ nếu có.
+**Cấu trúc:** Động từ thể て ＋ も. Với động từ phủ định, đổi ない thành なくても. Với tính từ đuôi い, đổi い thành くても, như よくても từ いい. Danh từ và tính từ đuôi な ở khẳng định hiện tại dùng でも, bỏ だ nếu có. Khi dùng dạng phủ định ではない, đổi thành ではなくても.
 
 **Ý nghĩa:** Việc ở vế sau vẫn được thực hiện trong hoàn cảnh nêu ở vế trước.
 
@@ -60,7 +60,7 @@ Bạn sẽ cần những câu cho biết một việc đang ở bước nào, kh
 
 **Ý nghĩa:** 以降 tính cả ngày hay giờ được nêu. 見込みです cho biết đây là dự kiến theo thông tin hiện có.
 
-**Dùng khi nào:** Khi đầu mối vẫn đang xác nhận thông quan, bạn có thể nói hiện dự kiến hàng đến cửa hàng từ ngày 3 tháng Bảy trở đi. Nghe câu này, khách biết ngày 3 là mốc sớm nhất trong dự kiến hiện tại để tính cách dùng phần hàng đã đến trước.
+**Dùng khi nào:** Khi đầu mối vẫn đang xác nhận thông quan, bạn có thể nói hiện dự kiến hàng từ xưởng nước ngoài đến cửa hàng từ ngày 3 tháng Bảy trở đi. Nghe vậy, khách biết mốc sớm nhất đang được dự kiến là ngày 3 và có thể tính cách xoay xở với phần hàng sẽ tới trước.
 
 ##### 店舗への到着は、現時点では七月三日以降の見込みです。
 
@@ -68,7 +68,7 @@ Bạn sẽ cần những câu cho biết một việc đang ở bước nào, kh
 
 ### 〜次第 (ngay khi có thứ mình đang chờ)
 
-**Cấu trúc:** Động từ thể ます bỏ ます ＋ 次第. Từ 受け取ります, lấy 受け取り để thành 受け取り次第.
+**Cấu trúc:** Động từ thể ます bỏ ます ＋ 次第. Từ 受け取ります, lấy 受け取り để thành 受け取り次第. Một số danh từ chỉ hành động cũng dùng được, như 到着次第.
 
 **Ý nghĩa:** Vừa xong việc trước thì mình làm việc sau.
 
@@ -80,7 +80,7 @@ Bạn sẽ cần những câu cho biết một việc đang ở bước nào, kh
 
 ### 差し支えなければ (hỏi khi người kia tiện chia sẻ)
 
-**Cấu trúc:** 差し支えなければ đứng trước lời hỏi. なければ là thể điều kiện của ない, ở đây đi với danh từ 差し支え.
+**Cấu trúc:** 差し支えなければ đứng trước lời hỏi. なければ là thể điều kiện của ない. Có thể thêm が sau danh từ 差し支え, thành 差し支えがなければ.
 
 **Ý nghĩa:** Hỏi nếu việc trả lời không gây bất tiện cho người nghe. Ngoài chuyện họ có thời gian hay không, câu này còn chừa chỗ cho trường hợp có thông tin họ khó nói.
 
@@ -118,7 +118,7 @@ Có 24 tình huống, từ lúc kiểm thông tin đặt hàng đến lúc hỏi
 
 ### Kiểm thông tin trước khi chốt
 
-**1. Đọc lại số túi, ngày dùng và hai điểm còn mở.** Bạn xác nhận khách cần 600 chiếc và cửa hàng bắt đầu dùng ngày 1 tháng Bảy. Khách muốn túi tới cửa hàng kịp ngày dùng. Bạn sẽ kiểm ngày đến rồi tổng hợp các điều kiện đã xác nhận, trong lúc ngày giao và phí vận chuyển còn đang được kiểm.
+**1. Đọc lại số túi, ngày dùng và hai điểm còn mở.** Bạn nhắc lại số lượng 600 chiếc và ngày cửa hàng bắt đầu dùng là 1 tháng Bảy, rồi hỏi có đúng là ngày giao và phí vận chuyển vẫn đang được kiểm không. Khách muốn túi tới cửa hàng kịp ngày dùng. Bạn nói sẽ xác nhận ngày hàng tới rồi mới tổng hợp các điều kiện đã chốt.
 
 ##### ご注文の確認です。袋は六百枚、店頭で使い始めるのは七月一日ですね。納品日と輸送費は、まだ確認中という理解でよろしいですか。
 
@@ -136,7 +136,7 @@ Có 24 tình huống, từ lúc kiểm thông tin đặt hàng đến lúc hỏi
 
 ###### → Trước khi chốt nội dung, phía chị ai sẽ xác nhận cuối về số lượng và điều kiện ạ?
 
-**4. Hẹn giờ phản hồi khi người duyệt vắng.** Nối tiếp tình huống 3. Khách chưa xin được duyệt trong ngày vì trưởng phòng vắng. Bạn hỏi giờ có thể nhận kết quả, khách hẹn liên hệ lúc ba giờ chiều hôm sau và dặn trước giờ đó chưa coi là đã đặt hàng. Bạn ghi nhận là khách đang xem xét báo giá.
+**4. Hẹn giờ phản hồi khi người duyệt vắng.** Nối tiếp tình huống 3. Khách nói hôm nay chưa xin được duyệt vì trưởng phòng vắng. Bạn hỏi hôm sau có thể liên hệ để biết kết quả vào khoảng mấy giờ. Khách hẹn liên hệ lúc ba giờ chiều và dặn trước giờ đó chưa coi là đã đặt hàng. Bạn nói sẽ ghi là khách đang xem xét báo giá.
 
 ##### 承知しました。明日の何時ごろ、確認結果を伺えばよろしいでしょうか。
 
@@ -170,7 +170,7 @@ Có 24 tình huống, từ lúc kiểm thông tin đặt hàng đến lúc hỏi
 
 ### Bàn giao cho người thực hiện
 
-**9. Nói rõ khách đã xác nhận phần nào.** Bạn báo với đồng nghiệp rằng khách muốn dùng 600 chiếc và cần 400 chiếc ngày đầu. Xưởng thứ hai chưa được duyệt, đồng nghiệp ghi là đang kiểm mẫu. Bạn nhắc có mẫu rồi vẫn cần kiểm cả giá và ngày giao trước khi trả lời.
+**9. Nói rõ khách đã xác nhận phần nào.** Bạn báo với đồng nghiệp rằng khách muốn dùng 600 chiếc và cần 400 chiếc ngày đầu. Xưởng thứ hai chưa được duyệt nên đồng nghiệp sẽ ghi là đang kiểm mẫu. Bạn nhắc có mẫu rồi vẫn cần kiểm cả giá và ngày giao trước khi trả lời.
 
 ##### お客様が確認されたのは、袋を六百枚使いたいことと、初日に四百枚必要なことです。二つ目の製造先はまだ承認されていません。
 
@@ -188,7 +188,7 @@ Có 24 tình huống, từ lúc kiểm thông tin đặt hàng đến lúc hỏi
 
 ###### → Tôi hiểu. Nếu lịch xuất thay đổi, xin báo tôi ngay trong ngày.
 
-**12. Hỏi ngày rời xưởng và ngày đến cửa hàng.** Nối tiếp tình huống 11. Bạn hỏi cả hai mốc của đợt đầu. Đồng nghiệp mới có ngày rời xưởng, còn ngày tới cửa hàng phải đợi bên vận chuyển. Bạn nhờ họ báo khi có dự kiến đến nơi.
+**12. Hỏi ngày rời xưởng và ngày đến cửa hàng.** Nối tiếp tình huống 11. Bạn hỏi cả hai mốc của đợt đầu. Đồng nghiệp báo ngày rời xưởng đã chốt, còn ngày tới cửa hàng đang chờ bên vận chuyển xác nhận. Bạn nhờ họ báo khi có dự kiến đến nơi.
 
 ##### 一回目の状況を確認させてください。出荷と店舗到着の両方の見込みは出ていますか。
 
@@ -196,7 +196,7 @@ Có 24 tình huống, từ lúc kiểm thông tin đặt hàng đến lúc hỏi
 
 ### Theo dõi phần hàng từ nước ngoài
 
-**13. Tìm đầu mối kiểm chứng từ và thông quan.** Bạn hỏi người phụ trách giao nhận phần hàng từ xưởng nước ngoài đang ở bước nào. Họ đã có lịch đến dự kiến từ hãng tàu, phía nhập khẩu đang kiểm chứng từ và họ chưa nghe tình hình thông quan. Bạn sẽ báo riêng lịch đến dự kiến và kết quả xác nhận thông quan.
+**13. Tìm đầu mối kiểm chứng từ và thông quan.** Bạn hỏi người phụ trách giao nhận phần hàng từ xưởng nước ngoài đang ở bước nào và ai là đầu mối kiểm chứng từ, thông quan. Họ đã có lịch dự kiến cập cảng từ hãng tàu. Phía nhập khẩu đang kiểm chứng từ, còn người phụ trách giao nhận vẫn đang chờ tin thông quan. Bạn sẽ báo riêng lịch cập cảng dự kiến và kết quả xác nhận thông quan.
 
 ##### 海外工場からの分は、今どの段階ですか。書類の確認と通関について、窓口も教えてください。
 
@@ -214,7 +214,7 @@ Có 24 tình huống, từ lúc kiểm thông tin đặt hàng đến lúc hỏi
 
 ###### → Tôi sẽ kiểm lại nội dung. Xưởng sửa bản mới hay người phụ trách chứng từ bên mình?
 
-**16. Báo lịch dự kiến sau khi gửi lại chứng từ.** Nối tiếp tình huống 15. Bạn báo khách bản có số lượng đã gửi lại và phần thông quan vẫn đang được kiểm. Hàng hiện dự kiến tới cửa hàng từ ngày 3 tháng Bảy trở đi. Khách tính cách dùng phần hàng tới trước vì có thể không kịp ngày bắt đầu dùng, còn bạn hẹn báo lại sau lần kiểm lúc bốn giờ chiều.
+**16. Báo lịch dự kiến sau khi gửi lại chứng từ.** Nối tiếp tình huống 15. Bạn báo khách bản có số lượng đã gửi lại và phần thông quan vẫn đang được kiểm. Hàng từ xưởng nước ngoài hiện dự kiến tới cửa hàng từ ngày 3 tháng Bảy trở đi. Vì lô này có thể đến muộn hơn ngày bắt đầu dùng, khách nói sẽ tính cách xoay xở với phần hàng sẽ tới trước. Bạn hẹn sau lần kiểm lúc bốn giờ chiều sẽ báo lại, kể cả việc dự kiến có thay đổi hay không.
 
 ##### 数量を記載した書類は輸入側へ送り直しました。ただ、通関の確認は続いています。店舗への到着は、現時点では七月三日以降の見込みです。
 

@@ -68,7 +68,7 @@ Trong buổi trao đổi với quản lý, có khi câu quan trọng nhất bạ
 
 **Ý nghĩa:** Mượn một thứ quen thuộc để tả cái mình nghe thấy. 工事のような音 là tiếng nghe giống tiếng thi công.
 
-**Dùng khi nào:** Khi báo tiếng mà mình chưa biết phát ra từ đâu, bạn tả nó giống tiếng gì rồi nói giờ và chỗ đã nghe thấy. Trong câu dưới, người nghe có thể dựa vào khoảng bảy giờ mười để đối chiếu với lịch hoặc nhật ký.
+**Dùng khi nào:** Khi chưa rõ nguyên nhân, bạn có thể tả tiếng nghe giống tiếng gì, nói giờ nghe thấy và hướng tiếng vọng tới nếu nhận ra. Trong câu dưới, người nghe có thể dựa vào khoảng bảy giờ mười để đối chiếu với lịch hoặc nhật ký.
 
 ##### 掲示では九時開始ですが、今朝七時十分ごろに工事のような音がしました。確認していただけますか。
 
@@ -78,7 +78,7 @@ Trong buổi trao đổi với quản lý, có khi câu quan trọng nhất bạ
 
 **Cấu trúc:** Động từ thể て ＋ いただけますか. Nếu hỏi việc ấy đã được làm giúp chưa, dùng 〜ていただけましたか.
 
-**Ý nghĩa:** Nhờ người kia làm giúp một việc bằng lời lịch sự. Dạng ましたか hỏi lại kết quả của việc đã nhờ.
+**Ý nghĩa:** 〜ていただけますか dùng để nhờ người kia làm giúp một việc. 〜ていただけましたか dùng để hỏi lịch sự xem họ đã làm giúp việc đó chưa, chẳng hạn khi bạn hỏi tiến độ một việc đang được xử lý.
 
 **Dùng khi nào:** Bạn có thể nhờ ban quản lý cho biết trước tên người vào kiểm tra căn hộ hoặc nhờ xác minh tiếng động. Khi liên hệ lại về chuyện tiếng động, 伝えていただけましたか hỏi họ đã chuyển giờ bạn báo tới bên thi công chưa.
 
@@ -206,7 +206,7 @@ Có 25 tình huống, từ lúc đọc thông báo ở sảnh cho tới khi cùn
 
 ### Hỏi về chỗ dùng chung
 
-**11. Báo thẻ chỉ không mở được cửa phía đông.** Bạn báo từ sáng nay thẻ của mình không mở được cửa đông khu để xe đạp. Khi quản lý hỏi đã thử lối khác chưa, bạn nói cửa tây vẫn mở được và nhờ kiểm riêng cửa đông. Họ nói sẽ báo người phụ trách.
+**11. Báo thẻ không mở được cửa phía đông.** Bạn báo từ sáng nay thẻ của mình không mở được cửa đông khu để xe đạp. Khi quản lý hỏi đã thử lối khác chưa, bạn nói cửa tây vẫn mở được và nhờ kiểm riêng cửa đông. Họ nói sẽ báo người phụ trách.
 
 ##### 駐輪場の東側の扉が、私のカードで開きません。今朝からです。
 
@@ -256,7 +256,7 @@ Có 25 tình huống, từ lúc đọc thông báo ở sảnh cho tới khi cùn
 
 ###### → Tôi hiểu. Có cách nào để chúng tôi biết từ hôm trước, ít nhất là về những việc gây tiếng ồn lớn không ạ?
 
-**19. Báo tiếng nghe thấy ngoài giờ ghi trên bảng.** Bảng ghi bắt đầu lúc chín giờ, nhưng khoảng bảy giờ mười sáng nay bạn nghe tiếng giống thi công. Khi quản lý hỏi từ hướng nào, bạn nói mình nghe tiếng đó gần cầu thang phía đông và chưa chắc đó là tiếng công trình. Họ sẽ đối chiếu biên bản rồi báo.
+**19. Báo tiếng nghe thấy ngoài giờ ghi trên bảng.** Bảng ghi bắt đầu lúc chín giờ, nhưng khoảng bảy giờ mười sáng nay bạn nghe tiếng giống thi công. Khi quản lý hỏi từ hướng nào, bạn nói tiếng nghe như phát ra từ gần cầu thang phía đông và bạn chưa chắc đó là tiếng công trình. Họ sẽ đối chiếu biên bản rồi báo.
 
 ##### 掲示では九時開始ですが、今朝七時十分ごろに工事のような音がしました。確認していただけますか。
 
@@ -311,7 +311,7 @@ Thấy thông báo rồi, bạn có thể hỏi chính xác việc đó áp dụ
 - Dùng 〜しか〜ない để nói giới hạn như chỉ có một thang hoạt động. Dùng 〜ばいいですか để hỏi nên đi lối nào hoặc đem rác ra đâu.
 - Nghe 予定 thì hiểu đó là lịch dự kiến. Bạn có thể hỏi đó là giờ chung hay giờ dành cho căn mình.
 - Dùng 〜ような khi cần tả tiếng nghe được mà chưa biết có phải tiếng thi công hay không.
-- Dùng 〜ていただけますか để nhờ kiểm tra. Hỏi 〜ていただけましたか khi muốn biết việc đã nhờ có được làm chưa.
+- Dùng 〜ていただけますか để nhờ kiểm tra. Khi hỏi tiến độ, dùng 〜ていただけましたか để hỏi lịch sự xem người kia đã làm giúp việc đó chưa.
 - Nghe 〜次第 để biết quản lý sẽ báo hoặc cập nhật bảng ngay khi có kết quả hay giờ chính thức.
 - Khi đã xem bảng mới, bạn có thể dùng 〜って để thuật lại giờ cho hàng xóm quen.
 
