@@ -1,0 +1,34 @@
+{
+  "code": "H-041",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "c0679468bef426a2cada67f1fab7a6a903359c4e00ac03e2654fbbbf53c6fe0d",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, sáu sự kiện và phạm vi V10. H-17 là H-041; S-56 là S-075 về du lịch và khách sạn, T-67 là T-127 về bàn kế hoạch đi. Bài tập trung xử lý gián đoạn, thương lượng và theo dõi sau chuyến.",
+    "q2": "Đã kiểm cách nối, chức năng và ví dụ của tám mục với V11 và hai tham chiếu Bunpou. Câu を最低条件にする là biến thể đúng của を条件にする. Phần mẫu tách hạn giữ, hạn phản hồi và giờ dự kiến.",
+    "q3": "Đã mở JNTO và JR Central, đối chiếu lưu ý cùng supports_vi. JNTO có thông tin giao thông và các nhóm liên kết đường sắt. Heading mới Canceled train, tiểu mục When a ticket has already been purchased, đúng với chỗ JR Central hướng dẫn hỏi nhân viên về cách hoàn vé giảm giá theo từng loại. Đã mở thêm đoạn B05 và B08 về nhận phòng; các khoản và điều kiện của Sora Travel là giả định.",
+    "q4": "Đã đối chiếu 30 mô tả, nhánh và câu then chốt với V10/V11. Cảnh 26, 27 và 30 nêu ST101 và chuyến nối của tuyến thay; cả hai là tàu trên lượt đi. Các mốc giữ ghế, trả lời, giữ phòng, nhận muộn và thanh toán theo đúng vai và trạng thái.",
+    "q5": "Đã so tổng kết, năm cặp câu Nhật–Việt nhắc lại và các mốc tiền với bài. 60.000 và 9.000 yên đã trả, 6.000 yên phần phòng có chỉ thị xử lý nhưng chưa thấy tiền vào, phần tàu đang kiểm và chưa có số. Thứ Tư là mốc kiểm tiền phòng. SHA bài, V11 và V13 khớp hồ sơ."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 315,
+      "excerpt": "Tiền chuyến đầu cho ba người",
+      "issue_vi": "最初の旅行代金 chỉ giá gói du lịch ban đầu. Tiền chuyến đầu có thể khiến người học hiểu 60.000 yên là giá riêng lượt tàu đầu tiên, trong khi mô tả ở dòng 311 nêu đúng là tiền của gói.",
+      "suggest_vi": "Dùng Tiền gói ban đầu cho ba người là 60.000 yên."
+    },
+    {
+      "id": "R02",
+      "question": 3,
+      "severity": "ghi_chu",
+      "issue_vi": "Trang JNTO mở được và xác nhận nội dung. Tên nhóm liên kết đường sắt hiện thấy là JR Trains và Major Urban Railways; ghi rõ hai tên sẽ giúp lần sau tìm nhanh hơn cách gọi chung là mục Transportation.",
+      "suggest_vi": "Nếu cập nhật thư mục nguồn sau này, có thể nêu nhóm JR Trains và Major Urban Railways trong supports_vi."
+    }
+  ]
+}

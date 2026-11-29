@@ -57,6 +57,8 @@
 | S-053 | đạt | 0 | 1 | 0 |  |
 | S-054 | đạt | 0 | 2 | 0 |  |
 | S-055 | đạt | 0 | 0 | 0 |  |
+| S-056 | đạt | 0 | 2 | 0 |  |
+| S-081 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -107,8 +109,10 @@
 | T-048 | đạt | 0 | 1 | 0 |  |
 | T-049 | đạt | 0 | 1 | 0 |  |
 | T-050 | đạt | 0 | 1 | 0 |  |
+| T-051 | đạt | 0 | 0 | 0 |  |
 | T-052 | đạt | 0 | 1 | 0 |  |
 | T-053 | đạt | 0 | 2 | 0 |  |
+| T-054 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -149,6 +153,8 @@
 | H-038 | đạt | 0 | 3 | 0 |  |
 | H-039 | đạt | 0 | 2 | 0 |  |
 | H-040 | đạt | 0 | 3 | 0 |  |
+| H-041 | đạt | 0 | 1 | 1 |  |
+| H-042 | đạt | 0 | 0 | 0 |  |
 
 ## S-001
 
@@ -492,6 +498,19 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 - Không có phát hiện.
 
+## S-056
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 132):** Bản dịch theo V11 phù hợp với tình huống đang gọi báo mất, nhưng ‘đang xử lý’ gợi rằng thủ tục đã bắt đầu. 手続きはまだですか chỉ hỏi thủ tục đã xong hay chưa, điểm bài đang giảng với まだ. Gợi ý: Có thể dùng ‘Xin lỗi, thẻ đã bị khóa rồi hay thủ tục vẫn chưa xong ạ?’ và đồng bộ bản dịch tại tình huống 11.
+- **Nên xem · Lưu ý thực tế (dòng 142):** Lời lưu ý đúng với ví dụ nhặt ô ở quảng trường công cộng ngoài ga. Cụm ‘ở chỗ công cộng ngoài phạm vi ga’ dễ được đọc rộng ra cả những nơi ngoài ga có người quản lý, trong khi hướng dẫn NPA phân theo việc điểm nhặt có thuộc một cơ sở hoặc phương tiện có người quản lý hay không. Gợi ý: Có thể giữ gọn ‘Đồ nhặt ngoài đường, ở ngoài phạm vi cơ sở có người quản lý, có thể mang đến chốt cảnh sát hoặc đồn cảnh sát.’
+
+## S-081
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 227):** 横にいた人 chỉ vị trí người nói ở bên cạnh. Bản dịch bám V11, nhưng cụm người đi cạnh tôi có thể gợi người đi cùng. Mô tả cảnh chỉ nói đó là người ở cạnh. Gợi ý: Có thể dùng người ở cạnh tôi ở cả dòng 227 và câu lặp trong tổng kết ở dòng 289.
+
 ## T-001
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -825,6 +844,12 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 17):** Cách nói 'có thể giữ' dễ khiến người học hiểu だ tùy ý trong mọi mệnh đề đầy đủ có vị ngữ danh từ hoặc tính từ đuôi な. Câu ví dụ dùng cả cụm mốc hoặc lịch làm nội dung được nghe, nên cách nối đó dễ bị áp dụng quá rộng. Gợi ý: Nêu cách dùng thông thường của mệnh đề khẳng định hiện tại có vị ngữ danh từ hoặc tính từ đuôi な là だ＋と. Giữ ví dụ trích riêng cụm 金曜日の予定 trước と.
 
+## T-051
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-052
 
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
@@ -837,6 +862,13 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 66):** Bản dịch nêu việc sẽ kiểm tra nhưng làm mờ ý kiểm trước để còn thu xếp của 確認しておく, đúng ý mục đang giảng. Gợi ý: Có thể viết 'anh cũng sẽ kiểm trước lịch làm của mình' để làm rõ mục đích chuẩn bị.
 - **Nên xem · Tình huống (dòng 220):** Bản mô tả giữ đúng việc không còn khung 3 giờ. Lượt 2 V11 nói rõ các khung của phòng khám đã kín, nên học viên có thể hiểu rõ hơn vì sao nhân viên chuyển sang kiểm nơi khác. Gợi ý: Có thể nói phòng khám hôm đó đã kín, kể cả khung 3 giờ, rồi giữ nguyên việc họ kiểm xem có nơi khám khác không.
+
+## T-054
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 113):** Cụm ‘đã vỗ tay’ có thể được hiểu là một lần đã xảy ra. Mẫu 手をたたくようになりました ở câu này nêu phản ứng mới của Haru khi nghe bài hát, như phần giải thích và mô tả cảnh 15 đã ghi. Gợi ý: Có thể dịch ‘Ở nhà, dạo này Haru bắt đầu vỗ tay khi nghe bài hát. Ở lớp thế nào ạ?’ Nếu đổi, cập nhật cả câu lặp ở dòng 251.
+- **Nên xem · Lưu ý thực tế (dòng 151):** Cơ quan Trẻ em và Gia đình hiện đăng bản hướng dẫn trên trang chính thức. Bìa bản sửa năm 2019 ghi Bộ Y tế, Lao động và Phúc lợi Nhật Bản. Cách gọi ‘hướng dẫn của’ có thể khiến người đọc hiểu cơ quan đăng tải cũng là cơ quan ban hành bản này. Gợi ý: Có thể viết ‘Hướng dẫn về ứng phó dị ứng tại nhà trẻ, đăng trên trang của Cơ quan Trẻ em và Gia đình Nhật Bản’ hoặc nêu rõ tên cơ quan ban hành bản 2019.
 
 ## H-001
 
@@ -1100,3 +1132,16 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Mẫu ngữ pháp (dòng 31):** 十七時までに đặt hạn chót bao gồm 17 giờ. “Trước 17 giờ” dễ được hiểu là phải sớm hơn 17 giờ và lệch cách giải thích đúng của bài ở dòng 75. Gợi ý: Dịch “Xin cho biết quyết định cuối chậm nhất lúc 17 giờ”, thống nhất với mô tả cảnh 13 ở dòng 255.
 - **Nên xem · Tình huống (dòng 289):** Lượt 3 nói riêng phần vải bổ sung dùng cho tay áo chưa cắt. Thiếu chữ “bổ sung” ở đây dễ làm người học hiểu toàn bộ phần vải tay chưa cắt, nhất là sau cảnh 16 báo đã cắt xong. Gợi ý: Viết “họ nói phần vải A bổ sung dành cho tay áo chưa được cắt”.
 - **Nên xem · Tình huống (dòng 465):** Lượt 2 xác nhận ghi nhận thanh toán đã kiểm được, còn quy định áp dụng đang kiểm nên số quyết toán mới là đề xuất. Mô tả giữ đúng trạng thái số tiền, nhưng chưa nêu bước đã hoàn thành kể từ cảnh 35. Gợi ý: Nhắc thêm ghi nhận thanh toán đã được đối chiếu, rồi tách phần còn kiểm và số tiền chưa chốt.
+
+## H-041
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 315):** 最初の旅行代金 chỉ giá gói du lịch ban đầu. Tiền chuyến đầu có thể khiến người học hiểu 60.000 yên là giá riêng lượt tàu đầu tiên, trong khi mô tả ở dòng 311 nêu đúng là tiền của gói. Gợi ý: Dùng Tiền gói ban đầu cho ba người là 60.000 yên.
+- **Ghi chú · Lưu ý thực tế:** Trang JNTO mở được và xác nhận nội dung. Tên nhóm liên kết đường sắt hiện thấy là JR Trains và Major Urban Railways; ghi rõ hai tên sẽ giúp lần sau tìm nhanh hơn cách gọi chung là mục Transportation. Gợi ý: Nếu cập nhật thư mục nguồn sau này, có thể nêu nhóm JR Trains và Major Urban Railways trong supports_vi.
+
+## H-042
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- Không có phát hiện.

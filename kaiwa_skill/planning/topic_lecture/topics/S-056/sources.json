@@ -1,0 +1,392 @@
+{
+  "code": "S-056",
+  "stage_uid": "931a94ca-5b02-5ca6-882f-fbe97ea7dd4f",
+  "title": "Đến koban báo mất, nhận và trả đồ thất lạc",
+  "level": "Sơ",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/S-056/dialogues.json",
+    "v11_sha256": "a97403c4717539de2ac3b0accc1f7e2daa2d353ae610d58490e2d4b055f28e04",
+    "v13": "kaiwa_skill/planning/v13/stages/S-056/shadowing.json",
+    "v13_sha256": "163febee79e75786b02c83b6dcc8d7f6316a641383b010fb2192287a8cf18733",
+    "bai_giang_sha256": "13755e89763087fc8778437e81c125165bdf18b9be7592c381b7736a7f287f68"
+  },
+  "examples": [
+    {
+      "ja": "すみません。財布をなくしました。電車を降りる時は持っていました。",
+      "vi": "Xin lỗi, tôi bị mất ví. Lúc xuống tàu tôi vẫn còn cầm nó.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ee2bc21f-051b-5e12-b151-240d300ee2c7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "駅の前のベンチで、この傘を拾いました。",
+      "vi": "Tôi nhặt được chiếc ô này ở ghế dài trước ga ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v13",
+      "ref": {
+        "item_id": "S-056-V13-018"
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あおい駅で降りたときは持っていました。家に着く前に、ないことに気づきました。駅で落としたか、帰る途中かは分かりません。",
+      "vi": "Lúc xuống tàu ở ga Aoi tôi vẫn cầm ví. Tôi phát hiện mất trước khi về tới nhà. Tôi không biết rơi ở ga hay trên đường về ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "18701e39-1c9f-59d1-8aa7-615907a15c6d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "現金とキャッシュカードは入っていました。診察券も入っていたかもしれません。",
+      "vi": "Chắc chắn có tiền mặt và thẻ ATM. Hình như còn có thẻ khám bệnh nữa ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "136b713d-c44a-53ed-a33f-656e985027a2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "黒くて、小さい財布です。前に赤い星があります。",
+      "vi": "Ví nhỏ màu đen, mặt trước có hình ngôi sao đỏ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5cb2f22c-6bd3-57d6-bd6d-4ae1e40e2c45",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "電話をもらって、かばんを見に来ました。私のは青くて、内側に名前があります。",
+      "vi": "Tôi nhận được cuộc gọi nên đến xem túi. Túi của tôi màu xanh, bên trong có ghi tên.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9ef90b29-54aa-53d4-8cd0-e8675687cf74",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "黒い財布で、表に赤い星があります。",
+      "vi": "Ví đen, mặt trước có ngôi sao đỏ ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c5edb6c6-9171-5915-8429-18469bcfc867",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "似た財布が届いたら、電話で知らせていただけますか。",
+      "vi": "Nếu có ai nộp chiếc ví giống vậy, anh gọi báo cho tôi được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "66a4faee-228d-56ba-af47-95790ee514ea",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日は本人確認の書類がありません。明日、もう一度来てもいいですか。何を持って来ればいいですか。",
+      "vi": "Hôm nay tôi không mang giấy tờ xác minh. Ngày mai tôi quay lại được không, và cần mang gì ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6447d9eb-4ff8-5727-aaa4-1ae2f5e78a2f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いつ、どの番号にもう一度聞けばいいですか。",
+      "vi": "Khi nào tôi có thể hỏi lại, và gọi số nào ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7af7b411-be9b-59b0-aac1-1ca45b50d55c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "キャッシュカードが入った財布をなくしました。カードを止めてください。",
+      "vi": "Tôi làm mất ví có thẻ ATM trong đó. Nhờ khóa thẻ giúp tôi ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a006449d-402f-5906-b7f5-0873ff82ec5e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日以降、この控えにある電話番号にかけて、届出番号を伝えてください。",
+      "vi": "Từ ngày mai, chị gọi số điện thoại ghi trên bản giữ này và đọc mã báo mất nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7af7b411-be9b-59b0-aac1-1ca45b50d55c",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません。カードはもう使えなくなりましたか。手続きはまだですか。",
+      "vi": "Xin lỗi, thẻ đã bị khóa rồi hay vẫn đang xử lý ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2a04fb0d-f7aa-5ba2-b31c-ab59e963aec0",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "駅で財布を受け取りました。でも、中にキャッシュカードはありませんでした。カードはまだ見つかっていません。",
+      "vi": "Tôi đã nhận lại ví ở ga, nhưng trong ví không có thẻ ATM. Tôi vẫn chưa tìm thấy thẻ ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6c0b9a4c-3fc0-5232-a863-38560efeb89a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、私の財布は黒いです。これは茶色です。私のではありません。",
+      "vi": "Không ạ. Ví của tôi màu đen, chiếc này màu nâu. Đây không phải của tôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "26c7bc0e-9417-519d-a8a0-c15fe568527c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "届出番号は一二三です。財布の中に小さい写真も入っていました。追加できますか。",
+      "vi": "Mã hồ sơ của tôi là 123. Trong ví còn có một tấm ảnh nhỏ. Tôi bổ sung được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "949414a7-76b2-5ca4-94ef-441a1201b731",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "リンです。生年月日は一九九〇年五月二日です。",
+      "vi": "Tôi là Linh, sinh ngày 2 tháng 5 năm 1990.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e8b2b988-a3b8-5430-b0fb-cd54a6011f64",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "なくしたキャッシュカードが見つかりました。まだ再発行は頼んでいません。そのまま使えますか。",
+      "vi": "Tôi tìm lại được thẻ ATM đã mất. Tôi chưa xin cấp lại. Tôi dùng luôn thẻ này được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ed4a6da4-ab18-5eb8-a6d5-bc617b3d2cf3",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この傘を拾いました。あおい駅の北口を出たところの、広場のベンチです。",
+      "vi": "Tôi nhặt được chiếc ô này ở ghế trên quảng trường bên ngoài cửa bắc ga Aoi ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f8aed76c-6b85-5277-ba39-6fae109505b5",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "傘はこれで大丈夫ですね。ありがとうございます。それと、道で財布を落としたかもしれません。届け出てもいいですか。",
+      "vi": "Vậy việc giao ô xong rồi đúng không ạ? Cảm ơn anh. Tôi còn một việc: có thể tôi đánh rơi ví ngoài đường. Tôi báo mất được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "46e300fd-b099-54a0-9c36-e75bf802a50c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "最後に財布を使ったのは、あおい駅の窓口で切符を買ったときです。駅で落としたかもしれません。黒い財布で、表に赤い星があります。",
+      "vi": "Lần cuối tôi dùng ví là lúc mua vé ở quầy ga Aoi. Có thể tôi đánh rơi ở ga. Ví đen, mặt trước có ngôi sao đỏ ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c5edb6c6-9171-5915-8429-18469bcfc867",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "表に赤い星がありますか。私の財布ならあります。",
+      "vi": "Mặt trước có ngôi sao đỏ không ạ? Nếu là ví của tôi thì có.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "15e31a85-4c4e-55a0-b424-d10005b771eb",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "警察への届出は一二三、駅の預り番号は四五六ですね。",
+      "vi": "Mã hồ sơ ở cảnh sát là 123, mã giữ đồ ở ga là 456, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "77391cec-ae36-54d9-9e3e-eb88e6ea1193",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜をなくしました và 〜を拾いました",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_Trợtừを_v01.md"
+    },
+    {
+      "heading": "〜とき và 〜前に để kể lại các mốc",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_とき_v01.md"
+    },
+    {
+      "heading": "〜かもしれません khi chưa chắc",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_かもしれません_v01.md"
+    },
+    {
+      "heading": "Nối đặc điểm với 〜くて hay 〜で",
+      "jlpt_hint": "N5",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜たら và 〜ていただけますか để nhờ báo lại",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜てもいいですか và 〜ばいいですか để hỏi bước tiếp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜てください để nhờ làm hoặc nghe lời dặn",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_てください_v01.md"
+    },
+    {
+      "heading": "もう và まだ để hỏi hay báo tình trạng",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_まだ〜ていません_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Báo mất đồ thông thường",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/sodan/otoshimono/lost_found.html",
+          "title": "落とし物をした方 | 警視庁",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Sở Cảnh sát Tokyo hướng dẫn đến đồn hoặc chốt cảnh sát để trình báo mất đồ."
+        },
+        {
+          "url": "https://www.npa.go.jp/goiken_index.html",
+          "title": "ご意見、各種相談・情報提供等 | 警察庁",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Cơ quan Cảnh sát Quốc gia Nhật Bản chỉ dẫn số 110 dành cho việc báo khẩn cấp về vụ việc hoặc tai nạn."
+        }
+      ]
+    },
+    {
+      "point": "Đồ ở nhà ga và ngoài đường",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.jreast.co.jp/info/lost.html/",
+          "title": "お忘れ物のご案内 | JR東日本",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Đơn vị đường sắt JR East hướng dẫn hành khách hỏi ga hoặc liên hệ qua kênh của hãng khi quên đồ trên tàu hay ở ga."
+        },
+        {
+          "url": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/pickedup-road.html",
+          "title": "路上等（施設以外）で落とし物を拾った場合 | 警察庁",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 1 nêu có thể giao đồ nhặt ngoài cơ sở cho đồn hoặc chốt cảnh sát. Nếu nhặt trong ga hoặc trên tàu thì trình báo nhân viên phụ trách cơ sở đó."
+        }
+      ]
+    },
+    {
+      "point": "Khi được báo có đồ",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.keishicho.metro.tokyo.lg.jp/sodan/otoshimono/lost_found.html",
+          "title": "落とし物をした方 | 警視庁",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục nhận lại đồ hướng dẫn xác nhận nơi nhận, chuẩn bị giấy tờ và đến trong giờ tiếp nhận. Danh sách nêu giấy tờ tùy thân và thư đã nhận nếu người tới nhận được thông báo qua bưu điện."
+        }
+      ]
+    },
+    {
+      "point": "Thẻ ATM trong ví",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/lost-institution.html",
+          "title": "Did you lose it at a facility or store? | National Police Agency",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Hướng dẫn liên hệ ngay đơn vị phát hành để ngừng sử dụng khi đồ mất có kèm thẻ ATM."
+        },
+        {
+          "url": "https://www.bk.mufg.jp/tsukau/tetsuduki/card/loss/index.html",
+          "title": "キャッシュカードの紛失・盗難 | 三菱ＵＦＪ銀行",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Ngân hàng phát hành công bố đầu mối chính thức để ngừng sử dụng thẻ ATM bị mất qua ứng dụng hoặc điện thoại."
+        },
+        {
+          "url": "https://faq01.bk.mufg.jp/faq/show/17?site_domain=default",
+          "title": "キャッシュカード・通帳・印鑑の紛失を連絡した後、再発行・改印手続きの前に見つかった。そのまま使えるか | 三菱ＵＦＪ銀行",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Câu trả lời của ngân hàng phân biệt mở lại thẻ đã khóa với trường hợp thẻ đã cấp lại hoặc loại thẻ không thể mở lại. Điều này là căn cứ để hướng dẫn hỏi đúng ngân hàng và đúng loại thẻ."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu xưng mình dùng giọng nhân vật biên tập.",
+    "Ga Aoi, các mã, giờ hẹn và cuộc xác minh thuộc tình huống giả định. Cuộc gọi xác minh do chính người học khởi xướng qua số chính thức. Đoạn V11 chỉ nêu hai mục hỏi đầu tiên.",
+    "Câu V13-018 trong phần ngữ pháp minh họa rõ địa điểm ＋ で với 拾いました. Cảnh mang ô đi giao dùng câu V11 giữ chính xác vị trí ở quảng trường ngoài cửa bắc.",
+    "Đã đọc B08 Unit 29, kaiwa_skill/knowledge/どんどん話せる！日本語会話フレーズ大特訓 必須700/chapters/04-part4-bamen.md dòng 809–833 để đối chiếu cách báo mất và nhờ báo lại.",
+    "Đã đối chiếu thêm 〜てもいいですか trong bunpou_skill/source/N5/N5_Vてもいいです（か）_v01.md và cách nhờ với mẫu cùng họ 〜ていただけませんか trong bunpou_skill/source/N4/N4_ていただけませんか_v01.md. Trong bài dùng đúng dạng khẳng định nghi vấn 〜ていただけますか của V11."
+  ]
+}

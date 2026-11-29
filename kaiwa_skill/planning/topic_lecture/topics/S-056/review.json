@@ -1,0 +1,36 @@
+{
+  "code": "S-056",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "13755e89763087fc8778437e81c125165bdf18b9be7592c381b7736a7f287f68",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, năm sự kiện và phạm vi V10. Bài xoay quanh báo, tìm và giao đồ thất lạc thông thường.",
+    "q2": "Đã so cả tám mục với cấu trúc, ví dụ và tình huống V11 ở cấp Sơ, gồm mốc cuối, mức chắc chắn, mô tả dấu riêng, câu nhờ và trạng thái khóa thẻ.",
+    "q3": "Đã mở bảy URL chính thức và đối chiếu bốn lưu ý cùng supports_vi. Cảnh sát Tokyo xác nhận nơi báo mất và yêu cầu giấy tờ tùy thân, kèm thư nếu báo qua bưu điện. NPA xác nhận phạm vi 110, nơi giao đồ nhặt theo cơ sở có người quản lý và liên hệ ngay đơn vị phát hành thẻ. JR East nêu đầu mối hỏi đồ thất lạc trên tàu và ở ga. Hai nguồn MUFG xác nhận kênh khóa thẻ và điều kiện mở lại tùy loại thẻ hoặc việc cấp lại.",
+    "q4": "Đã so đủ 20 tình huống với V10 và từng lượt V11, kiểm vai, câu trích và quan hệ nối tiếp, nơi nhặt, thời điểm, dấu riêng, trạng thái ví và thẻ cùng hai mã.",
+    "q5": "Đã kiểm tổng kết so với ngữ pháp và tình huống, các câu dịch lặp, mã ở chốt và ga, điều kiện gọi lại và phạm vi từng nhánh khi tìm được ví hoặc thẻ."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 132,
+      "excerpt": "Xin lỗi, thẻ đã bị khóa rồi hay vẫn đang xử lý ạ?",
+      "issue_vi": "Bản dịch theo V11 phù hợp với tình huống đang gọi báo mất, nhưng ‘đang xử lý’ gợi rằng thủ tục đã bắt đầu. 手続きはまだですか chỉ hỏi thủ tục đã xong hay chưa, điểm bài đang giảng với まだ.",
+      "suggest_vi": "Có thể dùng ‘Xin lỗi, thẻ đã bị khóa rồi hay thủ tục vẫn chưa xong ạ?’ và đồng bộ bản dịch tại tình huống 11."
+    },
+    {
+      "id": "R02",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 142,
+      "excerpt": "Đồ nhặt ngoài đường, ở chỗ công cộng ngoài phạm vi ga, có thể mang đến chốt cảnh sát hoặc đồn cảnh sát.",
+      "issue_vi": "Lời lưu ý đúng với ví dụ nhặt ô ở quảng trường công cộng ngoài ga. Cụm ‘ở chỗ công cộng ngoài phạm vi ga’ dễ được đọc rộng ra cả những nơi ngoài ga có người quản lý, trong khi hướng dẫn NPA phân theo việc điểm nhặt có thuộc một cơ sở hoặc phương tiện có người quản lý hay không.",
+      "suggest_vi": "Có thể giữ gọn ‘Đồ nhặt ngoài đường, ở ngoài phạm vi cơ sở có người quản lý, có thể mang đến chốt cảnh sát hoặc đồn cảnh sát.’"
+    }
+  ]
+}
