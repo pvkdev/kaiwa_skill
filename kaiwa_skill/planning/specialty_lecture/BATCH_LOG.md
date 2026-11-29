@@ -36,21 +36,21 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 | sj-trung-12 | viet_1 | reviewed | 1133 | 0 |
 | sj-trung-13 | viet_2 | reviewed | 1191 | 0 |
 | sj-trung-14 | viet_3 | reviewed | 1172 | 0 |
-| sj-trung-15 | viet_1 | đang chờ sửa | 1162 | 1 |
-| sj-trung-16 | viet_2 | đang viết | — | 0 |
+| sj-trung-15 | viet_1 | reviewed | 1158 | 1 |
+| sj-trung-16 | viet_2 | reviewed | 1108 | 0 |
 | sj-trung-17 | viet_3 | reviewed | 785 | 0 |
-| sj-trung-18 | viet_1 | đang viết | — | 0 |
-| sj-trung-19 | viet_2 | đã giao | — | 0 |
+| sj-trung-18 | viet_1 | reviewed | 1182 | 0 |
+| sj-trung-19 | viet_2 | đang viết | — | 0 |
 | sj-trung-20 | viet_3 | reviewed | 1143 | 0 |
-| sj-trung-21 | viet_1 | đã giao | — | 0 |
+| sj-trung-21 | viet_1 | reviewed | 1110 | 0 |
 | sj-trung-22 | viet_2 | đã giao | — | 0 |
-| sj-trung-23 | viet_3 | đang viết | — | 0 |
-| sj-trung-24 | viet_1 | đã giao | — | 0 |
+| sj-trung-23 | viet_3 | reviewed | 974 | 0 |
+| sj-trung-24 | viet_1 | đang viết | — | 0 |
 | sj-trung-25 | viet_2 | đã giao | — | 0 |
-| sj-trung-26 | viet_3 | đã giao | — | 0 |
+| sj-trung-26 | viet_3 | reviewed | 1273 | 0 |
 | sj-trung-27 | viet_1 | đã giao | — | 0 |
 | sj-trung-28 | viet_2 | đã giao | — | 0 |
-| sj-trung-29 | viet_3 | đã giao | — | 0 |
+| sj-trung-29 | viet_3 | đang viết | — | 0 |
 | sj-trung-30 | viet_1 | đã giao | — | 0 |
 | sj-trung-31 | viet_2 | đã giao | — | 0 |
 | sj-trung-32 | viet_3 | đã giao | — | 0 |
@@ -79,4 +79,4 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 
 ## Cần chủ dự án quyết
 
-Chưa ghi nhận.
+- `sj-trung-16` Khối ứng tuyển có lời mở đầu nêu lý do chọn công ty. Chủ dự án chốt có bổ sung đoạn nguồn minh họa một năng lực cụ thể để khớp tên chuyên đề hay giữ phạm vi hiện tại.
