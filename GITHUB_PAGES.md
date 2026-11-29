@@ -16,6 +16,14 @@ Bản hiện tại đã được commit ở máy. Để đưa lên GitHub, chạ
 git push -u origin main
 ```
 
+Để cập nhật bài giảng chủ đề và chuyên đề đã duyệt trên bản lộ trình đang có trong `docs/index.html`, chạy:
+
+```powershell
+py -X utf8 tools/build_review_site.py --lectures
+```
+
+Lệnh giữ dữ liệu từ vựng, shadowing và hội thoại của bản lộ trình đang dùng. Dữ liệu bài giảng được nhúng vào HTML nên có thể xem toàn bộ ngay khi mở file.
+
 Sau khi thay đổi lộ trình và xuất lại JSON, chạy bộ dựng trang trước khi commit và push:
 
 ```powershell

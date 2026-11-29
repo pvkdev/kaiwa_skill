@@ -573,6 +573,12 @@ html[data-vi="off"] .bubble:not(.reveal)::after, html[data-vi="off"] .sentence:n
 .lecture-text ul { padding-inline-start: 1.2rem; }
 .lecture-example { margin: .8rem 0; padding: .45rem .9rem; border-left: 3px solid var(--accent); background: var(--soft); border-radius: 0 8px 8px 0; }
 .lecture-example .ja { font-size: calc(1.04rem * var(--ja-scale)); }
+.lecture-markdown { overflow-wrap: anywhere; }
+.lecture-markdown h2 { margin: 1.65rem 0 .6rem; font-size: 1.18rem; }
+.lecture-markdown h3 { margin: 1.25rem 0 .45rem; font-size: 1.04rem; }
+.lecture-markdown h5[lang="ja"] { margin: .85rem 0 .15rem; font-size: calc(1.04rem * var(--ja-scale)); line-height: 1.65; }
+.lecture-markdown h6 { margin: 0 0 .75rem; font-size: .9rem; font-weight: 500; color: var(--muted); }
+.lecture-markdown a { text-decoration: underline; }
 .lecture-video { margin-top: 1.5rem; padding: .8rem 0; border-top: 1px solid var(--line); }
 .lecture-video summary { cursor: pointer; }
 </style>
@@ -1129,6 +1135,7 @@ function renderReading(html, title = "") {
 function nodesFor(stage) {
   const selections = new Map(stage.selections.map(s => [s.book_id + "/" + s.pack_id, s]));
   const result = [];
+  let lessonIndex = 0;
   for (const item of stage.order) {
     const selection = item.selection_id ? stage.selections.find(s => s.id === item.selection_id) :
       item.pack_id ? selections.get(item.book_id + "/" + item.pack_id) : null;
@@ -1146,7 +1153,8 @@ function nodesFor(stage) {
       case "free_kaiwa": kind = "free"; title = "Trò chuyện tự do"; break;
       default: continue;
     }
-    result.push({ kind, title, selection, id: "lesson-" + result.length });
+    const specialtyLecture = kind === "lecture" && stage.stage_kind === "speak_japanese";
+    result.push({ kind, title, selection, id: specialtyLecture ? "lecture" : "lesson-" + lessonIndex++ });
   }
   return result;
 }
@@ -1214,6 +1222,12 @@ function lectureText(element, text) {
 }
 function renderLecture(lecture) {
   const panel = make("div", "lecture-panel");
+  if (lecture.data.body_html) {
+    const article = make("section", "lecture-text lecture-markdown");
+    article.innerHTML = lecture.data.body_html;
+    panel.append(article);
+    return panel;
+  }
   const video = make("details", "lecture-video");
   video.append(make("summary", "", "Video bài giảng"), make("p", "quiet", "Video sẽ được bổ sung sau."));
   const article = make("section", "lecture-text");
@@ -1495,6 +1509,8 @@ function renderHeading() {
   }
   hero.append(stats);
   const meta = make("div", "stage-meta");
+  const lecture = currentNodes.find(node => node.kind === "lecture" && current.lecture?.data.body_html);
+  if (lecture) meta.append(button("Đọc bài giảng", () => goTo({ id: lecture.id, lesson: lecture.id }), "accent-button"));
   meta.append(button("Bắt đầu luyện ↗", () => {
     const first = currentNodes.find(node => enabled[node.kind] && ["reading", "shadowing", "speak_shadow", "situations"].includes(node.kind));
     if (first) goTo({ id: first.id, lesson: first.id });

@@ -1,12 +1,78 @@
-"""Compile the current Kaiwa JSON roadmap into one offline GitHub Pages reader."""
+"""Compile the Kaiwa roadmap or publish reviewed lectures to the offline reader."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
 
 import roadmap_v6 as roadmap
+from roadmap_v14 import COURSE_SCRIPT, html as render_course, write as write_html
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs"
+PLANNING = ROOT / "kaiwa_skill/planning"
+
+
+def reviewed_lecture(stage, markdown):
+    code = stage["code"]
+    if stage["stage_kind"] == "topic":
+        directory = PLANNING / "topic_lecture/topics" / code
+        record = roadmap.read(directory / "status.json")
+        approved = record["code"] == code and record["state"] == "approved"
+        expected_hash = record["bai_giang_sha256"]
+    elif stage["stage_kind"] == "speak_japanese":
+        directory = PLANNING / "specialty_lecture/pilot" / code
+        record = roadmap.read(directory / "sources.json")
+        approved = record["key"] == code and record["status"] == "reviewed"
+        expected_hash = record["inputs"]["bai_giang_sha256"]
+    else:
+        raise ValueError(f"{code}: unknown stage kind {stage['stage_kind']}")
+
+    if not approved or record["stage_uid"] != stage["uid"]:
+        raise ValueError(f"{code}: lecture lacks approval for this stage")
+    raw = (directory / "bai-giang.md").read_bytes()
+    hashes = {hashlib.sha256(content).hexdigest() for content in (raw, raw.replace(b"\r\n", b"\n"))}
+    if expected_hash not in hashes:
+        raise ValueError(f"{code}: lecture text changed after approval")
+    heading, _, body = raw.decode("utf-8-sig").partition("\n")
+    if not heading.startswith("# ") or not heading[2:].strip() or not body.strip():
+        raise ValueError(f"{code}: missing lecture title or body")
+
+    tokens = markdown.parse(body)
+    for token in tokens:
+        if token.type == "heading_open" and token.tag == "h5":
+            token.attrSet("lang", "ja")
+        elif token.type == "heading_open" and token.tag == "h6":
+            token.attrSet("lang", "vi")
+            token.attrSet("class", "vi")
+    return {
+        "id": stage["uid"] + "-lecture",
+        "type": "knowledge",
+        "title_vi": heading[2:].strip(),
+        "data": {"body_html": markdown.renderer.render(tokens, markdown.options, {})},
+    }
+
+
+def publish_lectures():
+    """Update the existing course snapshot, including its V12 and V13 materials."""
+    from markdown_it import MarkdownIt
+
+    page = OUTPUT / "index.html"
+    original = page.read_bytes()
+    match = COURSE_SCRIPT.search(original.decode("utf-8-sig"))
+    if not match:
+        raise ValueError("Published roadmap is missing its course data")
+    course = json.loads(match.group(1))
+    markdown = MarkdownIt("commonmark", {"html": False}).disable("image").enable("table")
+    for stage in course["stages"]:
+        stage["lecture"] = reviewed_lecture(stage, markdown)
+        if not any(item["type"] == "stage_lecture" for item in stage["order"]):
+            stage["order"].insert(0, {"type": "stage_lecture"})
+    template = (ROOT / "tools/review_site.html").read_text("utf8")
+    updated = render_course(template, course)
+    if page.read_bytes() != original:
+        raise RuntimeError("Roadmap changed during compilation. Rerun on the latest snapshot.")
+    write_html(page, updated)
+    print(f"Published {len(course['stages'])} reviewed lectures → docs/index.html")
 
 
 def build_v8(source):
@@ -124,4 +190,11 @@ def build():
 
 
 if __name__ == "__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--lectures", action="store_true",
+                        help="add reviewed topic and specialty lectures to the current docs/index.html")
+    args = parser.parse_args()
+    if args.lectures:
+        publish_lectures()
+    else:
+        build()
