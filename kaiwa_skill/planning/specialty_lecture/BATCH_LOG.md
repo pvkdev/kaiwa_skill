@@ -62,18 +62,18 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 | sj-thuong-02 | — | bài mẫu (draft_self_reviewed) | 1369 | 0 |
 | sj-thuong-03 | viet_3 | reviewed | 1115 | 0 |
 | sj-thuong-04 | viet_1 | reviewed | 1328 | 0 |
-| sj-thuong-05 | viet_2 | đang viết | — | 0 |
+| sj-thuong-05 | viet_2 | reviewed | 1188 | 0 |
 | sj-thuong-06 | viet_3 | reviewed | 1256 | 0 |
 | sj-thuong-07 | viet_1 | reviewed | 1104 | 0 |
-| sj-thuong-08 | viet_2 | đã giao | — | 0 |
+| sj-thuong-08 | viet_2 | reviewed | 1460 | 1 |
 | sj-thuong-09 | viet_3 | reviewed | 1140 | 0 |
-| sj-thuong-10 | viet_1 | đang chờ sửa | 1396 | 1 |
-| sj-thuong-11 | viet_2 | đã giao | — | 0 |
+| sj-thuong-10 | viet_1 | reviewed | 1387 | 1 |
+| sj-thuong-11 | viet_2 | reviewed | 1213 | 0 |
 | sj-thuong-12 | viet_3 | reviewed | 1236 | 0 |
-| sj-thuong-13 | viet_1 | đang viết | — | 0 |
+| sj-thuong-13 | viet_1 | reviewed | 1472 | 0 |
 | sj-thuong-14 | viet_3 | reviewed | 1111 | 0 |
 | sj-thuong-15 | viet_3 | reviewed | 1067 | 0 |
-| sj-thuong-16 | viet_1 | đã giao | — | 0 |
+| sj-thuong-16 | viet_1 | reviewed | 1207 | 0 |
 | sj-thuong-17 | viet_3 | reviewed | 1270 | 0 |
 | sj-thuong-18 | viet_3 | reviewed | 1311 | 0 |
 
@@ -87,6 +87,7 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 - `sj-thuong-03` Khối 伺う có lời xin đến chào hỏi và hội thoại hỏi về lần ghé trước. Chủ dự án chốt có bổ sung nguồn cho cảnh xin gặp đích danh người phụ trách phía đối tác hay giữ phạm vi hiện tại.
 - `sj-thuong-06` Các khối minh họa riêng lời công nhận, giới hạn chất lượng và xác minh. Chủ dự án chốt có bổ sung hội thoại họp nêu cả phản biện được công nhận và điều kiện còn chờ duyệt.
 - `sj-thuong-09` Cảnh theo dõi thiết bị dùng lời đề nghị đợi thêm một chút. Chủ dự án chốt có bổ sung hội thoại có dấu hiệu cần theo dõi và mốc kiểm lại cụ thể.
+- `sj-thuong-11` Cảnh chấp nhận ở quầy bằng 結構です trùng với sj-trung-32 và là cảnh khẳng định duy nhất tại quầy trong khối đã tuyển. Chủ dự án chốt giữ cảnh cất thực đơn hay bổ sung nguồn tại quầy khác.
 - `sj-thuong-12` Khối 話が違う có lịch làm và giá có thuế. Chủ dự án chốt có bổ sung cảnh nguyên văn đối chiếu điều kiện đã hứa và điều kiện mới trong nhà ở.
 - `sj-thuong-14` Bên nghe nói có thể chờ khoảng một tuần. Chủ dự án chốt có bổ sung lượt nguyên văn người phản hồi xác nhận mốc hẹn của mình.
 - `sj-thuong-15` Khối nguồn có nhận lời dự, nhận đọc và khép buổi. Chủ dự án chốt có bổ sung lượt nguyên văn nhận phân công điều phối hoặc chuyển lượt nói công khai.
