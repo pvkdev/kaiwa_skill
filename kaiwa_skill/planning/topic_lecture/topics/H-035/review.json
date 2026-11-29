@@ -1,0 +1,34 @@
+{
+  "code": "H-035",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "923ca08065fef29628f4b8c734eafbd71c151ebbb70ecc5645c5169035146e37",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mục tiêu, bốn trọng tâm và bảy sự kiện V10. Đã tra H-16 là H-035, H-14 là H-034 về nhận khiếu nại và V5P-111 là H-031 về điều phối sự cố. Bài đi đủ từ báo nội bộ và kiểm hàng đến khách xác nhận và thử bước kiểm ở lô sau.",
+    "q2": "Đã so cách nối, nghĩa và ví dụ của tám mẫu với từng lượt V11. Ví dụ có mẫu đang giảng và phù hợp với tình huống công việc. Bản dịch của 承認したわけではありません có thể diễn đạt rõ hơn lời chặn suy diễn từ 10 chiếc sang toàn bộ 100 chiếc.",
+    "q3": "Đã kiểm practical_notes và hồ sơ V11. Các lượng hàng, mốc và thẩm quyền là dữ kiện giả định. Không có lưu ý thực tế cần nguồn. Đã mở B03 phần báo cáo và hai file B15; xác nhận 07-bai-07.md dòng 1–42 là nguồn về báo cấp trên và chia việc mà metadata bài ghi, còn 06-bai-06.md trong V11 là tiếp nhận cuộc gọi.",
+    "q4": "Đã đối chiếu đủ 28 cảnh với V10 và từng hội thoại V11, gồm mối nối, câu Nhật, vai, số lượng, mốc và điều kiện. Cảnh 15 giữ yêu cầu kiểm giờ khả thi của 100 chiếc ở từng nhà máy và lập kế hoạch riêng cho phần còn lại. Đã so các mốc 14:30, 15:00, 17:00, 18:00, ảnh thứ Năm và các điều kiện xác nhận trước giao. Cảnh 21–24 phân đúng 20 chiếc kiểm logo, mười chiếc bị lỗi gấp và thay thế, 90 chiếc còn lại của đợt 100 và 500 chiếc chờ giao.",
+    "q5": "Đã so tổng kết với phần mẫu và từng sự kiện, kiểm trường hợp có lời lặp và các mốc, số lượng, phạm vi chấp nhận. Hash bài và dữ liệu V11/V13 khớp hồ sơ. Lời tổng kết giữ giới hạn của từng lần kiểm và từng quyết định."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 123,
+      "excerpt": "Việc chấp thuận cả 100 chiếc thì vẫn chưa xong.",
+      "issue_vi": "Câu dịch cho biết trạng thái còn chờ. わけではありません ở đây còn chặn suy diễn rằng khách nhận mười chiếc tức là đã duyệt cả 100 chiếc. Đây là chức năng đang giảng.",
+      "suggest_vi": "Có thể dịch “Tôi nhận mười chiếc này. Việc đó không có nghĩa là tôi đã chấp thuận cả 100 chiếc” và giữ cùng bản dịch ở dòng 293, 354."
+    },
+    {
+      "id": "R02",
+      "question": 3,
+      "severity": "ghi_chu",
+      "issue_vi": "RESEARCH.md và trường nguồn B15 trong dialogues.json của V11 dẫn 06-bai-06.md, bài tiếp nhận cuộc gọi. Đã mở nguồn thật và xác nhận 07-bai-07.md dòng 1–42 mới có phần báo cấp trên và chia việc với nhà máy. Metadata bài giảng H-035 đã ghi đúng file và tách dữ kiện giả định của V11 khỏi sách.",
+      "suggest_vi": ""
+    }
+  ]
+}

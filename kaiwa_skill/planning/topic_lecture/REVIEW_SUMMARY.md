@@ -45,6 +45,8 @@
 | S-041 | đạt | 0 | 0 | 0 |  |
 | S-042 | đạt | 0 | 0 | 1 |  |
 | S-043 | đạt | 0 | 0 | 0 |  |
+| S-044 | đạt | 0 | 0 | 0 |  |
+| S-045 | đạt | 0 | 1 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -85,7 +87,10 @@
 | T-037 | đạt | 0 | 0 | 0 |  |
 | T-038 | đạt | 0 | 3 | 0 |  |
 | T-039 | đạt | 0 | 2 | 0 |  |
+| T-040 | đạt | 0 | 0 | 0 |  |
 | T-041 | đạt | 0 | 3 | 0 |  |
+| T-042 | đạt | 0 | 2 | 0 |  |
+| T-043 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -119,6 +124,7 @@
 | H-031 | đạt | 0 | 1 | 0 |  |
 | H-032 | đạt | 0 | 1 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
+| H-035 | đạt | 0 | 1 | 1 |  |
 
 ## S-001
 
@@ -388,6 +394,18 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 - Không có phát hiện.
 
+## S-044
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-045
+
+Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tổng kết, nhất quán (dòng 288):** S020 là lượt gọi riêng trong đó một số cửa vẫn chưa có lịch. Bài đặt cảnh ngay sau S019 vừa xác nhận lịch 9 giờ thứ Bảy cho phần còn lại. Do thiếu điều kiện mở đầu, người học có thể tưởng vẫn đang theo lịch đó và phải đặt lần nữa. Gợi ý: Nêu ngay ở S020 rằng đây là trường hợp sau buổi lau mà một số cửa còn lại vẫn chưa có lịch.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -655,6 +673,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 63):** Bản Việt giữ mục đích nhờ tra nhưng làm mờ lối hỏi lịch sự của 調べていただけますか, mẫu đang được minh họa. Câu Nhật này xuất hiện ba lần trong bài. Gợi ý: Có thể dùng ‘Anh/chị kiểm tra giúp tôi nguyên nhân được không ạ?’ và giữ một bản dịch thống nhất ở cả ba chỗ.
 - **Nên xem · Mẫu ngữ pháp (dòng 143):** Cách đặt ‘Đến khi rõ nguyên nhân’ ở đầu câu có thể khiến người đọc hiểu đó là lúc bắt đầu không chuyển. まで trong ví dụ đặt đó làm điểm kết thúc khoảng chờ trong đó người nói chưa lặp lệnh. Gợi ý: Có thể viết ‘Tôi hiểu. Tôi sẽ chưa thực hiện lại lệnh chuyển đó cho đến khi biết nguyên nhân.’
 
+## T-040
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-041
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
@@ -662,6 +686,20 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 74):** Trong cảnh 6, bên phát hành đã thấy dòng thứ hai trên màn hình và xác nhận còn đang xử lý. “Đã biến mất” đưa trọng tâm về trạng thái đã xảy ra, trong khi lượt lời đang bác kết luận về việc dòng đó sẽ biến mất sau xử lý. Gợi ý: Có thể dùng “Vậy cũng chưa biết dòng đó có biến mất hay không, đúng không ạ?” và đồng bộ các lần trích câu này.
 - **Nên xem · Tình huống (dòng 182):** Ở đây 相談番号 là mã để tra lại cuộc tư vấn. Đặt “số tư vấn” sau “liên hệ theo” dễ gợi số điện thoại, trong khi cảnh 15 phân biệt đầu mối liên hệ và mã tra. Gợi ý: Có thể nói “Nếu trạng thái chưa đổi thì liên hệ lại và đọc mã tư vấn.”
 - **Nên xem · Tình huống (dòng 234):** Tên cảnh có thể gợi rằng bên phát hành đã duyệt hoàn và chỉ còn chờ hiển thị. Mô tả, ví dụ và lượt V11 xác định mới nhận yêu cầu điều chỉnh và chưa kiểm được việc hoàn. Gợi ý: Có thể đặt tên “Hỏi khi nào kiểm lại sau khi bên thẻ nhận yêu cầu điều chỉnh” để giữ mức chắc chắn của cả cảnh.
+
+## T-042
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 123):** Cách đặt hai mốc liền nhau dễ đọc thành ngày bắt đầu tính phí phải trùng ngày khoản tiền lên sao kê. Đoạn này đang khuyên chuẩn bị hai thông tin để hỏi về đúng kỳ. Gợi ý: Có thể viết “Ghi lại ngày bắt đầu tính phí và ngày khoản tiền xuất hiện trên sao kê để dễ hỏi khoản đó thuộc kỳ nào.”
+- **Nên xem · Tình huống (dòng 211):** Cảnh 13 trong V11 là gọi cho bên dịch vụ. Mô tả chỉ gọi người nghe là “nhân viên”, ngay sau nhóm cảnh nói với tư vấn viên. Có thể làm rõ việc người học trở lại đúng đầu mối đã hẹn trả lời về hồ sơ phí và hủy. Gợi ý: Có thể mở mô tả bằng “Bạn gọi lại bên dịch vụ và nhắc khoản 1.200 yên cùng mốc đã hẹn trả lời.”
+
+## T-043
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 90):** Trong ví dụ này 入管 chỉ đúng cơ quan quản lý xuất nhập cảnh. “Bên quản lý cư trú” có thể bị hiểu rộng thành quầy tư vấn về cư trú của thành phố, đầu mối xuất hiện trong tình huống tới nhầm quầy. Bản dịch lặp ở tình huống 4 và tổng kết. Gợi ý: Có thể dùng “để hỏi cơ quan quản lý xuất nhập cảnh” ở cả ba chỗ.
+- **Nên xem · Mẫu ngữ pháp (dòng 138):** Bản dịch truyền đạt đúng sự việc dùng làm mốc, nhưng “kể từ khi” kém cụ thể hơn 知った日から trong câu Nhật. Lưu ý thực tế đã dùng đúng mốc ngày. Gợi ý: Dùng “kể từ ngày biết mất” ở bản dịch và lời dẫn tình huống 5 để giữ cùng cách nói mốc theo ngày ở cả hai hạn.
 
 ## H-001
 
@@ -875,3 +913,10 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
 
 - **Ghi chú · Lưu ý thực tế (dòng 7):** Hồ sơ RESEARCH.md của V11 ghi đường dẫn b15_complaint là 05-bai-05.md, tệp đã mở là bài về họp. Đường dẫn 06-bai-06.md trong admin_sources của dialogues.json dẫn đúng bài tiếp nhận khiếu nại về logo. Bài giảng dùng tình huống 600 túi theo V11, với B15 làm nguồn bối cảnh. Gợi ý: Khi bảo trì hồ sơ V11, đồng bộ đường dẫn trong RESEARCH.md với admin_sources của dialogues.json.
+
+## H-035
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 123):** Câu dịch cho biết trạng thái còn chờ. わけではありません ở đây còn chặn suy diễn rằng khách nhận mười chiếc tức là đã duyệt cả 100 chiếc. Đây là chức năng đang giảng. Gợi ý: Có thể dịch “Tôi nhận mười chiếc này. Việc đó không có nghĩa là tôi đã chấp thuận cả 100 chiếc” và giữ cùng bản dịch ở dòng 293, 354.
+- **Ghi chú · Lưu ý thực tế:** RESEARCH.md và trường nguồn B15 trong dialogues.json của V11 dẫn 06-bai-06.md, bài tiếp nhận cuộc gọi. Đã mở nguồn thật và xác nhận 07-bai-07.md dòng 1–42 mới có phần báo cấp trên và chia việc với nhà máy. Metadata bài giảng H-035 đã ghi đúng file và tách dữ kiện giả định của V11 khỏi sách.

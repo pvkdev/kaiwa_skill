@@ -1,0 +1,480 @@
+{
+  "code": "H-035",
+  "stage_uid": "f762c2fb-b676-5ccc-82b0-6da2140351ce",
+  "title": "Báo cáo khiếu nại, xử lý sự cố & hàng lỗi",
+  "level": "Thượng",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/H-035/dialogues.json",
+    "v11_sha256": "9a2b9812047f331f67d2e1985b304c929ef165f277facd6cba09524d10b99b4e",
+    "v13": "kaiwa_skill/planning/v13/stages/H-035/shadowing.json",
+    "v13_sha256": "74b3c49fddd05bb1fc07aada67870a1dd78d80f11b64e8033a062220e7f22286",
+    "bai_giang_sha256": "923ca08065fef29628f4b8c734eafbd71c151ebbb70ecc5645c5169035146e37"
+  },
+  "examples": [
+    {
+      "ja": "その可能性はありますが、まだ原因とは確認していません。今分かるのは、写真のロゴが承認版と違うことです。",
+      "vi": "Có khả năng ấy, nhưng chưa xác nhận là nguyên nhân. Hiện chỉ biết logo trong ảnh khác bản duyệt.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5b1e0dd4-f769-567d-8573-cbe7c8b18c1f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "写真だけでは、残り四百枚と印刷指示の状態が分かりません。",
+      "vi": "Chỉ từ ảnh chưa biết tình trạng 400 chiếc còn lại và lệnh in.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1cfd2aa7-1bd2-517a-b747-c5275698e787",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まだです。同じ番号だけで不良とは決められません。",
+      "vi": "Chưa. Chỉ cùng mã thì chưa thể kết luận bị lỗi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6c74ef52-6528-5380-899a-4abab7d738e9",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。箱番号と承認版との比較写真を、木曜十五時までにお送りします。",
+      "vi": "Tôi hiểu. Tôi sẽ gửi mã thùng và ảnh đối chiếu với bản đã duyệt chậm nhất lúc 15 giờ thứ Năm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6ecf4d13-7123-55fe-a5b4-3d05b1b44091",
+        "turn": 2
+      },
+      "source_vi": "Tôi hiểu. Tôi sẽ gửi mã thùng và ảnh so với bản duyệt trước 15 giờ thứ Năm.",
+      "vi_note": "Nêu đúng hạn chót 木曜十五時までに để minh họa までに."
+    },
+    {
+      "ja": "判断を急がず、確認が終わるまでその三百枚は保留として分けていただけますか。",
+      "vi": "Xin chị tạm để riêng 300 chiếc đó và khoan quyết định cho đến khi kiểm xong, được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "39fb5cfb-2b55-5478-b641-d68b5d8b5549",
+        "turn": 4
+      },
+      "source_vi": "Xin tạm tách 300 chiếc đó, chưa dùng tới khi kiểm xong được không ạ?",
+      "vi_note": "Giữ ý 判断を急がず và phạm vi tạm giữ trong 確認が終わるまで."
+    },
+    {
+      "ja": "現物と承認版を一緒に確認させてください。まず箱一から三を見てもよろしいですか。",
+      "vi": "Xin cùng chị so hàng thật với bản duyệt. Trước hết xem thùng một đến ba được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2c907c3d-b25f-50ad-99c2-6d5450861bfa",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "折り目を調整した代替分をお届けしました。箱二の十枚と新しい十枚を比べていただけましたか。",
+      "vi": "Đã giao phần thay thế sau khi chỉnh đường gấp. Chị đã so mười chiếc thùng hai với mười chiếc mới chưa?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7fe92a60-2832-5ae5-b692-559222bf2a11",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "地元は版の確認後なら木曜夕方に出せる見込みです。別工場は設備が空いていますが、運送費が増えます。",
+      "vi": "Nhà máy hiện tại dự kiến ra hàng chiều thứ Năm sau khi kiểm bản. Nhà máy khác còn máy trống nhưng tăng phí vận chuyển.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f5c2a905-ff33-5054-93c5-1640f8f2d87f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別工場の品質確認が通り、金曜朝の配送便が取れるなら、そちらを選びたいです。",
+      "vi": "Nếu kiểm chất lượng ở nhà máy khác đạt và có chuyến giao sáng thứ Sáu, tôi muốn chọn bên đó.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b1f8fc8d-29f4-5820-a4ff-eadf5bf6f9ac",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "配送便を仮押さえしていますが、御社の確認と便の最終回答が条件です。到着はまだ確約できません。",
+      "vi": "Đã giữ chỗ chuyến giao tạm, nhưng còn tùy bên chị xác nhận và câu trả lời cuối từ vận chuyển. Chưa thể hứa chắc hàng đến.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e123f581-b38c-57e4-af2b-9f70c57113c2",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "条件がそろわなければ地元案を再検討します。顧客には未決定と伝えます。",
+      "vi": "Nếu chưa đủ điều kiện, ta xem lại cách tại chỗ. Với khách, hãy báo là chưa quyết.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b1f8fc8d-29f4-5820-a4ff-eadf5bf6f9ac",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、私だけで負担額を顧客に約束できるとは言えません。",
+      "vi": "Vậy tôi chưa thể nói riêng mình có quyền hứa mức gánh phí với khách.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "382ff888-86cf-501f-906a-18f8775b1b3a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この十枚は受け取ります。ただし全百枚を承認したわけではありません。",
+      "vi": "Tôi nhận mười chiếc này. Việc chấp thuận cả 100 chiếc thì vẫn chưa xong.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7fe92a60-2832-5ae5-b692-559222bf2a11",
+        "turn": 4
+      },
+      "source_vi": "Tôi nhận mười chiếc này. Nhưng không có nghĩa tôi duyệt cả 100.",
+      "vi_note": "Giữ phạm vi đính chính của 全百枚を承認したわけではありません. Khách xác nhận mười chiếc và chưa chấp thuận cả lô."
+    },
+    {
+      "ja": "そのとおりです。この合意は百枚の事前確認に限ります。",
+      "vi": "Đúng. Thỏa thuận này chỉ áp dụng cho việc kiểm trước của 100 chiếc.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6ecf4d13-7123-55fe-a5b4-3d05b1b44091",
+        "turn": 6
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。受け入れは十枚のみ、残り九十枚は確認中と記録します。",
+      "vi": "Tôi hiểu. Tôi ghi đã nhận mười chiếc, 90 còn lại đang kiểm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7fe92a60-2832-5ae5-b692-559222bf2a11",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "結論から報告します。納品した六百枚の袋で、開封済みの二百枚に承認見本と違うロゴが見つかりました。",
+      "vi": "Tôi báo kết luận trước. Trong đơn 600 túi đã giao, 200 chiếc đã mở có logo khác mẫu duyệt.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ab9104b9-ddaf-531a-87b0-8cdf4b1fe7db",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十四時半に現物を見に行き、十五時に確認できた範囲を報告すると約束しました。",
+      "vi": "Tôi hứa đến xem hàng thật lúc 14 giờ 30 và báo phạm vi đã kiểm lúc 15 giờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b16e730a-4133-5ffc-88fa-06867c6d9084",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この時点で、私から誰に先に連絡しますか。",
+      "vi": "Lúc này tôi cần báo ai trước?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6c907ec2-6b47-5158-b73b-b7e3fdb4a1e7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承認版の保管場所と、問題が見つかった箱番号を教えてください。",
+      "vi": "Cho tôi nơi lưu bản duyệt và mã thùng phát hiện vấn đề.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "faa63a76-f4cb-530a-8053-a8fa53734c88",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "何をいつ確認できますか。",
+      "vi": "Chị có thể kiểm gì, khi nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1cfd2aa7-1bd2-517a-b747-c5275698e787",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では箱を出荷順に並べ、各箱から標本を確認してください。",
+      "vi": "Vậy hãy xếp thùng theo thứ tự xuất và lấy mẫu từng thùng để kiểm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6c74ef52-6528-5380-899a-4abab7d738e9",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "箱一から三の二百枚は現物でもロゴの線が違いました。印刷指示書は版三ですが、機械に残っていた版二で刷られた記録があります。",
+      "vi": "200 chiếc thùng một đến ba cũng khác nét logo trên hàng thật. Lệnh in là bản ba, nhưng ghi nhận máy cho thấy đã in bằng bản hai còn lưu.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "01858dbd-828e-5051-a449-70b0a44d3c20",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "説明が足りず申し訳ありません。今日は現物と見本を確認し、箱ごとの状態と必要数を整理するために伺いました。",
+      "vi": "Xin lỗi vì tôi giải thích chưa rõ. Hôm nay tôi đến để đối chiếu hàng thật với mẫu, xác định tình trạng từng thùng và số túi bên chị cần.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fde7d238-4829-568c-b86f-d699d31f926a",
+        "turn": 2
+      },
+      "source_vi": "Xin lỗi tôi nói chưa đủ. Hôm nay tôi đến để đối chiếu hàng thật với mẫu và sắp trạng thái từng thùng, số cần dùng.",
+      "vi_note": "Dịch 箱ごとの状態と必要数を整理 theo việc cần làm ở kho khách, giữ lời xin lỗi và mục đích chuyến đến."
+    },
+    {
+      "ja": "金曜朝に必要な枚数を、店舗ごとに確認させてください。",
+      "vi": "Xin kiểm số cần sáng thứ Sáu theo từng cửa hàng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6f95c445-b95d-5a53-8850-cce74584ed02",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。御社の確認が出る前に出荷しません。配送便はその後に確定します。",
+      "vi": "Vâng. Chưa có xác nhận từ bên chị thì chưa xuất. Chuyến giao sẽ xác nhận sau đó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6ecf4d13-7123-55fe-a5b4-3d05b1b44091",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "地元工場で百枚を刷り直す案と、別工場へ回す案を比較してください。",
+      "vi": "Hãy so cách in lại 100 chiếc ở nhà máy hiện tại với cách chuyển nhà máy khác.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f5c2a905-ff33-5054-93c5-1640f8f2d87f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "全数を金曜と約束してはいけませんね。顧客が先に必要な量は何枚ですか。",
+      "vi": "Vậy không được hứa cả lô vào thứ Sáu. Khách cần trước bao nhiêu chiếc?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9794e3b6-d469-5960-88b9-29f8801caa36",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別工場と特別便の追加費用は、誰の決裁範囲ですか。",
+      "vi": "Phí thêm cho nhà máy khác và chuyến giao riêng thuộc quyền duyệt của ai?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "382ff888-86cf-501f-906a-18f8775b1b3a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認できた結果をお伝えします。箱一から三は、承認版三ではなく、機械に残っていた版二で印刷された記録がありました。",
+      "vi": "Tôi báo kết quả đã kiểm. Ghi nhận cho thấy thùng một đến ba in bằng bản hai còn trên máy, thay vì bản ba đã duyệt.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2a0da528-2af9-56ec-bb7b-38e284c9e539",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、双方の判断者を交え、今日十八時に選択肢を確認する時間を取れますか。",
+      "vi": "Vậy ta có thể dành lúc 18 giờ hôm nay để hai phía có người quyết cùng xem lựa chọn không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "21d55f68-2ba4-51ec-8267-92ad729cc67d",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "再製作した百枚は届きましたか。承認版との照合はどこまでお済みですか。",
+      "vi": "100 chiếc làm lại đã tới chưa? Bên chị đã so với bản duyệt đến đâu?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d1f4aae3-3d05-509d-8820-ce63733e0e5c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別の不具合をお知らせいただきありがとうございます。箱二の十枚ですね。写真をいただけますか。",
+      "vi": "Cảm ơn chị đã báo lỗi khác. Mười chiếc thùng hai, đúng không ạ? Chị gửi ảnh được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de602609-38ba-56ae-8bdf-3c489d7aaf77",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。百枚の受け入れと、五百枚の納期待ちを分けて管理します。金曜に後者の状況を連絡します。",
+      "vi": "Tôi hiểu. Tôi sẽ theo dõi riêng 100 chiếc bên chị đã nhận và 500 chiếc còn chờ xác nhận hạn giao. Thứ Sáu tôi sẽ báo tình hình của 500 chiếc đó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b258d5c8-6810-564d-a5a9-eb5c89680342",
+        "turn": 5
+      },
+      "source_vi": "Tôi hiểu. Tôi sẽ quản lý riêng 100 chiếc đã nhận và 500 chiếc chờ lịch giao. Thứ Sáu tôi sẽ báo phần sau.",
+      "vi_note": "Nêu rõ phía khách là người nhận và 後者 chỉ 500 chiếc còn chờ; làm rõ đối tượng của mốc thứ Sáu."
+    },
+    {
+      "ja": "今回、どの時点で承認版三と機械の版二が食い違いましたか。",
+      "vi": "Lần này bản duyệt ba và bản hai trên máy lệch nhau ở công đoạn nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f2d39e21-c240-5bbb-9684-d38ee74dc934",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その言い方は事実を飛ばしています。確認したのは、版番号の照合記録がなく、標本で線の太さを見ていなかったことです。",
+      "vi": "Cách nói ấy vượt quá điều đã biết. Ta mới xác nhận thiếu ghi nhận đối chiếu mã bản và mẫu chưa kiểm độ dày nét.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1d15960-9d3e-5991-9799-c3989bc908dd",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "次のロットで、現場が実行できる変更を一つずつ挙げてください。",
+      "vi": "Với lô tới, hãy nêu thay đổi hiện trường làm được, từng việc một.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e9490c9e-5e45-558c-8641-d54479422e93",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。両方記録しました。最初の照合で、機械に前の版が残っているのを見つけ、印刷前に交換しました。",
+      "vi": "Rồi. Cả hai có ghi nhận. Lúc đối chiếu đầu, chúng tôi phát hiện máy còn bản trước và đổi trước khi in.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e6194167-ec6c-5207-bf9d-30d51b3bb178",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜のは〜ことです để nói điều hiện đã biết",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜だけでは và 〜だけで để giới hạn căn cứ",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N5/N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜までに và 〜まで để nêu hạn và thời gian tạm giữ",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜させてください và 〜ていただけましたか khi cùng khách kiểm hàng",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜なら và 〜見込みです để báo một mốc còn dự kiến",
+      "jlpt_hint": "N4–N2",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜が条件です và 〜なければ để nói khi nào mới chốt lịch",
+      "jlpt_hint": "N4–N2",
+      "bunpou_ref": "N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜とは言えません và 〜わけではありません để giữ đúng mức khẳng định",
+      "jlpt_hint": "N3–N2",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md"
+    },
+    {
+      "heading": "〜に限ります và 〜のみ để nói thỏa thuận áp dụng tới đâu",
+      "jlpt_hint": "N2",
+      "bunpou_ref": "N2/N2_に限る・に限り・に限って_v01.md"
+    }
+  ],
+  "practical_notes": [],
+  "notes": [
+    "Mở đầu và lời bình xưng mình là giọng nhân vật.",
+    "Registry V10 xác nhận key H-16 là H-035. H-14 là H-034 về nhận khiếu nại và xin lỗi chính thức. V5P-111 là H-031 về điều phối sự cố của nhóm. Bài này giữ mạch báo nội bộ, xác minh và xử lý hàng lỗi, rồi theo dõi đến lúc khách kiểm phần hàng liên quan.",
+    "Đã mở B03 phần báo cáo và B15. Hồ sơ V11 dẫn 06-bai-06.md cho báo sếp, nhưng đoạn đó là nhận điện thoại khiếu nại. Đã đối chiếu trực tiếp bài 7 クレームを報告する ở 07-bai-07.md dòng 1–42 cho mạch báo cấp trên và chia việc kiểm nhà máy. Không dùng dự kiến hay cam kết trong sách làm dữ kiện của cảnh mới.",
+    "Khách, số lượng, công suất, phí, hạn và thẩm quyền trong cảnh đều giả định. Không có lưu ý thực tế riêng.",
+    "Đã đối chiếu đủ 28 tình huống, thứ tự và nhánh V10 với V11 đã rà độc lập. Tách ảnh khỏi hàng thật và kết luận theo thùng ở 1–8, gồm hẹn đến 14 giờ 30 và báo 15 giờ ở 3. Giữ yêu cầu 100 chiếc và điều kiện xác nhận trước xuất ở 9–12, rồi tách khả năng in, chuyến giao và quyết định chi phí ở 13–20. Ở 21–24, tách 20 chiếc xem logo, mười chiếc có lỗi đường gấp, mười chiếc thay thế được nhận, cả 100 chiếc được xác nhận sau đó và 500 chiếc còn chờ. Việc vắng ghi nhận đối chiếu ở 25–26 chưa xác định trách nhiệm cá nhân. Kết quả của một lô nhỏ ở 28 chưa quyết việc mở rộng.",
+    "Các ví dụ Nhật đều là lượt đầy đủ lấy đúng cảnh V11. Chọn lời khách ở 23 để người học nghe được giới hạn chấp thuận."
+  ]
+}

@@ -641,3 +641,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 11 `2db6f16b`.
+
+## Mốc lấp slot 12 · 2026-11-29 20:15 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-035 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan theo đúng mạch báo cấp trên, kiểm QA, xác minh lịch, theo dõi khách sau khi giao. Sáu tình huống giữ số lượng, tình trạng chưa xác minh và bước theo dõi. Kiểm kỹ độ rõ của chủ thể ở cảnh 15 khi rà. Không có lưu ý thực tế riêng.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+- S-044 · codex-ra-100 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan bao quát gọi nội bộ, nhắn và đổi/hủy. Năm mô tả giữ đúng Tanaka/Sato, người sẽ gọi, máy lẻ 321, 2:15 mới đề nghị và được chấp nhận, và sẽ dò số gọi lại. Lưu ý chuẩn bị và nhắc lại số/ngày liên quan trực tiếp, có căn cứ Cục Lao động.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Đọc lại tổng quan đã giới hạn です・ます vào các cuộc gọi đồng nghiệp trong bài, lưu ý và năm mô tả V11. Kiểm thêm cảnh 10, đúng Tanaka gọi lại đổi lịch và người học sẽ gọi lúc 3. Hai ví dụ ngữ pháp nay minh họa đúng cách nối và thứ tự.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-045 · codex-ra-142 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan đủ tìm, đặt, đổi, thực hiện và nói với hỗ trợ, giữ giới hạn không hướng dẫn thao tác. Năm mô tả khớp địa chỉ, hạn 10 giờ, phần đã làm và email chưa tới. Hai lưu ý giữ phạm vi nhà vận hành Duskin/Osouji Honpo và phân biệt mục giá, báo giá thực tế.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-040 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 16/16 cảnh, 11 nhánh, 9 mẫu, 35 cặp, 26 lượt Nhật duy nhất từ V11/V13, 0 câu mới, 0 lỗi, 0 cảnh báo. Bốn lưu ý có sáu trang Japan Post Bank, 4 vi_note, UTF-8 LF. Tái biên tập R01 về giả định nhận yêu cầu và R02 về hai mã, 0 lỗi/cảnh báo. Một số FAQ đã mở lượt đầu bị timeout lúc mở lại ở lượt sửa, có bản lập chỉ mục. Đọc tổng quan, bốn lưu ý và năm cảnh 1, 5, 9, 12, 16. Phí, xác minh và trạng thái đi theo phạm vi ngân hàng nguồn. Giữ mã tiếp nhận, mã tra soát, ngày 8/10 và 100.000 yên. Cảnh 16 tách nhận yêu cầu sửa, cập nhật và tiền vào. Đọc lại tổng quan, bốn lưu ý, năm cảnh cùng phần ngữ pháp, các cảnh 10, 14, 15 và tổng kết; giữ điều kiện giả định tới khi V11 xác nhận ở cảnh 16, ba mã vẫn riêng.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-042 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 16 cảnh, 11 nhánh, 7 mẫu, 34 cặp, 0 câu Nhật mới, 0 cảnh báo. Hai lưu ý có nguồn NCC và CAA. 5 vi_note, UTF-8 LF. Đọc tổng quan, hai lưu ý, các cảnh 1, 5, 9, 12, 16. Phân trách nhiệm bên dịch vụ/thẻ/tư vấn tiêu dùng và giới hạn 188. Giữ ngày 1/6/8 tháng 10, phí 1.200 yên, và phân việc đã dừng gia hạn với phí kỳ hiện tại.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-043 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 16 cảnh/9 nhánh, 8 mẫu, 37 cặp, 23 câu Nhật riêng biệt đều V11, 0 câu Nhật mới, 0 lỗi/cảnh báo. Bốn lưu ý có sáu trang nguồn chính thức, 3 vi_note, UTF-8 LF. Đọc tổng quan, bốn lưu ý và các cảnh 1, 5, 9, 12, 16. Phân mất thẻ/hộ chiếu, khai báo/cấp lại/nộp trả thẻ và phạm vi Tokyo. Hai hạn 14 ngày có hai mốc bắt đầu khác nhau. Cảnh 12 lịch đã chốt, cảnh 16 mới hẹn gọi lại.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 3 lệch · trung bình 0.5/bài · đạt 5/6
+- Kết luận: trong ngưỡng

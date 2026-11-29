@@ -1,0 +1,437 @@
+{
+  "code": "S-045",
+  "stage_uid": "d8b0c4c9-2da6-596f-a6e5-0f2a4d740bf3",
+  "title": "Gọi đặt dịch vụ và xác nhận yêu cầu cơ bản",
+  "level": "Sơ",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/S-045/dialogues.json",
+    "v11_sha256": "9f8023d95492081e4317e75e59d777519095972857178352a83b57a1cbced45d",
+    "v13": "kaiwa_skill/planning/v13/stages/S-045/shadowing.json",
+    "v13_sha256": "f2c0715aa778aec95f8d20b860c5a3d7355422586a72cd0f74066950759fd07a",
+    "bai_giang_sha256": "ce444f614a136e5692fc51a1451190de4bc12b2789dc3c0b3868d778dfffbae5"
+  },
+  "examples": [
+    {
+      "ja": "窓の掃除をお願いできますか。",
+      "vi": "Bên mình có nhận vệ sinh cửa sổ không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f450ce0-7313-59cb-b25a-bb02b5f61eb2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "木曜日の九時に、窓の掃除をお願いします。",
+      "vi": "Tôi muốn đặt vệ sinh cửa sổ lúc 9 giờ sáng thứ Năm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8ec3ef1a-c930-5133-9c34-b907a40f8bbb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今週、空いている日はありますか。",
+      "vi": "Tuần này còn ngày nào trống không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d139038-b867-5db9-be7d-20ad95b325b1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、午前は何時から空いていますか。",
+      "vi": "Vậy buổi sáng còn trống từ mấy giờ ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7538018e-94f7-57da-9c2f-e4c47e479f46",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ちょっと高いので、今回はやめておきます。",
+      "vi": "Giá hơi cao nên lần này tôi xin phép chưa đặt ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2880a84e-608d-5458-8749-f844f81977ba",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "名前はリンです。電話番号は〇九〇の一二三四の五六七八です。",
+      "vi": "Tôi tên Linh. Số điện thoại là 090-1234-5678.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b1032ff7-f1b4-5a39-93a7-1548478d88fd",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "リン様、〇九〇の一二三四の五六七八ですね。",
+      "vi": "Chị Linh, số 090-1234-5678 phải không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b1032ff7-f1b4-5a39-93a7-1548478d88fd",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "九時には家にいられません。時間を変えられますか。",
+      "vi": "Lúc 9 giờ tôi không có nhà. Có thể đổi giờ không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b569fab8-bab0-541e-8e30-2e28eaf2b2c6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の掃除ですが、十一時に変更できましたか。",
+      "vi": "Cho tôi hỏi lịch lau cửa sổ ngày mai đã đổi được sang 11 giờ chưa ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "383bb403-0196-55cc-9b5d-4f69c1ef969b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の十一時なら空いているかもしれません。作業員に確認して、今日の午前十時までにお電話します。",
+      "vi": "Mai lúc 11 giờ có thể còn trống. Tôi sẽ hỏi thợ rồi gọi lại cho chị chậm nhất 10 giờ sáng nay.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b569fab8-bab0-541e-8e30-2e28eaf2b2c6",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今はまだ確定ではないですね。",
+      "vi": "Tôi hiểu. Giờ ấy vẫn chưa được xác nhận, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b569fab8-bab0-541e-8e30-2e28eaf2b2c6",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十時半までに、この番号にかけていただけるんですね。",
+      "vi": "Bên mình sẽ gọi vào số này chậm nhất 10 giờ 30, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "383bb403-0196-55cc-9b5d-4f69c1ef969b",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "番号は〇九〇の一二三四の五六七八です。午後二時から出られます。",
+      "vi": "Số của tôi là 090-1234-5678. Từ 2 giờ chiều tôi nghe máy được.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "919c75cb-b66d-52e3-9e6b-fadfbd99b9bd",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認しました。窓の掃除ですね。すみません、道具が足りないので、今日は窓一つだけならできます。",
+      "vi": "Tôi kiểm tra rồi. Đúng là lau cửa sổ ạ. Xin lỗi chị, tôi thiếu dụng cụ nên hôm nay chỉ lau được một cửa.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "77bb29be-e84a-5123-8641-69492287b4dc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、今日は台所の窓だけお願いします。",
+      "vi": "Vậy hôm nay anh chỉ lau cửa sổ nhà bếp giúp tôi nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "65bdb2f7-7c38-5770-9bef-967b0fc63c30",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "部署の名前を教えてください。電話が切れたら、どの番号にかければいいですか。",
+      "vi": "Cho tôi xin tên bộ phận với ạ. Nếu bị ngắt máy, tôi gọi lại số nào?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "29e4e359-8313-5e37-99bb-9dedbe93d49b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "住所は桜町三の十二です。駅の西口の近くです。",
+      "vi": "Địa chỉ là Sakura-machi 3-12, gần lối ra phía tây của ga.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b1af99b7-6b46-5cd1-a986-38042797793c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、三の十二です。最後は一、二です。",
+      "vi": "Không ạ, 3-12. Hai số cuối là một rồi hai ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b3fd487d-03c3-5b9d-a885-e9068a9b2f26",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別の支店なら、この住所でもお願いできますか。",
+      "vi": "Có chi nhánh nào nhận làm ở địa chỉ của tôi không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8ccfa24e-9ba6-57c4-a7f5-68d372d2b026",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "窓の掃除は木曜日の午前九時、住所は桜町三の十二ですね。",
+      "vi": "Lau cửa sổ lúc 9 giờ sáng thứ Năm, ở Sakura-machi 3-12, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "085be92a-427a-5a9c-ad8c-24a71949df6b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "木曜日はほかに何時が空いていますか。",
+      "vi": "Thứ Năm còn giờ nào khác không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d978cfb-afce-5695-8dcd-cccc4a239942",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "何時ごろお電話をいただけますか。",
+      "vi": "Khoảng mấy giờ bên mình sẽ gọi lại cho tôi?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0659accb-5051-5b9d-9e18-5f8bb82b5e7d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の十一時ですね。遅れそうなときは電話をいただけるんですね。分かりました。",
+      "vi": "Vậy là 11 giờ sáng mai. Nếu có thể đến muộn thì bên mình sẽ gọi báo. Tôi rõ rồi ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "37577398-e496-5821-91f4-a5fc4b2c04b8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "リンです。窓の掃除で来てくださった方ですか。",
+      "vi": "Tôi là Linh. Anh đến lau cửa sổ phải không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f944c40a-99a6-53ab-8b4f-cdc048280241",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、お願いしたのは窓です。予約を確認してください。",
+      "vi": "Tôi đặt lau cửa sổ ạ. Anh kiểm tra lại thông tin đặt lịch giúp tôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "77bb29be-e84a-5123-8641-69492287b4dc",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、台所の窓をお願いします。ほかの窓は土曜日の九時にできますか。",
+      "vi": "Vậy anh làm cửa sổ nhà bếp giúp tôi. Những cửa sổ khác làm lúc 9 giờ thứ Bảy được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "65bdb2f7-7c38-5770-9bef-967b0fc63c30",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日は台所の窓の掃除が終わったんですね。",
+      "vi": "Hôm nay anh đã lau xong cửa sổ nhà bếp rồi, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0a076bc4-f077-51b8-add0-f54b39e42603",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "残りの窓の掃除もお願いしたいんですが、この電話で予約できますか。",
+      "vi": "Tôi muốn đặt lau những cửa sổ còn lại. Tôi có thể đặt luôn qua số này được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "19ee3146-ec7c-5456-a5c5-dbc41f0b2473",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今朝からアカウントにログインできません。",
+      "vi": "Từ sáng đến giờ tôi không đăng nhập được vào tài khoản.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c81b15fd-7565-5751-8365-bc2f50ed7021",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ。確認コードのメールが届きません。",
+      "vi": "Không ạ. Tôi chưa nhận được email có mã xác nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7d0b63ac-5918-57cd-b0fd-f7f0b211c359",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認コードのメールの件です。まだ届いていないので、ログインできません。",
+      "vi": "Về email có mã xác nhận ạ. Tôi vẫn chưa nhận được nên chưa đăng nhập được.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2088b77f-52af-5e93-987e-25becfd54016",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜をお願いできますか và 〜をお願いします để hỏi và đặt",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_に・へ+V_v01.md"
+    },
+    {
+      "heading": "空いている〜はありますか để hỏi lịch trống",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Mệnhđềbổnghĩadanhtừ_v01.md ; N5/N5_している_v01.md ; N5/N5_があります_v01.md"
+    },
+    {
+      "heading": "〜ので và やめておきます để nói lý do chưa đặt",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ので〜_v01.md ; N4/N4_ておきます_v01.md"
+    },
+    {
+      "heading": "の để ngắt nhóm số, ですね để nhắc lại",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừの_v01.md ; N5/N5_CáchsửdụngtoànbộvĩtốtrongTiếngNhật_v01.md"
+    },
+    {
+      "heading": "Thể khả năng để hỏi đổi được không hay đã đổi được chưa",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_CáchchiathểKhảNăng_v01.md"
+    },
+    {
+      "heading": "〜かもしれません để nghe ra giờ còn đang chờ",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_かもしれません_v01.md"
+    },
+    {
+      "heading": "〜までに và 〜から để hiểu mốc liên lạc",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md ; N5/N5_Trợtừから_v01.md"
+    },
+    {
+      "heading": "〜だけ để chốt phần làm hôm nay",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜たら、〜ばいいですか để hỏi cách gọi lại",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md ; N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Phần việc quanh cửa sổ",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.duskin.jp/servicemaster/window/sm000130/",
+          "title": "窓ガラス・サッシ・網戸クリーニング | 窓まわり | お掃除サービスのダスキン",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 価格・料金一覧 của Duskin liệt kê riêng ガラス・サッシクリーニング và 網戸クリーニング. Mỗi bảng chia giá tiêu chuẩn theo loại cửa và diện tích trên từng tấm."
+        }
+      ]
+    },
+    {
+      "point": "Báo giá trước khi chốt",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.osoujihonpo.com/house-cleaning/faq/51/",
+          "title": "電話・インターネットでのお見積りはできますか？ | よくあるご質問 | おそうじ本舗",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang chính thức ghi có thể gửi yêu cầu báo giá qua điện thoại. Do tình trạng bám bẩn và vật liệu ảnh hưởng loại việc cần làm, nhân viên kiểm tra hiện trường trực tiếp rồi mới đưa báo giá chính xác."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình xưng mình là giọng nhân vật người Việt sống ở Nhật.",
+    "Đã đọc 25 tình huống, các mối nối, V11 status.json và RESEARCH.md. Cả 25 cảnh V11 ghi reviewed. Các thông tin người, số liên hệ, địa chỉ, lịch và báo giá Sakura Clean thuộc tình huống.",
+    "B01, kaiwa_skill/knowledge/5500 câu giao tiếp tiếng Nhật trong sinh hoạt hằng ngày/chapters/06-dien-thoai.md, dòng 65–160, đã đọc để đối chiếu cách gọi lại, nối máy và khuôn お願いできますか. Tất cả ví dụ trong bài lấy từ V11. bunpou_ref chỉ ghi đường dẫn tương đối từ bunpou_skill/source.",
+    "Hai lưu ý thực tế dẫn chính sách cụ thể của Duskin và Osouji Honpo. Phần hỗ trợ tài khoản bám đối thoại và dừng ở việc mô tả màn hình, chuyển bộ phận và hẹn gọi lại."
+  ]
+}

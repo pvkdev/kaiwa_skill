@@ -1,0 +1,36 @@
+{
+  "code": "T-043",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "602031f29f9070ee2be73235d5d76a980c895bdb133a537e99efee8faa331387",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu, tổng quan, bốn nhóm sự kiện và trọng tâm với V10. Bài phân biệt báo mất, xin cấp lại hoặc trả thẻ cư trú, hỏi lãnh sự về hộ chiếu và đổi lịch xác minh tại ngân hàng.",
+    "q2": "Đã rà tám mục mẫu và đối chiếu các ví dụ V11, gồm mốc ngày biết mất, ngày tìm thấy, lời hẹn trong ngày, và thời điểm chốt cuộc hẹn.",
+    "q3": "Đã mở đủ sáu nguồn chính thức và đối chiếu bốn lưu ý cùng supports_vi. Cảnh sát Tokyo xác nhận điểm khai, NPA xác nhận mốc và đặc điểm đồ. Hai trang ISA và danh sách giấy xác nhận hạn từ ngày biết mất, hạn trả thẻ từ ngày tìm thấy sau khi có thẻ mới, thẩm quyền, phương thức trả và trường hợp không xuất trình hộ chiếu. Trang Đại sứ quán xác nhận có mục hộ chiếu bị mất và đầu mối lãnh sự.",
+    "q4": "Đã so 16 mô tả và chín mối nối với các lượt V11. Đã kiểm số 4268, mốc báo mất từng giấy, khi chưa có thẻ thay thế, lịch cũ được hủy trong nhánh 10, Sato gọi chiều mai ở nhánh 11, 10 giờ sáng thứ Ba tuần sau ở nhánh 12 và cuộc gọi lại trong hôm nay ở tình huống 16.",
+    "q5": "Đã so tổng kết và các câu lặp với phần giảng. Đã kiểm tên, địa chỉ khu số 2 và số 3, tư cách của các quầy, thứ tự nhận thẻ mới và tìm thấy thẻ cũ, và các mốc ngân hàng theo từng nhánh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 138,
+      "excerpt": "Trong vòng 14 ngày kể từ khi biết bị mất.",
+      "issue_vi": "Bản dịch truyền đạt đúng sự việc dùng làm mốc, nhưng “kể từ khi” kém cụ thể hơn 知った日から trong câu Nhật. Lưu ý thực tế đã dùng đúng mốc ngày.",
+      "suggest_vi": "Dùng “kể từ ngày biết mất” ở bản dịch và lời dẫn tình huống 5 để giữ cùng cách nói mốc theo ngày ở cả hai hạn."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 90,
+      "excerpt": "để hỏi bên quản lý cư trú.",
+      "issue_vi": "Trong ví dụ này 入管 chỉ đúng cơ quan quản lý xuất nhập cảnh. “Bên quản lý cư trú” có thể bị hiểu rộng thành quầy tư vấn về cư trú của thành phố, đầu mối xuất hiện trong tình huống tới nhầm quầy. Bản dịch lặp ở tình huống 4 và tổng kết.",
+      "suggest_vi": "Có thể dùng “để hỏi cơ quan quản lý xuất nhập cảnh” ở cả ba chỗ."
+    }
+  ]
+}
