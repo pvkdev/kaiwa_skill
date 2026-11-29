@@ -2,53 +2,16 @@
   "code": "S-011",
   "skill": "kaiwa-topic-lecture-review",
   "reviewed_on": "2026-11-29",
-  "reviewer": "GPT-6.2 Sol (Codex, reasoning high)",
-  "independence": "khác phiên với người viết",
-  "bai_giang_sha256": "13f41ff83300c663b21f46ec86f11bcaf3de611cdf9b4c4feaf0250ec41d73e2",
-  "verdict": "can_sua",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "5622e221274600ae423dfe1b4c04729ffc0ee1d8d2deaf274a0d8411186f6b62",
+  "verdict": "dat",
   "checked": {
-    "q1": "So mở đầu và tổng quan với mục tiêu, hai trọng tâm, ba sự kiện và phạm vi vé/IC, gián đoạn nhiều bước của V10. Bài có đủ ba sự kiện và giữ phần vé ở mức hỏi nhân viên tại cổng.",
-    "q2": "Đối chiếu 10 mục ngữ pháp với ví dụ V11 và cấp Sơ. Cần sửa nghĩa gán cho まで và làm rõ sắc thái xác nhận của 〜ですね trong bản dịch.",
-    "q3": "Đối chiếu cả năm lưu ý với practical_notes và nguồn Tokyo Metro, Toei, JR East. Căn cứ của hai lưu ý về hỗ trợ liên ga và vé giấy qua cổng còn thiếu hoặc lệch phạm vi.",
-    "q4": "So 15 mô tả và các câu Nhật với V10/V11. Có đủ ba liên kết nối tiếp. Diễn biến và vai người nói khớp.",
-    "q5": "Đối chiếu tổng kết với ngữ pháp và tình huống, kiểm tên ga, bến và mạch đổi tàu ở Aoba. Tổng kết lặp lại cách hiểu まで cần sửa ở R01."
+    "q1": "Đối chiếu mở đầu và tổng quan với mục tiêu, hai trọng tâm, ba sự kiện và phạm vi V10. Phần vé giữ ở mức hỏi quầy khi vé không qua cổng.",
+    "q2": "So 10 mục với ví dụ và lượt lời V11 ở cấp Sơ. R01 đã giảng まで là mốc của đoạn đi và giải thích lý do phải đổi xe qua phần hỏi đáp. R02 đã làm rõ ý xác nhận bằng ですね ở cả mục mẫu và tổng kết.",
+    "q3": "Mở sáu nguồn của bốn lưu ý và đối chiếu nội dung, supports_vi, basis official. Tokyo Metro xác nhận cách đọc biển, Toei xác nhận cửa lên, thời điểm trả tiền và nút xuống. Đã đọc trang in 13 của guide 2026 và xác nhận 中扉 ở Tama. Ba nguồn JR East xác nhận phạm vi hỗ trợ người đi xe lăn và liên hệ ga xuống khi cần giúp cả hai đầu chuyến. R03 đã thu hẹp theo phạm vi này. R04 đã bỏ lưu ý chung về vé giấy và giữ việc đưa vé trong tình huống mẫu.",
+    "q4": "Đối chiếu 15 mô tả và câu then chốt với tên, bối cảnh và lượt lời V10/V11, gồm ba mạch nối tiếp 4–5, 9–10 và 13–14. Vai, thời điểm, điều kiện và mức chắc chắn phù hợp.",
+    "q5": "So tổng kết với các mục ngữ pháp và tình huống. Ý về まで và ですね đã khớp sau lần sửa. Tên ga, bến, vai và bản dịch câu lặp thống nhất."
   },
-  "findings": [
-    {
-      "id": "R01",
-      "question": 2,
-      "severity": "lech",
-      "line": 59,
-      "excerpt": "nghĩa là tàu xe chỉ chạy tới đó, muốn đi xa hơn thì phải đổi.",
-      "issue_vi": "Cách giải thích biến まで thành dấu hiệu chắc chắn của ga hoặc bến cuối của xe. Trong V11 E02 S008 lượt 1, 病院前まで là điểm người hỏi muốn đến; ở lượt 2, xe chỉ đến Công viên Trung tâm nhờ cả câu phủ định và cụm このバスは中央公園までです. Mục 3.2 của bunpou_skill/work/N5/N5_Trợtừまで_v01_r01/KichBan_N5_Trợtừまで_v01_r01.md xác định まで là điểm cuối của chặng hoặc phạm vi đang nói.",
-      "suggest_vi": "Giảng まで là điểm đến hoặc giới hạn của chặng đang nói, rồi chỉ rõ ngữ cảnh V11 nào cho biết cần đổi chuyến. Sửa cùng ý ở Tổng kết dòng 343."
-    },
-    {
-      "id": "R02",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 95,
-      "excerpt": "Sân ga số 2 phía đối diện ạ.",
-      "issue_vi": "Bản dịch giữ đúng địa điểm trong V11 E01 S004 lượt 5, nhưng câu tiếng Việt viết như một lời nhắc lại, làm mờ việc người học đang xác nhận với nhân viên bằng ですね. Ví dụ lặp ở dòng 359.",
-      "suggest_vi": "Thể hiện ý hỏi lại, chẳng hạn “Sân ga số 2 phía đối diện, đúng không ạ?” ở cả hai chỗ và cập nhật ghi chú bản dịch."
-    },
-    {
-      "id": "R03",
-      "question": 3,
-      "severity": "lech",
-      "line": 185,
-      "excerpt": "và họ có thể liên lạc với ga bạn sẽ đổi tàu.",
-      "issue_vi": "Nguồn duy nhất trong practical_notes cho lưu ý này là JR East Accessibility. Mục To Our Passengers Who Use Wheelchairs của trang xác nhận nhân viên hỗ trợ lên xuống tàu và có thể cần thời gian chờ. Trang không dẫn quy trình liên hệ ga đổi. V11 E03 S013–S014 mô tả việc liên hệ ga Aoba trong tình huống hư cấu.",
-      "suggest_vi": "Gắn việc liên hệ ga Aoba với tình huống mẫu, hoặc bổ sung căn cứ và giới hạn theo hãng, nhu cầu hỗ trợ. Tài liệu JR East về phối hợp giữa các ga cho người cần trợ giúp lên xuống có tại https://www.jreast.co.jp/press/2019/20200324_ho02.pdf."
-    },
-    {
-      "id": "R04",
-      "question": 3,
-      "severity": "lech",
-      "line": 187,
-      "excerpt": "Đưa vé cho nhân viên ở cổng có người trực hoặc ở quầy để họ kiểm tra và hướng dẫn.",
-      "issue_vi": "FAQ Tokyo Metro OpenFAQ-001047 được ghi trong practical_notes trả lời trường hợp hành khách đã lỡ đi qua cổng, khác tình huống vé giấy bị máy từ chối trong V11 E03 S015. Căn cứ đó không khớp với thủ tục được nêu ở đây.",
-      "suggest_vi": "Gắn lời nhắc hỏi nhân viên và đưa vé với tình huống V11, hoặc thay nguồn bằng hướng dẫn đúng trường hợp cổng không nhận vé và ghi rõ phạm vi loại vé. Tokyo Metro có hướng dẫn cụ thể cho vé ưu đãi bị lỗi từ tại https://www.tokyometro.jp/corporate/ir/stock/benefits/ticket/index.html."
-    }
-  ]
+  "findings": []
 }

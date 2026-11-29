@@ -2,44 +2,26 @@
   "code": "H-034",
   "skill": "kaiwa-topic-lecture-review",
   "reviewed_on": "2026-11-29",
-  "reviewer": "GPT-6.2 Sol (Codex, reasoning high)",
-  "independence": "khác phiên với người viết",
-  "bai_giang_sha256": "880285e7fd8cd2ac6eeb040784bef88eeb69f7fa0bebaa40191ee4a56e3716dd",
+  "reviewer": "gpt-6.2-sol (Codex, reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "cbaac490203e6cf59731e6872ef19138958dadfbb0b5702c662d4a12ac766383",
   "verdict": "dat",
   "checked": {
-    "q1": "So tổng quan với mục tiêu, bốn trọng tâm, sáu sự kiện và phạm vi trao đổi với khách trong coverage_note V10.",
-    "q2": "Đọc bảy mục cùng câu ví dụ V11. Mẫu とは言えません xuất hiện dưới dạng có まだ chen vào ở S021. Mục か（どうか）確認します có câu hỏi gián tiếp đứng trước dấu phẩy ở S016.",
-    "q3": "So hai lưu ý phối hợp với khách với practical_notes và RESEARCH.md V11. Mốc báo lại và cách xác nhận ảnh trước xuất đều có tình huống minh họa.",
-    "q4": "So 24 cảnh với tên, thứ tự, điểm nối V10 và lời thoại V11. Kiểm nhánh nhận hay từ chối phương án, trách nhiệm của đầu mối và điều kiện cam kết lại.",
-    "q5": "So từng ý tổng kết với ngữ pháp hoặc tình huống đã giảng, kể cả 〜という扱いでよろしいですか ở S024. Kiểm vai Nam–Mai, các số lượng theo từng nhánh và mốc báo."
+    "q1": "So phần mở đầu và tổng quan với mục tiêu, bốn trọng tâm, sáu sự kiện và coverage_note V10. Bài giữ phạm vi trao đổi với khách từ lúc tiếp nhận đến khi hỏi tiến độ nghiệm thu.",
+    "q2": "So cả bảy nhóm mẫu với câu dẫn V11 và chức năng của chúng trong chủ đề. まだ trong 到着確定とはまだ言えません vẫn giữ mẫu とは言えません. Ví dụ かどうか đi với お知らせします theo cách dùng đã giải thích. Câu という扱い ở S024 làm rõ việc xác nhận trạng thái cả lô.",
+    "q3": "Kiểm practical_notes rỗng và nội dung hiện tại. Hai lưu ý cũ rút từ hội thoại đã được đưa về mục hẹn hạn và tình huống xác nhận trước xuất. Đã mở RESEARCH.md, nguồn B15 và các tham chiếu ngữ pháp trong sources.json. Bài dùng tình huống thương mại giả định và không nêu quy định pháp lý hay quy trình bắt buộc.",
+    "q4": "Đối chiếu đủ 24 mô tả với tên, điểm nối V10 và lời thoại V11 tương ứng, kiểm vai, thời điểm, điều kiện và mức chắc chắn. S013 đã sửa thành hỏi thêm về chi phí. S018 giới hạn trách nhiệm của Nam ở đầu mối và báo tiến độ. S023 nêu rõ câu hỏi cam kết lại 120 chiếc và điều kiện trước khi Nam có thể hứa.",
+    "q5": "So từng ý trong tổng kết với các mục đã giảng, kể cả cách ghi nhận cả lô còn chờ nghiệm thu ở S024. So các câu Nhật lặp lại với bản dịch và kiểm các mốc, vai, số lượng ở từng nhánh."
   },
   "findings": [
     {
       "id": "R01",
-      "question": 4,
-      "severity": "nen_xem",
-      "line": 215,
-      "excerpt": "Mai hỏi cách kiểm 100 chiếc và ai chịu chi phí.",
-      "issue_vi": "V11 S013 lượt 6 ghi 費用については, tức Mai hỏi còn chuyện chi phí thì sao. Mô tả thu hẹp câu hỏi thành ai gánh khoản này, trong khi lượt đáp chỉ nói cách phân định chi phí còn được xem xét riêng.",
-      "suggest_vi": "Viết Mai hỏi cách kiểm 100 chiếc và hỏi thêm về chi phí. Giữ câu tiếp theo giải thích phần chi phí đang được xem xét riêng."
-    },
-    {
-      "id": "R02",
-      "question": 4,
-      "severity": "nen_xem",
-      "line": 247,
-      "excerpt": "Bạn nhận phụ trách xử lý và báo tiến độ",
-      "issue_vi": "Cụm «phụ trách xử lý» có thể khiến người học hiểu Nam nhận trách nhiệm xử lý toàn bộ vụ việc. V11 S018 lượt 2 giới hạn trách nhiệm của Nam ở vai đầu mối và báo tiến độ, còn quyền quyết ở cấp công ty được làm rõ tại lượt 4.",
-      "suggest_vi": "Ghi rõ Nam chịu trách nhiệm làm đầu mối xử lý và báo tiến độ. Có thể giữ nguyên phần sau về trưởng bộ phận tham gia quyết."
-    },
-    {
-      "id": "R03",
-      "question": 4,
-      "severity": "nen_xem",
-      "line": 279,
-      "excerpt": "Mai hỏi ai có mặt và liệu có lại được 120 chiếc.",
-      "issue_vi": "Ở V11 S023 lượt 4, Mai hỏi có thể cam kết lại 120 chiếc không. Lượt 5 từ chối hứa khi còn phải kiểm lịch sản xuất và giao. Mô tả nói về khả năng có hàng nhưng chưa thể hiện điểm then chốt là chỉ hẹn báo lại, chưa chốt số lượng.",
-      "suggest_vi": "Nêu Mai hỏi có thể cam kết lại 120 chiếc không, rồi ghi rõ Nam cần kiểm lịch sản xuất và giao trước khi hứa."
+      "question": 3,
+      "severity": "ghi_chu",
+      "line": 7,
+      "excerpt": "Một đơn hàng 600 túi in logo bị khách báo là khác mẫu đã duyệt.",
+      "issue_vi": "Hồ sơ RESEARCH.md của V11 ghi đường dẫn b15_complaint là 05-bai-05.md, tệp đã mở là bài về họp. Đường dẫn 06-bai-06.md trong admin_sources của dialogues.json dẫn đúng bài tiếp nhận khiếu nại về logo. Bài giảng dùng tình huống 600 túi theo V11, với B15 làm nguồn bối cảnh.",
+      "suggest_vi": "Khi bảo trì hồ sơ V11, đồng bộ đường dẫn trong RESEARCH.md với admin_sources của dialogues.json."
     }
   ]
 }

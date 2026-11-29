@@ -1,0 +1,54 @@
+{
+  "code": "T-001",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "0d84177d6f203cbc6698464484065a1220ca517f37523cde0cb64e7058b406a9",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, năm sự kiện V10 và coverage_note về tự giới thiệu và kết thân.",
+    "q2": "Đã so bảy nhóm mẫu với ví dụ và các lượt V11 tương ứng, gồm cách nối, sắc thái và điều kiện dùng.",
+    "q3": "Bài không có mục Lưu ý thực tế và hồ sơ không liệt kê nguồn cho mục này. Cách hỏi chuyện riêng, nhường người đang bận và tiếp nhận lời từ chối đã được giải thích từ hội thoại.",
+    "q4": "Đã đối chiếu cả 25 tên và mô tả với chức năng V10, bối cảnh và lượt lời V11, gồm bốn nhánh nối tiếp, người nói, thời điểm và điều kiện.",
+    "q5": "Đã so từng ý tổng kết với phần giảng và rà cách ghi tên, giờ hẹn, điều kiện gặp lại cùng các bản dịch dùng lại."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 49,
+      "excerpt": "Có thể dừng lời ở động từ thể て",
+      "issue_vi": "Mục câu bỏ lửng liệt kê các dạng động từ, trong khi câu ở tình huống 14 có 楽しくて, một tính từ đuôi い. Người học có thể chưa nhận ra đây cũng là cách bỏ lửng lời giải thích.",
+      "suggest_vi": "Nhắc thêm dạng tính từ đuôi い, chẳng hạn 楽しい → 楽しくて, và trỏ sang tình huống 14."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 57,
+      "excerpt": "Lịch làm việc của tôi chưa chốt.",
+      "issue_vi": "Bản dịch giữ dữ kiện nhưng chốt thành câu hoàn chỉnh, nên khó thấy người nói đang nêu lý do rồi để lửng phần chưa biết có đến được hay không.",
+      "suggest_vi": "Thử dịch “Lịch làm việc của tôi vẫn chưa chốt nên…” để minh họa đúng chỗ dừng sau 〜なくて."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 197,
+      "excerpt": "Tôi ở miền Trung Việt Nam, lớn lên gần biển.",
+      "issue_vi": "Tình huống 11 hỏi quê bằng どちらの出身ですか. “Tôi ở miền Trung” có thể được hiểu là đang sống ở đó.",
+      "suggest_vi": "Đổi thành “Tôi quê ở miền Trung Việt Nam. Tôi lớn lên gần biển.”"
+    },
+    {
+      "id": "R04",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 235,
+      "excerpt": "Anh đi được không?",
+      "issue_vi": "行けましたか hỏi về buổi triển lãm đã qua. Khi đọc riêng câu Việt, “Anh đi được không?” có thể nghe như hỏi khả năng đi trong tương lai.",
+      "suggest_vi": "Thêm mốc đã qua trong câu hỏi, chẳng hạn “Hôm đó anh có đi được không?”"
+    }
+  ]
+}

@@ -29,3 +29,27 @@ Ba root cùng chạy 9 nhóm. Sau cập nhật trong vòng, mỗi chat bổ sung
 - Metrics nằm trong ngưỡng. Sơ 3 lệch/2 lượt pilot, Trung 6/2, Thượng 4/2. Vòng này chưa có lượt rà mới.
 - Ba preview có 3 bài mỗi cấp. Báo cáo còn hiển thị 6 lượt rà pilot đã cũ và đánh dấu bài đã đổi.
 - S-001 còn một dòng trống cuối Markdown theo kiểm tra staged diff. Giữ nguyên bản đã bàn giao vì `lecture.py check` đạt.
+- Commit vòng 1 `d39abd07`.
+
+## Vòng 2 · 2026-11-29 17:18 +0900
+
+Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ một bài.
+
+- **Sơ**
+  - S-001 · codex-ra-10 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-011 · codex-ra-13 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - S-049 · codex-ra-16 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+- **Trung**
+  - T-001 · codex-ra-11 · approved. 0 lech, 4 nen_xem, 0 ghi_chu.
+  - T-002 · codex-ra-14 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - T-033 · codex-ra-17 · approved. 0 lech, 1 nen_xem, 1 ghi_chu.
+- **Thượng**
+  - H-001 · codex-ra-12 · needs_fix. 1 lech, 2 nen_xem, 0 ghi_chu.
+    - Dòng 179. V11 S005 lượt 4 kết thúc khi Kato nói sẽ chia sẻ vấn đề hiện tại trước (まずは今の課題を共有します). Mô tả khiến người đọc hiểu Kato đã chuyển sang phần trình bày.
+  - H-020 · codex-ra-15 · approved. 0 lech, 1 nen_xem, 1 ghi_chu.
+  - H-034 · codex-ra-18 · approved. 0 lech, 0 nen_xem, 1 ghi_chu.
+
+- Đã đối chiếu 9 hash bài và 9 xác nhận rà độc lập. Hai root phụ bàn giao đủ nhóm đúng vòng.
+- H-034 có ghi chú nguồn đầu vào. RESEARCH.md nhắc B15-05, còn admin_sources ghi B15-06. Ghi chú nằm trong báo cáo rà.
+- Vòng này duyệt 8 bài, H-001 cần sửa, 0 blocked. Metrics nằm trong ngưỡng. Sơ 0, Trung 0, Thượng 1 lệch qua 3 lượt rà mỗi cấp.
+- Đã dựng lại ba preview và báo cáo rà, mỗi preview có 3 bài.

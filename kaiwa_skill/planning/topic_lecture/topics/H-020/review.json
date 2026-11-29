@@ -2,80 +2,35 @@
   "code": "H-020",
   "skill": "kaiwa-topic-lecture-review",
   "reviewed_on": "2026-11-29",
-  "reviewer": "GPT-6.2 Sol (Codex, reasoning high)",
-  "independence": "khác phiên với người viết",
-  "bai_giang_sha256": "2494bb988c1dde6295aec0d297daf1f7b946bb91db5742bfd7d49d2b1bb89019",
-  "verdict": "can_sua",
+  "reviewer": "gpt-6.2-sol (Codex, reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "3238991743c5f9127efa6448e7a65490d7729b220d064aa0953de1693cb835c6",
+  "verdict": "dat",
   "checked": {
-    "q1": "So mở đầu, tổng quan và vai thành viên với mục tiêu, ba trọng tâm, năm sự kiện và coverage_note V10.",
-    "q2": "Đối chiếu 11 mục với ví dụ V11, kiểm cấu trúc わけではありません theo nguồn bunpou và xem cách bản dịch thể hiện sắc thái xin phép, nhờ cấp trên.",
-    "q3": "Đối chiếu bốn mục với practical_notes và hồ sơ V11. Đây là tập quán hoặc cách phối hợp trong công sở, có cách áp dụng khi hỏi bên liên quan, xác định phạm vi quyết định và báo lại.",
-    "q4": "So thứ tự, ý chính, điểm nối của 20 cảnh và câu Nhật được chọn với V10–V11. Kiểm riêng người nói ở S009 và phạm vi phản biện ở S011.",
-    "q5": "So các mẫu và hành động trong tổng kết với những phần trước, kiểm vai của Takahashi, Tanaka, Matsumoto, Kobayashi và điều kiện báo trước họp ở S019–S020."
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, năm sự kiện và phạm vi V10. Bài giữ góc nhìn người tham gia họp và phân biệt rõ vai người quyết định.",
+    "q2": "Đã so 10 mục với cách dùng và ví dụ V11. Kiểm lại R01–R04 của vòng trước: でしょうか được tách khỏi lời xin phép, các nhãn 概算・未承認 được giải thích, cách nối trước わけではありません khớp tài liệu ngữ pháp trong repo, phần nhờ quyết định phân rõ người hỏi ý và người quyết.",
+    "q3": "Đã mở mục Nemawashi và Silence trong tài liệu JETRO, cùng mục về biên bản cuộc họp của J-Net21 thuộc SMRJ. Ba lưu ý khớp supports_vi, giữ phạm vi của nguồn và diễn đạt cách áp dụng như gợi ý giao tiếp.",
+    "q4": "Đã so tên, quan hệ nối tiếp, từng mô tả và câu Nhật của đủ 20 tình huống với V10–V11. Kiểm vai, thời điểm, phạm vi, điều kiện và độ chắc chắn. Hai lỗi cũ ở S009 và S011 đã được sửa đúng theo lượt lời.",
+    "q5": "Đã so tổng kết với phần giải thích và các cảnh, kiểm cách gọi nhân vật và bản dịch của những câu Nhật lặp lại. Điều kiện báo ngay cho trưởng nhóm và cách ghi số tạm tính đã khớp S019–S020, xử lý R07 của vòng trước."
   },
   "findings": [
     {
       "id": "R01",
       "question": 2,
-      "severity": "nen_xem",
-      "line": 27,
-      "excerpt": "gần như đang xin phép được hỏi.",
-      "issue_vi": "Cách nói này dễ khiến người học hiểu でしょうか tự nó là lời xin phép. V11 S001 lượt 1 dùng でしょうか để hỏi mềm về phạm vi quyết định. S013 lượt 1 có 伺ってもよろしい để xin phép đặt câu hỏi.",
-      "suggest_vi": "Nêu tác dụng hỏi mềm của でしょうか và chỉ ra 伺ってもよろしい trong ví dụ xin phép ở mục kính ngữ."
-    },
-    {
-      "id": "R02",
-      "question": 2,
       "severity": "ghi_chu",
-      "line": 83,
+      "line": 67,
       "excerpt": "表にも「概算・未承認」と入れておきます。",
-      "issue_vi": "Ví dụ V11 S002 dùng 概算 và 未承認. Phần cấu trúc và ý nghĩa đã giải thích cả hai nên ví dụ đúng phạm vi dù tiêu đề rút gọn chỉ nêu ba nhãn khác.",
+      "issue_vi": "Ví dụ minh họa đúng hai nhãn 概算 và 未承認 đã được giảng ở phần cấu trúc và ý nghĩa. Tiêu đề rút gọn khiến scan báo gợi ý.",
       "suggest_vi": ""
     },
     {
-      "id": "R03",
-      "question": 2,
-      "severity": "lech",
-      "line": 105,
-      "excerpt": "Thể thường ＋ わけではありません",
-      "issue_vi": "Công thức chung dễ dẫn tới việc giữ だ ở hiện tại khẳng định của tính từ đuôi な và danh từ. Nguồn bunpou_skill/source/N3/N3_わけではない・わけじゃない・というわけではない_v01.md, mục Cấu trúc ngữ pháp, nêu cách nối bằng な. Ví dụ V11 S010 lượt 2 chỉ minh họa nhánh động từ 疑っている.",
-      "suggest_vi": "Giới hạn công thức đã ghi cho động từ và tính từ đuôi い, hoặc bổ sung cách nối của tính từ đuôi な và danh từ."
-    },
-    {
-      "id": "R04",
-      "question": 2,
+      "id": "R02",
+      "question": 4,
       "severity": "nen_xem",
-      "line": 177,
-      "excerpt": "Hay là ta chờ hỏi người phụ trách",
-      "issue_vi": "Bản dịch giữ ý dời quyết định nhưng làm mờ việc Sato nhờ cấp trên quyết sau khi có thông tin. V11 S008 có 決めていただけませんか và Sato nói tiếp 私が確認します, phân vai người quyết và người đi xác minh.",
-      "suggest_vi": "Giữ sắc thái nhờ người có thẩm quyền đợi rồi quyết, chẳng hạn «Anh có thể đợi tôi hỏi người phụ trách về khối lượng việc và điều kiện tiếp nhận rồi mới quyết có chạy thử không ạ?»."
-    },
-    {
-      "id": "R05",
-      "question": 4,
-      "severity": "lech",
-      "line": 247,
-      "excerpt": "Bạn nói tỷ lệ này nên được ghi là tạm tính.",
-      "issue_vi": "V11 S009 lượt 4 cho Sato xác nhận tỷ lệ là tạm tính. Lượt 5 là Tanaka chủ động nói sẽ ghi chú vào tài liệu hôm đó. Mô tả gán cho Sato hành động đề nghị ghi nhãn vốn không có trong lượt của cô.",
-      "suggest_vi": "Ghi rõ Sato xác nhận đây là tỷ lệ tạm tính, rồi Tanaka nhận đánh dấu trong tài liệu."
-    },
-    {
-      "id": "R06",
-      "question": 4,
-      "severity": "lech",
-      "line": 263,
-      "excerpt": "Anh Tanaka cho rằng phòng Tổng vụ không đủ người để nhận việc.",
-      "issue_vi": "V11 S011 lượt 1 giới hạn phản biện ở việc nhận toàn bộ yêu cầu từ tháng sau với số người hiện có. Mô tả mở rộng thành thiếu người để nhận công việc nói chung, làm mất điểm mà Sato gỡ ngay ở lượt 2 là phạm vi chuyển yêu cầu.",
-      "suggest_vi": "Nêu đúng điều Tanaka lo là phòng Tổng vụ khó nhận toàn bộ yêu cầu từ tháng sau. Có thể dùng lượt Sato công nhận mối lo rồi làm rõ phạm vi làm câu then chốt của cảnh."
-    },
-    {
-      "id": "R07",
-      "question": 5,
-      "severity": "lech",
-      "line": 336,
-      "excerpt": "Có dữ kiện mới thì báo ngay, không đợi tới cuộc họp sau.",
-      "issue_vi": "Tổng kết mở rộng điều kiện báo ngay thành mọi dữ kiện mới. V11 S019 lượt 5 gọi đích danh điều kiện đã xác nhận ảnh hưởng tới người nộp đề nghị. S020 minh họa đúng điều kiện đó bằng một trường hợp phải hỏi lại. Số đang tổng hợp ở S019 lượt 3–4 phải được ghi là tạm tính nếu báo trước khi chốt.",
-      "suggest_vi": "Giữ điều kiện xác nhận có ảnh hưởng, cùng đầu mối báo là trưởng nhóm, để tổng kết khớp với ví dụ 〜ずに và cảnh theo sau."
+      "line": 229,
+      "excerpt": "để thứ Sáu xem xét",
+      "issue_vi": "V11 S008 lượt 5 nêu rõ thứ Sáu sẽ quyết có chạy thử hay không. Từ “xem xét” làm mờ mục đích của mốc đã hẹn.",
+      "suggest_vi": "Nêu rõ mốc thứ Sáu dùng để quyết có chạy thử hay không."
     }
   ]
 }
