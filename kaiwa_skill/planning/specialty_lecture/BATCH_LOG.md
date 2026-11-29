@@ -43,33 +43,33 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 | sj-trung-19 | viet_2 | reviewed | 1407 | 0 |
 | sj-trung-20 | viet_3 | reviewed | 1143 | 0 |
 | sj-trung-21 | viet_1 | reviewed | 1110 | 0 |
-| sj-trung-22 | viet_2 | đang viết | — | 0 |
+| sj-trung-22 | viet_2 | reviewed | 1340 | 0 |
 | sj-trung-23 | viet_3 | reviewed | 974 | 0 |
 | sj-trung-24 | viet_1 | reviewed | 1375 | 1 |
-| sj-trung-25 | viet_2 | đã giao | — | 0 |
+| sj-trung-25 | viet_2 | reviewed | 1118 | 0 |
 | sj-trung-26 | viet_3 | reviewed | 1273 | 0 |
 | sj-trung-27 | viet_1 | reviewed | 1146 | 0 |
-| sj-trung-28 | viet_2 | đã giao | — | 0 |
+| sj-trung-28 | viet_2 | đang viết | — | 0 |
 | sj-trung-29 | viet_3 | reviewed | 1277 | 0 |
-| sj-trung-30 | viet_1 | đang viết | — | 0 |
+| sj-trung-30 | viet_1 | reviewed | 1055 | 0 |
 | sj-trung-31 | viet_2 | đã giao | — | 0 |
 | sj-trung-32 | viet_3 | reviewed | 1059 | 0 |
-| sj-trung-33 | viet_1 | đã giao | — | 0 |
+| sj-trung-33 | viet_1 | reviewed | 1095 | 0 |
 | sj-trung-34 | viet_2 | đã giao | — | 0 |
 | sj-trung-35 | viet_3 | reviewed | 1095 | 0 |
-| sj-trung-36 | viet_1 | đã giao | — | 0 |
+| sj-trung-36 | viet_1 | đang viết | — | 0 |
 | sj-thuong-01 | viet_2 | đã giao | — | 0 |
 | sj-thuong-02 | — | bài mẫu (draft_self_reviewed) | 1369 | 0 |
-| sj-thuong-03 | viet_3 | đang viết | — | 0 |
+| sj-thuong-03 | viet_3 | reviewed | 1115 | 0 |
 | sj-thuong-04 | viet_1 | đã giao | — | 0 |
 | sj-thuong-05 | viet_2 | đã giao | — | 0 |
-| sj-thuong-06 | viet_3 | đã giao | — | 0 |
+| sj-thuong-06 | viet_3 | reviewed | 1256 | 0 |
 | sj-thuong-07 | viet_1 | đã giao | — | 0 |
 | sj-thuong-08 | viet_2 | đã giao | — | 0 |
-| sj-thuong-09 | viet_3 | đã giao | — | 0 |
+| sj-thuong-09 | viet_3 | reviewed | 1140 | 0 |
 | sj-thuong-10 | viet_1 | đã giao | — | 0 |
 | sj-thuong-11 | viet_2 | đã giao | — | 0 |
-| sj-thuong-12 | viet_3 | đã giao | — | 0 |
+| sj-thuong-12 | viet_3 | đang viết | — | 0 |
 | sj-thuong-13 | viet_1 | đã giao | — | 0 |
 | sj-thuong-14 | viet_2 | đã giao | — | 0 |
 | sj-thuong-15 | viet_3 | đã giao | — | 0 |
@@ -80,3 +80,7 @@ V10 có 72 chuyên đề. Bốn bài mẫu được giữ nguyên theo bàn giao
 ## Cần chủ dự án quyết
 
 - `sj-trung-16` Khối ứng tuyển có lời mở đầu nêu lý do chọn công ty. Chủ dự án chốt có bổ sung đoạn nguồn minh họa một năng lực cụ thể để khớp tên chuyên đề hay giữ phạm vi hiện tại.
+- `sj-trung-25` Các khối đã tuyển có lời tự xưng và hẹn gặp đối tác. Chủ dự án chốt có bổ sung hội thoại xác nhận ai có quyền quyết, một mục tiêu V10 chưa có lượt nói nguyên văn.
+- `sj-thuong-03` Khối 伺う có lời xin đến chào hỏi và hội thoại hỏi về lần ghé trước. Chủ dự án chốt có bổ sung nguồn cho cảnh xin gặp đích danh người phụ trách phía đối tác hay giữ phạm vi hiện tại.
+- `sj-thuong-06` Các khối minh họa riêng lời công nhận, giới hạn chất lượng và xác minh. Chủ dự án chốt có bổ sung hội thoại họp nêu cả phản biện được công nhận và điều kiện còn chờ duyệt.
+- `sj-thuong-09` Cảnh theo dõi thiết bị dùng lời đề nghị đợi thêm một chút. Chủ dự án chốt có bổ sung hội thoại có dấu hiệu cần theo dõi và mốc kiểm lại cụ thể.
