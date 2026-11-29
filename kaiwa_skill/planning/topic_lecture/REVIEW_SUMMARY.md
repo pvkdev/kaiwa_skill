@@ -41,6 +41,8 @@
 | S-037 | đạt | 0 | 1 | 1 |  |
 | S-038 | đạt | 0 | 0 | 1 |  |
 | S-039 | đạt | 0 | 1 | 1 |  |
+| S-040 | đạt | 0 | 1 | 0 |  |
+| S-041 | đạt | 0 | 0 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -78,6 +80,8 @@
 | T-034 | đạt | 0 | 3 | 0 |  |
 | T-035 | đạt | 0 | 1 | 0 |  |
 | T-036 | đạt | 0 | 3 | 0 |  |
+| T-037 | đạt | 0 | 0 | 0 |  |
+| T-039 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -106,6 +110,8 @@
 | H-026 | đạt | 0 | 0 | 0 |  |
 | H-027 | đạt | 0 | 1 | 0 |  |
 | H-028 | đạt | 0 | 2 | 0 |  |
+| H-029 | đạt | 0 | 3 | 0 |  |
+| H-030 | đạt | 0 | 2 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
 ## S-001
@@ -351,6 +357,18 @@ Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tá
 
 - **Nên xem · Mẫu ngữ pháp (dòng 67):** Trong mẫu đang giảng, 置いてしまいました mang sắc thái lỡ đặt nhầm. Bản dịch giữ được lời xin lỗi và hành động đã xảy ra, nhưng chữ «đã» làm mờ sắc thái sai sót mà mục này muốn minh họa. Gợi ý: Cân nhắc «Xin lỗi, tôi lỡ đặt hộp giấy in lên kệ bút rồi» và đồng bộ ở tình huống 5 cùng vết nguồn nếu đổi.
 - **Ghi chú · Tình huống (dòng 197):** Metadata V11 của S012 vẫn ghi drafted do hash hiện hành khác reviewed_sha256. Bài dùng đúng lượt hiện hành, gồm hạn chậm nhất 3 giờ và yêu cầu chưa dùng số trong lúc chờ xác nhận.
+
+## S-040
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 37):** Trong hội thoại, 明日 ở câu ngay trước cho biết 朝 là sáng mai. Khi trích câu đứng riêng, bản dịch vẫn đúng theo cảnh nhưng người học có thể hiểu rằng 朝 tự mang nghĩa sáng mai. Gợi ý: Có thể giữ cả lượt V11 như ở mục kế bên, hoặc ghi một câu dẫn nói rõ khi hai bên đang bàn về ngày mai.
+
+## S-041
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
 
 ## S-049
 
@@ -598,6 +616,19 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 111):** “Từ giờ đến khi” có thể gợi một khoảng thời gian. Ví dụ đang minh họa までに, lấy lúc kiểm tra xong làm hạn cho việc cần làm. Gợi ý: Thể hiện rõ hạn bằng “Anh/chị cho tôi biết tôi cần làm gì chậm nhất vào lúc việc kiểm tra số thuế hoàn tất được không ạ?”
 - **Nên xem · Lưu ý thực tế (dòng 133):** “Năm của thông báo” có thể bị đọc thành năm phát hành. Trong ngữ cảnh này 年度 là năm thuế ghi trên thông báo, còn năm thu nhập dùng để tính được xác định riêng. Trang Shinjuku cho ví dụ tách hai mốc này. Gợi ý: Gọi rõ là “năm thuế ghi trên thông báo” ở câu giải thích.
 
+## T-037
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-039
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 63):** Bản Việt giữ mục đích nhờ tra nhưng làm mờ lối hỏi lịch sự của 調べていただけますか, mẫu đang được minh họa. Câu Nhật này xuất hiện ba lần trong bài. Gợi ý: Có thể dùng ‘Anh/chị kiểm tra giúp tôi nguyên nhân được không ạ?’ và giữ một bản dịch thống nhất ở cả ba chỗ.
+- **Nên xem · Mẫu ngữ pháp (dòng 143):** Cách đặt ‘Đến khi rõ nguyên nhân’ ở đầu câu có thể khiến người đọc hiểu đó là lúc bắt đầu không chuyển. まで trong ví dụ đặt đó làm điểm kết thúc khoảng chờ trong đó người nói chưa lặp lệnh. Gợi ý: Có thể viết ‘Tôi hiểu. Tôi sẽ chưa thực hiện lại lệnh chuyển đó cho đến khi biết nguyên nhân.’
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -777,6 +808,21 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 111):** Cách nối bằng な có thể dùng trong lời nói. Cách viết hiện tại dễ gợi rằng danh từ luôn nối như tính từ đuôi な; mục N3_わけではない・わけじゃない・というわけではない_v01.md còn ghi cách nối N＋の và biến thể với という. Gợi ý: Có thể tách hướng dẫn danh từ thành một vế riêng, nói rõ đây là một cách nối trong văn nói và nêu thêm というわけではありません nếu muốn người học có lựa chọn phù hợp khi nói trang trọng.
 - **Nên xem · Tổng kết, nhất quán (dòng 229):** Bản dịch ở dòng 229 và 235 lấy cách nói trong V11, nhưng bỏ ‘chiều’ và dùng ‘trước’ cho cùng mốc mà cảnh 9 đã xác nhận là chậm nhất lúc ba giờ chiều thứ Sáu. Cách nói có thể khiến người học hiểu 15 giờ đã quá hạn. Gợi ý: Có thể giữ đầy đủ ‘ba giờ chiều thứ Sáu’ ở cả hai chỗ. Khi nói lại hạn cam kết, dùng ‘chậm nhất lúc ba giờ chiều thứ Sáu’ như cảnh 9.
+
+## H-029
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 119):** Cụm ‘số không phải sửa’ có thể bị đọc thành những con số không cần sửa. ゼロ ở đây là số lần phải sửa bằng không. Đây là căn cứ duy nhất được đưa ra trong mẫu 〜だけで〜とは言えません. Gợi ý: Có thể viết ‘Chỉ dựa vào việc không phải sửa lần nào thì chưa thể nói là thành công, nhỉ?’ Nếu sửa, dùng cùng bản dịch trong tổng kết.
+- **Nên xem · Mẫu ngữ pháp (dòng 139):** Bản dịch giữ phạm vi có thể kể nhưng làm mờ lời trấn an của 大丈夫です. Nhân viên tư vấn cho biết kể trong phạm vi ấy là được. Gợi ý: Có thể dịch ‘Hôm nay chị cứ kể phần mình thấy có thể kể là được.’
+- **Nên xem · Tình huống (dòng 261):** Câu gộp hai lượt nên có thể đọc như Ken vừa báo sự việc vừa nhận xét giới hạn của đối chiếu tổng số. Ở V11 tình huống 18, Ken báo việc cập nhật muộn ở lượt 1 và Mai nhận xét về bước đối chiếu ở lượt 2. Gợi ý: Giữ câu đầu đến ‘sau khi gửi’, rồi viết riêng ‘Bạn nhận ra chỉ đối chiếu tổng số thì chưa ngăn được trường hợp này.’
+
+## H-030
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 27):** ‘Còn chờ kiểm’ có thể được hiểu là chưa tiến hành, làm mờ nghĩa đang kiểm của 確認中. Mô tả cảnh 1 ở dòng 155 có cách diễn đạt tương tự. Gợi ý: Có thể viết ‘Với chi tiết theo nhóm, tôi vẫn đang kiểm ghi nhận của bên kỹ thuật’ và dùng nhất quán ở cảnh 1.
+- **Nên xem · Tình huống (dòng 259):** Mô tả khớp lời Mai nhưng có thể làm mờ bước phê duyệt. Bối cảnh V11 của cảnh 17 xác định Mai gửi sau khi được Kato duyệt, còn cảnh 12 đã tách việc kiểm nội dung khỏi quyết định gửi. Gợi ý: Có thể nêu trong mô tả rằng Mai đã kiểm bản sửa và được cấp trên cho phép rồi mới gửi. Giữ câu Nhật theo đúng lượt của V11.
 
 ## H-034
 

@@ -1,0 +1,36 @@
+{
+  "code": "T-039",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "33c6c2944de34eb11ee2eb2cfe99c8439bf5cb7397437861d17305d4c95509ad",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so phần mở đầu và tổng quan với mục tiêu, bốn trọng tâm, năm cụm sự kiện và phạm vi V10. Bài tập trung vào báo lỗi, xác minh danh tính và theo dõi từng việc qua quầy hoặc điện thoại.",
+    "q2": "Đã so chín mục ngữ pháp, các ví dụ và lời giải thích với V11. まで dùng mệnh đề có động từ thể từ điển trong ví dụ 原因が分かるまで. Các mốc 明日までに và 明日の午後までに là hạn liên hệ. Hai bản dịch có thể làm rõ hơn thời gian chờ và sắc thái lời nhờ.",
+    "q3": "Đã mở đủ năm trang của Japan Post Bank và so nội dung với supports_vi. Ba cảnh báo xác nhận cách giữ kín PIN, mã xác minh và liên hệ số công bố khi nghi ngờ. Trang đổi tên/địa chỉ xác nhận phạm vi 総合口座 của kênh ứng dụng đổi địa chỉ và giấy định danh phù hợp tại quầy. FAQ 1267 xác nhận người gửi hỏi tổ chức đã nhận lệnh nếu chưa thấy tiền với khoản chuyển giữa Japan Post Bank và ngân hàng khác.",
+    "q4": "Đã so tên và mô tả 20 tình huống với V10 và từng lượt V11, gồm 14 mối nối. Khoản tra luôn là 30.000 yên ngày 8 tháng 10. Ngày 10 tháng 8 chỉ là ghi chú nhầm. Các mốc hỏi lại, lời hẹn phản hồi và trạng thái đã gỡ hạn chế hoặc chưa xác nhận tiền vào đều đúng theo từng nhánh.",
+    "q5": "Đã so các ý tổng kết và năm cặp câu nhắc lại với phần đã giảng. Mã tiếp nhận, mã tra và số tư vấn đi với đúng việc. Hai trạng thái của tài khoản và khoản chuyển giữ riêng như V11."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 143,
+      "excerpt": "Đến khi rõ nguyên nhân, tôi sẽ không lặp lại chuyển khoản ấy.",
+      "issue_vi": "Cách đặt ‘Đến khi rõ nguyên nhân’ ở đầu câu có thể khiến người đọc hiểu đó là lúc bắt đầu không chuyển. まで trong ví dụ đặt đó làm điểm kết thúc khoảng chờ trong đó người nói chưa lặp lệnh.",
+      "suggest_vi": "Có thể viết ‘Tôi hiểu. Tôi sẽ chưa thực hiện lại lệnh chuyển đó cho đến khi biết nguyên nhân.’"
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 63,
+      "excerpt": "Xin kiểm nguyên nhân.",
+      "issue_vi": "Bản Việt giữ mục đích nhờ tra nhưng làm mờ lối hỏi lịch sự của 調べていただけますか, mẫu đang được minh họa. Câu Nhật này xuất hiện ba lần trong bài.",
+      "suggest_vi": "Có thể dùng ‘Anh/chị kiểm tra giúp tôi nguyên nhân được không ạ?’ và giữ một bản dịch thống nhất ở cả ba chỗ."
+    }
+  ]
+}

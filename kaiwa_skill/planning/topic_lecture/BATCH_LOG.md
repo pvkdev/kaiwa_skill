@@ -579,3 +579,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 9 `06b44bde`.
+
+## Mốc lấp slot 10 · 2026-11-29 19:59 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-029 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan đúng phạm vi xử lý bất đồng, nhánh tổn hại giữ ở nhận diện và hỏi hỗ trợ. Lưu ý khớp mục 3–4 của MHLW về tư vấn trong và ngoài công ty. Sáu mô tả giữ điều kiện, người gửi/nhận, mốc và mức chia sẻ ở buổi tư vấn. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- H-030 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan phân biệt xin chỉ đạo, xin duyệt và nhận góp ý. Sáu mô tả giữ mốc đã hứa, hướng tạm, khoản tạm tính, bước kiểm tệp và phần cần xác minh theo V11. Không có lưu ý thực tế vì dùng công ty giả định. Lưu ý để người rà kiểm câu dịch trước 15 giờ trong tình huống 1 cùng hồ sơ vi_note.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-040 · codex-ra-106 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan đủ ba nhóm báo nghỉ, bàn giao và cập nhật, giữ giới hạn nghỉ ngắn. Năm mô tả bảo toàn chỉ hôm nay chắc chắn, khả năng ngày mai, người chưa nhận cuộc gọi và lịch đã đổi sau trở lại. Lưu ý dùng mẫu MHLW và nói tùy nơi, hướng dẫn cách xác nhận đầu mối.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-041 · codex-ra-145 · approved.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. Tổng quan đủ ba nhóm tiến độ, thay đổi, bàn giao, giải thích 報連相 ở mức nghiệp vụ ngắn. Năm mô tả giữ số lượng, nhầm tầng mà giờ không đổi, nhãn chưa xác nhận và kiện hàng chỉ được để lại. Không tách mục lưu ý cho công ty giả định.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-037 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. drafted, 16/16 cảnh, 10 nhánh, 8 mẫu, 35 cặp, 0 câu Nhật mới, 0 cảnh báo, 3 vi_note. Ba lưu ý có nguồn JPS. Sửa R01: động từ thể từ điển trước まで khi chỉ mốc. R02: phân biệt số tư vấn với số liên lạc. R03: hỏi tư vấn chưa làm đổi trạng thái khoản đóng. Kiểm 0 lỗi, 0 cảnh báo, 0 câu Nhật mới. Đọc tổng quan, ba lưu ý và các cảnh 1, 5, 9, 12, 16. Cảnh 12 giữ bước nộp rồi xét, cảnh 16 giữ mốc từ thứ Năm và phần đang tra. Rà phạm vi của đặt lịch, phiên dịch và điều kiện miễn/hoãn theo nguồn. Đọc lại tổng quan, ba lưu ý và năm cảnh trên bản sửa. Các bước nộp, xét và hỏi tiếp giữ đúng phạm vi, số tư vấn tách khỏi đầu mối liên lạc.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-039 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 20/20, 9 mẫu, 43 cặp, 14 nhánh, 0 lỗi, 0 cảnh báo, 0 câu Nhật mới. Ba lưu ý có năm nguồn chính thức, 7 vi_note. UTF-8 LF. Đọc tổng quan, ba lưu ý và năm cảnh 1, 6, 11, 15, 20. Phạm vi là xử lý tài khoản/giao dịch đang vướng. Cảnh 11 giữ ngày 8/10 và 30.000 yên, cảnh 15 giữ hạn liên hệ, cảnh 20 tách gỡ hạn chế với kết quả khoản chuyển cũ.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Kết luận: trong ngưỡng

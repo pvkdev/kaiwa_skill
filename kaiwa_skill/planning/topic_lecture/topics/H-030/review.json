@@ -1,0 +1,36 @@
+{
+  "code": "H-030",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "272628f26a339912ff382c2aa9fe5bea19b6853f4d1fd083690402312c1cfbe8",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm và năm sự kiện V10. Registry xác nhận T-34 là T-072 về nhờ vả và chỉ thị thường ngày; H-42 là H-030. Bài giữ đúng vai nhân viên xin chỉ đạo, xin duyệt và tiếp nhận phản hồi bằng lời.",
+    "q2": "Đã kiểm cấu trúc, chức năng, cấp độ và ví dụ V11 của chín mục. Cần xem thêm cách dịch 確認中 để giữ nét đang thực hiện của 中. Hai ví dụ về kiểm tệp và hẹn trình bày giữ nguyên mức chưa chắc được duyệt.",
+    "q3": "Đã xem practical_notes và truy vết nguồn trong sources.json, đối chiếu hash V11, V13 và bài. Số tiền, thời hạn và quyền duyệt thuộc tình huống giả định. Bài không có lưu ý thực tế cần mở nguồn.",
+    "q4": "Đã so 20 tiêu đề và mốc nối tiếp với V10, đối chiếu từng mô tả và câu chọn với vai, thời điểm, điều kiện, phạm vi và mức chắc chắn trong V11. Đã kiểm lời hứa 15 giờ thứ Sáu, yêu cầu ít nhất báo tình hình chậm nhất 15 giờ và mốc báo nội bộ 14 giờ. Số 80.000 yên chỉ là tạm tính; hướng chọn tạm ở cảnh 3 chưa cho gửi; việc duyệt thử, dùng với khách và quyết định gửi đều giữ điều kiện riêng. Có thể nêu rõ bước Kato duyệt trước khi Mai gửi ở cảnh 17.",
+    "q5": "Đã so các ý và năm cặp Nhật–Việt ở tổng kết với các mục trước. Bản dịch các câu lặp thống nhất, số tiền và mốc giữ đúng ngữ cảnh. Đã kiểm khác biệt giữa khách mở được tệp và khách xác nhận nội dung."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 27,
+      "excerpt": "Chi tiết theo nhóm còn chờ kiểm ghi nhận bên kỹ thuật.",
+      "issue_vi": "‘Còn chờ kiểm’ có thể được hiểu là chưa tiến hành, làm mờ nghĩa đang kiểm của 確認中. Mô tả cảnh 1 ở dòng 155 có cách diễn đạt tương tự.",
+      "suggest_vi": "Có thể viết ‘Với chi tiết theo nhóm, tôi vẫn đang kiểm ghi nhận của bên kỹ thuật’ và dùng nhất quán ở cảnh 1."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 259,
+      "excerpt": "Bạn báo đã gửi bản sửa sau khi kiểm",
+      "issue_vi": "Mô tả khớp lời Mai nhưng có thể làm mờ bước phê duyệt. Bối cảnh V11 của cảnh 17 xác định Mai gửi sau khi được Kato duyệt, còn cảnh 12 đã tách việc kiểm nội dung khỏi quyết định gửi.",
+      "suggest_vi": "Có thể nêu trong mô tả rằng Mai đã kiểm bản sửa và được cấp trên cho phép rồi mới gửi. Giữ câu Nhật theo đúng lượt của V11."
+    }
+  ]
+}

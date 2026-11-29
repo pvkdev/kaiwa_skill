@@ -1,0 +1,457 @@
+{
+  "code": "T-039",
+  "stage_uid": "1d7f2357-631b-55ab-a983-4b0bba54f293",
+  "title": "Xử lý vấn đề tài khoản tại ngân hàng",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-039/dialogues.json",
+    "v11_sha256": "703e366fceeaa23e9b063759709d63f43259e57b5f3cb8cbe0e90891fff353d0",
+    "v13": "kaiwa_skill/planning/v13/stages/T-039/shadowing.json",
+    "v13_sha256": "0ca341d44c9df440bedffc77f3d7e7a0f8285d0c3505ff3ed06df2adee5ebefa",
+    "bai_giang_sha256": "33c6c2944de34eb11ee2eb2cfe99c8439bf5cb7397437861d17305d4c95509ad"
+  },
+  "examples": [
+    {
+      "ja": "残高は見られますが、送金だけ進みません。原因を調べていただけますか。",
+      "vi": "Tôi xem được số dư, nhưng chỉ chuyển tiền là không đi tiếp. Xin kiểm nguyên nhân.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2190ee69-cad4-59de-92f1-83f2fdfb3b70",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "こちらで振込の受付は確認できましたが、その後の状況は調査中です。",
+      "vi": "Bên tôi đã xác nhận lệnh chuyển được tiếp nhận, nhưng tình trạng sau đó vẫn đang được kiểm tra.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7db5999f-b87a-5c32-852b-adc20bd1faef",
+        "turn": 1
+      },
+      "source_vi": "Bên tôi đã xác nhận lệnh chuyển được nhận, nhưng diễn biến sau đó còn đang tra.",
+      "vi_note": "Nêu rõ điều đã xác nhận là lệnh được tiếp nhận. Sau đó là phần vẫn đang tra, tránh dịch mơ hồ thành diễn biến."
+    },
+    {
+      "ja": "アプリで振り込みができず、ATMでも試しました。ATMの故障かと思ったのですが、口座の確認も必要なんですか。",
+      "vi": "Ứng dụng không chuyển khoản được nên tôi thử cả ATM. Tôi tưởng ATM hỏng, nhưng cũng cần kiểm tài khoản ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c473e9ab-7284-534c-ac53-04def93871a8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "口座の名前は古い読み方で、今の在留カードとは一文字違います。何かの間違いかと思い、確認に来ました。",
+      "vi": "Tên trong tài khoản theo cách đọc cũ, khác thẻ cư trú hiện tại một chữ. Tôi nghĩ có thể có nhầm nên đến kiểm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a795cf70-0378-56b5-94f8-3ee2f378d52b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。相談番号を二件に分けていただけますか。",
+      "vi": "Tôi hiểu. Có thể cho hai số tư vấn riêng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b0fb869c-60b5-54a2-8338-6d548dff359b",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "銀行の登録住所が前の部屋のままです。新しい住所に変える方法を教えてください。",
+      "vi": "Địa chỉ đăng ký ngân hàng vẫn là chỗ ở cũ. Xin chỉ cách đổi sang địa chỉ mới.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c228deb2-b6f1-5a36-bdfc-cf31a36ed589",
+        "turn": 1
+      },
+      "source_vi": "Địa chỉ đăng ký ngân hàng vẫn là phòng cũ. Xin chỉ cách đổi sang địa chỉ mới.",
+      "vi_note": "Địa chỉ là chỗ ở cũ, dùng tiếng Việt tự nhiên hơn khi まま nói thông tin đăng ký vẫn chưa đổi."
+    },
+    {
+      "ja": "分かりました。来週の月曜にまた来ます。今日は旧住所のままですね。",
+      "vi": "Tôi hiểu. Thứ Hai tuần tới tôi đến lại. Hôm nay vẫn là địa chỉ cũ nhỉ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d36654ec-aabe-507e-9f5d-c9503e981e1a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "新住所を示す書類を忘れました。今日は変更できませんね。次回何を持って来ればいいですか。",
+      "vi": "Tôi quên giấy ghi địa chỉ mới. Hôm nay chưa đổi được nhỉ. Lần sau cần mang gì?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d36654ec-aabe-507e-9f5d-c9503e981e1a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、今すぐ同じ振り込みを試すべきではないですね。次は何を待てばいいですか。",
+      "vi": "Vậy tôi chưa nên thử lại ngay nhỉ. Tôi cần đợi gì tiếp?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3b47723d-4cae-58cf-a37a-59ae37a10da0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今の表示では機械の故障とは確認できません。口座側で一部の取引が止まっているか調べます。",
+      "vi": "Từ thông báo hiện tại chưa xác nhận máy hỏng. Tôi sẽ xem phía tài khoản có chặn một số giao dịch không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c473e9ab-7284-534c-ac53-04def93871a8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お願いします。解除済みかどうかを特に知りたいです。",
+      "vi": "Nhờ anh/chị. Tôi muốn biết nhất là hạn chế đã được gỡ chưa.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "447a0a1d-327f-5702-a2c4-e2fa14fdbf82",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。重複を避けるため、結果を確認してから次を決めてください。",
+      "vi": "Đúng. Để tránh trùng, xin xem kết quả rồi mới quyết tiếp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7db5999f-b87a-5c32-852b-adc20bd1faef",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。手順を聞いてから申請します。",
+      "vi": "Đúng. Tôi sẽ nộp sau khi nghe cách làm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c228deb2-b6f1-5a36-bdfc-cf31a36ed589",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。原因が分かるまで、同じ振り込みを繰り返しません。",
+      "vi": "Tôi hiểu. Đến khi rõ nguyên nhân, tôi sẽ không lặp lại chuyển khoản ấy.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "63109519-a57c-565c-85af-f7b94063e833",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "担当に照会して、明日までにこの番号でご連絡します。",
+      "vi": "Tôi sẽ hỏi bộ phận phụ trách và liên hệ qua số này chậm nhất vào ngày mai.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d11fd5d0-aac1-5ce4-a9fc-0507a5019c84",
+        "turn": 4
+      },
+      "source_vi": "Tôi sẽ hỏi bộ phận phụ trách và báo qua số này trước ngày mai.",
+      "vi_note": "Chậm nhất vào ngày mai giữ đúng nghĩa bao gồm mốc của までに. Không thêm giờ hay suy ra chắc chắn đã có kết quả cuối."
+    },
+    {
+      "ja": "口座管理の担当が確認し、明日の午後までに連絡します。お電話の内容は公式窓口へかけ直して確認できます。",
+      "vi": "Bộ phận quản lý tài khoản sẽ kiểm và liên hệ chậm nhất vào chiều mai. Anh/chị có thể gọi lại qua số chính thức để xác minh nội dung cuộc gọi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b0fb869c-60b5-54a2-8338-6d548dff359b",
+        "turn": 2
+      },
+      "source_vi": "Bộ phận quản lý tài khoản sẽ kiểm và báo trước chiều mai. Anh/chị có thể gọi lại quầy chính thức để xác minh nội dung.",
+      "vi_note": "Chậm nhất vào chiều mai giữ nghĩa bao gồm mốc của までに. Câu sau làm rõ có thể gọi lại quầy chính thức để xác minh nội dung cuộc gọi."
+    },
+    {
+      "ja": "恐れ入りますが、こちらから公式サイトに載っている番号へかけ直してもいいですか。",
+      "vi": "Xin phép, tôi có thể tự gọi lại qua số đăng trên trang chính thức được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6b9fc6b9-d92b-5999-a637-2329e0043e1d",
+        "turn": 2
+      },
+      "source_vi": "Xin phép, tôi gọi lại số trên trang chính thức được không?",
+      "vi_note": "Dịch rõ こちらから là chính người học tự gọi lại, dùng số công bố trên trang chính thức."
+    },
+    {
+      "ja": "今日、アプリから振り込みができませんでした。画面に『お取引を確認してください』と出ます。",
+      "vi": "Hôm nay tôi không chuyển khoản qua ứng dụng được. Màn hình hiện “hãy xác nhận giao dịch”.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2190ee69-cad4-59de-92f1-83f2fdfb3b70",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "口座の状態を聞く前に、どの方法で本人確認をしますか。必要な書類も教えてください。",
+      "vi": "Trước khi hỏi trạng thái tài khoản, ngân hàng sẽ xác minh danh tính tôi bằng cách nào? Xin cho biết giấy cần mang.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0e6f280e-18e5-5850-a79e-655dd4ae576a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いつ、どの方法で結果を聞けますか。今日の問い合わせ番号もください。",
+      "vi": "Khi nào và bằng cách nào tôi biết kết quả? Xin cho tôi số tham chiếu của lần hỏi hôm nay.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "63109519-a57c-565c-85af-f7b94063e833",
+        "turn": 2
+      },
+      "source_vi": "Khi nào và bằng cách nào tôi biết kết quả? Xin cho số hỏi hôm nay.",
+      "vi_note": "Dịch 問い合わせ番号 là số tham chiếu của lần hỏi hôm nay để phân biệt với mã tra khoản chuyển."
+    },
+    {
+      "ja": "その担当の名前と連絡方法を教えてください。今日の内容は伝わりますか。",
+      "vi": "Xin cho tên bộ phận và cách liên hệ. Nội dung hôm nay có được chuyển sang không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "73dcea6b-bc69-5c93-b6fc-215ed7a84151",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十月八日に三万円を他行へ振り込みました。相手はまだ入金を確認できないそうです。",
+      "vi": "Ngày 8 tháng 10 tôi chuyển 30.000 yên sang ngân hàng khác. Người nhận nói chưa thấy tiền vào.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c21fa04d-1a88-5377-8fbc-852281173fe8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "調査番号を教えてください。次はいつ、どこへ確認できますか。",
+      "vi": "Xin cho số tra. Khi nào và hỏi ở đâu tiếp?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7db5999f-b87a-5c32-852b-adc20bd1faef",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほど十月八日と伝えましたが、自分のメモには八月十日と書いてありました。控えを見直すと、十月八日が正しいです。",
+      "vi": "Lúc nãy tôi đã báo 8 tháng 10, nhưng ghi chú của tôi lại ghi 10 tháng 8. Xem lại biên nhận thì 8 tháng 10 mới đúng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "33cc3569-3076-5b9d-9372-7d65e5a7b77b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "相手の口座は別の銀行です。私から相手の銀行にも電話したほうがいいですか。",
+      "vi": "Tài khoản người nhận ở ngân hàng khác. Tôi có nên tự gọi cả ngân hàng người nhận không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3583573c-feef-56c7-8df7-7c2bf299f1fb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日、振り込みができない件で相談しました。問い合わせ番号を伝えて、状態を確認したいです。",
+      "vi": "Hôm qua tôi hỏi việc không chuyển được. Tôi muốn báo số tư vấn để kiểm trạng thái.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "447a0a1d-327f-5702-a2c4-e2fa14fdbf82",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、いつ誰が返事するかと、私が出す資料の有無を教えてください。",
+      "vi": "Vậy xin cho biết ai sẽ trả lời, khi nào và tôi có cần nộp giấy tờ gì không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d11fd5d0-aac1-5ce4-a9fc-0507a5019c84",
+        "turn": 3
+      },
+      "source_vi": "Vậy xin cho biết ai trả lời, khi nào, và tôi có cần thêm giấy không.",
+      "vi_note": "資料の有無 hỏi có cần nộp giấy tờ hay không. Bản Việt cũ nói thêm giấy, trong khi lượt Nhật chưa nêu đã nộp gì."
+    },
+    {
+      "ja": "私は問い合わせ番号と控えを保管し、公式の番号から折り返して内容を確認します。",
+      "vi": "Tôi sẽ giữ số tư vấn và biên nhận, rồi gọi lại qua số chính thức để kiểm nội dung.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3033da7c-2296-573f-af93-7f8bcf2e9d28",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まず口座の制限についてです。住所変更も必要なら、二つの手続きの書類を分けて教えてください。",
+      "vi": "Trước hết là hạn chế tài khoản. Nếu cũng cần đổi địa chỉ, xin liệt kê giấy cho hai thủ tục riêng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8cf5b485-0e41-5454-a045-eba5c94a413e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "口座はまた使えるようになりました。前に調べてもらった三万円の振り込みは、別に確認が必要ですか。",
+      "vi": "Tài khoản đã dùng lại được. Khoản 30.000 yên trước đây ngân hàng tra có cần kiểm riêng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "87be027e-0d16-5202-9999-3e4a2dde5452",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜が và 〜だけ, nói chính xác phần đang vướng",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừが_v01.md ; N5/N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜かと思う, nói điều mình thoạt nghĩ tới",
+      "jlpt_hint": "N3–N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ていただけますか, nhờ kiểm một việc cụ thể",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md"
+    },
+    {
+      "heading": "〜まま, nói thông tin vẫn ở trạng thái cũ",
+      "jlpt_hint": "N3–N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ばいいですか, hỏi mình nên làm gì tiếp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜か và 〜かどうか, chỉ đúng điều cần xác minh",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜てから, quyết bước tiếp sau khi đã kiểm",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに, chờ đến khi rõ và hẹn hạn liên hệ",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜てもいいですか, xin tự gọi lại qua số chính thức",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Cuộc gọi đáng ngờ, giữ kín PIN và mã xác minh rồi tự liên hệ số công bố",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.jp-bank.japanpost.jp/crime/crm_kanyu.html",
+          "title": "ゆうちょ銀行や郵便局の社員を名乗る不審な電話について",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Japan Post Bank báo cáo các cuộc gọi giả danh nhân viên, nêu ngân hàng và bưu điện không gọi điện hỏi PIN, và đề nghị liên hệ số tổng đài công bố trên trang khi nghi ngờ."
+        },
+        {
+          "url": "https://www.jp-bank.japanpost.jp/crime/crm_pin.html",
+          "title": "〖重要〗暗証番号を電話等で聞き出す詐欺にご注意ください",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Ngân hàng khuyên tuyệt đối không tiết lộ mã PIN cho người khác qua điện thoại. Trang nêu nơi liên hệ là tổng đài của ngân hàng hoặc quầy giao dịch nếu nghi ngờ lừa đảo."
+        },
+        {
+          "url": "https://www.jp-bank.japanpost.jp/crime/crm_ryoukinminou.html",
+          "title": "未納料金の支払い督促等を装った不審な電話等にご注意ください",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang cảnh báo về cuộc gọi giả đòi thanh toán hóa đơn và khuyên không tiết lộ mã xác minh hay PIN khi gặp cuộc gọi đáng ngờ kiểu này."
+        }
+      ]
+    },
+    {
+      "point": "Kênh và giấy tờ đổi địa chỉ hoặc đổi tên tại Japan Post Bank",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.jp-bank.japanpost.jp/tetuzuki/henko/tzk_hnk_henko.html",
+          "title": "住所・氏名・印章の変更",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Ở mục đổi địa chỉ, dùng ứng dụng sổ tài khoản thuộc nhóm kênh trực tuyến chỉ áp dụng cho 総合口座. Mục tại quầy nêu giấy tờ định danh có địa chỉ mới khi đổi địa chỉ và giấy tờ định danh có tên mới khi đổi tên. Các điều kiện này là của Japan Post Bank."
+        }
+      ]
+    },
+    {
+      "point": "Liên hệ tra khoản chuyển giữa Japan Post Bank và ngân hàng khác",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://faq.jp-bank.japanpost.jp/faq_detail.html?id=1267",
+          "title": "ゆうちょ銀行と他の金融機関の間で振り込みをした場合、振込先に入金される時間を教えてください。",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ nêu thời gian tiền vào bên nhận tùy lượng giao dịch, tình trạng xử lý của ngân hàng nhận và các yếu tố khác. Nếu chưa xác nhận được tiền vào và cần hỏi, FAQ hướng dẫn người gửi liên hệ tổ chức tài chính nơi đã làm lệnh chuyển."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Lời xưng mình ở mở đầu và tổng quan là giọng nhân vật.",
+    "Đã đối chiếu đủ 20 tình huống và 14 nhánh nối theo V11 đã rà độc lập. Tình huống 11 giữ ngày 8 tháng 10 đã báo đúng ở tình huống 9. Ngày 10 tháng 8 chỉ xuất hiện trong ghi chú cá nhân.",
+    "Mệnh đề có động từ thể từ điển trước まで được đối chiếu theo tài liệu Marugoto của Japan Foundation, trang 12 và 19, https://marugoto.jpf.go.jp/assets/docs/teacher/resource/elementary2_c/elementary2_competences_teachers_notes.pdf. Hai ví dụ までに chỉ hẹn hạn liên hệ và được đối chiếu mục までに của Japan Foundation, https://www.kyozai.jpf.go.jp/kyozai/material/BTS00033/ja/render.do. Đã mở hai tài liệu ngày 2026-11-29.",
+    "Hai lưu ý thủ tục và tra khoản chuyển giữ phạm vi Japan Post Bank. Các bước, mã tham chiếu và hẹn trong hội thoại thuộc ngân hàng giả định."
+  ]
+}
