@@ -1433,3 +1433,35 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 36 `74157360`.
+
+## Mốc lấp slot 37 · 2026-11-29 23:32 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-116 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về mời, giới hạn lời hứa, ghi nhận nhóm, từ chối rượu và làm rõ câu đùa. R01 đã thành lưu ý chung phạm vi nguồn CAA và R02 bổ sung đủ nhóm từ. Nhờ rà xác nhận các trang CAA và cách nói mẫu thứ hai không bị hiểu rộng.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. R03 có đủ nhóm trước 場合／なら, R04 ghi ない, R05 phân hồi cố Vた/dự định V từ điển. Đã đọc bảy dòng công thức thay đổi và tổng quan, lưu ý CAA, năm mô tả khớp V10/V11. Nhờ reviewer kiểm công thức まで／までに và cách dùng つもり trong câu cụ thể.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 35 cảnh, 7 cụm, 15 nhánh, 10 mẫu, 60 cặp, 44 lượt V11, 0 câu mới/cảnh báo. Một lưu ý hai nguồn CAA. Đọc tổng quan, lưu ý và cảnh 1/9/18/27/35. Giữ phân vai tiệc, hỏi tìm hiểu chưa nhận việc và lời đùa chưa đặt. Chuyển người rà xem phần lưu ý có một câu liên hệ trực tiếp với cảnh Duy.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-125 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Rà độc lập can_sua, 2 lệch, 2 nên xem. L63 câu hỏi lồng chưa khớp heading; L165 thiếu cách nối tính từ/danh từ với わけ. Hai điểm nhẹ về って và そう dự đoán. Bản sửa xử lý cả bốn điểm, 80 cặp, 10 mục, 30/30 cảnh, 6 mối nối, 60 lượt V11, 0 câu mới, 0 cảnh báo. Rà lại độc lập đạt, 0 lệch/0 nên xem/0 ghi chú, xác nhận đủ 4 điểm và 0 cảnh báo. Rà đối chiếu 30 cảnh, 6 mối nối, 55 câu tình huống và ba nguồn CAA/Skylark/GO TOKYO. Check 80 cặp, 10 mẫu, 30 cảnh, 0 cảnh báo, validate 0 cảnh báo. Root đọc tổng quan, lưu ý và cảnh 1/8/15/23/30. Kiểm dòng 29/55/165/488 giải quyết って, câu hỏi lồng, cách nối わけ và そう dự đoán, giữ nguyên phần cảnh. Worker rà kiểm lại 30 cảnh, 6 nối, 3 nguồn và trace 60/60 lượt V11 khớp.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-130 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh đúng phạm vi V10/V11: khóa từ cơ bản, giờ cố định/lẻ, luyện thêm rồi đánh giá, bỏ khung và đặt chỉ buổi luyện. Hai nguồn khớp giấy tờ tùy trường và Fuchū/Samezu, hồ sơ đổi tùy nước/hoàn cảnh. Cảnh 25 bản Việt 'Tôi chỉ đăng ký' có thể làm rõ đã đăng ký xong, nhờ rà.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-132 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. 15/15 cảnh, 3 cụm, 10 mối nối, 8 dạng nhánh, 9 mẫu, 58 cặp, 41 lượt V11 riêng, 0 câu mới, 4 vi_note. 3 lưu ý từ 4 nguồn đơn vị quản lý công viên Tokyo, JMA, MAFF. Check 0 cảnh báo. Root đọc tổng quan, 3 lưu ý và cảnh 1/5/8/11/15. Đúng vai Linh, số người, giờ, phân công khi đổi ca, quy định khu nướng, hỏi lối vào nơi trú và phân riêng dụng cụ đồ sống.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-133 · codex-ra-144 · approved.
+  - Worker codex-viet-trung-156. Đọc kiểm của root thuong. Đã đọc tổng quan, lời thoại chính của sáu cảnh và hai lưu ý thực tế. Thời hạn trước 14h40, cửa vào/lễ tân, ai chốt đi xưởng và việc chỉ xếp chuyến mới khi đã chốt giờ đều theo V11. Smart EX xác nhận tìm theo giờ đến có thể hiển thị giờ theo lịch và Toyoko Inn giới hạn nhận vali tùy tình hình.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-136 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. 25/25 cảnh, 5 mối nối, 9 mẫu, 72 cặp, 50 lượt V11 riêng, 0 câu mới, 7 vi_note; 1 lưu ý từ hai nguồn xưởng. Trace và check 0 cảnh báo. Rà độc lập đạt 0 lệch, 1 nên xem đổi cách diễn đạt một nét trên phần viền ở cảnh 14. Root đọc tổng quan, lưu ý và cảnh 1/7/13/19/25. Đúng pha đặt buổi, học thao tác, đổi dấu, tận dụng vệt màu và nhận đồ. Lưu ý xác định riêng hai xưởng và cách nhận. Rà đối chiếu 25 cảnh, 5 nối, 7 vi_note, 46 trích theo cảnh, xác minh hai trang xưởng và các hash; 0 cảnh báo.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

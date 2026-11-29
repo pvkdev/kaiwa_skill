@@ -1,0 +1,769 @@
+{
+  "code": "T-125",
+  "stage_uid": "1f061c4c-9c47-5561-866e-f48c6db98b47",
+  "title": "Nhà hàng nâng cao: kiêng ăn, món sai, phàn nàn",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-125/dialogues.json",
+    "v11_sha256": "861885358112f2dd61536d18000d03720e81159bab6887b14557b9d3ee1cfe49",
+    "v13": "kaiwa_skill/planning/v13/stages/T-125/shadowing.json",
+    "v13_sha256": "ba1f8df1598dfef8836daf6654c8b875747031b4c5b35d08a67a4315dcc7ae1b",
+    "bai_giang_sha256": "500b969ed66d1f6a74125892990fa74c13a0eab09f4839f85a2f900aaecd4b12"
+  },
+  "examples": [
+    {
+      "ja": "今日来る美紀さん、くるみのアレルギーがあるって。お店を決める前に確認したいな。",
+      "vi": "Tớ nghe nói Miki đi cùng hôm nay bị dị ứng quả óc chó. Tớ muốn kiểm tra trước khi chọn quán.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f133e1f0-3afa-5b84-930f-63b162c53739",
+        "turn": 1
+      },
+      "source_vi": "Miki đi cùng hôm nay có dị ứng quả óc chó. Tớ muốn kiểm tra trước khi chọn quán.",
+      "vi_note": "Thêm 'Tớ nghe nói' để thể hiện って ở cuối câu đầu là thuật lại điều đã nghe. Giữ nguyên câu Nhật và lượt nguồn V11."
+    },
+    {
+      "ja": "もう少しで出ると聞きました。十九時二十五分には出たいので、今どのくらいかかるか知りたいです。",
+      "vi": "Tôi được bảo sắp có. Tôi muốn rời quán chậm nhất lúc 19 giờ 25, nên giờ muốn biết còn mất bao lâu ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a93c4dd-8b69-550b-9f5a-6675a34ecf86",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お願いします。調理器具などから少し混ざるだけでも食べられないので、そこも確認していただけますか。",
+      "vi": "Nhờ anh kiểm giúp. Chỉ cần lẫn một chút từ dụng cụ chế biến là tôi cũng không ăn được, anh hỏi luôn việc đó nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fa2af6fb-1885-5b1e-b63f-80a7a86f65b0",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ドレッシングを外しても、ごまが混ざっていないとは言えないんですね。",
+      "vi": "Vậy bỏ nước trộn cũng chưa thể nói là không lẫn mè, phải không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d93be8ca-dfc4-552e-b8f7-557d7039ad32",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この野菜丼、豚肉やラード、豚のエキスを使っているか確認できますか。材料として入っているものを避けたいです。",
+      "vi": "Anh kiểm giúp cơm rau này có thịt lợn, mỡ lợn hay chất chiết xuất từ lợn không ạ? Tôi cần tránh những thứ đó nếu dùng làm nguyên liệu.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e289a49a-c9f8-5c12-933e-99f6fceab521",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "うん。使う器具が共通か、分からない場合は誰に確認してもらえるかも聞くよ。",
+      "vi": "Ừ. Tớ sẽ hỏi có dùng chung dụng cụ không và nếu chưa biết thì nhờ ai kiểm được.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ab86e39-17c3-5731-9530-aa4ea3bccf63",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "うん。注文できそうか、お店の返事を聞いてから決めよう。",
+      "vi": "Ừ. Nghe quán trả lời rồi mới tính xem có thể gọi món không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f133e1f0-3afa-5b84-930f-63b162c53739",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そうしよう。確認が取れるまでは予約しないでおこうか。",
+      "vi": "Ừ. Mình đợi xác nhận rồi mới đặt chỗ nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "300ade4c-82dd-5402-876e-d417eba4c2ac",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "上のものを取るだけでは食べられません。このお皿は下げて、何を使ったか確認していただけますか。",
+      "vi": "Chỉ gạt phần rắc trên mặt ra thì tôi vẫn không ăn được. Anh dọn đĩa này và hỏi bếp đã dùng nguyên liệu gì giúp tôi nhé?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "536d2a87-ba23-59a0-93aa-01c9d71e955d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "作り始める前に、飲み物も含めて、注文を全部読み上げてもらえますか。",
+      "vi": "Trước khi bếp làm, anh đọc giúp tôi toàn bộ đơn, cả đồ uống nhé.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "74b5a809-bb03-542b-b726-80404f46f025",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "手前の私はカレーを普通の辛さで、右の友人はチキンを辛くしないでお願いします。",
+      "vi": "Tôi ở phía ngoài dùng cà ri cay bình thường. Bạn bên phải dùng gà không cay ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c52dcdcb-f863-5f20-8ebf-64396a3aede2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "チキンは、辛いソースをかけずにお出しできます。奥のお客様はいかがですか。",
+      "vi": "Phần gà có thể mang ra mà không rưới sốt cay. Còn vị ngồi phía trong dùng gì ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c52dcdcb-f863-5f20-8ebf-64396a3aede2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、トマトソースのパスタを頼んだのですが、こちらはクリームソースでしょうか。",
+      "vi": "Xin lỗi, tôi gọi mì Ý sốt cà chua. Phần này là sốt kem phải không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "306d9032-441f-5a93-9a17-7657f5883c2c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません。くるみのアレルギーをお伝えしたのですが、上にナッツのようなものが見えます。まだ食べていません。",
+      "vi": "Xin lỗi. Tôi đã báo dị ứng óc chó. Trên mặt món có thứ nhìn giống hạt. Tôi chưa ăn ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "536d2a87-ba23-59a0-93aa-01c9d71e955d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "定食は今からですと二十分以上かかる見込みです。すぐお出しできるものを確認いたしましょうか。",
+      "vi": "Nếu gọi bây giờ thì suất đó dự kiến mất từ 20 phút trở lên ạ. Tôi kiểm món nào lên nhanh được nhé?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b352c04-c831-5b19-b573-9db4f64c8568",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "おにぎりのセットでしたら、五分ほどでお出しできそうです。",
+      "vi": "Suất cơm nắm có vẻ khoảng năm phút là mang ra được ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b352c04-c831-5b19-b573-9db4f64c8568",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "このあと予定があるので、五分後までに一度、状況を教えてもらえますか。",
+      "vi": "Tôi có việc sau đó. Chậm nhất năm phút nữa anh báo giúp tôi tình hình một lần nhé?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ce3e796d-239b-5f27-be41-36ebe353db7b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。五分以内にお席へ戻り、その時点で分かっていることをお伝えします。",
+      "vi": "Vâng. Trong vòng năm phút tôi sẽ quay lại bàn và báo chị những gì biết được đến lúc đó ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ce3e796d-239b-5f27-be41-36ebe353db7b",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "値引きをお願いしているわけではありません。注文が厨房に入っているか、まだ作っているか知りたいんです。",
+      "vi": "Tôi không xin giảm giá. Tôi muốn biết đơn đã xuống bếp chưa và món còn đang được làm không ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d81a8b11-0fd6-57ae-99df-28b8c8da8194",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、魚だけ取り消して、会計にはスープを入れてください。",
+      "vi": "Vâng, chỉ hủy cá và tính tiền phần súp giúp tôi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "16397e3e-788e-53df-a26f-847919c7a1b8",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "少し混ざるだけでも食べられないって。ソースにも使っていないか、調理中に混ざる可能性があるかも聞こう。",
+      "vi": "Bạn ấy nói chỉ lẫn một ít thôi cũng không ăn được. Mình hỏi cả sốt có dùng óc chó và lúc chế biến có nguy cơ lẫn không nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f133e1f0-3afa-5b84-930f-63b162c53739",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "くるみの件、今お店に電話する？　それとも、着いてから入口で聞く？",
+      "vi": "Vụ óc chó ấy, gọi quán bây giờ hay tới rồi hỏi ở cửa?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "300ade4c-82dd-5402-876e-d417eba4c2ac",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "じゃあ、今のうちに原材料と、調理中に混ざる可能性を確認してくれる店から当たろう。",
+      "vi": "Vậy mình hỏi trước những quán có thể kiểm tra nguyên liệu và khả năng lẫn lúc nấu.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "95c8f1de-987a-5253-a5a5-00571cf83717",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "最初の店、くるみも同じ調理場で扱っていて、混ざる可能性は否定できないって。",
+      "vi": "Quán đầu dùng óc chó trong cùng khu bếp và bảo không loại trừ được khả năng bị lẫn.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1bd96439-062a-526e-8f68-4d383ab48641",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "次の店は私から電話するね。くるみを使っていない料理があるかだけじゃなくて、ソースや調理器具も聞く。",
+      "vi": "Quán tiếp theo để tớ gọi nhé. Tớ sẽ hỏi món nào không dùng óc chó, rồi hỏi cả sốt và dụng cụ bếp.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ab86e39-17c3-5731-9530-aa4ea3bccf63",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "魚は食べないので、だしが別の料理を見たいです。この野菜丼のたれにも魚は入っていますか。",
+      "vi": "Tôi không ăn cá, nên tôi muốn xem món dùng nước dùng khác. Sốt của cơm rau này có cá không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "614f8519-a17c-5f4b-8b91-e343f95cea3f",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そちらは仕入れたたれを使っています。魚の成分があるか、原材料の表示を確認しましょうか。",
+      "vi": "Món đó dùng sốt làm sẵn mua ngoài. Tôi xem nhãn thành phần có nguyên liệu từ cá không nhé?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "614f8519-a17c-5f4b-8b91-e343f95cea3f",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ごまのアレルギーがあります。粒だけでなく、ごま油も使っていない料理はありますか。",
+      "vi": "Tôi dị ứng mè. Có món nào không dùng cả hạt mè lẫn dầu mè không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fa2af6fb-1885-5b1e-b63f-80a7a86f65b0",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "五分を目安に、分かったところまでお伝えします。この料理はまだ注文に入れません。",
+      "vi": "Khoảng năm phút nữa tôi sẽ báo phần nào đã xác nhận được. Tôi chưa nhập món này vào đơn ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e289a49a-c9f8-5c12-933e-99f6fceab521",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今回は注文せず、別のお店を探します。確認してくださってありがとうございます。",
+      "vi": "Tôi hiểu rồi. Lần này tôi sẽ không gọi món và tìm quán khác. Cảm ơn anh đã kiểm tra giúp.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d93be8ca-dfc4-552e-b8f7-557d7039ad32",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "野菜丼について確認しました。ご飯、野菜、たれ、だしの原材料に豚肉、ラード、豚由来のエキスは入っていません。器具はほかの料理と共用です。",
+      "vi": "Tôi đã kiểm tra món cơm rau ạ. Trong nguyên liệu của cơm, rau, sốt và nước dùng không có thịt lợn, mỡ lợn hay chiết xuất từ lợn. Dụng cụ dùng chung với món khác ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b1292f3-7b0d-555b-a5ff-0fefdb8fa36d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "よかったです。器具の共用は大丈夫なので、その野菜丼を一つお願いします。",
+      "vi": "Vậy thì tốt quá. Tôi chấp nhận dùng chung dụng cụ. Cho tôi một phần cơm rau đó nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b1292f3-7b0d-555b-a5ff-0fefdb8fa36d",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "奥は魚の定食で、たれを別皿にしてください。",
+      "vi": "Bạn phía trong dùng suất cá, phiền anh để nước sốt riêng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c52dcdcb-f863-5f20-8ebf-64396a3aede2",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、逆です。辛くしないのは右の人のチキンです。私のカレーは普通の辛さでお願いします。",
+      "vi": "Xin lỗi, ngược lại ạ. Không cay là món gà của người bên phải. Cà ri của tôi cay bình thường.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ddbbc606-3065-53a9-9246-2b59e8f13fea",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。それとアイスティー二つのうち、私の分だけ氷なしでお願いします。",
+      "vi": "Vâng. Còn hai ly trà lạnh thì chỉ ly của tôi không đá nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ddbbc606-3065-53a9-9246-2b59e8f13fea",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "このソース、玉ねぎを抜いて作れますか。玉ねぎの味が少し苦手で。",
+      "vi": "Sốt này có thể làm không có hành tây được không ạ? Tôi không thích vị hành tây lắm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "19acb536-5f03-5a16-bf42-fdea21af1a9e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "魚の塩焼きでしたら、ソースをかけずにお出しします。付け合わせにも玉ねぎは使っていません。",
+      "vi": "Cá nướng muối có thể mang ra không rưới sốt ạ. Phần ăn kèm cũng không dùng hành tây.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "19acb536-5f03-5a16-bf42-fdea21af1a9e",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、それで合っています。私のカレーと氷なしのアイスティーですね。その内容でお願いします。",
+      "vi": "Vâng, đúng rồi. Phần tôi là cà ri và trà lạnh không đá. Anh gửi đơn như vậy nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "74b5a809-bb03-542b-b726-80404f46f025",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今着いた友人の分を追加したいんですが、二十分後には出ます。この定食は間に合いそうですか。",
+      "vi": "Tôi muốn gọi thêm cho bạn mới tới, nhưng 20 phút nữa chúng tôi phải đi. Suất này có kịp không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0b352c04-c831-5b19-b573-9db4f64c8568",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まだ食べていません。トマトソースのほうを確認していただけますか。",
+      "vi": "Tôi chưa ăn. Anh kiểm giúp phần sốt cà chua nhé?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "306d9032-441f-5a93-9a17-7657f5883c2c",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あと十五分で出たいです。新しく焼いてもらうと何分くらいかかりますか。",
+      "vi": "Tôi muốn rời quán sau 15 phút. Bếp nướng một phần mới thì mất khoảng bao lâu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4168d9fe-97c9-537b-aa53-3685e1aa8458",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "八分なら待ちます。焼き魚を作り直して、マヨネーズは小皿でお願いします。",
+      "vi": "Nếu tám phút thì tôi chờ. Anh làm lại cá nướng và để mayonnaise trong đĩa nhỏ nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4168d9fe-97c9-537b-aa53-3685e1aa8458",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。まだ時間が分からなければ、そのときに取り消せるか相談します。",
+      "vi": "Cảm ơn anh. Nếu lúc đó vẫn chưa biết khi nào có món, tôi sẽ hỏi xem có hủy được không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ce3e796d-239b-5f27-be41-36ebe353db7b",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "魚にはマヨネーズをかけていないですよね。この小皿がソースですか。",
+      "vi": "Cá chưa rưới mayonnaise phải không ạ? Sốt nằm trong đĩa nhỏ này nhỉ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "843b975f-c440-5b82-9a0f-8a4ba222ec01",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "これで大丈夫です。作り直してくださってありがとうございます。",
+      "vi": "Thế này được rồi ạ. Cảm ơn anh đã làm lại giúp.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "843b975f-c440-5b82-9a0f-8a4ba222ec01",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十八時四十分にグラタンを頼んで、今十九時十五分です。十九時にも一度お聞きしたんですが、まだ来ていません。",
+      "vi": "Tôi gọi gratin lúc 18 giờ 40, giờ là 19 giờ 15 rồi. Tôi đã hỏi một lần lúc 19 giờ nhưng món vẫn chưa ra.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a93c4dd-8b69-550b-9f5a-6675a34ecf86",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あと十分しかいられないので、焼き魚だけ取り消せますか。スープはもう来ています。",
+      "vi": "Tôi chỉ còn ở được mười phút. Anh hủy riêng cá nướng được không ạ? Súp đã mang ra rồi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "16397e3e-788e-53df-a26f-847919c7a1b8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十九時二十五分には出たいので、目安がないまま待つのは難しいです。グラタンを取り消せるか、責任者の方と話せますか。",
+      "vi": "Tôi phải đi chậm nhất 19 giờ 25 nên khó chờ khi chưa có mốc. Tôi có thể nói với quản lý xem hủy gratin được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6b4b38f3-2d70-52cc-8c23-e0d2de72fb61",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "スープが先に出せるかも知りたいです。グラタンとは別に確認をお願いします。",
+      "vi": "Tôi cũng muốn biết súp có lên trước được không. Anh kiểm riêng với phần gratin giúp tôi nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6b4b38f3-2d70-52cc-8c23-e0d2de72fb61",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それならスープだけお願いします。グラタンの料金はかからないということでいいですか。",
+      "vi": "Vậy cho tôi súp thôi. Gratin không bị tính tiền phải không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "28426584-3cfd-5f65-b480-8d08e9d08acc",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。グラタンを取り消し、伝票から外します。引き続きお作りするのはスープだけです。",
+      "vi": "Vâng. Tôi hủy gratin và xóa khỏi phiếu. Bếp chỉ làm tiếp phần súp ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "28426584-3cfd-5f65-b480-8d08e9d08acc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "グラタンは取り消していただいたんですが、お会計には入っていませんよね。",
+      "vi": "Quản lý đã hủy gratin cho tôi rồi. Phần đó không nằm trong tiền thanh toán phải không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "55d510c8-7b22-5888-9c33-4b20d548f3ba",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "取消になっているところを見せてもらえますか。",
+      "vi": "Anh cho tôi xem chỗ ghi đã hủy được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "55d510c8-7b22-5888-9c33-4b20d548f3ba",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "アイスティーが三杯になっていますが、頼んだのは二杯です。一杯三百円の分が一つ多いと思います。",
+      "vi": "Phiếu ghi ba ly trà lạnh, nhưng chúng tôi gọi hai ly. Hình như dư một ly giá 300 yên ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2fe79a54-db34-5ff3-a664-dc44c7a2f3d6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。ピザ一つとサラダ一つは合っています。アイスティーの行だけ見てもらえますか。",
+      "vi": "Vâng. Một pizza và một salad là đúng. Nhờ anh xem riêng dòng trà lạnh thôi nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2fe79a54-db34-5ff3-a664-dc44c7a2f3d6",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ピザが千二百円、サラダが四百五十円、アイスティーが二杯で六百円。合計二千二百五十円です。",
+      "vi": "Pizza 1.200 yên, salad 450 yên và hai trà lạnh là 600 yên. Tổng 2.250 yên ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1174f6f6-1d04-5aff-91da-d1e1088fe7d6",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二千二百五十円ですね。内訳も確認しました。カードでお願いします。",
+      "vi": "2.250 yên nhỉ. Tôi đã xem từng khoản rồi. Tôi trả bằng thẻ ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1174f6f6-1d04-5aff-91da-d1e1088fe7d6",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の七時半頃にお会計した者です。レシートは二千二百五十円ですが、カードの通知には二千五百五十円と出ています。",
+      "vi": "Tôi thanh toán khoảng 7 giờ rưỡi tối nay. Phiếu ghi 2.250 yên nhưng thông báo thẻ hiện 2.550 yên ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f5d7fbe7-5df9-5c8d-b96f-78eca0baf135",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十九時三十二分です。番号も読み上げますので、お店の記録と合っているか見てください。",
+      "vi": "19 giờ 32 ạ. Tôi đọc cả mã lên, anh đối chiếu với thông tin của quán giúp tôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f5d7fbe7-5df9-5c8d-b96f-78eca0baf135",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "魚はおいしかったよ。焼きたてで皮も香ばしかった。ただ、出てくる時間が分からなくてちょっとそわそわした。",
+      "vi": "Cá ngon đấy. Vừa nướng xong nên da thơm. Có điều tớ hơi sốt ruột vì không biết khi nào có món.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4651eb25-9bc8-586a-a7bf-6be18215f80f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜って・〜と聞きました (thuật lại lời đã nghe)",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ても・〜だけでも (nói hạn chế vẫn áp dụng)",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_ても・〜でも（dù…vẫn…）_v01.md"
+    },
+    {
+      "heading": "〜か確認する・〜か聞く (lồng điều cần kiểm hoặc hỏi)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜てから・〜までは (đặt bước quyết định sau khi có thông tin)",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか・〜てもらえますか (nhờ xem lại một việc cụ thể)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜ないで・〜ずに (nêu một bước cần bỏ qua)",
+      "jlpt_hint": "N5–N3",
+      "bunpou_ref": "N5/N5_Vないでください_v01.md"
+    },
+    {
+      "heading": "〜のですが・〜でしょうか (nói việc đã xảy ra rồi hỏi lại)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_んです_v01.md"
+    },
+    {
+      "heading": "〜そうです・〜見込みです (nói một mốc dự kiến)",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_そうに・そうな・そうです_v01.md"
+    },
+    {
+      "heading": "〜までに・〜以内 (chốt hạn cập nhật)",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜わけではありません・〜だけ (giới hạn điều mình đang yêu cầu)",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Hỏi riêng nguyên liệu và khả năng lẫn.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/efforts/assets/food_labeling_cms204_240509_05.pdf",
+          "title": "消費者庁 — 食物アレルギー事業者向けパンフレット見開き版",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 外食・中食事業者の皆さんへ ở trang đầu khuyến nghị thông tin chính xác, cung cấp thông tin về khả năng dị nguyên lẫn ngoài ý muốn và để khách đánh giá mình có thể ăn hay không."
+        },
+        {
+          "url": "https://corp.skylark.co.jp/sustainability/social/customer/safe_and_secure/allergy.html",
+          "title": "すかいらーくホールディングス — アレルギー物質・栄養成分の表示",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục アレルギー情報 yêu cầu tra cả sốt hoặc nước trộn được chọn. Kết quả tra không biểu thị nguy cơ dị nguyên lẫn lượng nhỏ trong sản xuất, chế biến hay trình bày món. Hãng nêu có dùng chung dụng cụ, đồ đựng và dầu chiên."
+        }
+      ]
+    },
+    {
+      "point": "Hỏi nước dùng và gia vị riêng.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.gotokyo.org/en/plan/diverse-culinary-culture/index.html",
+          "title": "GO TOKYO — Enjoy Diverse Culinary Culture in Tokyo",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Phần giải thích dashi nói một số món trông không có thịt hoặc cá vẫn có thể chứa nước dùng cá, chiết xuất thịt hoặc thành phần động vật trong gia vị. Câu hỏi riêng về nước dùng, sốt và gia vị là cách vận dụng vào gọi món."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Lời kể xưng mình là giọng nhân vật. Hai lưu ý chỉ nói tới thông tin cần trao đổi khi gọi món. Món, giá, thời gian, điều kiện đổi hoặc hủy trong bài thuộc các nhà hàng giả định của V11.",
+    "Đã đối chiếu 6 sự kiện, 30 cảnh và 6 mối nối 4→5, 8→10, 12→14, 18→20, 24→25 và 27→28. Giữ riêng dị ứng óc chó và mè, sở thích tránh vị hành, yêu cầu mayonnaise để riêng và lựa chọn tránh nguyên liệu từ lợn có chấp nhận dụng cụ chung.",
+    "S008 khoảng năm phút là mốc báo phần đã biết rồi khách mới quyết. S019 trong vòng năm phút chỉ hẹn cập nhật, chưa hứa giờ có món hay được hủy. S021 giữ thứ tự 18:40, 19:00, 19:15 và mốc cần rời 19:25. S029 là tình huống độc lập, còn phải đối chiếu giao dịch và chưa xác nhận thu sai.",
+    "Mục まで đối chiếu thêm trợ từ まで cùng てから trong bunpou, dùng thể từ điển khi lấy sự việc làm mốc. Mục ないで・ずに dùng lời thoại về việc không rưới sốt. Toàn bộ câu mẫu Nhật giữ nguyên V11.",
+    "R01–R04: sửa tên và cách giải thích câu hỏi lồng, bổ sung cách nối của わけではありません theo bunpou, chỉnh một bản dịch làm rõ って, và nêu đúng dạng dự đoán できそうです trong tổng kết."
+  ]
+}

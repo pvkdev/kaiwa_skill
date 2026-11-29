@@ -1,0 +1,36 @@
+{
+  "code": "T-130",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "cfd2fb4f40ec2ff25476a29f05a2139666eb2a9a644e98f7abc4af289d91bd8c",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, năm sự kiện và coverage_note V10. Bài giữ phạm vi hỏi quầy, nghe giáo viên, đặt và đổi lịch, cùng xác nhận bước học tiếp. Phần đổi bằng dừng ở việc hỏi nơi xác minh.",
+    "q2": "Đã so cấu trúc, ý nghĩa và ví dụ của chín mục với V11. Các mẫu phân biệt đúng giới hạn lịch, việc còn kiểm, mốc chậm nhất và thứ tự thực hiện. Đã xem B21 bài 9 mục 予約の変更 trong nguồn nội bộ để đối chiếu cách báo vướng và hỏi giờ thay thế. Xem R01 về thời điểm nghe nhận xét trong ví dụ 〜てから.",
+    "q3": "Đã mở hai nguồn và đối chiếu hai lưu ý với supports_vi. Mục 入校に必要なもの của TADSA gọi danh sách là ví dụ, nêu yêu cầu có thể khác theo trường và chỉ hỏi từng quầy. Các mục 実施場所, 問合せ先, 予約制 và 必要書類 của Keishichō xác nhận Fuchū và Samezu xử lý hồ sơ bằng từ mọi nước và vùng theo điều kiện áp dụng, và giấy tờ khác theo hoàn cảnh. Bài dùng nguồn để dạy hỏi đúng nơi, không xác nhận sẵn hồ sơ hoặc lịch hẹn.",
+    "q4": "Đã đối chiếu 25 mô tả với V11 và ba mối nối V10. Giờ còn chỗ, lịch mẫu, giờ đã hủy và giờ đã đặt đúng từng cảnh. Hạn đổi theo gói và phí còn kiểm giữ đúng trạng thái. Phân biệt nhận xét một mục, điều kiện để dự đánh giá và đăng ký buổi tập thêm; xem R02 về cách nói thao tác đặt buổi đã hoàn tất.",
+    "q5": "Đã so năm ý chốt và bốn cặp câu tổng kết với thân bài. Giờ và giấy đang chờ hay đã được xác nhận giữ đúng theo cảnh, vai quầy và giáo viên nhất quán, các câu Nhật lặp dùng cùng bản Việt."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 119,
+      "excerpt": "Tôi sẽ đợi nghe giáo viên nhận xét sau buổi Chủ Nhật rồi mới đặt buổi đánh giá ạ.",
+      "issue_vi": "Sau buổi Chủ Nhật có thể bị hiểu là thời điểm giáo viên nhận xét. 日曜の教習で đặt việc nghe giáo viên trong buổi Chủ Nhật, còn 聞いてから đặt việc đăng ký đánh giá sau khi đã nghe.",
+      "suggest_vi": "Gắn trong buổi học Chủ Nhật với việc nghe giáo viên, rồi giữ mới đặt buổi đánh giá ở vế sau."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 321,
+      "excerpt": "Tôi chỉ đăng ký buổi thực hành lúc 15 giờ Chủ Nhật.",
+      "issue_vi": "Bản Việt làm mờ trạng thái đã đặt xong trong 登録しました. Mô tả cảnh 25 và lời Nhật đều xác nhận quầy đã thực hiện việc đặt, giới hạn ở buổi thực hành.",
+      "suggest_vi": "Có thể nói Tôi đã đặt xong buổi thực hành lúc 15 giờ Chủ Nhật cho chị rồi ạ, và giữ từ chỉ để phân biệt với đăng ký buổi đánh giá."
+    }
+  ]
+}

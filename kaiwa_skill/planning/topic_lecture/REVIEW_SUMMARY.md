@@ -199,6 +199,7 @@
 | T-113 | đạt | 0 | 0 | 0 |  |
 | T-114 | đạt | 0 | 1 | 0 |  |
 | T-115 | đạt | 0 | 2 | 0 |  |
+| T-116 | đạt | 0 | 0 | 0 |  |
 | T-117 | đạt | 0 | 2 | 0 |  |
 | T-118 | đạt | 0 | 2 | 0 |  |
 | T-119 | đạt | 0 | 1 | 0 |  |
@@ -207,10 +208,15 @@
 | T-122 | đạt | 0 | 1 | 0 |  |
 | T-123 | đạt | 0 | 1 | 0 |  |
 | T-124 | đạt | 0 | 1 | 0 |  |
+| T-125 | đạt | 0 | 0 | 0 |  |
 | T-126 | đạt | 0 | 1 | 0 |  |
 | T-127 | đạt | 0 | 2 | 0 |  |
 | T-128 | đạt | 0 | 2 | 0 |  |
 | T-129 | đạt | 0 | 1 | 0 |  |
+| T-130 | đạt | 0 | 2 | 0 |  |
+| T-132 | đạt | 0 | 2 | 0 |  |
+| T-133 | đạt | 0 | 1 | 0 |  |
+| T-136 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1523,6 +1529,12 @@ Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân v�
 - **Nên xem · Bám chủ đề (dòng 3):** ‘Đã lỡ hẹn’ gợi một cuộc hẹn đã bị bỏ lỡ. Câu sau và cảnh 3 nói về buổi báo cáo đã có lịch, sắp trùng ngày đầu ở chi nhánh mới và đang được thu xếp. Gợi ý: Có thể đổi thành ‘những việc đã có lịch ở nhóm cũ’ để câu mở giữ đúng thời điểm của tình huống.
 - **Nên xem · Mẫu ngữ pháp (dòng 123):** Trong 担当が決まるまでに, thời điểm xác định người phụ trách là hạn chuẩn bị xong. ‘Trước khi’ hợp với ý chuẩn bị trước của まとめておきます, nhưng dễ làm mờ vai trò hạn hoàn thành của までに. Gợi ý: Có thể viết ‘Đến lúc chốt người phụ trách, tôi sẽ chuẩn bị xong tài liệu và các câu khách hỏi lần trước.’
 
+## T-116
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-117
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1573,6 +1585,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tình huống:** Mô tả đúng người chuyển lời nhưng chưa nói nhân viên cửa Nam được nhờ ở cạnh người thứ hai, đúng chi tiết phân công của lượt 4 V11. Gợi ý: Có thể viết bạn vẫn ở phía Bắc và chuyển ngay lời trưởng ca nhờ nhân viên phía Nam ở cạnh người thứ hai.
 
+## T-125
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-126
 
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
@@ -1598,6 +1616,32 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 129):** Mốc đến 17 giờ ngày mai đứng sau chi nhánh đã trả xe, nên quan hệ giữa mốc và hành động đợi chưa rõ ngay khi đọc phần minh họa まで. Gợi ý: Đưa mốc thời gian sát động từ chờ, chẳng hạn “Tôi rõ rồi. Tôi sẽ chờ đến 17 giờ ngày mai để nghe tin từ chi nhánh nơi tôi trả xe ạ.”
+
+## T-130
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 119):** Sau buổi Chủ Nhật có thể bị hiểu là thời điểm giáo viên nhận xét. 日曜の教習で đặt việc nghe giáo viên trong buổi Chủ Nhật, còn 聞いてから đặt việc đăng ký đánh giá sau khi đã nghe. Gợi ý: Gắn trong buổi học Chủ Nhật với việc nghe giáo viên, rồi giữ mới đặt buổi đánh giá ở vế sau.
+- **Nên xem · Tình huống (dòng 321):** Bản Việt làm mờ trạng thái đã đặt xong trong 登録しました. Mô tả cảnh 25 và lời Nhật đều xác nhận quầy đã thực hiện việc đặt, giới hạn ở buổi thực hành. Gợi ý: Có thể nói Tôi đã đặt xong buổi thực hành lúc 15 giờ Chủ Nhật cho chị rồi ạ, và giữ từ chỉ để phân biệt với đăng ký buổi đánh giá.
+
+## T-132
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 20):** Mục này giải thích から chỉ mốc bắt đầu, nhưng ba cặp ngay dưới minh họa まで, までに và 以降; てから ở dòng 36 là mẫu trình tự khác. Bài đã có câu dùng mốc giờ + から ở dòng 84 và 200. Gợi ý: Trong mục này, trỏ tới một câu 11 giờ + から đã có để gắn cách nói mốc bắt đầu với ví dụ.
+- **Nên xem · Tình huống (dòng 290):** Túi giữ lạnh có thể bị hiểu là một túi cách nhiệt, trong khi 保冷剤 là vật làm lạnh đã có để dùng cùng hộp. Câu ngay dưới ghi rõ túi đá gel. Gợi ý: Gọi là túi đá gel như bản dịch đi kèm để phân biệt với hộp giữ lạnh và phần đá còn phải mua.
+
+## T-133
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống:** Mốc 13:40 trong V11 là giờ tới ga Nagoya. Cách đặt giờ sau cụm đi chuyến có thể được đọc là giờ khởi hành. S003 sau đó đã nói rõ giờ tới ga. Gợi ý: Nêu rõ đây là chuyến dự kiến đến ga Nagoya lúc 13 giờ 40.
+
+## T-136
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 311):** “Quanh viền” dễ gợi ý vẽ vòng quanh cả đĩa. V11 chỉ nói thử một nét trên viền và người hướng dẫn cho bắt đầu bằng đoạn ngắn, rồi mới xem có làm phần còn lại không. Gợi ý: Dùng “Tôi muốn thử cách vẽ một nét lượn trên viền.”
 
 ## H-001
 
