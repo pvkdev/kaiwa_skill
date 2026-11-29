@@ -20,7 +20,7 @@ Khi crawl hoặc cập nhật một bài, làm theo [quy trình chạy và kiể
 
 ## Phạm vi cố định từ yêu cầu
 
-- Mỗi bài trong 50 bài bắt đầu bằng đúng một video từ vựng cho cả bài, ngay sau đó là đúng một node học chứa toàn bộ từ vựng của bài theo thứ tự bản xuất Harumii. Dùng danh sách người biên soạn cung cấp để chọn từ khi viết bài tập. Bước crawl VNJPClub bỏ qua trang từ vựng.
+- Mỗi bài trong lộ trình hiện hành bắt đầu bằng một node học toàn bộ từ vựng theo thứ tự bản xuất Harumii. Khi dùng ZIP preview cũ, bỏ node video từ vựng theo [quy trình chạy trọn bộ](../../.agents/skills/minna-harumii-batch/SKILL.md). Dùng danh sách người biên soạn cung cấp để chọn từ khi viết bài tập. Bước crawl VNJPClub bỏ qua trang từ vựng.
 - Lấy ngữ pháp, ví dụ Nhật–Việt, media, đáp án/lời giải nếu nguồn cung cấp; Renshuu B là ưu tiên cao nhất.
 - Shadowing từ `luyen-doc`: chỉ Văn mẫu (`bunkei`) và luyện tập A. Không tự lấy thêm Ví dụ (`reibun`) hoặc tab kiểm tra.
 - Hội thoại: giữ nhóm C, mẫu và biến thể; xếp C trước Kaiwa tổng hợp dù trang nguồn hiển thị Kaiwa trước.
