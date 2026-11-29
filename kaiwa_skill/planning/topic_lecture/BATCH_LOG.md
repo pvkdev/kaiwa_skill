@@ -1152,3 +1152,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 27 `b786a5bc`.
+
+## Mốc lấp slot 28 · 2026-11-29 22:18 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-060 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Ngày đăng khác hiệu lực, mục hỏi trẻ là tự nguyện, khác biệt ý kiến giữ đúng phạm vi. e-Gov có mục lấy ý kiến, kết quả, hai mốc công bố và hạn, và công bố khi quyết định không ban hành.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc lại tổng quan, lưu ý, bảy cảnh và hai trích dẫn S013, đúng Linh tổng hợp. S025 tách ý cá nhân và quyết định chung. e-Gov dùng văn bản đã ban hành để kiểm hiệu lực.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-061 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Số giá giới hạn hai hóa đơn, thông tin bản gốc và chi phí cho người kiểm được tách rõ, mở cửa chỉ chắc tháng tới. Nguồn PPC mục 2(3)③ khớp lưu ý cho người dùng.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-079 · codex-ra-103 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về hỏi lớp, hỏi nội dung, tới muộn do nhầm phòng, đổi vai và hạn gọi lại với chỗ chưa chắc. Trang SJC xác nhận cấp nhập môn/sơ cấp, ngày theo địa điểm, vào giữa kỳ nếu còn chỗ. Cảnh tối thứ Ba là trường giả định, tách khỏi ví dụ SJC trong lưu ý.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-080 · codex-ra-100 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11: hỏi lối, kể lý do đi vòng, kiểm 620/180 yên, chốt hẹn và rủ cuối tuần. Lưu ý phân biệt hai tuyến đúng sơ đồ JR East, nhờ rà 4 nguồn đang dùng cho hướng/sân 16 và hai đích dừng Nakano, không đưa giờ chạy thật.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-078 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 6 nhánh, 9 mẫu, 48 cặp, 33 lượt riêng V11, 0 câu mới/cảnh báo, 3 vi_note. Không lưu ý riêng. Sửa R01 dùng nguyên cụm xác nhận chắc chắn và giữ báo đang kiểm lúc đến hạn. 48 cặp giữ nguyên, 0 mới/cảnh báo. Đọc tổng quan, mục lưu ý trống, cảnh 1/4/7/9/12. Giữ phạm vi công ty hư cấu, phê duyệt trước báo khách, 10 giờ bản chi phí, 14:20/14:30 và 16:00 theo nhánh. Đọc lại tổng quan, mục lưu ý trống và năm cảnh cùng mục mẫu/cảnh 9–11. Phân chưa chốt và vẫn báo đúng hạn.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-082 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 10 nhánh, 8 mẫu, 48 cặp, 32 lượt V11, 0 câu mới/cảnh báo, 6 vi_note. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Sơ đồ mới dẫn đến tuyến và in biển, bên dựng chịu xác nhận, 10:45/15:00–15:20 đúng trạng thái; khách thử riêng.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 8 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

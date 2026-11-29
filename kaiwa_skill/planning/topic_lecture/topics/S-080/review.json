@@ -1,0 +1,27 @@
+{
+  "code": "S-080",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "7351a9771eef883aebe7afaa3ee4fb60b382e166395115531dc730700ea90b64",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, bốn sự kiện và phạm vi V10. Bài bám nối các cuộc trao đổi thực dụng trong ngày và giữ lời giải thích vừa đủ cho từng người nghe.",
+    "q2": "Đã đối chiếu mười mục và ví dụ với V11. 閉まってた là dạng rút gọn đã giảng; なりそうなので giữ mẫu dự tính. Vi_note của 変えてもらった làm rõ tiệm đã đổi lịch xong. Bản Việt ví dụ だけでも có thể nhấn ý mua lẻ.",
+    "q3": "Đã mở đúng bốn trang JR East và so supports_vi. Mục sân ga Shinjuku tách tàu nhanh Chuo và Chuo–Sobu dừng mọi ga, ghi sân 16 hướng Mitaka. Bảng theo hướng này có hai điểm cuối Mitaka và Nakano. Hai danh sách điểm dừng cùng ghi Shinjuku sân 16, Okubo, Higashi-Nakano rồi Nakano, trong đó một tàu kết thúc tại Nakano và một tàu đi tiếp.",
+    "q4": "Đã so đủ 20 mô tả, câu then chốt và năm mối nối với V10 và từng lượt V11. Cảnh 11, 12 và 13 giữ ba tình huống riêng: đến khoảng 14:05, không kịp hạn 14:10 nếu tới 14:20, và đã đổi sang 11 giờ sáng mai. Đã kiểm 10:15 ở quán cạnh hiệu sách, 15 giờ ở quán đối diện, cùng hai mốc trả ô và ra khỏi nhà.",
+    "q5": "Đã so tổng kết với mẫu và các tình huống, kiểm vai, ngày giờ, địa điểm, số tiền và bản dịch lặp. Bài giữ nhất quán giữa báo dự tính, nghe điều kiện và kể việc đã đổi xong."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 91,
+      "excerpt": "Tôi mua một củ được không ạ?",
+      "issue_vi": "Bản dịch giữ lượng một củ nhưng làm mờ ý hỏi ‘chỉ mua lượng đó thôi cũng được không’ của だけでも, vốn là điểm của mẫu và được nhân viên giải đáp bằng chỗ bán lẻ. Câu lặp ở tình huống 7.",
+      "suggest_vi": "Có thể dùng ‘Tôi mua lẻ một củ được không ạ?’ hoặc ‘Tôi chỉ mua một củ thôi có được không ạ?’ ở cả hai chỗ, rồi ghi lý do trong sources.json."
+    }
+  ]
+}

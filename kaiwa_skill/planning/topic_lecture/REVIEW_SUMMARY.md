@@ -81,6 +81,8 @@
 | S-076 | đạt | 0 | 1 | 0 |  |
 | S-077 | đạt | 0 | 0 | 0 |  |
 | S-078 | đạt | 0 | 1 | 0 |  |
+| S-079 | đạt | 0 | 2 | 0 |  |
+| S-080 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -158,8 +160,10 @@
 | T-075 | đạt | 0 | 0 | 0 |  |
 | T-076 | đạt | 0 | 1 | 0 |  |
 | T-077 | đạt | 0 | 1 | 0 |  |
+| T-078 | đạt | 0 | 0 | 0 |  |
 | T-079 | đạt | 0 | 1 | 0 |  |
 | T-080 | đạt | 0 | 0 | 0 |  |
+| T-082 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -219,6 +223,8 @@
 | H-057 | đạt | 0 | 1 | 0 |  |
 | H-058 | đạt | 0 | 1 | 0 |  |
 | H-059 | đạt | 0 | 1 | 0 |  |
+| H-060 | đạt | 0 | 1 | 0 |  |
+| H-061 | đạt | 0 | 1 | 0 |  |
 | H-062 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
@@ -710,6 +716,19 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Tình huống (dòng 250):** Diễn biến và hai mốc giờ khớp V11. Đây là nhà tắm trong ví dụ, trong khi cảnh 7 vừa gọi đích danh Koganeyu và Koganeyu không đặt giờ vào cuối như cảnh này. Gợi ý: Có thể mở cảnh bằng Ở một nhà tắm khác, bạn thấy bảng ghi hai mốc để người đọc biết đây là thiết lập khác.
+
+## S-079
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 50):** Bản dịch theo V11 nghe tự nhiên. Từ ‘tập’ làm mờ sự khác nhau giữa 練習したいです và 聞けるようになりたいです, đúng điểm bài đang giảng về mong muốn có thêm một khả năng. Gợi ý: Có thể dịch ‘Em muốn có thể hỏi đường bằng tiếng Nhật.’
+- **Nên xem · Lưu ý thực tế (dòng 186):** Lưu ý về SJC khớp nguồn và mang tên riêng. Ngay sau lưu ý, các cảnh mở đầu dùng lịch tối thứ Ba mà chưa nói rõ lịch này thuộc trường giả định. Người đọc có thể gắn tối thứ Ba với SJC dù nguồn ghi lớp tối của SJC chỉ có thứ Hai và thứ Năm. Gợi ý: Có thể thêm một cụm ngắn trong phần dẫn tình huống cho biết giờ và phòng thuộc trường trong hội thoại.
+
+## S-080
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 91):** Bản dịch giữ lượng một củ nhưng làm mờ ý hỏi ‘chỉ mua lượng đó thôi cũng được không’ của だけでも, vốn là điểm của mẫu và được nhân viên giải đáp bằng chỗ bán lẻ. Câu lặp ở tình huống 7. Gợi ý: Có thể dùng ‘Tôi mua lẻ một củ được không ạ?’ hoặc ‘Tôi chỉ mua một củ thôi có được không ạ?’ ở cả hai chỗ, rồi ghi lý do trong sources.json.
 
 ## T-001
 
@@ -1209,6 +1228,12 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Tình huống (dòng 215):** V11 đặt câu xin gọi người phụ trách vào trường hợp nhận một cuộc gọi gấp đã có người đứng tên. Lời nhắc cuối nói rộng hơn về việc báo Toda khi có việc gấp mà không liên hệ được. Viết chung là việc gấp có thể làm hai phạm vi này lẫn nhau. Gợi ý: Có thể viết “Nếu nhận cuộc gọi gấp mà mục đã có người phụ trách, Linh sẽ gọi người đó trước. Nếu không liên hệ được thì báo anh Toda.”
 
+## T-078
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-079
 
 Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
@@ -1220,6 +1245,12 @@ Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân v�
 Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## T-082
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 217):** Trong V11, đây là câu trả lời cho câu hỏi nếu bàn demo chuyển thì ảnh hưởng chỗ nào. Lời dẫn trên đã nêu đúng điều kiện, nhưng khi đọc riêng cặp ví dụ, bản dịch có thể nghe như việc thay đổi hướng dẫn đã chắc. Gợi ý: Có thể đặt lại điều kiện ngay đầu câu dịch, chẳng hạn Nếu bàn demo đổi vị trí thì hướng dẫn ở chỗ rẽ cuối sẽ thay đổi.
 
 ## H-001
 
@@ -1609,6 +1640,18 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 111):** Đây là ví dụ duy nhất trong mục 〜ようです／〜ようですね. Cụm “theo bác” giữ nguồn lời kể, còn bản dịch làm mờ mức suy đoán của よう và lời mời xác nhận qua ね. Câu dịch lặp lại ở cảnh 17 và tổng kết. Gợi ý: Có thể dịch “Bảng ghi ‘việc chỉnh trang diễn ra trong một năm’, còn theo lời bác thì có vẻ các tiệm giảm dần trong thời gian dài hơn, đúng không ạ?”. Nếu chỉnh, giữ cùng bản dịch ở dòng 111, 337 và 503.
+
+## H-060
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống:** Câu Nhật để ngỏ đối tượng của との関係 sau hai câu hỏi về giờ kết thúc và đưa đón. Cụm giờ ấy thu hẹp câu hỏi dành cho trường, trong khi mô tả S015 giữ được phạm vi rộng hơn. Gợi ý: Có thể giữ đối tượng như mô tả S015, chẳng hạn Với trường, tôi sẽ xác nhận việc đó liên quan thế nào đến hướng dẫn tan học hiện nay.
+
+## H-061
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 143):** Ví dụ duy nhất của mục 〜と思い込んでた dịch là “tưởng”, làm nhẹ sắc thái người nói đã đinh ninh cách hiểu cũ là đúng. Phần giảng ngay trên có nêu rõ mức chắc này. Gợi ý: Có thể dùng “cứ đinh ninh số người dùng đã giảm” và giữ cùng bản dịch ở dòng 143 và 351.
 
 ## H-062
 

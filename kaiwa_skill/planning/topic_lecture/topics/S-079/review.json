@@ -1,0 +1,36 @@
+{
+  "code": "S-079",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "f6699221519f736239da9b284f4906228daf77a2ea3da7cad038b0c6c3b9d1ee",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn sự kiện và phạm vi V10. Bài đi từ hỏi lớp tới luyện trong lớp và điều chỉnh lịch, phù hợp trình độ Sơ.",
+    "q2": "Đã so mười mục với cấu trúc, ví dụ và V11. Đã kiểm cách nói mục tiêu, chọn khung giờ, xin nhắc lại, thứ tự luyện và đổi vai, cùng hạn gọi lại.",
+    "q3": "Đã mở mục SJC trên trang chính thức của Shinjuku và đối chiếu với supports_vi. Nguồn xác nhận dạy tiếng Nhật sinh hoạt cho lớp nhập môn và sơ cấp, ngày học tùy điểm và có thể vào giữa kỳ khi còn chỗ. Tối thứ Ba thuộc trường trong hội thoại. Nguồn SJC ghi lớp tối chỉ vào thứ Hai hoặc thứ Năm.",
+    "q4": "Đã so đủ 16 cảnh với V10 và từng lượt V11, kiểm vai, mối nối, giờ học thử và giờ đến, tòa và phòng, ai làm vai khách hoặc nhân viên và thứ tự luyện rồi mới đổi vai. Cảnh 16 chốt hạn gọi lại, còn chỗ sẽ được kiểm khi gọi.",
+    "q5": "Đã so tổng kết và bản dịch lặp với các phần trên. Các mốc tối thứ Ba, mười giờ thứ Sáu, mười giờ thứ Hai và hạn thứ Sáu giữ đúng từng tình huống."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 50,
+      "excerpt": "Em muốn tập hỏi đường bằng tiếng Nhật.",
+      "issue_vi": "Bản dịch theo V11 nghe tự nhiên. Từ ‘tập’ làm mờ sự khác nhau giữa 練習したいです và 聞けるようになりたいです, đúng điểm bài đang giảng về mong muốn có thêm một khả năng.",
+      "suggest_vi": "Có thể dịch ‘Em muốn có thể hỏi đường bằng tiếng Nhật.’"
+    },
+    {
+      "id": "R02",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 186,
+      "excerpt": "Mười sáu tình huống đưa bạn từ quầy hỏi lớp vào buổi học đầu tiên",
+      "issue_vi": "Lưu ý về SJC khớp nguồn và mang tên riêng. Ngay sau lưu ý, các cảnh mở đầu dùng lịch tối thứ Ba mà chưa nói rõ lịch này thuộc trường giả định. Người đọc có thể gắn tối thứ Ba với SJC dù nguồn ghi lớp tối của SJC chỉ có thứ Hai và thứ Năm.",
+      "suggest_vi": "Có thể thêm một cụm ngắn trong phần dẫn tình huống cho biết giờ và phòng thuộc trường trong hội thoại."
+    }
+  ]
+}
