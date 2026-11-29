@@ -180,6 +180,13 @@
 | T-095 | đạt | 0 | 0 | 0 |  |
 | T-096 | đạt | 0 | 0 | 0 |  |
 | T-097 | đạt | 0 | 1 | 0 |  |
+| T-098 | đạt | 0 | 1 | 0 |  |
+| T-099 | đạt | 0 | 0 | 0 |  |
+| T-100 | đạt | 0 | 3 | 0 |  |
+| T-101 | đạt | 0 | 1 | 0 |  |
+| T-103 | đạt | 0 | 1 | 0 |  |
+| T-104 | đạt | 0 | 1 | 0 |  |
+| T-105 | đạt | 0 | 3 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1370,6 +1377,52 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 19):** すぐ見つかって nói Mori tìm thấy mã ngay. ‘Mã hiện ra ngay’ dễ nghe như nhận xét về mức phản hồi của màn hình. Chỗ này đang dạy cách gắn cảm nhận dễ dùng với việc người thử đã làm. Gợi ý: Có thể viết ‘Mori tìm thấy mã đơn ngay nên thấy phần đó dễ dùng.’
+
+## T-098
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 95):** Báo trước 15 giờ là một khả năng đúng, nhưng tách riêng câu giải thích này có thể khiến người học tưởng đúng 15 giờ đã muộn. Phần dịch ví dụ và các cảnh liên quan đã dùng đúng chậm nhất 15 giờ. Gợi ý: Có thể nói cho phép báo trước hoặc đúng 15 giờ để làm rõ điều kiện ngay khi giảng mẫu.
+
+## T-099
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-100
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 51):** Đúng một giờ có thể được đọc thành lúc 1 giờ. Mục này lấy ví dụ Arai xin gọi vào một mốc đã nêu, là 10 giờ thứ Năm. Gợi ý: Dùng xin gọi lúc 10 giờ thứ Năm hoặc xin gọi vào giờ đã nêu để tránh nhầm mốc.
+- **Nên xem · Tình huống (dòng 191):** Trong S009, phía khách nói muốn xem bản vào chiều thứ Năm. Tên tình huống dùng giao sớm dễ gợi một hạn bàn giao mới, dù mô tả bên cạnh giữ đúng lời đề nghị và trạng thái chờ nội bộ. Gợi ý: Cân nhắc dùng yêu cầu xem sớm trong tên để giữ rõ loại đề nghị làm phát sinh hai nhánh.
+- **Nên xem · Tình huống (dòng 235):** Câu này đúng với cách dùng bảng. Lượt kế của Hayashi ở S016 còn nói rõ chỉ minh họa bằng bảng mẫu và sẽ chờ tài liệu sau cho số trung bình. Nhắc lại giới hạn ấy sẽ giúp thấy rõ 16 giờ là mốc cập nhật lượt đã kiểm và phần thiếu. Gợi ý: Có thể thêm ngay trong mô tả rằng Hayashi chỉ dùng bảng để minh họa, còn số trung bình thực tế chờ tài liệu sau.
+
+## T-101
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 185):** Bản Việt theo V11 đã nêu đúng phòng mẫu, nhưng lược 作業場には入らず. Đây là chi tiết cho thấy khách tự điều chỉnh cách kiểm để tôn trọng giới hạn vào khu làm việc vừa được nhắc ở tình huống trước. Gợi ý: Có thể dịch ‘Vậy tôi sẽ không vào khu làm việc. Anh cho tôi xem hàng đã đóng gói ở phòng mẫu được không ạ?’ rồi giữ phần hỏi mã trên thùng. Đồng bộ ở mục ngữ pháp.
+
+## T-103
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 73):** 一分ほどで bổ nghĩa cho お見せできます, tức khoảng thời gian dành cho lượt trình diễn. Cụm trong khoảng một phút đứng sau đèn sáng có thể bị hiểu là thời gian máy mất từ lúc quét đến lúc bật đèn. Lời dẫn cảnh 3 diễn đạt đúng, còn bản dịch dòng 179 lặp nguyên câu này. Gợi ý: Đặt khoảng một phút cạnh việc trình diễn ở cả hai chỗ, chẳng hạn Với phiếu mẫu, tôi có thể dành khoảng một phút cho anh xem thao tác từ lúc quét đến khi đèn sáng.
+
+## T-104
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 21):** Cụm “cả báo cáo”, cũng có trong bản dịch ví dụ, có thể khiến người học hiểu là Mori không làm xuể toàn bộ báo cáo. まで nhấn rằng vì các yêu cầu khác dồn lại, Mori chưa xoay tới phần báo cáo. Gợi ý: Cân nhắc giải thích “đến phần báo cáo cũng chưa xoay tới được”, rồi dùng cách dịch nhất quán ở các ví dụ lặp nếu sửa bản Việt.
+
+## T-105
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 93):** Vị trí của “đúng 4 giờ chiều thứ Sáu” có thể khiến người đọc hiểu là giờ nhận lời mời. Lý do phải hỏi ưu tiên là giờ của buổi hướng dẫn trùng với giờ bàn giao. Gợi ý: Có thể viết “Nơi mới mời tôi dự buổi hướng dẫn trực tuyến lúc 4 giờ chiều thứ Sáu, trùng với giờ bàn giao” ở các dòng 93, 267 và 340. Trong mô tả dòng 263, gọi rõ hai lịch hẹn trùng giờ.
+- **Nên xem · Mẫu ngữ pháp (dòng 109):** “Muốn tôi đến” giữ nội dung của てほしい nhưng làm mờ phần thuật lại lời đã nghe trong と言われました. Việc quy lời đề nghị cho đúng đầu mối là chức năng đang giảng. Gợi ý: Có thể viết “Chị Andō nói muốn tôi đến lúc 8 giờ rưỡi để chuẩn bị hàng” ở cả dòng 109 và 217.
+- **Nên xem · Tình huống (dòng 297):** Ở S017 lượt 2, 9 giờ thứ Hai là mốc bắt đầu ở nơi mới với nhiệm vụ đối chiếu tồn kho. Cô được chỉ màn hình ngày đầu và đang chờ quyền làm việc. “Bắt đầu đối chiếu” có thể khiến người đọc hiểu cô đã thao tác trên bảng thật. Gợi ý: Có thể viết “từ 9 giờ thứ Hai cô sang chỗ Mori, được giao đối chiếu tồn kho và vẫn đang đợi quyền vào bảng thật”.
 
 ## H-001
 

@@ -1277,3 +1277,36 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 31 `9f0955f8`.
+
+## Mốc lấp slot 32 · 2026-11-29 22:48 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-098 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Thông tin giá/phí tách và được cập nhật đúng mốc, mục tiêu thử là người mới tự in. Hai mẫu chính thức chứa dòng tổng và chú thích thuế như mô tả, phạm vi chỉ là ví dụ cách đọc.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-099 · codex-ra-144 · approved.
+  - Worker codex-viet-trung-153. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh. Mạch nỗi lo gián đoạn, thời hạn, giá tương ứng cách hỗ trợ, hai máy đầu và lịch còn chờ đều rõ. Không có lưu ý thực tế vì dữ kiện dự án giả định.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-100 · codex-ra-147 · approved.
+  - Worker codex-viet-trung-156. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh. Giữ quyền kinh doanh quyết giá, hai tuyến báo cáo, bản tạm một mẫu và hai đầu mối theo việc mới/việc cũ. Không có lưu ý thực tế vì quy định làm việc thuộc công ty giả định.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-101 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về cổng, phòng mẫu thay xưởng, số lượng dự kiến/đã kiểm, hẹn báo phần đã rõ và hai mục được phép chia sẻ. Lưu ý tách hai tour công khai khỏi việc tới làm việc, công cụ web tìm chữ ở hai FAQ không ổn định, nhờ reviewer xác minh mục chụp ảnh trực tiếp.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-103 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 21 cảnh, 5 cụm, 12 nhánh, 9 mẫu, 42 cặp, 30 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Một lưu ý JETRO. Đọc tổng quan, lưu ý và cảnh 1/6/11/16/21. Giữ mô hình demo, mã cần mang, thẩm quyền bàn điều kiện, 14 giờ thứ Năm và phần kết nối chưa biết.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-104 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về xung đột hạn, dời việc đang xin, báo cáo đã đồng ý dời, định nghĩa việc khẩn trong nhóm và thử quy tắc rồi chỉnh. MHLW hỗ trợ phần quy tắc ngoài giờ theo nơi có telework, nhờ reviewer xác nhận thêm mục 3(1).
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-105 · codex-ra-141 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 19 cảnh, 13 nhánh, 8 mẫu, 39 cặp, 31 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Ba lưu ý bốn nguồn chính thức. Đọc tổng quan, ba lưu ý và cảnh 1/5/10/15/19. Giữ vai mỗi bên phái cử/tiếp nhận, 8:30/17:00 và 9:00/17:30 theo ngày, quyền chỉ vừa báo và cần xem mục đầu.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+
+- Chốt 7 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

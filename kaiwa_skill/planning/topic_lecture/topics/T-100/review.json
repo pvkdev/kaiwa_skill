@@ -1,0 +1,45 @@
+{
+  "code": "T-100",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "f564d0a844ab919a6661ca520a4d8faecb239aaab4af9937a8cf040592c259ac",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, năm sự kiện và phạm vi V10. Registry xác nhận V5P-113 hiển thị T-100 và T-21 hiển thị T-090. Bài giữ hai tuyến phối hợp và bối cảnh làm nhiều ngày ở nơi khách.",
+    "q2": "Đã rà tám mục ngữ pháp, cấu trúc và ví dụ trong V11. Đã đối chiếu nghĩa đến và hỏi của 伺う, cách tự giới thiệu với 申します, hai cách nối そうです, hạn chót までに và mục Minna bài 35 về thể điều kiện, Nなら.",
+    "q3": "Quyền vào phòng, xem hồ sơ và vai duyệt do hai công ty hư cấu đặt ra; bài hướng dẫn hỏi tại chỗ và không cần lưu ý thực tế có nguồn web. Đã mở các đoạn B18, B10 chương thăm đối tác, B03 Unit 18 và bài, lượt luyện liên quan trong sj-trung-25.",
+    "q4": "Đã đối chiếu 20 cảnh và 11 đường nối V11. Cảnh 10 và 11 đều nối 9; cảnh 12 chỉ nối 10. Giữ riêng quyền cho xem vào 15 giờ thứ Năm ở nhánh 10 và quyền nói miệng ở nhánh 11. Cảnh 16 hẹn báo số đơn đã kiểm và phần thiếu lúc 16 giờ, tính số thực tế nếu chiều có đủ hồ sơ gốc. Sato nhận việc mới, Arai vẫn xử lý phần bản quy trình đang chờ khách xác nhận.",
+    "q5": "Đã so tổng kết, ví dụ lặp và các giới hạn với phần mẫu và tình huống. Ono duyệt nội bộ, Hayashi là đầu mối công ty khách, phía kinh doanh quyết giá. 27 lượt dẫn khớp cả Nhật và Việt với V11. SHA-256 của bài, V11 và V13 khớp sources.json."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 51,
+      "excerpt": "xin gọi vào đúng một giờ để hỏi lại",
+      "issue_vi": "Đúng một giờ có thể được đọc thành lúc 1 giờ. Mục này lấy ví dụ Arai xin gọi vào một mốc đã nêu, là 10 giờ thứ Năm.",
+      "suggest_vi": "Dùng xin gọi lúc 10 giờ thứ Năm hoặc xin gọi vào giờ đã nêu để tránh nhầm mốc."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 191,
+      "excerpt": "Báo yêu cầu giao sớm và phần bị ảnh hưởng.",
+      "issue_vi": "Trong S009, phía khách nói muốn xem bản vào chiều thứ Năm. Tên tình huống dùng giao sớm dễ gợi một hạn bàn giao mới, dù mô tả bên cạnh giữ đúng lời đề nghị và trạng thái chờ nội bộ.",
+      "suggest_vi": "Cân nhắc dùng yêu cầu xem sớm trong tên để giữ rõ loại đề nghị làm phát sinh hai nhánh."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 235,
+      "excerpt": "Hayashi sẽ dùng bảng mẫu để minh họa cách tính trong cuộc họp 11 giờ",
+      "issue_vi": "Câu này đúng với cách dùng bảng. Lượt kế của Hayashi ở S016 còn nói rõ chỉ minh họa bằng bảng mẫu và sẽ chờ tài liệu sau cho số trung bình. Nhắc lại giới hạn ấy sẽ giúp thấy rõ 16 giờ là mốc cập nhật lượt đã kiểm và phần thiếu.",
+      "suggest_vi": "Có thể thêm ngay trong mô tả rằng Hayashi chỉ dùng bảng để minh họa, còn số trung bình thực tế chờ tài liệu sau."
+    }
+  ]
+}
