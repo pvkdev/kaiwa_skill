@@ -1,0 +1,522 @@
+{
+  "code": "T-026",
+  "stage_uid": "c3ff4d9b-f6e8-57d5-97b5-dc52deef0999",
+  "title": "Mua sắm nâng cao: so sánh, đổi trả, đặt hàng",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-026/dialogues.json",
+    "v11_sha256": "18904771f5526feeb3d34c9fc2b74c6c8df179c652601b5ead15988a6e688312",
+    "v13": "kaiwa_skill/planning/v13/stages/T-026/shadowing.json",
+    "v13_sha256": "5a89701f0bbb0e9c2a50fedd799bf52215e4327cb83c67ae5d74289dfda819ca",
+    "bai_giang_sha256": "67ee4148285793756db591b1ba31951b1c8d32bcc2aa11354a429ad9266e450f"
+  },
+  "examples": [
+    {
+      "ja": "この店の展示ではAのほうが静かに感じます。Bは部品を外しやすい作りです。",
+      "vi": "Theo máy trưng bày ở đây, A có vẻ êm hơn. B có cấu tạo dễ tháo bộ phận hơn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "404ef4c7-fe3b-5711-bbe5-e11bcf7ae02a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "予算内で選びたいので、表示機能より運転音の静かさを重視したいです。",
+      "vi": "Tôi muốn chọn trong ngân sách nên ưu tiên máy chạy êm hơn các tính năng hiển thị.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v13",
+      "ref": {
+        "item_id": "T-026-V13-004"
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "予算を二千円超えます。表示機能はなくてもいいので、静かさを優先したいです。",
+      "vi": "Nó vượt ngân sách 2.000 yên. Tôi không cần chức năng hiển thị, muốn ưu tiên độ êm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c18607b6-0ab7-5187-abac-e58330dd15b8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、フィルター代と仕様を見てから決めます。",
+      "vi": "Vậy tôi sẽ xem giá lõi lọc và thông số rồi quyết định.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "46f3cf29-bf86-51d1-a0f1-d15c237019c6",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "受け取り予定日と合計額を確認してから確定したいです。",
+      "vi": "Tôi muốn kiểm ngày nhận dự kiến và tổng tiền trước khi chốt.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "32ec3b13-ee75-5f8d-a35d-213c7dc00a58",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "入荷日が分からないなら、今は注文しません。",
+      "vi": "Nếu chưa biết ngày nhập, hiện tôi chưa đặt.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2ca26000-121b-56ff-bf8b-95c41cc01dbb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "機能と付属品は同じですか。色だけなら白でも考えます。",
+      "vi": "Chức năng và phụ kiện có giống không? Nếu chỉ khác màu tôi sẽ cân nhắc màu trắng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0dbb32c8-2a45-5fb5-ba88-d0bece0fc799",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認しました。来週水曜に入る見込みですが、確定の連絡は明日になります。",
+      "vi": "Tôi đã kiểm. Dự kiến có hàng thứ Tư tuần tới, nhưng mai mới có thông báo xác nhận.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c4df2418-5b25-5bac-8d72-915251873162",
+        "turn": 4
+      },
+      "source_vi": "Tôi đã kiểm. Dự kiến có hàng thứ Tư tuần tới, nhưng mai mới xác nhận được.",
+      "vi_note": "確定の連絡 là thông báo xác nhận. Bản dịch giữ riêng ngày dự kiến có hàng và thời điểm sẽ nhận thông báo."
+    },
+    {
+      "ja": "同じ容量の白なら今日交換できます。元の青は来週の入荷予定です。",
+      "vi": "Mẫu trắng cùng dung tích có thể đổi hôm nay. Mẫu xanh ban đầu dự kiến có hàng tuần sau.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0dbb32c8-2a45-5fb5-ba88-d0bece0fc799",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "型番二一の青いMを二つです。支払いや受け取りを進める前に、照合していただけますか。",
+      "vi": "Là hai hộp xanh cỡ M mã 21. Anh/chị có thể đối chiếu giúp trước khi tôi trả tiền hoặc nhận hàng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7c3e6c50-4404-5bd5-b4ab-dcb093032d0c",
+        "turn": 4
+      },
+      "source_vi": "Là hai hộp xanh cỡ M mã 21. Xin đối chiếu trước khi tính tiền hoặc giao hàng.",
+      "vi_note": "Chuyển 受け取り thành nhận hàng tại quầy và giữ hình thức câu hỏi nhờ đối chiếu của 〜ていただけますか."
+    },
+    {
+      "ja": "昨日は「もう一度交換」と聞きましたが、今日は「先に検査」と言われました。どちらで進むのか、確認していただけますか。",
+      "vi": "Hôm qua tôi được nói “đổi lần nữa”, hôm nay lại là “kiểm trước”. Xin xác nhận rốt cuộc sẽ theo cách nào được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "088a19fb-9321-533f-8b9d-ec53a46d26bb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日こちらで買った電気ケトルです。水を入れてスイッチを押すと、すぐ切れてしまいます。",
+      "vi": "Đây là ấm điện tôi mua tại đây hôm qua. Đổ nước rồi bật, máy tắt ngay.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e5df3423-8878-5b31-83ef-9e80d54da749",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "交換していただいたケトルも、スイッチを入れるとすぐ切れます。前の品と同じ症状です。",
+      "vi": "Chiếc ấm anh/chị đổi cho tôi cũng tắt ngay khi bật, giống chiếc trước.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "82c5630f-8416-5e3f-89ee-1820f84b8df0",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認が終わるまで、交換できると決まったわけではないですね。回答する方のお名前を教えてください。",
+      "vi": "Cho đến khi kiểm xong, việc đổi vẫn chưa được chốt, đúng không ạ? Xin cho tôi biết tên người sẽ trả lời.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "088a19fb-9321-533f-8b9d-ec53a46d26bb",
+        "turn": 3
+      },
+      "source_vi": "Trước khi kiểm xong, việc đổi vẫn chưa được chốt đúng không? Xin cho tôi biết ai sẽ trả lời.",
+      "vi_note": "Dịch rõ お名前 là tên người sẽ trả lời và giữ câu xác nhận ですね."
+    },
+    {
+      "ja": "この注文では金曜の午後六時までお預かりします。受け取り窓口は一階です。",
+      "vi": "Với đơn này, chúng tôi giữ đến 6 giờ chiều thứ Sáu. Quầy nhận ở tầng một.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7c36f5d4-892b-5bfe-be5a-2438130f5f29",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "本体とふたをお預かりします。金曜の午後五時までに私から結果か進捗を連絡します。",
+      "vi": "Chúng tôi giữ thân ấm và nắp. Tôi sẽ tự báo kết quả hoặc tiến độ chậm nhất lúc 5 giờ chiều thứ Sáu.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "909cc22b-3344-5fda-97dc-8e58d8fae236",
+        "turn": 3
+      },
+      "source_vi": "Chúng tôi giữ thân ấm và nắp. Tôi sẽ tự báo kết quả hoặc tiến độ trước 5 giờ chiều thứ Sáu.",
+      "vi_note": "Chậm nhất lúc 5 giờ chiều giữ trọn nghĩa までに, gồm cả đúng mốc."
+    },
+    {
+      "ja": "寝室で使う加湿器を探しています。音が静かで、手入れが簡単で、予算内のものが希望です。",
+      "vi": "Tôi tìm máy tạo ẩm cho phòng ngủ. Tôi muốn loại chạy êm, dễ vệ sinh và trong ngân sách.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cab8d4d7-9bc5-53c0-827f-539093489f96",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "AとBは、夜の音と掃除のしやすさがどう違いますか。",
+      "vi": "Mẫu A và B khác nhau thế nào về tiếng ồn ban đêm và việc vệ sinh?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "404ef4c7-fe3b-5711-bbe5-e11bcf7ae02a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "本体の値段以外に、使い続けると何を買い足す必要がありますか。",
+      "vi": "Ngoài giá máy, dùng lâu dài thì cần mua thêm gì?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "46f3cf29-bf86-51d1-a0f1-d15c237019c6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "追加の表示機能は要らないので、予算内のAを選びます。",
+      "vi": "Tôi không cần chức năng hiển thị thêm, nên chọn A trong ngân sách.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aa07dec2-46f0-50bc-9d2c-e39bb0eeb829",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "青い収納ボックスのMサイズは、別の店舗に在庫がありますか。",
+      "vi": "Hộp đựng đồ màu xanh cỡ M còn ở cửa hàng khác không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4b761412-41b4-575d-bd65-3199b12b7fbc",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "日程が分かる見込みはいつですか。注文する前に知りたいです。",
+      "vi": "Dự kiến khi nào mới biết lịch? Tôi muốn biết trước khi đặt.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d1157ca0-1f65-5e1c-ad19-310d317add58",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、白でもいいか、棚の色に合わせて考えます。",
+      "vi": "Vậy tôi sẽ xem màu trắng có hợp với kệ để cân nhắc có lấy màu đó không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "94853317-0155-528a-bfbf-9e61d739b2c7",
+        "turn": 4
+      },
+      "source_vi": "Vậy tôi sẽ cân nhắc màu trắng có hợp với kệ không.",
+      "vi_note": "Giữ ý còn cân nhắc có lấy màu trắng hay không trong 白でもいいか."
+    },
+    {
+      "ja": "分かりました。確定の連絡を待ってから、注文するか決めます。",
+      "vi": "Tôi hiểu. Tôi sẽ đợi xác nhận rồi mới quyết định có đặt không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c4df2418-5b25-5bac-8d72-915251873162",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "収納ボックスの青、Mサイズを二つ注文したいです。ふた付きの型番二一ですね。",
+      "vi": "Tôi muốn đặt hai hộp đựng đồ màu xanh cỡ M. Là mẫu có nắp mã 21 đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "32ec3b13-ee75-5f8d-a35d-213c7dc00a58",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "控えに型番一二とあります。欲しいのは型番二一の青いMです。",
+      "vi": "Trên phiếu ghi mã 12. Tôi muốn mẫu 21 màu xanh cỡ M.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5454c951-4f79-55e1-a792-6e9c5539fe25",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "金曜六時までに駅前店の一階、番号三一八ですね。",
+      "vi": "Chậm nhất lúc 6 giờ chiều thứ Sáu, tôi đến tầng một chi nhánh trước ga, mã 318, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7c36f5d4-892b-5bfe-be5a-2438130f5f29",
+        "turn": 5
+      },
+      "source_vi": "Trước 6 giờ thứ Sáu đến tầng một chi nhánh trước ga, mã 318 đúng không?",
+      "vi_note": "Chậm nhất lúc 6 giờ giữ trọn nghĩa までに. Chiều được nêu ở lượt trước trong cùng tình huống."
+    },
+    {
+      "ja": "二つとも青のM、型番二一ですね。これなら受け取ります。",
+      "vi": "Cả hai đều màu xanh cỡ M mã 21 đúng không? Vậy tôi nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "263cc64e-32c5-5d0e-b677-4820bd502dea",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "レシートは青いMサイズですが、受け取った箱には白いLと書いてあります。",
+      "vi": "Hóa đơn ghi cỡ M màu xanh, nhưng thùng tôi nhận ghi L màu trắng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dd542a4d-9441-5713-bf7a-ebedb41dc016",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "預けるなら、本体とふたの二点を記録して、返事の目安を教えてください。",
+      "vi": "Nếu để máy lại, xin ghi hai món gồm thân ấm và nắp, và báo mốc trả lời.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2dda9430-2163-511b-bd4f-2251b9e9d520",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、現状は症状の再現までですね。次の回答はいついただけますか。",
+      "vi": "Vậy hiện mới xác nhận lỗi tái hiện thôi nhỉ. Khi nào tôi được trả lời bước tiếp?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8042cc8c-3ca5-5314-b9a4-a2c84546dfd3",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日買ったコートですが、家でほかの服と合わせると使いにくそうでした。品物に不具合はありません。",
+      "vi": "Đây là áo khoác tôi mua hôm qua. Thử phối với đồ khác ở nhà thì thấy có vẻ khó kết hợp. Áo không có lỗi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ee37d725-2a9b-5ea7-9b54-af9a846a4cb8",
+        "turn": 1
+      },
+      "source_vi": "Chiếc áo khoác tôi mua hôm qua, khi về thử phối với đồ khác thì thấy khó dùng. Áo không có lỗi.",
+      "vi_note": "Có vẻ khó kết hợp giữ sắc thái đánh giá chưa chắc chắn của そうでした khi phối với đồ khác."
+    },
+    {
+      "ja": "不具合がない場合も、サイズの交換や返品は受け付けていますか。",
+      "vi": "Nếu áo không lỗi, cửa hàng có nhận đổi cỡ hoặc trả không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aa390f80-be4c-5723-922e-10361b646c2d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。返品はできないんですね。サイズ交換や、ほかの使い方は相談できますか。",
+      "vi": "Tôi hiểu. Vậy không trả được. Có thể hỏi về đổi cỡ hoặc cách dùng khác không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "906df393-59c8-5a27-8362-066093c2f6a1",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "黒のLなら候補です。試着してから決めてもいいですか。",
+      "vi": "Tôi có thể cân nhắc áo đen cỡ L. Tôi thử rồi mới quyết định được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "377b3d78-90db-5bc5-8b56-19bc398cff69",
+        "turn": 4
+      },
+      "source_vi": "Màu đen cỡ L cũng được. Tôi thử rồi quyết định được không?",
+      "vi_note": "候補 là một phương án đang cân nhắc. Câu hỏi sau giữ quyết định mở đến khi thử."
+    },
+    {
+      "ja": "はい。返品ではなく、サイズ交換でお願いします。差額はありますか。",
+      "vi": "Đúng. Xin đổi cỡ, không phải trả hàng. Có chênh lệch tiền không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3f6e49df-5185-55b1-8dab-d621c358c41b",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前の品は本体とふただけ預けました。電源台は家にあります。今回の交換範囲はどうなりますか。",
+      "vi": "Lần trước tôi chỉ gửi thân ấm và nắp. Đế điện vẫn ở nhà. Lần đổi này gồm những món nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "16668e02-ad20-5110-ac90-a3ac89d209bc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、新規購入ではありません。先週買った品を一度交換し、その交換品にも同じ症状が出ています。",
+      "vi": "Không, tôi không mua mới. Chiếc mua tuần trước đã được đổi một lần, và chiếc thay cũng bị triệu chứng giống vậy.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a7faafb-4a50-581b-861c-af68ece2949f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "金曜五時までに高橋さんから連絡、預けるのは二点ですね。連絡がなければ受付番号四〇五で聞きます。",
+      "vi": "Takahashi sẽ liên hệ chậm nhất lúc 5 giờ chiều thứ Sáu. Tôi để lại hai món, đúng không ạ? Nếu vẫn chưa được báo, tôi sẽ hỏi lại bằng mã tiếp nhận 405.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "909cc22b-3344-5fda-97dc-8e58d8fae236",
+        "turn": 4
+      },
+      "source_vi": "Takahashi sẽ liên hệ trước 5 giờ chiều thứ Sáu; tôi để lại hai món đúng không? Nếu chưa được báo, tôi sẽ hỏi bằng mã 405.",
+      "vi_note": "Chậm nhất lúc 5 giờ chiều giữ trọn nghĩa までに. Chiều được nêu ở lượt trước. 受付番号 là mã tiếp nhận."
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜のほうが và 〜より, so hai mẫu",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_のほうが〜より〜_v01.md"
+    },
+    {
+      "heading": "〜なくてもいい, nói một tính năng có thể bỏ qua",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_なくてもいいです_v01.md"
+    },
+    {
+      "heading": "〜てから, kiểm xong rồi mới quyết",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜なら, nói mình sẽ làm gì tùy điều kiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜見込みです và 〜予定です, nghe ngày dự kiến",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N4/N4_予定です_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか, nhờ nhân viên đối chiếu",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md"
+    },
+    {
+      "heading": "〜と, nói thao tác nào làm triệu chứng xuất hiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜わけではないですね, xác nhận lại điều chưa chốt",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに, giữ đến một mốc và báo chậm nhất vào mốc đó",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Hỏi điều kiện trả hàng khi mua trực tiếp tại cửa hàng",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.cht.kokusen.go.jp/ja/faq/000004.html",
+          "title": "なんとなく気に入らないので返品したい",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ của 国民生活センター phân biệt việc chỉ đổi ý vì không thích món mua tại cửa hàng với trường hợp có lỗi hoặc mô tả khi bán không đúng sự thật. Cửa hàng có thể nhận trả do khách đổi ý trong phạm vi điều kiện riêng. Trang khuyên hỏi người bán trước khi mua."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Lời xưng mình ở mở đầu, tổng quan và lưu ý thực tế là giọng nhân vật.",
+    "Đã đối chiếu 30 tình huống và năm nhánh nối với bản V11 đã rà độc lập. Giá, mã, hạn và điều kiện của cửa hàng trong các tình huống là giả định.",
+    "Mục 〜と đối chiếu と（条件） của Japan Foundation tại https://www.kyozai.jpf.go.jp/kyozai/material/BTS00030/ja/render.do, mở ngày 2026-11-29. Hai lượt báo lỗi minh họa quan hệ giữa thao tác và triệu chứng quan sát được.",
+    "Mục 〜まで／〜までに đối chiếu mục までに của Japan Foundation tại https://www.kyozai.jpf.go.jp/kyozai/material/BTS00033/ja/render.do, mở ngày 2026-11-29. Giới hạn công thức vào cụm chỉ mốc thời gian theo các ví dụ đã chọn.",
+    "Ví dụ 表示機能より運転音の静かさを重視したいです dùng trọn lượt V13 để minh họa より khi nêu thứ tự ưu tiên. Ví dụ còn lại trong mục và các mục khác lấy V11."
+  ]
+}

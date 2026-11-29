@@ -28,8 +28,10 @@
 | S-024 | đạt | 0 | 1 | 0 |  |
 | S-025 | đạt | 0 | 1 | 0 |  |
 | S-026 | đạt | 0 | 0 | 1 |  |
+| S-027 | đạt | 0 | 0 | 1 |  |
 | S-028 | đạt | 0 | 1 | 0 |  |
 | S-030 | đạt | 0 | 1 | 0 |  |
+| S-031 | đạt | 0 | 1 | 1 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -56,6 +58,8 @@
 | T-023 | đạt | 0 | 0 | 0 |  |
 | T-024 | đạt | 0 | 2 | 0 |  |
 | T-025 | đạt | 0 | 1 | 0 |  |
+| T-026 | đạt | 0 | 1 | 0 |  |
+| T-027 | đạt | 0 | 1 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -75,7 +79,9 @@
 | H-016 | đạt | 0 | 1 | 0 |  |
 | H-017 | đạt | 0 | 4 | 0 |  |
 | H-018 | đạt | 0 | 1 | 0 |  |
+| H-019 | đạt | 0 | 2 | 0 |  |
 | H-020 | đạt | 0 | 1 | 1 |  |
+| H-021 | đạt | 0 | 1 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
 ## S-001
@@ -238,6 +244,12 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 - **Ghi chú · Tình huống (dòng 276):** Câu trích khớp lượt 2 của tình huống 20 trong V11 hiện hành. Hồ sơ V11 vẫn ghi tình huống này ở trạng thái drafted vì lời cảm ơn được bổ sung sau bản có SHA đã xác nhận.
 
+## S-027
+
+Rà ngày 2026-11-29 · codex-ra-139 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Ghi chú · Tình huống (dòng 241):** Bài giảng trích đúng lượt V11 hiện hành của tình huống 16 và 20. Hồ sơ V11 của hai tình huống vẫn ở drafted vì SHA hiện hành khác SHA đã xác nhận.
+
 ## S-028
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -249,6 +261,13 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 188):** Bản Việt thể hiện thứ tự của 先に nhưng để mờ giới hạn của だけ. Mô tả ngay trên đã nói rõ chỉ sửa tay ở lượt này và giữ nguyên phần eo, nên diễn biến vẫn khớp hội thoại. Gợi ý: Dùng ‘Vậy trước mắt nhờ sửa riêng phần tay áo ạ’ để giữ cả だけ và 先に.
+
+## S-031
+
+Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tổng kết, nhất quán (dòng 254):** S019 là lượt thanh toán riêng có hóa đơn 1.300 yên trong bối cảnh V11. Đặt ngay sau S018 vừa chốt hóa đơn 2.000 yên, câu mô tả thiếu giá trị hóa đơn dễ khiến người học nối hai cảnh và tưởng số tiền thừa bị tính sai. Gợi ý: Mở câu bằng «Ở một lượt thanh toán khác, hóa đơn là 1.300 yên» rồi kể số tiền đưa và tiền thừa.
+- **Ghi chú · Tình huống (dòng 152):** Metadata V11 của các cảnh 3, 5, 11 và 20 vẫn ghi drafted vì hash hiện hành khác reviewed_sha256. Đã kiểm mô tả và câu chọn ở bốn cảnh theo đúng V11 hiện hành.
 
 ## S-049
 
@@ -417,6 +436,18 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - **Nên xem · Tình huống (dòng 297):** Câu hỏi 代金の精算はどうなっていますか kiểm tình trạng thanh toán của cả đơn sau hai lần nhận. Cách dịch “đã được xử lý ra sao” có thể gợi rằng khoản này đã được xử lý, trong khi người học đang hỏi để biết đơn còn phải trả hay không. Gợi ý: Có thể dịch “Còn tiền của đơn này thì hiện thanh toán thế nào ạ?” và tóm tắt trong mô tả rằng bạn hỏi tình trạng thanh toán của đơn.
 
+## T-026
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 75):** Trong ví dụ với なら, 今は注文しません thể hiện quyết định tạm thời không đặt nếu chưa biết ngày nhập. “Hiện tôi chưa đặt” có thể chỉ được hiểu là báo trạng thái chưa có đơn. Câu này lặp ở tình huống 9. Gợi ý: Có thể dịch “Nếu chưa biết ngày hàng về thì lúc này tôi xin khoan đặt” và dùng cùng bản dịch ở cả hai vị trí.
+
+## T-027
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 377):** Trong tình huống 33, câu trả lời về gauge dẫn đến việc đan một miếng nhỏ để đo trước khi bắt đầu đan khăn. Mô tả nói bắt đầu bằng việc đếm mũi rồi mới nhắc sẽ thử ở nhà, nên người mới có thể chưa rõ số mũi được đếm trên miếng đan thử. Gợi ý: Có thể nêu gọn rằng nhân viên hướng dẫn đan một miếng thử rồi đếm số mũi trên bề ngang 10 cm.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -539,12 +570,25 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 85):** Cách giải thích hơi chắc hơn mẫu. 必ずしも〜わけではありません bác cách hiểu rằng điều vừa nói luôn đúng. Ở tình huống 13, Yuki đính chính rằng đổi giáo cụ không nhất thiết do cả nhóm cùng quyết; đến tình huống 14 mới nói rõ ai quyết cuối. Gợi ý: Có thể diễn đạt là người nói muốn để ngỏ khả năng khác, chẳng hạn không phải cứ đổi giáo cụ thì cả nhóm cùng quyết.
 
+## H-019
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 55):** Cụm đã chuẩn bị dễ khiến người học hiểu chỉ hỏi việc đã hoàn tất. 現在 và 準備されていること ở lượt 1 tình huống 11 hướng vào việc ứng viên đang chuẩn bị, gồm cả luyện viết đang tiếp tục. Gợi ý: Dịch Hiện chị đang chuẩn bị những gì để quay lại công việc hỗ trợ khách?
+- **Nên xem · Tình huống (dòng 201):** Cụm vào buổi trao đổi tiếp có thể khiến người học hiểu có thể đợi tới lúc đang họp mới báo. Lượt 3 tình huống 12 lấy buổi tiếp theo làm mốc phải báo, và V11 diễn đạt là báo trước buổi trao đổi tiếp. Gợi ý: Viết sẽ kiểm xem nhóm hiện có thể chuẩn bị gì rồi báo trước buổi trao đổi tiếp.
+
 ## H-020
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Tình huống (dòng 229):** V11 S008 lượt 5 nêu rõ thứ Sáu sẽ quyết có chạy thử hay không. Từ “xem xét” làm mờ mục đích của mốc đã hẹn. Gợi ý: Nêu rõ mốc thứ Sáu dùng để quyết có chạy thử hay không.
 - **Ghi chú · Mẫu ngữ pháp (dòng 67):** Ví dụ minh họa đúng hai nhãn 概算 và 未承認 đã được giảng ở phần cấu trúc và ý nghĩa. Tiêu đề rút gọn khiến scan báo gợi ý.
+
+## H-021
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 103):** Bản dịch chuyển hai câu hỏi lồng 〜か thành hai cụm nêu kết quả mong muốn. Ý chung vẫn rõ nhưng người học khó nhận ra hai điều cần kiểm chính là chỗ đang được minh họa. Gợi ý: Có thể dịch câu đầu thành ‘Ta dùng hai tiêu chí, một là việc hiểu sai phần giải thích có giảm không, hai là có kịp buổi đào tạo không, được chứ?’. Nếu sửa, dùng cùng bản dịch ở tình huống 18 và tổng kết.
 
 ## H-034
 

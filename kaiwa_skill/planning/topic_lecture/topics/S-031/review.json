@@ -1,0 +1,36 @@
+{
+  "code": "S-031",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "codex-ra-142 / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "d36a0bffcdebfc76e42eb5295474f1cc457515e852b608372017a4a3eab70363",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mở đầu và tổng quan với mục tiêu và bốn sự kiện V10. Bài giữ phạm vi nhà hàng căn bản và ghi đúng các chủ đề riêng về kiêng ăn, phàn nàn phức tạp và gọi nhanh ở quán cà phê.",
+    "q2": "Đã so tám mẫu với câu và công dụng trong V11. Ví dụ いただけますか có số đếm chen giữa を và いただけますか đúng như cấu trúc đã giải thích.",
+    "q3": "Đã mở hai hướng dẫn chính thức của JNTO. Hai lưu ý và supports_vi khớp nội dung về máy bán vé ở quán ramen và việc lấy phần riêng ra đĩa nhỏ từ món chung.",
+    "q4": "Đã so cả 20 mô tả và câu chọn với hội thoại V11, gồm bốn mốc nối tiếp V10, vai nói, giờ giới hạn, lời hẹn kiểm tra và điều chưa xác nhận.",
+    "q5": "Đã so tổng kết với các mẫu đã dạy, bản dịch lặp và số món, số tiền, giờ sử dụng bàn. Đã kiểm riêng số tiền thừa ở cảnh 19 theo bối cảnh của cảnh đó."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 5,
+      "severity": "nen_xem",
+      "line": 254,
+      "excerpt": "Nhân viên nhận 2.000 yên và trả lại 700 yên.",
+      "issue_vi": "S019 là lượt thanh toán riêng có hóa đơn 1.300 yên trong bối cảnh V11. Đặt ngay sau S018 vừa chốt hóa đơn 2.000 yên, câu mô tả thiếu giá trị hóa đơn dễ khiến người học nối hai cảnh và tưởng số tiền thừa bị tính sai.",
+      "suggest_vi": "Mở câu bằng «Ở một lượt thanh toán khác, hóa đơn là 1.300 yên» rồi kể số tiền đưa và tiền thừa."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "ghi_chu",
+      "line": 152,
+      "excerpt": "Chọn bàn có giờ trả.",
+      "issue_vi": "Metadata V11 của các cảnh 3, 5, 11 và 20 vẫn ghi drafted vì hash hiện hành khác reviewed_sha256. Đã kiểm mô tả và câu chọn ở bốn cảnh theo đúng V11 hiện hành.",
+      "suggest_vi": ""
+    }
+  ]
+}

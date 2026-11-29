@@ -420,3 +420,35 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 4 `9d0ad561`.
+
+## Mốc lấp slot 5 · 2026-11-29 19:20 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-019 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan giữ đúng sáu sự kiện và tập trung vai tuyển dụng. Không có lưu ý thực tế. Sáu mô tả đúng thời lượng, quyền hoàn tiền, phần việc của ứng viên, tình huống đổi ưu tiên, việc chuyển câu hỏi cho nhân sự và lời báo khi chọn người khác. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- H-021 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan đủ năm sự kiện, phân biệt mục tiêu phản biện và các chủ đề họp, bất đồng kéo dài theo key V10. Không có lưu ý thực tế. Sáu mô tả khớp tình huống, giữ nguyên 120/150, kỳ thống kê, mốc bản in/bản gửi và nội dung buổi đào tạo đầu. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-027 · codex-ra-139 · approved.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện và giới hạn đồ dùng cho nhà. Năm mô tả khớp số đo, chưa xác nhận cắt, điểm giao, phụ kiện và việc chỉ hẹn xem kệ/trao đổi đổi hàng. Hai lưu ý giới hạn theo từng nhà bán và có căn cứ trực tiếp.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan và hai lưu ý vẫn đúng phạm vi. Đọc lại các mô tả mẫu, xác nhận sửa cảnh 17 và 19. Nhờ người rà lưu ý thêm cảnh 1: «rồi hai bên cùng xem» có thể bị đọc là đã xem, còn V11 là lời mời cùng xem.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Đọc tổng quan và hai lưu ý. Đối chiếu các cảnh mẫu, xác nhận cảnh 1 nhân viên đề nghị cùng xem, cảnh 12 người giao nói sẽ dừng, 17 sẽ xem chiều rộng và 19 mới hẹn giờ gọi. Worker rà lại thì của cả 20 mô tả.
+  - Rà độc lập, 0 lech, 0 nen_xem, 1 ghi_chu.
+- S-031 · codex-ra-142 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan đủ chỗ ngồi, gọi, trong bữa và thanh toán/rời quán, tách tình huống kiêng ăn và khiếu nại phức tạp. Năm mô tả giữ đúng ai hỏi/đáp, số người, đơn, món được sửa và độ chắc chắn về ô. Hai lưu ý khác nhau, có căn cứ JNTO và viết mức thường gặp.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+- T-026 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. drafted, 30/30 cảnh, 9 mẫu, 51 cặp, 0 câu Nhật mới và 0 cảnh báo, 9 vi_note. Một lưu ý có nguồn đã mở. Đọc tổng quan, lưu ý và các cảnh 1, 8, 15, 23, 30. Phạm vi tách trả do đổi ý và kiểm món bị lỗi. Cảnh 30 giữ đúng phần đã xem hồ sơ, phần sẽ kiểm và mốc cuối. Lượt rà cần đối chiếu nguồn về điều kiện trả hàng mua trực tiếp.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-027 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. drafted, 36/36 cảnh, 9 nhánh, 8 mẫu, 60 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý đã mở nguồn. Đọc tổng quan, hai lưu ý và các cảnh 1, 10, 19, 27, 36. Cảnh 19 giữ việc mới hỏi giá và phần phải bỏ trước thanh toán. Cảnh 36 giữ bước đếm mũi trước khi quyết định. Ghi phạm vi V11 pilot và nguồn giá/bảo hành.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
