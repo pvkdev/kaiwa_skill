@@ -4,19 +4,19 @@
 
 ## Tổng quan chủ đề
 
-Mạch câu chuyện bắt đầu từ cuộc gọi tìm chỗ khám. Bạn hỏi phòng khám có nhận người đang sốt trong ngày không, làm gì khi hết lịch và đổi giờ thế nào nếu sắp đến muộn. Khi gặp bác sĩ, bạn chuyển sang nói chỗ đau, lúc bắt đầu và cơn đau thay đổi ra sao khi đi lại hay ngồi xuống.
+Mọi chuyện bắt đầu bằng một cuộc gọi tới phòng khám. Bạn hỏi hôm nay mình có được khám không. Nếu họ hết lịch, bạn hỏi giờ gần nhất còn trống. Nếu đã có hẹn mà sắp đến muộn, bạn gọi xin đổi giờ. Mình hay để sẵn giờ hẹn trước mặt lúc gọi, để tới lúc cần nói thì khỏi phải lục tìm. Khi gặp bác sĩ, bạn nói mình đau ở đâu, từ lúc nào và lúc đi lại thì đau ra sao.
 
 Trong buổi khám, bạn hỏi nghĩa của từ lạ, nhắc lại để kiểm tra mình hiểu đúng và hỏi khi nào cần liên hệ nếu chưa đỡ. Sau buổi khám, bạn còn có thể gọi hỏi về tờ dặn, hẹn tái khám, báo tình trạng đã thay đổi thế nào hoặc xác nhận tên nơi bác sĩ giới thiệu.
 
-Với bác sĩ và nhân viên phòng khám, bạn có thể nói bằng đuôi です・ます. Câu ngắn như khi hỏi quầy tiếp nhận hay nhắc lại mốc tối qua đã đủ lịch sự. Học xong, bạn có thể tự nói những điều cơ bản về tình trạng của mình và hỏi người phụ trách xem bước tiếp theo là gì. Phạm vi ở đây là khám ngoại trú cơ bản. Khám răng, trao đổi khi có nhiều phương án điều trị và gọi cấp cứu nằm ở các chủ đề riêng.
+Nói với bác sĩ hay nhân viên phòng khám, bạn dùng đuôi です・ます là đủ lịch sự. Câu ngắn cũng được. Học xong chủ đề này, bạn có thể tự kể mình thấy thế nào, xin giải thích và hỏi bước tiếp theo trong một buổi khám thông thường. Khám răng, bàn các phương án điều trị và gọi cấp cứu nằm ở các chủ đề riêng.
 
 ## Mẫu ngữ pháp cần nắm
 
-Bạn có thể học theo những câu mình cần dùng ngay ở mỗi bước, từ nêu triệu chứng lúc gọi đến hỏi lại lời dặn trước khi ra về.
+Lúc gọi hỏi lịch, bạn có thể nói mình bị sốt từ khi nào trước rồi mới hỏi hôm nay có khám được không.
 
 ### 〜から và 〜が痛いです để nói lúc bắt đầu và chỗ đau
 
-**Cấu trúc:** Mốc thời gian ＋ から. Bộ phận cơ thể ＋ が痛いです. Khi muốn chỉ rõ hơn, ghép bộ phận ＋ の ＋ vị trí, như お腹の右側.
+**Cấu trúc:** Mốc thời gian ＋ から. Chỗ đau ＋ が痛いです. Khi muốn chỉ rõ một vùng, dùng の để bổ nghĩa cho vị trí. Trong お腹の右側, 右側 là bên phải, còn お腹 cho biết đó là bên phải của bụng.
 
 **Ý nghĩa:** から đặt ngay sau mốc bắt đầu. が đứng sau chỗ đau với 痛い, hoặc sau triệu chứng với ある, như 熱がある nghĩa là bị sốt.
 
@@ -32,7 +32,7 @@ Bạn có thể học theo những câu mình cần dùng ngay ở mỗi bước
 
 ### 〜てもらえますか để nhờ người khác làm giúp
 
-**Cấu trúc:** Động từ thể て ＋ もらえますか. Chẳng hạn, 診る là khám bệnh, đổi sang thể て thành 診て.
+**Cấu trúc:** Động từ thể て ＋ もらえますか. Nếu cần nói rõ ai làm giúp, đặt に sau người đó. Khi gọi phòng khám, cả hai bên đã hiểu ai sẽ khám nên câu dưới lược phần này. 診る là khám bệnh, chia sang thể て thành 診て.
 
 **Ý nghĩa:** Hỏi lịch sự xem người kia có thể làm việc đó cho mình được không.
 
@@ -40,13 +40,13 @@ Bạn có thể học theo những câu mình cần dùng ngay ở mỗi bước
 
 ##### 昨日から熱があります。今日はそちらで診てもらえますか。
 
-###### → Từ hôm qua tôi bị sốt. Hôm nay phòng khám có tiếp nhận trường hợp như tôi không ạ?
+###### → Từ hôm qua tôi bị sốt. Hôm nay bên mình có thể khám giúp tôi được không ạ?
 
 ### 〜と để kể lúc nào triệu chứng xuất hiện
 
-**Cấu trúc:** Động từ thể từ điển ＋ と ＋ điều bạn thấy xảy ra sau đó.
+**Cấu trúc:** Trong các câu dưới, dùng động từ thể từ điển ＋ と. Với điều kiện phủ định, dùng thể ない ＋ と. Tính từ đuôi い giữ い trước と. Danh từ và tính từ đuôi な nối bằng だと.
 
-**Ý nghĩa:** Cứ làm việc ở vế trước thì lại thấy điều ở vế sau.
+**Ý nghĩa:** Khi có điều ở vế trước, điều ở vế sau thường xảy ra theo. Bạn dùng mẫu này để tả điều mình quan sát được, như đau khi đi lại.
 
 **Dùng khi nào:** Khi kể với bác sĩ chuyện gì xảy ra lúc đi, ngồi xuống hay ăn. Nếu không biết tên triệu chứng, bạn vẫn có thể kể cảm giác của mình. 吐きそう là thấy như sắp nôn.
 
@@ -76,7 +76,9 @@ Bạn có thể học theo những câu mình cần dùng ngay ở mỗi bước
 
 ### 〜たら và 〜ばいいですか để hỏi bước tiếp theo
 
-**Cấu trúc:** Động từ thể た ＋ ら, chẳng hạn 続いたら. Với động từ phủ định, đổi đuôi ない thành なかったら. Ở vế hỏi, dùng từ để hỏi ＋ động từ thể ば ＋ いいですか. 連絡する thành 連絡すれば.
+**Cấu trúc:** Động từ thể た ＋ ら, như 続いたら. Với động từ phủ định, đổi ない thành なかったら. Tính từ đuôi い đổi い thành かったら, còn danh từ và tính từ đuôi な nối bằng だったら.
+
+Để hỏi mình nên làm gì hoặc làm lúc nào, dùng từ để hỏi ＋ động từ thể ば ＋ いいですか. Các câu dưới dùng 連絡すれば và 電話すれば, đều đổi từ động từ có đuôi する.
 
 **Ý nghĩa:** 〜たら nêu chuyện có thể xảy ra. 〜ばいいですか hỏi mình nên làm gì hay làm vào lúc nào khi chuyện đó xảy ra.
 
@@ -104,7 +106,7 @@ Bạn có thể học theo những câu mình cần dùng ngay ở mỗi bước
 
 ### 〜んですね để nhắc lại điều vừa hiểu
 
-**Cấu trúc:** Động từ thể thường ＋ んですね. Chẳng hạn, 聞く thành 聞くんですね.
+**Cấu trúc:** Động từ và tính từ đuôi い ở thể thường ＋ んですね. Chẳng hạn, 聞く thành 聞くんですね. Ở dạng khẳng định hiện tại, danh từ và tính từ đuôi な dùng なんですね.
 
 **Ý nghĩa:** Nhắc lại cho người kia nghe mình hiểu thế nào, để họ có thể xác nhận hoặc sửa lại.
 
@@ -128,9 +130,9 @@ Bạn có thể học theo những câu mình cần dùng ngay ở mỗi bước
 
 ## Lưu ý thực tế
 
-**Khi cần tìm một nơi khác đang khám.** Ở Nhật, bạn có thể dùng 医療情報ネット（ナビイ） của Bộ Y tế, Lao động và Phúc lợi để tìm cơ sở đang khám theo khu vực. Khi đã tìm được một nơi, bạn có thể gọi, nói triệu chứng và hỏi hôm đó họ có tiếp nhận và còn giờ hẹn không, giống cuộc gọi ở đầu chủ đề.
+**Tìm cơ sở đang khám.** Ở Nhật, bạn có thể tra trên 医療情報ネット（ナビイ） của Bộ Y tế, Lao động và Phúc lợi. Mục 現在診療中の医療機関 cho phép tìm cơ sở đang khám gần vị trí bạn chọn, chẳng hạn theo địa chỉ hoặc theo vị trí hiện tại.
 
-**Khi nghe bác sĩ dặn về cấp cứu.** Trong cảnh hỏi khi nào cần liên hệ lại, bác sĩ dặn gọi phòng khám trong giờ khám nếu ngày mai vẫn đau như hôm nay. Bác sĩ còn dặn riêng về cơn đau bụng dữ dội đột ngột. Với dấu hiệu này ở người lớn, hướng dẫn của Cơ quan Phòng cháy và Quản lý thiên tai Nhật Bản khuyến cáo gọi 119 để xin xe cấp cứu.
+**Số gọi xe cấp cứu.** Hướng dẫn của Cơ quan Phòng cháy và Quản lý thiên tai Nhật Bản xếp đau bụng dữ dội đột ngột ở người lớn vào các dấu hiệu cần gọi xe cấp cứu. Ở Nhật, số gọi xe cấp cứu là 119.
 
 ## Các tình huống có thể gặp
 
@@ -138,11 +140,11 @@ Có 16 tình huống theo trình tự từ lúc gọi hỏi lịch đến lúc t
 
 ### Tìm chỗ khám và hẹn giờ
 
-**1. Hỏi hôm nay có nhận người đang sốt không.** Bạn gọi phòng khám vì sốt từ hôm qua và muốn biết hôm nay có được khám không. Nhân viên nói phòng khám có khám cho người bị sốt rồi kiểm tra giờ trống.
+**1. Gọi hỏi hôm nay có được khám không.** Bạn gọi phòng khám vì sốt từ hôm qua và muốn biết hôm nay có được khám không. Nhân viên nói phòng khám có khám cho người bị sốt và sẽ kiểm tra giờ trống.
 
 ##### 昨日から熱があります。今日はそちらで診てもらえますか。
 
-###### → Từ hôm qua tôi bị sốt. Hôm nay phòng khám có tiếp nhận trường hợp như tôi không ạ?
+###### → Từ hôm qua tôi bị sốt. Hôm nay bên mình có thể khám giúp tôi được không ạ?
 
 **2. Hết lịch hôm nay, hỏi còn cách nào.** Nối tiếp tình huống 1. Hôm nay đã kín lịch, bạn hỏi giờ sớm nhất còn trống và hỏi xem có thể tìm chỗ nào khám trong ngày không. Nhân viên chỉ cách tìm nơi đang mở và báo còn lịch lúc 10 giờ sáng mai. Bạn chọn giờ đó.
 
@@ -150,13 +152,13 @@ Có 16 tình huống theo trình tự từ lúc gọi hỏi lịch đến lúc t
 
 ###### → Sớm nhất thì khi nào còn lịch ạ? Tôi có thể tìm nơi khám được trong hôm nay không?
 
-**3. Tới nơi và tìm quầy tiếp nhận.** Bạn đến sớm trước giờ hẹn nhưng chưa biết báo tên ở đâu. Bạn hỏi quầy tiếp nhận khám và được chỉ sang bên phải cửa vào.
+**3. Tới nơi và tìm quầy tiếp nhận.** Bạn đến sớm trước giờ hẹn và hỏi quầy tiếp nhận khám ở đâu. Nhân viên chỉ sang bên phải cửa vào.
 
 ##### 診察の受付はどこですか。
 
 ###### → Quầy tiếp nhận khám bệnh ở đâu ạ?
 
-**4. Sắp trễ hẹn, gọi xin đổi giờ.** Nối tiếp tình huống 1. Lần này bạn đã được hẹn lúc 3 giờ chiều nhưng đang trên đường và có lẽ sẽ không kịp. Bạn nói tên và giờ đã đặt để nhân viên tìm lịch. Họ báo còn chỗ lúc 4 giờ chiều và xác nhận đã đổi sau khi bạn đồng ý.
+**4. Sắp trễ hẹn, gọi xin đổi giờ.** Nối tiếp tình huống 1. Lần này bạn có hẹn lúc 3 giờ chiều và thấy có lẽ sẽ không đến kịp. Bạn gọi báo tên, nhắc giờ đã hẹn rồi xin đổi. Nhân viên báo còn chỗ lúc 4 giờ chiều và xác nhận đã đổi sau khi bạn đồng ý.
 
 ##### 午後三時に予約したリンです。間に合いそうにないのですが、時間を変えられますか。
 
@@ -196,7 +198,7 @@ Có 16 tình huống theo trình tự từ lúc gọi hỏi lịch đến lúc t
 
 ###### → Xin lỗi bác sĩ, “kiểm tra” ở đây là làm gì ạ? Bác sĩ giải thích bằng từ dễ hiểu giúp tôi.
 
-**10. Hỏi khi nào cần liên hệ nếu vẫn đau.** Bác sĩ vừa khám xong, bạn hỏi nếu ngày mai đau bụng vẫn chưa đỡ thì nên liên hệ lúc nào. Với trường hợp trong buổi khám này, bác sĩ dặn gọi phòng khám trong giờ khám nếu cơn đau vẫn như hôm nay và dặn gọi xe cấp cứu nếu đột ngột đau dữ dội.
+**10. Hỏi khi nào cần liên hệ nếu vẫn đau.** Bác sĩ vừa khám xong, bạn hỏi nếu ngày mai đau bụng vẫn chưa đỡ thì nên liên hệ lúc nào. Bác sĩ dặn riêng cho lần khám này là nếu ngày mai vẫn đau như hôm nay thì gọi đến phòng khám trong giờ khám. Nếu đột ngột đau dữ dội, bác sĩ dặn gọi xe cấp cứu.
 
 ##### 明日もお腹の痛みがよくならなかったら、いつ連絡すればいいですか。
 
@@ -206,7 +208,7 @@ Có 16 tình huống theo trình tự từ lúc gọi hỏi lịch đến lúc t
 
 ###### → Nếu ngày mai vẫn đau như hôm nay, chị gọi phòng khám trong giờ khám. Nếu đột ngột đau dữ dội, chị gọi xe cấp cứu nhé.
 
-**11. Xin gọi đặt lịch tái khám sau.** Nối tiếp tình huống 10. Sau khi đã hỏi về cơn đau, bạn được hỏi ngày tái khám. Chưa biết ngày nào rảnh, bạn xin gọi đặt lịch sau. Bác sĩ chỉ cho bạn số đặt hẹn trên thẻ khám.
+**11. Xin gọi đặt lịch tái khám sau.** Nối tiếp tình huống 10. Bạn chưa chọn được ngày tái khám nên xin gọi đặt lịch sau. Bác sĩ đồng ý và dặn khi chọn được ngày thì gọi số đặt hẹn trên thẻ khám.
 
 ##### 次に来る日は、まだ決められません。後で予約の電話をしてもいいですか。
 
@@ -226,7 +228,7 @@ Có 16 tình huống theo trình tự từ lúc gọi hỏi lịch đến lúc t
 
 ###### → Tờ dặn sau khám ghi “liên hệ lại”. Tôi cần gọi khi nào ạ?
 
-**14. Hỏi mấy giờ phòng khám sẽ gọi lại.** Nối tiếp tình huống 13. Nhân viên cần hỏi bác sĩ, nên bạn hỏi khoảng mấy giờ sẽ có hồi âm. Họ nói sẽ gọi vào chính số này chậm nhất 5 giờ chiều nay. Nghe までに thì bạn biết đó là hạn chót họ báo.
+**14. Hỏi mấy giờ phòng khám sẽ gọi lại.** Nối tiếp tình huống 13. Nhân viên nói sẽ hỏi bác sĩ, nên bạn hỏi khoảng mấy giờ sẽ có hồi âm. Họ hẹn gọi vào chính số này. Cụm 午後五時までに trong lời hẹn nghĩa là chậm nhất 5 giờ chiều nay.
 
 ##### 何時ごろ連絡をいただけますか。
 
@@ -236,7 +238,7 @@ Có 16 tình huống theo trình tự từ lúc gọi hỏi lịch đến lúc t
 
 ###### → Tôi sẽ gọi cho chị vào số này chậm nhất 5 giờ chiều nay ạ.
 
-**15. Tái khám và nói mình đã đỡ thế nào.** Nối tiếp tình huống 13. Sau cuộc gọi về tờ dặn, phòng khám đã hẹn bạn quay lại. Khi tới, bạn báo với nhân viên là lúc đi lại đã bớt đau so với lần trước. Nhân viên nói sẽ chuyển lời cho bác sĩ.
+**15. Tái khám và nói mình đã đỡ thế nào.** Nối tiếp tình huống 13. Khi quay lại khám, bạn nhắc lần trước mình đến vì đau bụng. Bạn báo giờ đã đỡ đau hơn khi đi lại. Nhân viên nói sẽ chuyển lời cho bác sĩ.
 
 ##### 前にお腹が痛くて来ました。今は、歩くときの痛みが前より弱くなりました。
 
@@ -262,7 +264,7 @@ Mấy câu nên nói được thật trôi.
 
 ##### 昨日から熱があります。今日はそちらで診てもらえますか。
 
-###### → Từ hôm qua tôi bị sốt. Hôm nay phòng khám có tiếp nhận trường hợp như tôi không ạ?
+###### → Từ hôm qua tôi bị sốt. Hôm nay bên mình có thể khám giúp tôi được không ạ?
 
 ##### 昨日の夜から、お腹の右側が痛いです。
 

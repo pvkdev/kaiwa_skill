@@ -1,10 +1,10 @@
 # Tàu điện & xe buýt
 
-Mới sang Nhật, lần đầu đứng trước bản đồ tàu ở một ga lớn là mình hoa mắt. Mấy chục tuyến chồng lên nhau, biển chỉ hướng ghi tên những ga mình chưa nghe bao giờ, còn người xung quanh thì đi nhanh như chạy. Phải mất một thời gian mình mới chịu làm cái việc đơn giản nhất: biển không đủ thì hỏi. Nhân viên ga và tài xế xe buýt ở Nhật nghe mấy câu kiểu "tàu này có tới ga đó không" mỗi ngày, bạn chỉ cần hỏi đúng chữ và nghe ra mấy từ khóa trong câu trả lời.
+Mới sang Nhật, đứng trước bản đồ tàu ở một ga lớn là mình hoa mắt. Tuyến tàu chồng lên nhau, biển chỉ hướng ghi tên những ga mình chưa nghe bao giờ, còn người xung quanh thì đi nhanh như chạy. Sau vài lần lúng túng, mình quen hỏi ngay khi chưa chắc. Một câu hỏi ngắn về ga mình cần đến là đủ để nhân viên chỉ tiếp.
 
 ## Tổng quan chủ đề
 
-Chủ đề này lo phần đi lại hằng ngày bằng tàu điện và xe buýt, ở mức đủ để bạn tự đi một mình. Có ba phần:
+Chủ đề này giúp bạn tự đi tàu điện và xe buýt trong những chuyến hằng ngày.
 
 - Chọn tàu và đổi tuyến: hỏi tàu có tới ga mình cần không, đổi ở ga nào, ra sân ga nào, và sửa lại khi lỡ đứng nhầm chiều.
 - Đi xe buýt: hỏi xe có dừng ở bến mình cần không, lên cửa nào, trả tiền lúc nào, đổi xe ở đâu, và xử lý khi đi quá bến.
@@ -16,15 +16,15 @@ Học xong chủ đề, bạn hỏi được những câu cơ bản nhất để
 
 ## Mẫu ngữ pháp cần nắm
 
-Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất lại là trợ từ: chỉ một chữ に hay で đặt sai chỗ là người nghe phải đoán bạn muốn hỏi gì.
+Mấy trợ từ như に và で giúp bạn phân biệt nơi tàu dừng với nơi mình cần xuống. Bạn cũng sẽ gặp những đuôi câu ngắn để nghe chỉ dẫn và hỏi lại.
 
 ### に và へ: nơi tàu xe đi tới
 
 **Cấu trúc:** Nơi chốn ＋ に／へ ＋ 行きます · Nơi chốn ＋ に ＋ 止まります
 
-**Ý nghĩa:** に và へ chỉ điểm mà chuyển động hướng tới. Với tàu xe, bạn dùng nó để hỏi tàu có đi tới, xe có dừng ở ga hay bến đó không.
+**Ý nghĩa:** Với 行きます, に nêu nơi đến và へ nhấn hướng đi. Trong câu hỏi với 止まります, に đánh dấu ga hay bến nơi tàu xe dừng.
 
-**Dùng khi nào:** Đây là câu đầu tiên khi bạn chưa chắc chuyến trước mặt có đúng không. Với 行きます, dùng に hay へ đều được. Với 止まります (dừng) thì dùng に.
+**Dùng khi nào:** Khi chưa chắc chuyến trước mặt có đi đúng hướng, bạn có thể hỏi bằng に行きますか hoặc へ行きますか. Để hỏi xe có dừng ở bến mình cần, bạn dùng に止まりますか như ví dụ dưới đây.
 
 ##### すみません、この電車は桜駅に行きますか。
 
@@ -40,7 +40,7 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 **Ý nghĩa:** で chỉ chỗ một hành động diễn ra: đổi tàu ở đâu, xuống ở đâu, chờ ở đâu.
 
-**Dùng khi nào:** Hỏi và nghe chỗ đổi tàu, chỗ xuống xe. Người Việt hay lẫn で với に vì cả hai đều dịch là "ở". Cách nhớ: tàu dừng ở ga nào thì に, vì đó là điểm tàu đi tới; còn bạn làm gì ở ga đó (đổi tàu, xuống, chờ) thì で.
+**Dùng khi nào:** Hỏi và nghe chỗ đổi tàu, chỗ xuống xe. Cả に lẫn で có thể dịch là "ở" trong chủ đề này. Khi học hai kiểu câu, hãy nhớ に止まります hỏi điểm tàu dừng, còn で降ります nói chỗ bạn xuống.
 
 ##### どこで乗り換えますか。
 
@@ -50,17 +50,17 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 ###### → Chị xuống ở ga Aoba.
 
-### まで: điểm cuối
+### まで: đến một mốc
 
 **Cấu trúc:** Nơi chốn ＋ まで
 
-**Ý nghĩa:** "Đến", chỉ điểm cuối của chuyến đi.
+**Ý nghĩa:** Trong câu nói về đường đi, まで đánh dấu nơi kết thúc đoạn đường đang nói tới.
 
-**Dùng khi nào:** Chủ yếu là để nghe. Nhân viên hay tài xế trả lời bằng まで nghĩa là tàu xe chỉ chạy tới đó, muốn đi xa hơn thì phải đổi.
+**Dùng khi nào:** Dùng khi hỏi mình có đi được tới đâu và khi nghe người kia trả lời. Trong câu đầu bên dưới, 病院前まで là bến bạn muốn tới. Tài xế đáp いいえ rồi giới hạn chuyến xe này ở bến Công viên Trung tâm bằng cả cụm 中央公園までです. Sau đó tài xế mới chỉ chỗ đổi xe.
 
-##### 青葉駅まで行きます。
+##### すみません、このバスで病院前まで行けますか。
 
-###### → Tàu đi đến ga Aoba.
+###### → Xin lỗi, đi xe này có tới bến Bệnh viện không ạ?
 
 ##### いいえ。このバスは中央公園までです。
 
@@ -88,15 +88,15 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 **Ý nghĩa:** ね ở cuối câu giống "đúng không ạ", mời người kia xác nhận điều bạn vừa nhắc lại.
 
-**Dùng khi nào:** Sau mỗi chỉ dẫn quan trọng như số sân ga, tên ga đổi, thứ tự bến. Nghe sai thì nhân viên sửa ngay, đỡ cho bạn đi nhầm cả một chuyến.
+**Dùng khi nào:** Khi cần chắc số sân ga, tên ga đổi hay thứ tự bến, bạn có thể nhắc lại bằng ですね để nhân viên hoặc tài xế xác nhận.
 
 ##### 向かいの２番線ですね。
 
-###### → Sân ga số 2 phía đối diện ạ.
+###### → Sân ga số 2 phía đối diện, đúng không ạ?
 
 ##### 三つ目ですね。ありがとうございます。
 
-###### → Bến thứ ba ạ. Cảm ơn anh.
+###### → Bến thứ ba, đúng không ạ? Cảm ơn anh.
 
 ### 〜てください: nghe chỉ dẫn
 
@@ -116,7 +116,7 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 ### Thể khả năng: 行けますか, 降りられますか
 
-**Cấu trúc:** Động từ nhóm 1 đổi âm cuối sang hàng え rồi thêm る (行く → 行ける, 通る → 通れる). Động từ nhóm 2 bỏ る thêm られる (降りる → 降りられる).
+**Cấu trúc:** Động từ nhóm 1 đổi âm cuối sang hàng え rồi thêm る (行く → 行ける, 通る → 通れる). Động từ nhóm 2 bỏ る rồi thêm られる (降りる → 降りられる). Hai động từ nhóm 3 đổi thành できる (từ する) và 来られる (từ 来る).
 
 **Ý nghĩa:** "Có thể … được".
 
@@ -132,7 +132,7 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 ### 〜ばいいですか: hỏi nên làm sao
 
-**Cấu trúc:** Động từ thể ば ＋ いいですか
+**Cấu trúc:** Động từ thể ば ＋ いいですか. Nhóm 1 đổi âm cuối sang hàng え rồi thêm ば (待つ → 待てば, 行く → 行けば). Nhóm 2 đổi る thành れば. Nhóm 3 có すれば và 来れば.
 
 **Ý nghĩa:** "Nên … thì được ạ?"
 
@@ -148,11 +148,11 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 ### 〜んです: nói lý do trước khi nhờ
 
-**Cấu trúc:** Thể thường ＋ んです. Danh từ và tính từ đuôi な thì thêm な trước んです.
+**Cấu trúc:** Động từ và tính từ đuôi い ở thể thường ＋ んです. Danh từ và tính từ đuôi な ở hiện tại khẳng định ＋ なんです.
 
 **Ý nghĩa:** Giải thích hoàn cảnh để người nghe hiểu vì sao bạn hỏi hay nhờ.
 
-**Dùng khi nào:** Khi cần nhân viên giúp, nói lý do trước rồi mới hỏi. Nghe lý do, người ta biết ngay bạn cần gì và chủ động chỉ cho bạn.
+**Dùng khi nào:** Khi cần nhân viên chỉ một lối đi phù hợp, bạn có thể nói lý do trước rồi hỏi. Trong câu bên dưới, bạn cho nhân viên biết mẹ mình đi cầu thang khó khăn.
 
 ##### すみません、母は階段がつらいんです。
 
@@ -160,7 +160,7 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 ### Nói thân mật với bạn bè
 
-**Cấu trúc:** Bỏ です・ます, dùng thể thường, thêm よ hoặc ね ở cuối câu.
+**Cấu trúc:** Dùng động từ ở thể thường, chẳng hạn 降りる. Có thể thêm よ hoặc ね ở cuối câu.
 
 **Ý nghĩa:** Cùng nội dung, nhưng ở giọng bạn bè.
 
@@ -176,33 +176,31 @@ Chủ đề này gần như chỉ dùng mẫu N5, N4. Thứ quan trọng nhất 
 
 ## Lưu ý thực tế
 
-**Biển ở sân ga.** Biển thường ghi tên tuyến, hướng đi (tên một ga lớn hoặc ga cuối) và số sân ga. Tên hướng hay là ga bạn chưa nghe bao giờ, nên đứng trước biển mà vẫn chưa chắc thì hỏi nhân viên trước khi lên tàu.
+**Biển chỉ sân ga.** Ở Tokyo Metro, biển chỉ sân ga ghi tuyến, hướng đi và số sân ga. Biển có thể dùng tên các ga chính để chỉ hướng. Mình thường nhìn cả số sân ga lẫn tên ga trên biển. Tên ga mình cần xuống không hiện trên biển thì mình hỏi lại trước khi lên.
 
-**Lên cửa nào, trả tiền lúc nào: tùy nơi.** Ví dụ xe buýt Toei trong 23 quận của Tokyo lên cửa trước, trả tiền lúc lên, xuống cửa sau. Nhưng xe Toei ở vùng Tama thì lên cửa sau, trả tiền lúc xuống. Thành phố khác, hãng khác lại có cách riêng. Không chắc thì hỏi tài xế trước khi lên.
+**Cửa lên và lúc trả tiền.** Đi xe buýt Toei trong 23 quận của Tokyo, bạn lên cửa trước và trả tiền lúc lên. Ở vùng Tama, bạn lên cửa giữa và trả tiền lúc xuống. Khi chưa quen tuyến, bạn có thể hỏi tài xế trước khi lên.
 
-**Muốn xuống thì bấm nút.** Trên xe buýt, khi loa báo tên bến tiếp theo mà đó là bến bạn cần xuống, bạn bấm nút báo xuống.
+**Nút báo xuống xe.** Trên xe buýt Toei, khi loa hoặc màn hình báo bến bạn muốn xuống, bạn bấm nút để báo cho tài xế.
 
-**Nhân viên ga có thể hỗ trợ.** Đi cùng người khó leo cầu thang hay dùng xe lăn, bạn có thể nhờ nhân viên ga chỉ lối thang máy, và họ có thể liên lạc với ga bạn sẽ đổi tàu. Cách hỗ trợ và thời gian chờ tùy từng ga, từng lúc, nên báo sớm.
-
-**Vé không qua cổng.** Đưa vé cho nhân viên ở cổng có người trực hoặc ở quầy để họ kiểm tra và hướng dẫn.
+**Nhờ hỗ trợ khi đi xe lăn.** Ở JR East, bạn có thể báo nhân viên ga nếu cần người dẫn ra sân ga hoặc giúp lên xuống tàu. Khi cần hỗ trợ cả lúc lên lẫn lúc xuống, nhân viên ga đi có thể liên hệ với ga xuống. Việc sắp xếp có thể mất thời gian, nên hãng khuyên đến ga sớm.
 
 ## Các tình huống có thể gặp
 
-Có 15 tình huống, chia theo nơi bạn đang đứng: trên sân ga, ở bến xe buýt, và lúc cần nhân viên giúp. Tên ga, tên bến trong các tình huống là tên đặt ra để luyện nói, không phải tuyến thật.
+Có 15 tình huống. Bạn bắt đầu bằng việc tìm đúng tàu rồi chuyển sang đi xe buýt, cuối cùng là nhờ nhân viên giúp ở ga. Tên ga và bến trong các tình huống được đặt ra để luyện nói.
 
 ### Chọn tàu và đổi tuyến
 
-**1. Hỏi tàu này có tới ga cần không.** Bạn đứng ở sân ga, muốn tới ga Sakura nhưng chưa biết tàu đang đỗ có tới đó không. Nhân viên nói tàu này chỉ chạy tới ga Aoba, bạn lên tàu này rồi đổi ở Aoba. Bạn nhắc lại cho chắc trước khi lên.
+**1. Hỏi tàu này có tới ga cần không.** Bạn đứng ở sân ga, muốn tới ga Sakura nhưng chưa biết tàu đang đỗ có tới đó không. Nhân viên nói tàu này không đến Sakura và dặn bạn đi tàu này đến Aoba rồi đổi. Bạn nhắc lại cho chắc trước khi lên.
 
 ##### すみません、この電車は桜駅に行きますか。
 
 ###### → Xin lỗi, tàu này có đến ga Sakura không ạ?
 
-##### この電車で青葉駅までですね。
+##### いいえ、桜駅には行きません。青葉駅まで行きます。
 
-###### → Tàu này đến ga Aoba, đúng không ạ?
+###### → Không, tàu này không đến ga Sakura. Tàu đi đến ga Aoba.
 
-**2. Hỏi phải đổi tàu ở ga nào.** Bạn biết phải đổi tàu mới tới được Sakura, nhưng chưa biết đổi ở đâu. Nhân viên nói ga Aoba, bạn hỏi lại tên ga rồi nói là sẽ xuống ở đó.
+**2. Hỏi phải đổi tàu ở ga nào.** Bạn nghe nói phải đổi tàu mới tới được Sakura, nhưng chưa biết đổi ở đâu. Nhân viên nói ga Aoba, bạn hỏi lại tên ga rồi nói là sẽ xuống ở đó.
 
 ##### すみません、桜駅へ行きたいです。どこで乗り換えますか。
 
@@ -238,23 +236,23 @@ Có 15 tình huống, chia theo nơi bạn đang đứng: trên sân ga, ở b�
 
 **6. Hỏi xe có dừng ở bến cần đến không.** Trước khi lên, bạn hỏi tài xế xe có dừng ở bến Thư viện không, rồi hỏi từ đây là bến thứ mấy để biết lúc nào phải chuẩn bị xuống.
 
-##### すみません、このバスは図書館前に止まりますか。
-
-###### → Xin lỗi, xe này có dừng ở bến Thư viện không ạ?
-
 ##### ここからいくつ目ですか。
 
 ###### → Từ đây là bến thứ mấy ạ?
 
-**7. Hỏi lên cửa nào và trả tiền lúc nào.** Bạn sắp lên một xe buýt trong nội thành Tokyo. Bạn hỏi tài xế nên lên cửa nào, trả tiền lúc nào. Tài xế bảo lên cửa trước và trả lúc lên.
+##### ここから三つ目です。
 
-##### すみません、どこから乗りますか。
+###### → Từ đây là bến thứ ba.
 
-###### → Xin lỗi, tôi lên xe từ cửa nào ạ?
+**7. Hỏi lên cửa nào và trả tiền lúc nào.** Bạn sắp lên một xe buýt Toei trong 23 quận của Tokyo. Bạn hỏi tài xế nên lên cửa nào, trả tiền lúc nào. Tài xế bảo lên cửa trước và trả lúc lên.
 
 ##### お金はいつ払いますか。
 
 ###### → Tôi trả tiền lúc nào ạ?
+
+##### 乗るときに払ってください。
+
+###### → Chị trả lúc lên xe.
 
 **8. Xe không đi thẳng, hỏi chỗ đổi xe.** Bạn muốn tới bến Bệnh viện, nhưng xe trước mặt chỉ chạy tới bến Công viên Trung tâm. Bạn hỏi đổi xe ở đâu. Tài xế dặn xuống ở Công viên Trung tâm rồi lên xe đi bến Bệnh viện, xuống rồi nhớ xem chỗ đón xe tiếp theo.
 
@@ -262,29 +260,29 @@ Có 15 tình huống, chia theo nơi bạn đang đứng: trên sân ga, ở b�
 
 ###### → Xin lỗi, đi xe này có tới bến Bệnh viện không ạ?
 
-##### 中央公園で降りるんですね。
+##### いいえ。このバスは中央公園までです。
 
-###### → Vậy tôi xuống ở bến Công viên Trung tâm ạ?
+###### → Không. Xe này chỉ đến bến Công viên Trung tâm.
 
-**9. Lỡ bến, hỏi chỗ xuống tiếp theo.** Lúc xe dừng, bạn nhận ra hình như đã qua bến Thư viện. Bạn hỏi tài xế, biết là xe vừa đi qua, rồi hỏi bến tiếp theo nào có thể xuống.
-
-##### すみません、図書館前を過ぎましたか。
-
-###### → Xin lỗi, xe đã qua bến Thư viện chưa ạ?
+**9. Lỡ bến, hỏi chỗ xuống tiếp theo.** Khi xe tạm dừng, bạn hỏi xem có phải đã qua bến Thư viện rồi không. Tài xế xác nhận và cho biết bạn có thể xuống ở bến Hội trường Thành phố. Bạn nhắc lại tên bến rồi nói sẽ bấm nút báo xuống.
 
 ##### 次はどこで降りられますか。
 
 ###### → Tôi có thể xuống ở bến nào tiếp theo ạ?
 
-**10. Báo người đang đợi là mình sẽ tới muộn.** Nối tiếp tình huống 9. Bạn gọi cho người bạn đang đợi ở thư viện: báo mình đã đi quá bến, sẽ xuống ở bến Hội trường Thành phố, tới muộn một chút, xuống xe rồi gọi lại. Chưa biết muộn bao lâu thì đừng hứa giờ.
+##### 次の市民会館前で降りられます。
 
-##### もしもし、図書館前を過ぎたよ。
+###### → Chị có thể xuống ở bến Hội trường Thành phố tiếp theo.
 
-###### → A lô, tớ đi quá bến Thư viện rồi.
+**10. Báo người đang đợi là mình sẽ tới muộn.** Nối tiếp tình huống 9. Bạn gọi báo đã đi quá bến và sẽ xuống ở bến Hội trường Thành phố, nên sẽ đến muộn một chút. Người bạn nói sẽ đợi trước thư viện. Bạn hẹn xuống xe rồi liên lạc lại.
 
-##### うん。降りたら、また連絡するね。
+##### 次の市民会館前で降りるよ。少し遅れる。
 
-###### → Ừ. Xuống xe rồi tớ liên lạc lại nhé.
+###### → Tớ sẽ xuống ở bến Hội trường Thành phố tiếp theo. Tớ sẽ đến muộn một chút.
+
+##### わかった。図書館の前で待ってるね。
+
+###### → Ừ, tớ đợi trước thư viện nhé.
 
 ### Nhờ nhân viên ga giúp
 
@@ -294,25 +292,25 @@ Có 15 tình huống, chia theo nơi bạn đang đứng: trên sân ga, ở b�
 
 ###### → Xin lỗi, tôi có nhiều hành lý. Thang máy ở phía nào ạ?
 
-**12. Đi cùng người khó leo cầu thang.** Bạn đi cùng mẹ, mẹ đi cầu thang rất vất vả. Bạn nói lý do trước, rồi chỉ vào lối gần đó hỏi có đi được không. Nhân viên chỉ đi thẳng, tới cuối hành lang thì rẽ trái. Bạn nhắc lại hướng.
+**12. Đi cùng người khó leo cầu thang.** Bạn nói mẹ đi cầu thang khó và nhân viên bảo sẽ chỉ lối thang máy. Bạn hỏi có đi được theo lối gần đó không. Nhân viên chỉ đi thẳng tới cuối hành lang rồi rẽ trái, bạn nhắc lại chỗ rẽ.
 
 ##### すみません、母は階段がつらいんです。
 
 ###### → Xin lỗi, mẹ tôi đi cầu thang rất khó khăn ạ.
 
-##### 突き当たりを左ですね。ありがとうございます。
+##### こちらの通路をまっすぐです。突き当たりを左です。
 
-###### → Đến cuối hành lang rẽ trái ạ. Cảm ơn anh.
+###### → Đi thẳng lối này. Đến cuối hành lang thì rẽ trái.
 
-**13. Nhân viên cần kiểm việc hỗ trợ ở ga đổi.** Bạn và mẹ sắp đổi tàu ở ga Aoba, bạn báo với nhân viên ở ga xuất phát. Nhân viên phải liên hệ ga Aoba trước nên nhờ bạn chờ một chút. Bạn hỏi nên chờ ở đâu.
-
-##### 青葉駅で乗り換えます。母は階段がつらいんです。
-
-###### → Chúng tôi đổi tàu ở ga Aoba. Mẹ tôi đi cầu thang khó khăn ạ.
+**13. Nhân viên cần kiểm việc hỗ trợ ở ga đổi.** Ở ga xuất phát, bạn nói với nhân viên rằng mình sẽ đổi tàu ở Aoba và mẹ đi cầu thang khó. Nhân viên nói sẽ kiểm tra việc hỗ trợ ở ga Aoba và nhờ bạn đợi. Bạn hỏi chỗ chờ, nhân viên chỉ cạnh cổng soát vé.
 
 ##### どこで待てばいいですか。
 
 ###### → Chúng tôi nên chờ ở đâu ạ?
+
+##### この改札の横でお待ちください。
+
+###### → Xin chờ cạnh cổng soát vé này.
 
 **14. Nhắc lại điểm gặp nhân viên ở ga sau.** Nối tiếp tình huống 13. Nhân viên quay lại, báo đã xác nhận với ga Aoba: sẽ có người đợi trước thang máy trên sân ga. Bạn nhắc lại điểm gặp để khỏi lạc nhau.
 
@@ -326,13 +324,13 @@ Có 15 tình huống, chia theo nơi bạn đang đứng: trên sân ga, ở b�
 
 **15. Vé không qua cổng soát vé.** Vé giấy của bạn không qua được máy. Bạn báo với nhân viên, hỏi nên tới quầy nào, rồi đưa vé để họ xem giúp.
 
-##### すみません、この切符で改札を通れません。
-
-###### → Xin lỗi, vé này không qua cổng soát vé được ạ.
-
 ##### どの窓口に行けばいいですか。
 
 ###### → Tôi nên đến quầy nào ạ?
+
+##### こちらです。切符を見せてください。
+
+###### → Quầy này ạ. Xin cho tôi xem vé.
 
 ## Tổng kết
 
@@ -340,9 +338,10 @@ Có 15 tình huống, chia theo nơi bạn đang đứng: trên sân ga, ở b�
 
 - Hỏi nơi tàu xe đi tới bằng に hoặc へ, hỏi xe có dừng không bằng に止まりますか.
 - Hỏi chỗ đổi tàu, chỗ xuống, chỗ chờ bằng で.
-- Nghe まで là biết chuyến này chỉ chạy tới đó. Nghe động từ trước てください là biết mình phải làm gì.
-- Sau mỗi chỉ dẫn quan trọng, nhắc lại bằng 〜ですね.
-- Cần giúp thì nói lý do trước bằng 〜んです, rồi hỏi どちらですか hay どこで待てばいいですか.
+- Nghe まで để bắt được mốc đến. Muốn biết có phải đổi chuyến để đi tiếp, hãy nghe cả câu trả lời và lời chỉ dẫn sau đó.
+- Khi nghe 〜てください, chú ý động từ thể て để biết nhân viên đang bảo mình làm gì.
+- Khi cần xác nhận sân ga hay bến xuống, nhắc lại bằng 〜ですね.
+- Khi cần người chỉ lối, bạn có thể nêu lý do bằng 〜んです rồi hỏi lối bằng どちらですか. Nếu nhân viên nhờ đợi, hỏi chỗ chờ bằng どこで待てばいいですか.
 
 Mấy câu nên nói được thật trôi:
 
@@ -356,7 +355,7 @@ Mấy câu nên nói được thật trôi:
 
 ##### 向かいの２番線ですね。
 
-###### → Sân ga số 2 phía đối diện ạ.
+###### → Sân ga số 2 phía đối diện, đúng không ạ?
 
 ##### 次はどこで降りられますか。
 

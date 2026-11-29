@@ -8,6 +8,8 @@ Một đơn hàng 600 túi in logo bị khách báo là khác mẫu đã duyệt
 
 Đầu tiên, bạn nghe xem khách gặp trở ngại gì, nhắc lại cho đúng và hỏi cần kiểm lô nào trước. Đến buổi xin lỗi, bạn nói rõ phạm vi đã xác minh, hỏi khách cần gì nhất và giải thích ai có thể quyết việc làm lại hay chi phí. Sau khi có phương án, khách có thể đồng ý, yêu cầu số lượng khác hoặc vẫn thấy hàng sửa chưa đạt. Mỗi lần như vậy, bạn phải chốt lại việc sẽ làm và mốc liên lạc tiếp theo.
 
+Trong những cuộc gọi kiểu này, mình hay nhắc lại cả con số lẫn tình trạng của số hàng ấy. Khách vừa nói đã thấy lỗi ở 200 chiếc thì mình hỏi tiếp 400 chiếc kia đã mở chưa. Hai bên đỡ mất thêm một lượt gọi chỉ để làm rõ con số.
+
 Học xong, bạn có thể xin lỗi về ảnh hưởng cụ thể, nói đúng mức độ chắc chắn của từng thông tin và hỏi khách đã kiểm lại hàng chưa. Chủ đề đi theo cuộc trao đổi với khách. Việc báo sự cố cho nội bộ và xử lý hàng lỗi tại chỗ được học ở chủ đề khác.
 
 ## Mẫu ngữ pháp cần nắm
@@ -16,11 +18,11 @@ Khi khách đang chờ một quyết định, chỉ một chữ như までに c
 
 ### 〜ということですね và 〜という理解でよろしいですか
 
-**Cấu trúc:** Mệnh đề thể thường ＋ ということですね hoặc ＋ という理解でよろしいですか.
+**Cấu trúc:** Mệnh đề thể thường ＋ ということですね, という理解でよろしいですか hoặc という扱いでよろしいですか. Khi nhắc lại bằng một danh từ làm nhãn, có thể nối trực tiếp, như 確認中という扱い.
 
-**Ý nghĩa:** Bạn đưa cách mình hiểu ra để người nghe xác nhận. ということですね nhắc lại ý vừa nghe. という理解でよろしいですか nói rõ đây là cách hiểu của bạn và hỏi khách xem có đúng không.
+**Ý nghĩa:** ということですね nhắc lại ý vừa nghe. という理解でよろしいですか nói rõ cách bạn hiểu và mời khách xác nhận. Với という扱いでよろしいですか, bạn hỏi hai bên có thể ghi nhận hoặc xử lý việc đó theo tình trạng vừa nêu hay không.
 
-**Dùng khi nào:** Khi khách báo hàng sai mẫu, nhắc lại đúng phần có vấn đề. Khi nghe mới kiểm 200 chiếc, hỏi rõ 400 chiếc kia đã mở hay chưa. Con số đi kèm trạng thái thì hai bên dễ sửa ngay nếu có chỗ hiểu lệch.
+**Dùng khi nào:** Khi khách báo hàng sai mẫu, nhắc lại đúng phần có vấn đề. Khi mới kiểm 200 chiếc, hỏi rõ 400 chiếc kia đã mở hay chưa. Đến lần xem hàng làm lại, dùng という扱いでよろしいですか để hỏi có nên tiếp tục ghi nhận cả lô đang chờ nghiệm thu khi khách mới xem một số chiếc.
 
 ##### ご連絡ありがとうございます。六百枚の袋について、数量ではなく印刷されたロゴが見本と違うということですね。
 
@@ -29,6 +31,10 @@ Khi khách đang chờ một quyết định, chỉ một chữ như までに c
 ##### 残り四百枚は、まだ開けていないという理解でよろしいですか。
 
 ###### → Tôi hiểu 400 chiếc còn lại chưa mở, đúng không ạ?
+
+##### ご確認ありがとうございます。残り百枚も、弊社の検品記録をお送りします。全数の受け入れはまだ確認中という扱いでよろしいですか。
+
+###### → Cảm ơn chị đã kiểm. Tôi sẽ gửi kết quả kiểm hàng của bên tôi cho 100 chiếc còn lại. Tôi ghi là bên chị vẫn đang kiểm để nghiệm thu cả lô, được không ạ?
 
 ### 〜ていただけますか và 〜させてください
 
@@ -64,7 +70,7 @@ Khi khách đang chờ một quyết định, chỉ một chữ như までに c
 
 ### 〜か（どうか）確認します
 
-**Cấu trúc:** Câu hỏi có hoặc không ở thể thường ＋ か hoặc かどうか ＋ 確認します. Với danh từ và tính từ な ở hiện tại khẳng định, bỏ だ trước か, như 可能かどうか.
+**Cấu trúc:** Câu hỏi có hoặc không ở thể thường ＋ か hoặc かどうか ＋ （を） ＋ 確認します. Với danh từ và tính từ な ở hiện tại khẳng định, bỏ だ trước か, như 可能かどうか. Sau か có thể ngắt nhẹ, rồi nói rõ mình sẽ hỏi ai hoặc kiểm phần nào.
 
 **Ý nghĩa:** Bạn nêu đúng câu hỏi mình cần đem đi kiểm. Trong câu về 120 chiếc, phần đứng trước か là khả năng giao được vào sáng thứ Sáu.
 
@@ -96,7 +102,7 @@ Khi khách đang chờ một quyết định, chỉ một chữ như までに c
 
 ### 〜た上で
 
-**Cấu trúc:** Động từ thể た ＋ 上で ＋ hành động tiếp theo.
+**Cấu trúc:** Động từ thể た ＋ 上で ＋ hành động tiếp theo. Với danh từ chỉ hành động, dùng danh từ ＋ の上で, như 確認の上で.
 
 **Ý nghĩa:** Làm xong việc đầu rồi dựa vào đó để thực hiện việc sau. Thể た ở đây cho thấy bước đầu phải xong trước. Cả câu vẫn có thể nói về việc sắp làm.
 
@@ -121,12 +127,6 @@ Khi khách đang chờ một quyết định, chỉ một chữ như までに c
 ##### 本日十八時までに可否をお伝えします。回答が出なければ、何が未確認かと次の時刻をお伝えします。
 
 ###### → Chậm nhất lúc 18 giờ hôm nay, tôi sẽ báo khả thi hay không. Nếu chưa có câu trả lời, tôi sẽ nói điều gì chưa rõ và giờ tiếp.
-
-## Lưu ý thực tế
-
-**Hẹn giờ mà bạn giữ được.** Có thể bạn phải đợi cả nhà máy lẫn bên giao hàng mới trả lời được câu hỏi của khách. Nếu chưa chắc họ sẽ phản hồi lúc nào, hẹn một giờ bạn có thể tự gọi lại. Tới giờ đó, báo phần đã rõ, nói đang chờ ai và cho khách một mốc tiếp theo để họ còn biết đường xếp người.
-
-**Chốt cách kiểm trước khi gửi tiếp.** Khi mẫu in đã sai một lần, hai bên có thể cùng hẹn ai xem ảnh, ảnh cần thấy chi tiết gì và ai báo được xuất hàng. Trong cuộc trao đổi này, Nam gửi ảnh kèm mã thùng, Mai trả lời rồi bên Nam mới gửi. Nếu khách mới xem vài chiếc, hỏi họ đã kiểm đến đâu trước khi báo việc đã xong.
 
 ## Các tình huống có thể gặp
 
@@ -166,13 +166,13 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ###### → Tôi sẽ mang bản duyệt và danh sách mã thùng đến. Xin cùng chị kiểm hàng thật.
 
-**6. Hẹn tới sau khi kho kiểm kê.** Nối tiếp tình huống 5. Kho kiểm kê đến 14 giờ, bạn xin tới lúc 14 giờ 30 để so mẫu duyệt với ba thùng đầu. Mai đồng ý và nhờ ghi rõ số thùng chưa kiểm trong báo cáo 15 giờ.
+**6. Hẹn tới sau khi kho kiểm kê.** Nối tiếp tình huống 5. Kho kiểm kê đến 14 giờ. Bạn xin tới lúc 14 giờ 30 để đối chiếu mẫu duyệt với hàng trong ba thùng đầu và nói báo cáo 15 giờ có thể chỉ gồm các thùng kịp kiểm. Mai nhờ ghi rõ số thùng chưa kiểm.
 
 ##### 承知しました。十四時半に伺い、承認見本と一番から三番の箱を比べてもよろしいですか。
 
 ###### → Tôi hiểu. Tôi đến lúc 14 giờ 30, đối chiếu mẫu duyệt với thùng một đến ba được không ạ?
 
-**7. Hỏi cần bao nhiêu túi để kịp khai trương.** Trước khi đưa cách làm lại, bạn hỏi hai cửa hàng cần tối thiểu bao nhiêu túi sáng thứ Sáu. Mai nói mỗi cửa hàng cần 50 chiếc và muốn giữ logo mới. Bạn sẽ hỏi nhà máy có thể ưu tiên 100 chiếc đó không.
+**7. Hỏi cần bao nhiêu túi để kịp khai trương.** Bạn hỏi hai cửa hàng cần tối thiểu bao nhiêu túi sáng thứ Sáu. Mai nói mỗi cửa hàng cần 50 chiếc và nếu được thì muốn tránh dùng logo cũ. Bạn sẽ hỏi nhà máy có thể ưu tiên 100 chiếc logo mới không.
 
 ##### 金曜朝に使う二店舗分は、最低何枚必要ですか。
 
@@ -186,7 +186,7 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ### Gặp khách để xin lỗi chính thức
 
-**9. Xin lỗi sau khi đã đối chiếu hàng.** Bạn đến gặp Mai, nói đã xác nhận nét logo khác mẫu ở 200 chiếc trong ba thùng đầu. Mai hỏi về 400 chiếc còn lại và nhắc việc khai trương bị ảnh hưởng. Bạn xin lỗi vì hai cửa hàng phải dừng chuẩn bị và hẹn gửi bằng văn bản những gì đã xác minh.
+**9. Xin lỗi sau khi đã đối chiếu hàng.** Bạn đến gặp Mai, báo đã thấy nét logo khác mẫu ở 200 chiếc trong ba thùng đầu và 400 chiếc còn lại đang được kiểm. Mai nhắc việc chuẩn bị khai trương đã phải dừng. Bạn xin lỗi về việc đó và hẹn gửi bằng văn bản những gì đã xác minh trong ngày.
 
 ##### 本日は直接おわびに参りました。承認版と現物を照合し、一番から三番の二百枚でロゴの線が違うことを確認しました。
 
@@ -208,11 +208,11 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ##### 再製作の可否は工場責任者、費用の対応は私の部門長が確認します。私は窓口として記録とご要望をまとめます。
 
-###### → Khả năng sản xuất lại do người phụ trách nhà máy xác nhận; xử lý chi phí do trưởng bộ phận tôi duyệt. Tôi làm đầu mối tổng hợp ghi nhận và yêu cầu.
+###### → Người phụ trách nhà máy sẽ xác nhận có thể sản xuất lại hay không. Trưởng bộ phận của tôi sẽ xem xét cách xử lý chi phí. Tôi làm đầu mối tổng hợp thông tin đã ghi nhận và các yêu cầu của bên chị.
 
 ### Đưa phương án và nghe khách chọn
 
-**13. Đưa hai cách làm lại với hai mốc giao.** Sau khi hỏi nhà máy, bạn đề xuất giao 100 chiếc logo mới cho kịp sáng thứ Sáu rồi kiểm và làm lại phần còn lại tuần sau, hoặc làm lại cả 600 chiếc để giao một lần vào thứ Tư tuần sau. Mai hỏi cách kiểm 100 chiếc và ai chịu chi phí. Bạn nói bên mình sẽ gửi ảnh để khách xác nhận trước khi xuất, còn chi phí đang được xem xét riêng.
+**13. Đưa hai cách làm lại với hai mốc giao.** Sau khi hỏi nhà máy, bạn đề xuất giao 100 chiếc logo mới cho kịp sáng thứ Sáu rồi kiểm và làm lại phần còn lại tuần sau, hoặc làm lại cả 600 chiếc để giao một lần vào thứ Tư tuần sau. Mai hỏi cách kiểm 100 chiếc và hỏi thêm về chi phí. Bạn nói sẽ đối chiếu hàng với mẫu duyệt rồi gửi ảnh và mã thùng để khách xác nhận trước khi xuất. Phần chi phí làm lại vẫn đang được xem xét nội bộ.
 
 ##### 案一は金曜朝までに新ロゴ百枚を先に届け、残りは来週検品して再製作します。
 
@@ -222,7 +222,7 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ##### 承知しました。木曜十五時に私から実物写真と箱番号を送り、御社の確認後に発送します。
 
-###### → Tôi hiểu. 15 giờ thứ Năm tôi gửi ảnh hàng thật và mã thùng; sau khi bên chị xác nhận sẽ xuất.
+###### → Tôi hiểu. 15 giờ thứ Năm tôi gửi ảnh hàng thật và mã thùng. Chúng tôi sẽ xuất hàng sau khi bên chị xác nhận.
 
 **15. Hỏi lại mức tối thiểu khi khách từ chối cả hai cách.** Nối tiếp tình huống 13. Ở nhánh này, Mai nói 100 chiếc quá ít, 600 chiếc tuần sau lại quá muộn. Bạn ghi lại con số 150 và hỏi nếu khó kịp thì thấp nhất bao nhiêu. Mai nói cần ít nhất 120 chiếc để hai cửa hàng mở cùng lúc, nên bạn ghi 150 là mức mong muốn và 120 là mức tối thiểu.
 
@@ -238,19 +238,19 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ### Khi khách vẫn chưa yên tâm
 
-**17. Nghe lý do khách mất tin tưởng.** Mai nói từng nghe bên bạn đã đối chiếu mẫu mà hàng vẫn in sai. Bạn hỏi điều gì khiến Mai mất tin tưởng rồi xác nhận bên mình đã bỏ sót sai khác trước khi xuất hàng. Mai muốn biết lần sau bên bạn sẽ kiểm bằng cách nào.
+**17. Nghe lý do khách mất tin tưởng.** Mai nói từng nghe bên bạn đã kiểm mà hàng vẫn in sai. Bạn hỏi cụ thể phần giải thích nào khiến Mai mất tin tưởng rồi xác nhận bên mình đã bỏ sót sai khác trước khi xuất hàng. Mai muốn biết bên bạn sẽ ngăn việc này lặp lại thế nào và đề nghị được xem quy trình kiểm mới.
 
 ##### おっしゃる通り、その差を出荷前に見つけられませんでした。確認記録と実際の手順を調べています。
 
 ###### → Đúng như chị nói, chúng tôi đã không phát hiện khác biệt đó trước khi xuất. Tôi đang kiểm ghi nhận và thao tác thực tế.
 
-**18. Làm rõ phần trách nhiệm của người đầu mối.** Nối tiếp tình huống 17. Mai muốn biết ai chịu trách nhiệm cho cả vụ việc. Bạn nhận phụ trách xử lý và báo tiến độ, nói công đoạn phát sinh sai sót vẫn đang được xác minh. Khi Mai hỏi ai quyết ở cấp công ty, bạn nói trưởng bộ phận sẽ tham gia quyết việc làm lại và chi phí.
+**18. Làm rõ phần trách nhiệm của người đầu mối.** Nối tiếp tình huống 17. Mai muốn biết ai chịu trách nhiệm cho cả vụ việc. Bạn nói mình chịu trách nhiệm làm đầu mối xử lý và báo tiến độ, còn sai sót phát sinh ở công đoạn nào vẫn đang được xác minh. Khi Mai hỏi ai quyết ở cấp công ty, bạn nói trưởng bộ phận sẽ tham gia quyết việc làm lại và chi phí.
 
 ##### 対応の窓口と進捗報告は私が責任を持ちます。一方、誤りがどの工程で起きたかは調査中です。
 
 ###### → Tôi chịu trách nhiệm làm đầu mối xử lý và báo tiến độ. Còn sai sót phát sinh ở công đoạn nào đang điều tra.
 
-**19. Hỏi khách cần những gì trong lần báo tiếp.** Bạn hỏi thông tin nào giúp Mai giải thích lại cho các cửa hàng. Mai cần biết 120 chiếc có kịp không, kiểm hàng trước khi xuất thế nào và khi nào giao phần còn lại. Chị cũng muốn biết ai quyết chi phí và lúc nào, rồi đề nghị gửi lại nội dung đã gọi qua email.
+**19. Hỏi khách cần những gì trong lần báo tiếp.** Bạn hỏi thông tin nào giúp Mai giải thích lại cho các cửa hàng. Mai cần biết bên bạn có đáp ứng được 120 chiếc không, sẽ kiểm hàng trước khi xuất thế nào và khi nào giao phần còn lại. Nếu chi phí chưa chốt, chị muốn biết ai sẽ quyết và khi nào. Chị đề nghị gửi lại nội dung cuộc gọi qua email.
 
 ##### 次の連絡で、何が分かれば店舗への説明に使えますか。
 
@@ -264,7 +264,7 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ### Theo dõi hàng làm lại
 
-**21. Đến giờ hẹn, báo phần đã rõ.** Bạn gọi lúc 18 giờ, báo nhà máy làm được 120 chiếc. Mai hỏi liệu hàng có chắc đến sáng thứ Sáu. Bạn nói chuyến giao mới giữ chỗ tạm. Bạn hẹn trưa hôm sau báo lịch 480 chiếc còn lại, rồi báo tiếp về chuyến giao và chi phí lúc 16 giờ.
+**21. Đến giờ hẹn, báo phần đã rõ.** Bạn gọi lúc 18 giờ, báo nhà máy xác nhận có thể làm 120 chiếc logo mới. Mai hỏi liệu hàng có chắc đến sáng thứ Sáu, bạn nói chuyến giao mới giữ chỗ tạm. Bạn hẹn trưa hôm sau báo lịch 480 chiếc còn lại, rồi báo tiếp về chuyến giao và chi phí lúc 16 giờ.
 
 ##### 配送便は仮予約で、最終確認は明日十六時です。到着確定とはまだ言えません。
 
@@ -276,17 +276,17 @@ Có 24 tình huống, từ cuộc gọi đầu tiên đến lúc hỏi khách đ
 
 ###### → Chị đã thấy khác ở 20 chiếc. Tôi sẽ ghi 100 chiếc còn lại chưa kiểm và tạm dừng xuất thêm.
 
-**23. Đề xuất cách kiểm mới và nói rõ ai phải duyệt.** Nối tiếp tình huống 22. Bạn đề xuất đối chiếu ngay tại nhà máy và gửi ảnh cho Mai xem. Mai hỏi ai có mặt và liệu có lại được 120 chiếc. Bạn nói người phụ trách nhà máy chưa duyệt bố trí người kiểm và hẹn 10 giờ hôm sau báo thông tin về cách kiểm và nhân sự.
+**23. Đề xuất cách kiểm mới và nói rõ ai phải duyệt.** Nối tiếp tình huống 22. Bạn đề xuất đối chiếu ngay tại nhà máy và gửi ảnh cho Mai xem. Mai hỏi ai sẽ có mặt lúc kiểm và lần này bạn có thể cam kết lại 120 chiếc không. Người phụ trách nhà máy còn phải duyệt người tham gia, còn bạn cần kiểm lại giờ sản xuất và giao trước khi hứa số lượng. Bạn hẹn 10 giờ hôm sau báo về cách kiểm và việc bố trí người.
 
 ##### 品質担当と私が立ち会う案です。工場責任者の人員承認がまだなので、今は候補としてお伝えします。
 
 ###### → Dự kiến người phụ trách chất lượng và tôi tham gia. Người phụ trách nhà máy chưa duyệt nhân sự, nên hiện mới là đề xuất.
 
-**24. Hỏi khách đã kiểm tới đâu sau lần sửa tiếp.** Nối tiếp tình huống 23. Mai đã xem 20 chiếc và thấy độ dày nét đúng mẫu. Bạn nói sẽ gửi kết quả kiểm hàng cho 100 chiếc còn lại và hỏi có đúng là cả lô vẫn chờ nghiệm thu không. Mai sẽ kiểm thêm ở cửa hàng, còn bạn hẹn hỏi kết quả lúc 10 giờ thứ Sáu.
+**24. Hỏi khách đã kiểm tới đâu sau lần sửa tiếp.** Nối tiếp tình huống 23. Mai đã xem 20 chiếc và thấy độ dày nét đúng mẫu. Bạn hẹn gửi kết quả kiểm hàng của bên mình cho 100 chiếc còn lại chậm nhất vào trưa hôm sau và hỏi có nên tiếp tục ghi nhận cả lô đang chờ nghiệm thu hay không. Mai sẽ kiểm thêm ở cửa hàng, còn bạn hẹn hỏi kết quả lúc 10 giờ thứ Sáu.
 
 ##### ご確認ありがとうございます。残り百枚も、弊社の検品記録をお送りします。全数の受け入れはまだ確認中という扱いでよろしいですか。
 
-###### → Cảm ơn chị đã kiểm. Tôi sẽ gửi ghi nhận kiểm của bên tôi cho 100 chiếc còn lại. Cả lô vẫn là đang chờ bên chị nghiệm thu, đúng không ạ?
+###### → Cảm ơn chị đã kiểm. Tôi sẽ gửi kết quả kiểm hàng của bên tôi cho 100 chiếc còn lại. Tôi ghi là bên chị vẫn đang kiểm để nghiệm thu cả lô, được không ạ?
 
 ## Tổng kết
 
@@ -295,7 +295,7 @@ Từ cuộc gọi đầu tiên đến lần kiểm hàng làm lại, khách cầ
 - Nhắc lại đúng vấn đề bằng 〜ということですね, rồi hỏi theo mã thùng và ngày cần dùng.
 - Xin lỗi về việc cụ thể khách phải làm thêm bằng 〜をおかけし、申し訳ございません.
 - Khi còn phải hỏi nhà máy hoặc người có thẩm quyền, dùng 〜か確認します và nói mốc báo bằng 〜までに.
-- Khi khách chọn phương án có điều kiện, nhắc lại ai xác nhận và lúc nào mới gửi hàng. Việc còn chờ có thể nói rõ bằng 〜とは言えません.
+- Khi khách chọn phương án có điều kiện, nhắc lại ai xác nhận và lúc nào mới gửi hàng. Nếu chuyến giao mới giữ chỗ, dùng 〜とは言えません để nói giờ hàng đến còn phải xác nhận.
 - Đến lần kiểm sau, hỏi khách đã xem tới đâu và dùng 〜という扱いでよろしいですか để xác nhận tình trạng cả lô.
 
 Mấy câu nên nói được thật trôi khi bạn là đầu mối của khách.
@@ -318,4 +318,4 @@ Mấy câu nên nói được thật trôi khi bạn là đầu mối của khá
 
 ##### ご確認ありがとうございます。残り百枚も、弊社の検品記録をお送りします。全数の受け入れはまだ確認中という扱いでよろしいですか。
 
-###### → Cảm ơn chị đã kiểm. Tôi sẽ gửi ghi nhận kiểm của bên tôi cho 100 chiếc còn lại. Cả lô vẫn là đang chờ bên chị nghiệm thu, đúng không ạ?
+###### → Cảm ơn chị đã kiểm. Tôi sẽ gửi kết quả kiểm hàng của bên tôi cho 100 chiếc còn lại. Tôi ghi là bên chị vẫn đang kiểm để nghiệm thu cả lô, được không ạ?

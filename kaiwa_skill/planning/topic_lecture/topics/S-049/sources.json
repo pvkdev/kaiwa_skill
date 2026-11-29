@@ -10,7 +10,7 @@
     "v11_sha256": "5a2becaa523390163ddcf8c80cb107c3a544f0d3983ddd01f03c508d64c6dc0e",
     "v13": "kaiwa_skill/planning/v13/stages/S-049/shadowing.json",
     "v13_sha256": "2c2266033327ad0e47952fd4aa5038e52c172a133ab1338148b6d7b713545c97",
-    "bai_giang_sha256": "25c1cd1792c56f964ce6109a54743d93ae24d0259d81f01d8c073bdd76b4706e"
+    "bai_giang_sha256": "8cb1aaad16d35726004435c3209929a65b1529e5dccc25391f03acac58f90843"
   },
   "examples": [
     {
@@ -37,14 +37,15 @@
     },
     {
       "ja": "昨日から熱があります。今日はそちらで診てもらえますか。",
-      "vi": "Từ hôm qua tôi bị sốt. Hôm nay phòng khám có tiếp nhận trường hợp như tôi không ạ?",
+      "vi": "Từ hôm qua tôi bị sốt. Hôm nay bên mình có thể khám giúp tôi được không ạ?",
       "section": "Mẫu ngữ pháp cần nắm",
       "origin": "v11",
       "ref": {
         "situation_uid": "f2516f08-c7b5-5e99-a97b-07d1dcf3d75a",
         "turn": 1
       },
-      "vi_note": "giữ nguyên"
+      "source_vi": "Từ hôm qua tôi bị sốt. Hôm nay phòng khám có tiếp nhận trường hợp như tôi không ạ?",
+      "vi_note": "R01: Nêu rõ người bệnh hỏi bên phòng khám có thể khám giúp mình hôm nay hay không, để làm rõ vai nhận hành động trong 診てもらえますか. Giữ bản dịch này ở cả ba chỗ."
     },
     {
       "ja": "歩くと痛みます。",
@@ -348,38 +349,40 @@
   ],
   "practical_notes": [
     {
-      "point": "Khi cần tìm một nơi khác đang khám",
+      "point": "Tìm cơ sở đang khám",
       "basis": "official",
-      "scope": "Cơ sở y tế trong hệ thống 医療情報ネット ở Nhật Bản. Dùng kết quả tra cứu để tìm đầu mối gọi; hỏi trực tiếp nơi đó về tiếp nhận triệu chứng và lịch hẹn.",
       "sources": [
         {
           "url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2320/initialize",
           "title": "厚生労働省 医療情報ネット（ナビイ） 現在診療中の医療機関",
-          "checked_on": "2026-11-29"
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 現在診療中の医療機関 yêu cầu chọn vị trí tra cứu. Có thể chọn theo địa chỉ hoặc vị trí hiện tại, rồi kết quả được sắp theo khoảng cách từ vị trí đã chọn."
         },
         {
           "url": "https://kakarikata.mhlw.go.jp/kakaritsuke/nabii.html",
           "title": "厚生労働省 医療情報ネット（ナビイ）の使い方",
-          "checked_on": "2026-11-29"
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang chính thức của Bộ Y tế, Lao động và Phúc lợi Nhật Bản giới thiệu chức năng 急いで探す để lọc các cơ sở đang khám theo vị trí hiện tại hoặc khu vực."
         }
       ]
     },
     {
-      "point": "Khi nghe bác sĩ dặn về cấp cứu",
+      "point": "Số gọi xe cấp cứu",
       "basis": "official",
-      "scope": "Tại Nhật Bản, đau bụng dữ dội đột ngột ở người lớn thuộc các dấu hiệu cần gọi xe cấp cứu theo hướng dẫn của 消防庁. Mốc ngày mai và giờ liên hệ phòng khám chỉ là lời dặn trong tình huống.",
       "sources": [
         {
           "url": "https://www.fdma.go.jp/publication/portal/items/portal001_pamphiet_english.pdf",
           "title": "総務省消防庁 救急車利用ガイド (bản tiếng Anh)",
           "checked_on": "2026-11-29",
-          "locator": "Bìa (số 119) và mục Adult / Stomach, trang in 4 (đau bụng dữ dội đột ngột)"
+          "locator": "Bìa và mục Adult / Stomach, trang in 4",
+          "supports_vi": "Bìa hướng dẫn gọi 119 khi cần xe cấp cứu ở Nhật. Mục Adult / Stomach liệt kê đau bụng dữ dội đột ngột là dấu hiệu cần gọi xe cấp cứu."
         }
       ]
     }
   ],
   "notes": [
-    "Mở bài dùng ngôi mình của người kể hư cấu, theo giọng một người Việt sống ở Nhật.",
-    "Mẫu V辞書形＋と đối chiếu bài 23 tại kaiwa_skill/reference/grammar/MINNA_01_50_GRAMMAR.md; trường bunpou_ref dành cho tên file nguồn bunpou."
+    "Mở đầu và lời bình về việc để sẵn giờ hẹn dùng giọng nhân vật người Việt sống ở Nhật.",
+    "Khung V辞書形＋と đối chiếu bài 23 tại kaiwa_skill/reference/grammar/MINNA_01_50_GRAMMAR.md. Khung từ để hỏi ＋ thể ば ＋ いいですか đối chiếu bài 35 cùng danh mục.",
+    "Mốc ngày mai và giờ khám trong tình huống 10 là lời dặn cho ca khám giả định. Lưu ý thực tế chỉ nêu dữ kiện tra cứu được xác nhận trên Navii và dữ kiện cấp cứu được xác nhận trong hướng dẫn FDMA."
   ]
 }

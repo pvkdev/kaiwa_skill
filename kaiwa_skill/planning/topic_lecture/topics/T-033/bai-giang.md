@@ -12,7 +12,7 @@ Bạn bắt đầu ở bàn hướng dẫn của 市役所, tức cơ quan hành
 - Xin giấy chứng minh địa chỉ để nộp cho công ty, hỏi lúc nào lấy được và báo ngay nếu thấy giấy có chi tiết sai.
 - Theo dõi lần lượt việc sửa địa chỉ và việc bảo hiểm, để biết từng quầy đã xử lý tới đâu.
 
-Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính và xin giải thích dễ hiểu. Ở đây, bạn tập theo tiếp một hồ sơ qua nhiều lượt, cho tới khi tự nói được việc nào đã xong, việc nào còn chờ và lần sau cần liên hệ ai. Phần bảo hiểm đi đến chỗ hỏi tình trạng hồ sơ và kết quả kiểm tra, còn việc xét tư cách tham gia do quầy phụ trách giải đáp.
+Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính và xin giải thích dễ hiểu. Ở đây, bạn theo một hồ sơ qua nhiều lượt để biết việc nào đã xong, việc nào còn chờ và lần sau cần liên hệ ai. Với bảo hiểm, bạn tập hỏi hồ sơ đã tới đâu và khi nào quầy phụ trách có thể báo kết quả xét tư cách tham gia.
 
 ## Mẫu ngữ pháp cần nắm
 
@@ -44,7 +44,7 @@ Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính 
 
 ### 〜ば để hỏi việc gì xảy ra khi có một điều kiện
 
-**Cấu trúc:** Động từ ở thể điều kiện ば, như 終わる thành 終われば, 見る thành 見れば.
+**Cấu trúc:** Động từ nhóm I đổi âm cuối sang hàng え rồi thêm ば (終わる → 終われば). Nhóm II bỏ る rồi thêm れば (見る → 見れば). Hai dạng riêng là すれば và 来れば. Dạng phủ định đổi ない thành なければ. Tính từ い đổi い thành ければ, còn tính từ な và danh từ có thể nối bằng であれば hoặc なら（ば）, phủ định dùng でなければ.
 
 **Ý nghĩa:** Đặt một điều kiện trước, rồi hỏi hoặc nói điều xảy ra khi điều kiện đó được đáp ứng.
 
@@ -64,7 +64,7 @@ Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính 
 
 **Ý nghĩa:** Phần đứng trước か là điều bạn muốn nhân viên kiểm. Phần sau か cho biết bạn muốn họ làm gì với thông tin ấy.
 
-**Dùng khi nào:** Khi hỏi giấy này có đáp ứng đúng yêu cầu của công ty không, hoặc muốn quầy kiểm xem riêng thủ tục bảo hiểm đã xong chưa.
+**Dùng khi nào:** Dùng 〜か確認できますか khi muốn nhờ quầy kiểm một điều cụ thể. Chẳng hạn, bạn hỏi giấy này có đáp ứng đúng yêu cầu của công ty không, hoặc muốn kiểm riêng xem thủ tục bảo hiểm đã xong chưa.
 
 ##### こちらの証明書で目的に合うか確認できますか。
 
@@ -88,7 +88,7 @@ Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính 
 
 ### 〜と聞きました và 〜と言われました để thuật lại lời ở quầy trước
 
-**Cấu trúc:** Nội dung được nói ＋ と聞きました hoặc と言われました. Có thể giữ nguyên cụm từ nhân viên đã dùng ngay trước と.
+**Cấu trúc:** Mệnh đề ở thể thường ＋ と聞きました hoặc と言われました. Với danh từ và tính từ な ở hiện tại khẳng định, giữ だ. Khi nhắc nguyên văn, đặt ngay câu hay cụm từ đã nghe trước と.
 
 **Ý nghĩa:** 〜と聞きました là “tôi nghe nói rằng…”, còn 〜と言われました là “tôi được báo rằng…”. Ở đây, cả hai giúp bạn đưa lời đã nghe vào cuộc trao đổi để nhân viên kiểm tiếp.
 
@@ -96,7 +96,7 @@ Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính 
 
 ##### 住所の窓口では三〇二号室への訂正を受け付けたと聞きました。こちらではまだ三二〇と出ますか。
 
-###### → Quầy địa chỉ nói đã nhận sửa thành phòng 302. Ở quầy này vẫn hiện 320 ạ?
+###### → Quầy địa chỉ nói đã tiếp nhận yêu cầu sửa thành phòng 302. Ở quầy này vẫn hiện 320 ạ?
 
 ##### 住所の方は『受け付けた』、こちらは『まだ反映していない』と言われました。同じ段階のことですか。
 
@@ -120,7 +120,7 @@ Bạn có thể ôn cách mở lời ở chủ đề đến quầy hành chính 
 
 ## Lưu ý thực tế
 
-**Hỏi theo trường hợp của mình.** Hướng dẫn cho cư dân nước ngoài ở quận Shinjuku tách trường hợp chuyển từ địa phương khác ở Nhật với trường hợp từ nước ngoài đến. Khi gọi hỏi quầy nơi mình sống, bạn nói rõ mình chuyển từ đâu và có định khai cho người đi cùng không. Nhân viên sẽ có thông tin để chỉ đúng phần giấy tờ bạn cần hỏi.
+**Hỏi theo trường hợp của mình.** Hướng dẫn cho cư dân nước ngoài ở quận Shinjuku tách trường hợp chuyển từ địa phương khác ở Nhật với trường hợp từ nước ngoài đến. Khi gọi hỏi quầy nơi mình sống, bạn nói rõ mình chuyển từ đâu. Nếu người chuyển nhà cùng bạn vắng mặt, hỏi xem mình có thể khai thay không và cần mang giấy gì.
 
 **Hỏi công ty cần loại giấy nào.** Chẳng hạn, quận Shinjuku cấp cả 住民票の写し và 住民票の記載事項証明書. Khi công ty bảo nộp giấy có địa chỉ mới, hỏi công ty xem họ cần loại giấy nào và cần hiện những mục nào. Có yêu cầu cụ thể trong tay rồi thì ở quầy dễ nói hơn nhiều.
 
@@ -138,7 +138,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ###### → Tuần trước tôi chuyển đến thành phố Aoba. Quầy khai địa chỉ ở đâu ạ?
 
-**2. Hỏi thứ tự nếu phải qua hai quầy.** Nối tiếp tình huống 1. Bạn còn muốn hỏi về bảo hiểm. Nhân viên hướng dẫn bạn làm việc với quầy địa chỉ trước, rồi mang kết quả sang quầy số 5 để hỏi riêng về tình trạng tham gia bảo hiểm.
+**2. Hỏi thứ tự nếu phải qua hai quầy.** Nối tiếp tình huống 1. Bạn hỏi về bảo hiểm, và nhân viên chỉ bạn đến quầy 3 hỏi về khai địa chỉ trước, sau đó đến quầy 5 để kiểm riêng tình trạng tham gia bảo hiểm. Bạn nói sẽ mang kết quả từ quầy 3 sang quầy 5 để hỏi.
 
 ##### 住所のあと、保険についても相談したいです。同じ窓口ですか。
 
@@ -158,7 +158,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ### Xác nhận ngày chuyển và thông tin cá nhân
 
-**5. Nói rõ hai mốc chuyển nhà.** Bạn rời phòng cũ ngày 3 tháng 10 và bắt đầu ở địa chỉ mới từ ngày 5. Nói từng mốc cho rõ. Nhân viên hỏi thêm tên tòa nhà và số phòng để đối chiếu với giấy bạn mang theo.
+**5. Nói rõ hai mốc chuyển nhà.** Bạn rời phòng cũ ngày 3 tháng 10 và bắt đầu ở địa chỉ mới từ ngày 5. Nhân viên hỏi thêm tên tòa nhà và số phòng mới. Họ sẽ đối chiếu ngày chuyển đến và địa chỉ ghi trên giấy.
 
 ##### 十月三日に前の市の部屋を出て、十月五日から青葉市の桜町二丁目に住んでいます。
 
@@ -190,7 +190,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ###### → Danh sách này có nhiều giấy tờ. Xin cho biết trường hợp tôi bắt buộc mang gì.
 
-**10. Thiếu bản gốc, hỏi lần sau bắt đầu ở đâu.** Nối tiếp tình huống 9. Bản gốc quầy cần kiểm vẫn ở nhà. Sau khi hỏi có thể tiếp nhận trước phần đã mang tới không, bạn nghe nhân viên nói hồ sơ chưa thể hoàn tất. Bạn hỏi tiếp xem quầy có lưu phần hôm nay không để biết cách quay lại.
+**10. Thiếu bản gốc, hỏi lần sau bắt đầu ở đâu.** Nối tiếp tình huống 9. Bản gốc vẫn ở nhà nên bạn hỏi quầy có thể nhận trước phần còn lại không, và được báo hồ sơ chưa thể hoàn tất. Bạn hỏi xem quầy có lưu phần hôm nay không. Nhân viên nói sẽ kiểm tình trạng tiếp nhận rồi ghi lại các bước cần làm khi quay lại.
 
 ##### 分かりました。今日の内容は残りますか。それとも原本を持って最初から来る必要がありますか。
 
@@ -202,7 +202,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ###### → Vậy khi nào và bằng cách nào tôi nhận được câu trả lời?
 
-**12. Mang bản gốc quay lại.** Nối tiếp tình huống 10. Lần này bạn đưa số tiếp nhận và bản gốc ngay khi mở lời. Nhân viên tìm hồ sơ lần trước để đối chiếu, rồi cho bạn biết phần xác minh danh tính đã xong và họ đang kiểm giấy liên quan đến địa chỉ.
+**12. Mang bản gốc quay lại.** Nối tiếp tình huống 10. Bạn đưa số tiếp nhận và báo hôm nay đã mang bản gốc. Nhân viên nói sẽ đối chiếu hồ sơ lần trước với bản gốc. Khi bạn hỏi đã kiểm đến đâu, họ cho biết phần xác minh danh tính đã xong và giờ sẽ kiểm giấy liên quan đến địa chỉ.
 
 ##### 先日、原本がなくて保留になった届出です。受付番号はこちらです。今日は原本を持ってきました。
 
@@ -216,7 +216,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ###### → Tôi cần nộp giấy thể hiện địa chỉ mới cho công ty. Xin giúp kiểm loại giấy này có phù hợp không.
 
-**14. Hỏi hai loại giấy khác nhau ở đâu.** Nối tiếp tình huống 13. Bạn đã hỏi công ty và biết họ muốn kiểm tên cùng địa chỉ. Bạn đem yêu cầu đó ra hỏi quầy hai loại giấy khác nhau ở đâu. Nhân viên giải thích sự khác nhau về mục được ghi và hình thức, rồi xem thư của công ty để nói rõ quầy có thể cấp loại nào.
+**14. Hỏi hai loại giấy khác nhau ở đâu.** Nối tiếp tình huống 13. Bạn biết công ty muốn kiểm tên và địa chỉ nên hỏi quầy hai loại giấy khác nhau ở đâu. Nhân viên nói hai loại khác nhau về mục ghi và hình thức, rồi đồng ý xem email để giải thích quầy cấp được loại nào. Bạn nói sẽ xác nhận lại với công ty.
 
 ##### 会社は住所と氏名を確認したいそうです。住民票の写しと記載事項証明書は、どう違いますか。
 
@@ -228,7 +228,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ###### → Dự kiến khi nào, ở đâu nhận được? Tôi có cần đến lại không?
 
-**16. Báo số phòng sai trên giấy vừa nhận.** Nối tiếp tình huống 15. Giấy đã cấp ghi 320, còn phòng của bạn là 302. Bạn chỉ rõ chỗ sai để nhân viên kiểm đơn và dữ liệu đã ghi. Quầy dặn bạn chưa nộp tờ giấy cho công ty trong lúc họ đối chiếu.
+**16. Báo số phòng sai trên giấy vừa nhận.** Nối tiếp tình huống 15. Giấy đã cấp ghi 320, còn phòng của bạn là 302. Bạn chỉ rõ chỗ sai để nhân viên kiểm đơn và dữ liệu đã ghi. Quầy dặn bạn chưa nộp tờ giấy trong lúc họ đối chiếu.
 
 ##### 受け取った紙の部屋番号が三二〇になっています。私の部屋は三〇二です。確認をお願いします。
 
@@ -236,11 +236,11 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ### Theo dõi việc ở hai quầy
 
-**17. Quầy bảo hiểm vẫn thấy số phòng cũ.** Nối tiếp tình huống 16. Quầy địa chỉ đã tiếp nhận yêu cầu sửa sang phòng 302. Bạn kể lại việc đó ở quầy bảo hiểm, đưa mốc sáng nay khi được hỏi và nói mình có phiếu tiếp nhận. Nhân viên thấy màn hình còn hiện số cũ và sẽ hỏi lại bộ phận địa chỉ.
+**17. Quầy bảo hiểm vẫn thấy số phòng cũ.** Nối tiếp tình huống 16. Bạn kể ở quầy bảo hiểm rằng quầy địa chỉ báo đã tiếp nhận yêu cầu sửa thành phòng 302. Khi được hỏi, bạn nói mình yêu cầu sửa sáng nay và có phiếu tiếp nhận. Nhân viên thấy màn hình còn hiện số cũ và sẽ hỏi bộ phận địa chỉ xem việc sửa tới đâu rồi.
 
 ##### 住所の窓口では三〇二号室への訂正を受け付けたと聞きました。こちらではまだ三二〇と出ますか。
 
-###### → Quầy địa chỉ nói đã nhận sửa thành phòng 302. Ở quầy này vẫn hiện 320 ạ?
+###### → Quầy địa chỉ nói đã tiếp nhận yêu cầu sửa thành phòng 302. Ở quầy này vẫn hiện 320 ạ?
 
 **18. Hỏi hai quầy đang nói về bước nào.** Nối tiếp tình huống 17. Một bên nói đã tiếp nhận yêu cầu sửa, bên kia nói dữ liệu chưa hiện. Bạn nhắc lại đúng hai cụm đã nghe để hỏi về từng bước. Nhân viên giải thích đâu là bước nhận yêu cầu, đâu là lúc dữ liệu mới hiện ở quầy bảo hiểm. Họ sẽ hỏi thêm xem việc sửa đã được xác nhận chưa và tạm chờ kết quả.
 
@@ -254,7 +254,7 @@ Có 20 tình huống, từ lúc hỏi quầy ở sảnh cho tới khi theo dõi 
 
 ###### → Hôm nay tôi phải quay lại làm nên không chờ kết quả được. Khi nào và hỏi bộ phận nào về tình trạng?
 
-**20. Hỏi kết quả từng phần sau khi quay lại.** Nối tiếp tình huống 19. Bạn đã gọi theo số tiếp nhận rồi quay lại. Quầy xác nhận phần địa chỉ đã sửa thành 302 và màn hình bảo hiểm cũng hiện số đó. Bạn hỏi thêm thủ tục bảo hiểm đã xong chưa, và nghe quầy báo hồ sơ đã được nhận hôm nay, còn kết quả về tư cách tham gia sẽ có sau khi kiểm tra riêng.
+**20. Hỏi kết quả từng phần sau khi quay lại.** Nối tiếp tình huống 19. Bạn đã gọi quầy bảo hiểm, báo số tiếp nhận hôm trước rồi quay lại. Quầy xác nhận phần địa chỉ đã sửa thành 302 và màn hình bảo hiểm cũng hiện số đó. Khi bạn hỏi thủ tục bảo hiểm đã xong chưa, nhân viên báo hôm nay quầy đã nhận hồ sơ và sẽ báo kết quả về tư cách tham gia sau khi kiểm tra riêng.
 
 ##### ありがとうございます。保険の手続き自体も終わったか、別に確認できますか。
 

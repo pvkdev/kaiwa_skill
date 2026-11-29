@@ -1,12 +1,10 @@
 # Thăm nhà & chào hỏi theo hoàn cảnh
 
-Ở Nhật mấy năm, số lần mình được mời về nhà ai đó đếm chưa hết hai bàn tay. Nhiều người Nhật quen hẹn nhau ở quán hơn là mời về nhà, nên lời mời kiểu này thường có nghĩa là hai bên đã khá thân. Mà chính vì hiếm nên lần nào mình cũng lóng ngóng: hỏi giờ sao cho khỏi vô duyên, tới cửa thì nói câu gì trước, gặp món không ăn được thì tính sao.
-
-Bài này gom lại những gì mình nghĩ người mới nên biết trước khi đi một buổi như vậy.
+Hồi mới sang Nhật, lần đầu được mời đến nhà một người quen uống trà, mình lúng túng ngay từ lúc hẹn. Mấy giờ tới thì tiện cho người ta? Mình có nên mang gì không? Đến cửa rồi, đôi giày để đâu cũng phải hỏi. Mấy câu ngắn như vậy lại là những câu mình dùng nhiều nhất khi ghé nhà người khác.
 
 ## Tổng quan chủ đề
 
-Chủ đề đi hết một buổi thăm nhà, từ lúc nhận lời mời cho tới mấy hôm sau gặp lại người ta. Mình chia ra năm phần:
+Chủ đề đi từ lúc ngỏ ý ghé chơi hoặc nhận lời mời tới lần gặp lại sau buổi thăm.
 
 - Hẹn ngày giờ: hỏi lúc nào chủ nhà tiện, có cần mang gì, chốt lại giờ và đường đi.
 - Đến nhà người ta: chào ở cửa, để giày, đưa quà, ăn uống, được mời ở lại thêm.
@@ -14,21 +12,21 @@ Chủ đề đi hết một buổi thăm nhà, từ lúc nhận lời mời cho 
 - Mấy chuyện trục trặc nhỏ: làm đổ nước, chủ nhà hiểu lầm, chuyện phụ dọn dẹp.
 - Ra về và giữ liên lạc: xin phép về, cảm ơn, lần sau gặp lại thì nói gì, mời lại người ta.
 
-Người bạn nói chuyện cùng thường là đồng nghiệp, đàn anh đàn chị hoặc người quen hàng xóm. Tức là quan hệ đủ gần để được mời về nhà, nhưng vẫn cần giữ lịch sự. Vì vậy phần lớn câu trong chủ đề dùng thể です・ます, thêm vài chữ khiêm nhường ở đúng chỗ.
+Với đồng nghiệp, đàn anh đàn chị hoặc hàng xóm mới quen, mình thường nói bằng đuôi です・ます. Khi hỏi giờ ghé nhà, một chữ như 伺う cũng giúp câu nghe lịch sự hơn.
 
-Học xong chủ đề, bạn tự lo được một buổi ghé nhà bằng tiếng Nhật. Bạn biết mở lời ở từng bước, nghe ra khi người kia đang khéo từ chối, nói được lý do của mình mà không làm ai khó xử. Chủ đề chỉ dừng ở mức ghé chơi, uống trà, ăn một bữa nhẹ. Chuyện tổ chức tiệc ở nhà, mời nhiều người thì nằm ở một chủ đề khác.
+Sau chủ đề này, bạn có thể tự hẹn một buổi ghé nhà, hỏi chủ nhà những việc mình chưa rõ và mời khách khi đến lượt mình đón tiếp. Bạn cũng có cách nói khi chỉ ở được một lúc hoặc cần xin món khác. Các cảnh xoay quanh buổi ghé chơi, uống trà hay dùng bữa. Chuyện tổ chức tiệc đông người nằm ở một chủ đề khác.
 
 ## Mẫu ngữ pháp cần nắm
 
-Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, N4. Cái khó là dùng cho đúng lúc. Dưới đây là mấy mẫu xuất hiện nhiều nhất trong các tình huống.
+Khi hẹn giờ hay đáp lời mời, bạn sẽ gặp lại nhiều mẫu quen. Để ý xem ai đang nói và họ muốn người kia làm gì.
 
 ### 〜なら: "nếu là … thì"
 
-**Cấu trúc:** Danh từ ＋ なら · Động từ thể thường ＋ なら
+**Cấu trúc:** Động từ thể thường hoặc tính từ đuôi い thể thường ＋ なら. Danh từ hoặc tính từ đuôi な ở dạng khẳng định hiện tại ＋ なら, bỏ だ nếu có.
 
 **Ý nghĩa:** Đặt ra một khả năng, thường dựa vào điều đang bàn, rồi nói tiếp chuyện liên quan tới khả năng đó.
 
-**Dùng khi nào:** Trong chủ đề này, bạn dùng nó để hỏi giờ ("nếu em ghé thứ Bảy thì…"). Chủ nhà cũng hay dùng để trả lời. Khi chủ nhà nói 三時ごろなら, ý là ba giờ thì được, còn giờ khác thì chưa chắc.
+**Dùng khi nào:** Khi tính ghé thứ Bảy, bạn có thể dùng なら để hỏi giờ nào tiện. ご都合 là cách nói lịch sự về lịch hoặc sự thuận tiện của người kia. Chủ nhà nói 三時ごろなら rồi cho biết khoảng ba giờ họ có ở nhà.
 
 ##### 土曜日に伺うなら、何時ごろがご都合いいですか。
 
@@ -44,7 +42,7 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 **Ý nghĩa:** Hỏi xem mình làm việc đó có được không.
 
-**Dùng khi nào:** Khi bạn đã định làm một việc trong nhà người khác: ngồi chỗ này, ghé vào hôm đó, xin món khác. Nói với người lớn hơn hẳn thì đổi いい thành よろしい cho lịch sự hơn.
+**Dùng khi nào:** Bạn đã nghĩ đến một việc cụ thể và muốn xin phép, chẳng hạn ngồi ở đây, ghé vào thứ Bảy hoặc dùng món khác. Nếu cần nói trang trọng hơn, bạn có thể dùng 〜てもよろしいですか.
 
 ##### 今度の土曜日、少しお邪魔してもいいですか。
 
@@ -58,9 +56,9 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 **Cấu trúc:** Động từ thể ば ＋ いいですか, thường đi với từ để hỏi như どこに, 何を
 
-**Ý nghĩa:** "Nên … thì được?" Bạn chưa biết làm thế nào và muốn làm theo ý người kia.
+**Ý nghĩa:** Hỏi xem nên làm thế nào cho phù hợp hoặc xác nhận cách làm mình đang tính.
 
-**Dùng khi nào:** Ở nhà người khác, chỗ nào bạn không chắc thì hỏi bằng mẫu này: để giày đâu, treo áo đâu, mang đĩa nào trước. Mẫu này khác 〜てもいいですか ở chỗ: てもいいですか là mình đã có ý định và hỏi có được không, còn ばいいですか là mình chưa biết nên làm sao.
+**Dùng khi nào:** Bạn có thể hỏi chỗ để giày khi chưa biết để đâu. Sau bữa ăn, bạn có thể chỉ vào một cái đĩa và hỏi xem có nên mang đĩa ấy trước không. 〜ばいいですか hỏi cách làm nào phù hợp. 〜てもいいですか dùng để xin phép làm một việc cụ thể.
 
 ##### 靴とコートはどこに置けばいいですか。
 
@@ -68,7 +66,7 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 ##### このお皿から運べばいいですか。
 
-###### → Tôi nên mang đĩa này trước phải không ạ?
+###### → Tôi mang đĩa này trước nhé?
 
 ### 〜ませんか và 〜ましょうか: mời và ngỏ ý giúp
 
@@ -90,7 +88,7 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 **Cấu trúc:** Động từ thể ない ＋ といけない
 
-**Ý nghĩa:** Phải làm gì đó vì hoàn cảnh bắt buộc. Đây là cách nói của văn nói, nhẹ hơn なければなりません.
+**Ý nghĩa:** Phải làm gì đó. 〜ないといけない thường gặp trong hội thoại. なければなりません nghe trang trọng hơn.
 
 **Dùng khi nào:** Nói lý do phải về sớm hoặc không ở lại được. Hay đi kèm んです để giải thích cho người nghe hiểu hoàn cảnh của mình.
 
@@ -100,11 +98,11 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 ### 〜てしまう: lỡ làm
 
-**Cấu trúc:** Động từ thể て ＋ しまう. Văn nói thân mật hay rút thành 〜ちゃう.
+**Cấu trúc:** Động từ thể て ＋ しまう. Trong lời nói thân mật, 〜てしまう có thể rút thành 〜ちゃう, 〜でしまう rút thành 〜じゃう.
 
-**Ý nghĩa:** Việc đã xảy ra ngoài ý muốn, kèm cảm giác tiếc hoặc ngại.
+**Ý nghĩa:** Mẫu này có thể nói việc đã làm xong. Trong hai câu xin lỗi dưới đây, người nói dùng nó để bày tỏ tiếc hoặc ngại về việc đã xảy ra.
 
-**Dùng khi nào:** Khi xin lỗi một sơ suất. Nói こぼしました cũng đúng, nhưng thêm てしまう thì nghe ra là bạn thấy mình có lỗi. Chủ nhà cũng dùng mẫu này khi ngại vì đã giữ khách lại lâu.
+**Dùng khi nào:** Bạn có thể dùng 〜てしまう khi xin lỗi vì lỡ làm đổ nước. Chủ nhà cũng dùng mẫu này khi nhận ra mình vừa giữ khách lại trong lúc khách có hẹn.
 
 ##### あっ、水をこぼしてしまいました。すみません。
 
@@ -128,9 +126,11 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 ### Câu bỏ lửng ở 〜て, 〜んですが
 
-**Ý nghĩa:** Đây không hẳn là một mẫu để học thuộc, nhưng bạn sẽ gặp liên tục. Người Nhật hay dừng câu ở thể て hoặc ở んですが, để phần khó nói cho người nghe tự hiểu. Câu kiểu này thường là lời từ chối, hoặc báo một giới hạn.
+**Cấu trúc:** Có thể ngừng câu ngay sau một từ ở thể て, như あって. Với 〜んですが, phần đứng trước là động từ hoặc tính từ đuôi い ở thể thường. Với danh từ hay tính từ đuôi な ở dạng khẳng định hiện tại, nối bằng な, thành 〜なんですが.
 
-**Dùng khi nào:** Khi nghe, bắt được đuôi câu bỏ lửng là bạn hiểu ý rồi, không cần đợi người ta nói hết. Khi nói, bạn cũng có thể dùng cách này để nêu lý do từ chối cho mềm.
+**Ý nghĩa:** Người nói nêu lý do hay giới hạn rồi để phần sau ngầm hiểu theo câu chuyện đang nói.
+
+**Dùng khi nào:** Khi chủ nhà nói hôm đó nhà có việc, bạn hiểu là hôm ấy khó ghé. Nếu họ nói chỉ rảnh từ ba đến bốn giờ, bạn có thể đề nghị ghé trong khoảng đó và hỏi lại xem có tiện không. Nghe cả lý do và câu đang bàn để biết người kia muốn nói gì.
 
 ##### すみません、その日は家の用事があって。
 
@@ -140,15 +140,15 @@ Chủ đề này không có mẫu nào khó, đa số bạn đã gặp từ N5, 
 
 ###### → Thứ Bảy tôi chỉ rảnh từ ba đến bốn giờ thôi.
 
-Câu thứ hai có thêm しか〜ない, nghĩa là "chỉ …". Nghe được しか thì biết ngay là thời gian hẹp.
+Câu thứ hai dùng しか với động từ phủ định. Cả cụm 三時から四時までしか空いていない cho biết người nói chỉ rảnh từ ba đến bốn giờ.
 
 ### Kính ngữ hay gặp trong chủ đề
 
-Quy tắc chung rất gọn: việc mình làm thì hạ mình xuống, việc người kia làm thì nâng người ta lên.
+**Cấu trúc:** Một số động từ có từ riêng, như 伺う, いただく và 召し上がる. Với những động từ phù hợp như 持つ và 伝える, dùng お ＋ thân động từ thể ます (bỏ ます) ＋ する, thành お持ちする và お伝えする.
 
-- **Đến, ghé:** nói về mình dùng 伺う. Nói về người kia dùng いらっしゃる.
-- **Ăn, uống:** nói về mình dùng いただく. Mời người kia dùng 召し上がる.
-- **Mang tới, báo cho:** nói về mình dùng dạng お＋động từ＋する, như お持ちします, お伝えする.
+**Ý nghĩa:** Khiêm nhường ngữ như 伺う thể hiện sự tôn trọng với người mình đến thăm. Tôn kính ngữ như 召し上がる nói về hành động của người mình muốn tỏ sự kính trọng.
+
+**Dùng khi nào:** Bạn dùng 伺う khi nói mình ghé nhà ai đó và có thể dùng いらっしゃる khi nói về việc người kia đến. Trong lúc trao bánh, 召し上がってください là một cách mời lịch sự. Người nhận dùng いただく để nói mình sẽ ăn. Với お持ちする và お伝えする, việc mình làm hướng tới người nghe hoặc người mình muốn tỏ sự tôn trọng, chẳng hạn mang trà cho khách hay báo điều gì với chủ nhà.
 
 ##### 後で召し上がってください。
 
@@ -158,21 +158,19 @@ Quy tắc chung rất gọn: việc mình làm thì hạ mình xuống, việc n
 
 ###### → Vâng, lát nữa tôi sẽ ăn.
 
-Chỗ hay sai nhất là mời người khác bằng いただいてください. Câu này bắt người kia tự hạ mình, nghe rất lạ tai. Mời thì luôn dùng 召し上がってください.
+Khi mời dùng món, よかったらどうぞ cũng tự nhiên. Nếu mời khách ở lại ăn tối, bạn còn có cách rủ bằng 〜ませんか đã gặp ở trên.
 
 ## Lưu ý thực tế
 
-Mấy điều này không phải luật lệ gì, nhưng biết trước thì đỡ bỡ ngỡ.
+**Quà mang theo.** Có người mang một món quà nhỏ khi đến thăm, gọi là 手土産. Bánh để được lâu và dễ chia là một lựa chọn quen thuộc. Nếu chủ nhà bảo không cần mang gì, bạn có thể cảm ơn rồi ghé theo lời họ.
 
-**Quà mang theo.** Chủ nhà gần như lúc nào cũng nói 何もいりませんよ, "không cần mang gì đâu". Nhiều người vẫn mang theo một món nhỏ, gọi là 手土産, thường là bánh kẹo để được lâu và dễ chia. Đưa lúc mới vào nhà, kèm một câu ngắn là được.
+**Giờ đến.** Mình thường canh đến sát giờ hẹn. Tới sớm quá thì có khi chủ nhà vẫn đang dọn hoặc nấu dở.
 
-**Giờ đến.** Đến sớm hơn giờ hẹn thì nên tránh, vì chủ nhà có khi còn đang dọn hoặc đang nấu. Đúng giờ là đẹp nhất.
+**Giày dép.** Giày thường cởi ở 玄関, chỗ thấp hơn sàn nhà ngay lối vào. Có nhà để dép cho khách ở đó. Nếu chưa rõ giày hay áo khoác để ở đâu, bạn có thể hỏi chủ nhà ngay ở cửa.
 
-**Giày dép.** Giày cởi ở 玄関, chỗ thấp hơn sàn nhà ngay ở lối vào. Nhà nào có dép đi trong nhà thì chủ nhà thường sẽ mời bạn mang. Không chắc để đồ ở đâu thì cứ hỏi, chẳng ai thấy phiền.
+**Dị ứng thực phẩm.** Nếu được mời ăn và có dị ứng, bạn nên nói rõ với chủ nhà về thứ mình cần tránh trước khi dùng món. Ngay cả khi thứ đó không có trong công thức, nó vẫn có thể dính sang món ăn qua dụng cụ nấu dùng chung. Bạn có thể hỏi cả về nguyên liệu lẫn cách chuẩn bị món. Nếu hỏi rồi mà vẫn chưa chắc món đó dùng được, bạn nên xin phép không ăn.
 
-**Dị ứng thực phẩm.** Nếu bạn dị ứng thật, nên báo ngay lúc nhận lời mời, đừng đợi tới khi ngồi vào bàn. Nhớ hỏi luôn món đó có nấu chung dụng cụ với thứ bạn dị ứng không. Trong tình huống của chủ đề có cảnh bạn chỉ nói ra khi món đã dọn lên. Ngoài đời, nói sớm sẽ đỡ cho cả hai bên.
-
-**Lời khách sáo.** Khách hay nói お構いなく, "đừng bận tâm tiếp đãi". Câu này giống câu "không cần mang gì" của chủ nhà: là phép lịch sự, không hẳn là từ chối thật. Làm chủ nhà, nghe khách nói vậy thì bạn cứ mời thêm một lần.
+**Lời khách sáo.** Khách có thể nói お構いなく để nhắn chủ nhà đừng mất công tiếp đãi. Nếu họ đã nói rõ muốn thôi hoặc cần tránh thứ gì, bạn theo lời họ. Nếu chưa rõ khách có muốn dùng gì, bạn có thể hỏi nhẹ hoặc để khách tự chọn.
 
 **Cảm ơn thêm một lần.** Mấy hôm sau gặp lại, người Nhật hay cảm ơn thêm cho lần trước, bằng 先日はありがとうございました hoặc 先週はごちそうさまでした nếu được mời ăn.
 
@@ -182,31 +180,31 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ### Hẹn ngày giờ
 
-**1. Hỏi giờ nào chủ nhà tiện.** Bạn đã nhận lời, giờ cần chốt giờ. Bạn đưa ra một ngày, hỏi giờ theo lịch của chủ nhà, và nói thêm là sẽ không ngồi lâu.
+**1. Hỏi giờ nào chủ nhà tiện.** Bạn định ghé thăm lần đầu vào thứ Bảy nên hỏi chủ nhà khoảng mấy giờ thì tiện. Chủ nhà nói khoảng ba giờ chiều có ở nhà, bạn hẹn tới tầm đó và nói sẽ không ngồi lâu.
 
 ##### 土曜日に伺うなら、何時ごろがご都合いいですか。
 
 ###### → Nếu tôi đến thứ Bảy, khoảng mấy giờ thì tiện cho anh?
 
-**2. Hỏi có cần mang gì.** Bạn cảm ơn lời mời rồi hỏi có nên mang gì theo không. Chủ nhà bảo không cần, họ đã chuẩn bị trà và bánh.
+**2. Hỏi có cần mang gì.** Bạn cảm ơn vì được mời đến uống trà rồi hỏi có nên mang gì theo không. Chủ nhà bảo bạn không cần mang gì vì họ sẽ chuẩn bị trà và bánh.
 
 ##### お招きありがとうございます。何か持っていったほうがいいものはありますか。
 
 ###### → Cảm ơn anh đã mời. Tôi có nên mang gì đến không?
 
-**3. Chủ nhà chỉ rảnh một khoảng ngắn.** Chủ nhà nói chỉ rảnh từ ba tới bốn giờ. Bạn chủ động gói buổi ghé trong khung giờ đó, rồi hỏi từ ga đi bộ bao lâu.
+**3. Chủ nhà chỉ rảnh một khoảng ngắn.** Chủ nhà nói thứ Bảy chỉ rảnh từ ba tới bốn giờ. Bạn đề nghị đến lúc ba giờ và về trước bốn giờ. Chủ nhà đồng ý, bạn hỏi thêm từ ga đi bộ bao lâu.
 
 ##### それなら、三時に伺って四時前に失礼します。短い時間でも大丈夫ですか。
 
 ###### → Vậy tôi đến lúc ba giờ và về trước bốn giờ. Ghé ngắn vậy có được không?
 
-**4. Chủ nhà chưa tiện tiếp.** Bạn hỏi ghé vào thứ Bảy, chủ nhà xin lỗi vì hôm đó nhà có việc. Bạn xin lỗi vì hỏi đột ngột, không hỏi dồn sang ngày khác, để chủ nhà tự hẹn lại.
+**4. Chủ nhà chưa tiện tiếp.** Bạn hỏi ghé vào thứ Bảy, chủ nhà xin lỗi vì hôm đó nhà có việc. Bạn xin lỗi vì hỏi đột ngột và để ngỏ dịp khác. Chủ nhà nói khi nào tiện sẽ báo lại.
 
 ##### そうでしたか。急に聞いてすみません。また都合のいいときにお話ししましょう。
 
 ###### → Vậy à. Xin lỗi vì hỏi đột ngột. Khi nào tiện ta lại nói chuyện nhé.
 
-**5. Nhắc lại giờ, số người và địa chỉ.** Nối tiếp tình huống 3. Trước hôm hẹn, bạn chốt lại giờ, báo là đi một mình, kiểm lại đường từ ga và xin địa chỉ.
+**5. Nhắc lại giờ, số người và địa chỉ.** Nối tiếp tình huống 3. Bạn xác nhận mình đến một mình lúc ba giờ và hỏi lại có đúng là đi bộ chừng năm phút từ ga không. Bạn xin địa chỉ, chủ nhà chỉ lối ra ở ga và nói sẽ gửi địa chỉ.
 
 ##### 土曜日は三時に私一人で伺いますね。駅から歩いて五分ほどでしたよね。
 
@@ -214,31 +212,31 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ### Đến nhà người ta
 
-**6. Chào lúc tới và hỏi chỗ để đồ.** Khi bước vào nhà, bạn chào chủ nhà bằng お邪魔します, như một lời xin phép vào. Rồi bạn hỏi giày và áo khoác để đâu.
+**6. Chào lúc tới và hỏi chỗ để đồ.** Bạn nói お邪魔します ngay ở cửa, như một lời xin phép vào nhà, rồi hỏi giày và áo khoác để đâu. Chủ nhà bảo để giày tại đó và sẽ treo áo giúp bạn.
 
 ##### こんにちは。お邪魔します。靴とコートはどこに置けばいいですか。
 
 ###### → Chào anh, tôi xin phép vào. Giày và áo khoác để đâu thì được?
 
-**7. Trao quà và nói lý do chọn.** Bạn mang ít bánh nướng, vì lần trước nghe chủ nhà nói thích đồ ngọt. Bạn nói luôn lý do khi đưa quà.
+**7. Trao quà và nói lý do chọn.** Bạn mang ít bánh nướng vì lần trước nghe nói chủ nhà thích đồ ngọt. Khi đưa quà, bạn nói lý do chọn bánh và mời chủ nhà để lát nữa dùng.
 
 ##### これ、近くのお店で買った焼き菓子です。前に甘いものがお好きだと聞いたので。
 
-###### → Đây là ít bánh nướng tôi mua ở tiệm gần nhà. Lần trước nghe anh bảo thích đồ ngọt.
+###### → Đây là ít bánh nướng tôi mua ở tiệm gần đây. Lần trước tôi nghe nói anh thích đồ ngọt.
 
-**8. Món được mời có thứ bạn không ăn được.** Chủ nhà mời một món có tôm. Bạn sợ từ chối thì thất lễ, nhưng vẫn nói rõ là không ăn được tôm và xin món khác. Sau đó bạn hỏi thêm món kia có nấu riêng không.
+**8. Món được mời có thứ bạn không ăn được.** Chủ nhà mời một món có tôm. Bạn ngại từ chối nhưng nói rõ mình không ăn được tôm và xin món khác. Chủ nhà đưa món không có tôm, rồi xác nhận nguyên liệu và dụng cụ nấu đều dùng riêng khi bạn hỏi.
 
 ##### お断りするのは失礼かと思ったのですが、エビが食べられなくて。ほかのものをいただいてもいいですか。
 
 ###### → Tôi sợ từ chối thì thất lễ, nhưng tôi không ăn được tôm. Tôi dùng món khác được chứ?
 
-**9. Được mời ở lại ăn tối trong khi bạn có hẹn.** Chủ nhà mời bạn ở lại ăn tối. Bạn cảm ơn, nói rõ sáu giờ có hẹn nên năm rưỡi phải đi. Chủ nhà mời bạn uống trà trước, và bạn nhận lời.
+**9. Được mời ở lại ăn tối trong khi bạn có hẹn.** Chủ nhà mời bạn ở lại ăn tối. Bạn cảm ơn và báo sáu giờ có hẹn nên đến năm rưỡi là phải đi. Chủ nhà chuyển sang mời bạn uống trà ngay lúc đó và bạn nhận lời.
 
 ##### お誘いありがとうございます。ただ六時に別の約束があって、五時半には出ないといけないんです。
 
 ###### → Cảm ơn anh đã mời. Nhưng tôi có hẹn lúc sáu giờ nên phải đi lúc năm rưỡi.
 
-**10. Cảm ơn rồi xin phép về.** Nối tiếp tình huống 9. Tới năm rưỡi, bạn khen trà bánh và xin phép về. Chủ nhà hỏi bạn có nhớ đường ra ga không.
+**10. Cảm ơn rồi xin phép về.** Nối tiếp tình huống 9. Gần năm rưỡi, bạn khen trà bánh và xin phép về. Chủ nhà hỏi bạn có nhớ đường ra ga không.
 
 ##### お茶とお菓子、とてもおいしかったです。そろそろ五時半なので失礼します。
 
@@ -246,7 +244,7 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ### Đón khách ở nhà mình
 
-**11. Chỉ chỗ để đồ và mời ngồi.** Khách tới, bạn chỉ chỗ để giày và túi, mời khách cứ tự nhiên.
+**11. Chỉ chỗ để đồ và mời ngồi.** Khách tới, bạn chỉ chỗ để giày và túi. Khách hỏi có thể ngồi ở chỗ này không, bạn đồng ý và mời khách cứ tự nhiên.
 
 ##### いらっしゃい。靴はそこで、荷物はこの椅子に置いてください。
 
@@ -258,13 +256,13 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ###### → Tôi có trà và nước mát. Anh muốn uống loại nào?
 
-**13. Khách cần tránh một thứ.** Bạn đã pha sẵn trà sữa, nhưng khách đang kiêng sữa. Bạn xin lỗi và đưa ra thứ khác.
+**13. Khách cần tránh một thứ.** Bạn đã chuẩn bị trà sữa, nhưng khách nói đang tránh sữa. Bạn xin lỗi và cho khách chọn giữa trà thường và nước. Khách chọn trà, bạn xác nhận sẽ mang trà không pha sữa.
 
 ##### 失礼しました。普通のお茶と水ならあります。どちらにしますか。
 
 ###### → Xin lỗi anh. Tôi có trà thường và nước lọc. Anh chọn loại nào?
 
-**14. Món chưa nấu xong.** Khách tới mà món ăn còn khoảng mười phút nữa mới xong. Bạn báo cho khách và nhờ khách uống trà chờ một chút. Khách hỏi có cần giúp không, bạn cảm ơn và nói mình lo được.
+**14. Món chưa nấu xong.** Bạn báo với khách là món ăn còn khoảng mười phút nữa mới xong. Khách hỏi có cần giúp không. Bạn cảm ơn, nói mình lo được rồi mời khách uống trà trong lúc chờ.
 
 ##### ごめんなさい、まだ料理ができていなくて、あと十分ほどかかります。
 
@@ -290,19 +288,19 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ###### → Không phải vậy, tôi không ăn được tôm nên chưa đụng đến món này.
 
-**18. Được nhờ phụ dọn.** Chủ nhà nhờ bạn mang bát đĩa vào bếp. Bạn hỏi rõ mang cái nào trước, cốc thì để lại, đĩa đặt ở phía nào.
+**18. Được nhờ phụ dọn.** Chủ nhà nhờ bạn mang bát đĩa vào bếp. Bạn nhận lời rồi hỏi lại xem có nên mang đĩa này trước không. Chủ nhà bảo để cốc lại, còn đĩa thì đặt ở phía trái bếp.
 
 ##### もちろんです。このお皿から運べばいいですか。
 
 ###### → Được chứ. Tôi mang đĩa này trước nhé?
 
-**19. Ngỏ ý phụ dọn nhưng chủ nhà không cần.** Bạn hỏi có cần giúp dọn không, chủ nhà bảo cứ ngồi đi. Bạn cảm ơn vì bữa ăn, rồi kéo câu chuyện về lại chuyến đi chủ nhà đang kể dở.
+**19. Ngỏ ý phụ dọn nhưng chủ nhà không cần.** Bạn hỏi có cần giúp dọn không, chủ nhà cảm ơn rồi mời bạn ngồi vì sẽ dọn xong ngay. Bạn cảm ơn vì bữa ăn và nói mình muốn nghe tiếp chuyện chuyến đi lúc nãy.
 
 ##### 分かりました。ごちそうさまでした。さっきの旅行の話、続きが気になります。
 
 ###### → Được rồi. Cảm ơn anh vì bữa ăn. Tôi muốn nghe tiếp chuyện chuyến đi nãy giờ.
 
-**20. Kiểm lại sau khi lau dọn.** Nối tiếp tình huống 16. Bạn báo đã lau xong bàn, hỏi sàn đã khô chưa, và nói nếu còn chỗ nào ướt thì cứ bảo bạn.
+**20. Kiểm lại sau khi lau dọn.** Nối tiếp tình huống 16. Bạn báo đã lau xong bàn và hỏi sàn đã ổn chưa. Người kia bảo sàn cũng khô rồi. Bạn nhờ họ báo nếu còn chỗ nào ướt.
 
 ##### テーブルは拭けました。床はもう大丈夫ですか。
 
@@ -328,13 +326,13 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ###### → Cảm ơn anh. Nhưng tôi có hẹn khác lúc sáu giờ nên hôm nay phải về.
 
-**24. Gặp lại và nhắc chuyện hôm trước.** Tuần sau gặp lại, bạn cảm ơn bữa ăn và kể đã nấu thử món cơm thập cẩm. Chủ nhà góp thêm một mẹo cho lần sau.
+**24. Gặp lại và nhắc chuyện hôm trước.** Tuần sau gặp lại, bạn cảm ơn bữa ăn và kể đã nấu thử món cơm thập cẩm. Nghe bạn bảo cơm hơi mềm, chủ nhà nói lần sau bớt nước một chút có lẽ sẽ vừa hơn.
 
 ##### 先週はごちそうさまでした。教えてもらった炊き込みご飯、家で作ってみました。
 
 ###### → Cảm ơn anh vì bữa ăn tuần trước. Tôi đã thử làm cơm nấu thập cẩm theo cách anh dạy.
 
-**25. Mời lại về nhà mình.** Bạn mời người kia lần tới ghé nhà mình chơi. Người kia nói tháng sau mới rảnh, nên hai bên hẹn tới lúc đó sẽ bàn ngày.
+**25. Mời lại về nhà mình.** Bạn mời người kia lần tới ghé nhà mình chơi. Họ muốn đến và nói sang tháng có lẽ lịch sẽ nhẹ hơn. Hai bên hẹn tới lúc đó sẽ bàn ngày.
 
 ##### 先日はありがとうございました。今度、よかったらうちにも遊びに来ませんか。
 
@@ -342,12 +340,12 @@ Có 25 tình huống, xếp theo trình tự một buổi thăm nhà. Có cảnh
 
 ## Tổng kết
 
-Cả buổi thăm nhà, từ lúc hẹn tới lúc mời lại người ta, xoay quanh một chuyện: nói sao cho chủ nhà thoải mái mà mình vẫn nói được điều mình cần. Phần lớn việc đó nằm ở vài chữ nhỏ, và ở chỗ biết nghe đuôi câu của người kia.
+Từ lúc hỏi giờ đến lúc chào ra về, bạn có thể nói rõ mình cần gì và để người kia có chỗ trả lời. Khi đổi vai làm chủ nhà, bạn cũng có thể hỏi khách muốn dùng gì rồi tính tiếp theo câu trả lời của họ.
 
 - Lúc hẹn, đưa ra một ngày cụ thể rồi hỏi giờ theo lịch của chủ nhà bằng 伺う và ご都合.
-- Nghe ra câu bỏ lửng ở 〜て hay 〜んですが. Gặp lời từ chối thì xin lỗi vì hỏi đột ngột, để chủ nhà tự hẹn lại.
+- Nghe lý do hoặc giới hạn đi cùng 〜て hay 〜んですが. Nếu chủ nhà chỉ rảnh một lúc, hỏi lại xem ghé trong khoảng đó có tiện không.
 - Vào nhà nói お邪魔します, ra về nói お邪魔しました. Chỗ nào không chắc thì hỏi bằng 〜ばいいですか.
-- Mời người khác ăn dùng 召し上がる, nói chuyện mình ăn dùng いただく.
+- Lúc trao bánh, bạn có thể mời dùng bằng 召し上がってください. Khi nhận lời và nói mình sẽ ăn, bạn có thể dùng いただく.
 - Món không ăn được thì cảm ơn, nói là không ăn được, rồi xin món khác. Có hẹn thì nói rõ giờ phải đi.
 - Gặp lại thì cảm ơn thêm một lần cho lần trước, rồi mời lại khi có dịp.
 
@@ -365,10 +363,10 @@ Mấy câu nên nói được thật trôi:
 
 ###### → Lúc nào tiện anh dùng nhé.
 
-##### ほかのものをいただいてもいいですか。
+##### お断りするのは失礼かと思ったのですが、エビが食べられなくて。ほかのものをいただいてもいいですか。
 
-###### → Tôi dùng món khác được chứ?
+###### → Tôi sợ từ chối thì thất lễ, nhưng tôi không ăn được tôm. Tôi dùng món khác được chứ?
 
-##### 先週はごちそうさまでした。
+##### 先週はごちそうさまでした。教えてもらった炊き込みご飯、家で作ってみました。
 
-###### → Cảm ơn anh vì bữa ăn tuần trước.
+###### → Cảm ơn anh vì bữa ăn tuần trước. Tôi đã thử làm cơm nấu thập cẩm theo cách anh dạy.

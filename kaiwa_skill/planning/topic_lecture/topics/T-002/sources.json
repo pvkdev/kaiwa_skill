@@ -10,7 +10,7 @@
     "v11_sha256": "02fd484440a1516a5173d245265af1e7fc894e311ab4772707659432315f7cff",
     "v13": "kaiwa_skill/planning/v13/stages/T-002/shadowing.json",
     "v13_sha256": "3a043947d6d1a09114277c9487ad2b7272e368634c6d3564b5b4e465899e566a",
-    "bai_giang_sha256": "a2ad235420ed0b5a27101ea3ae569404f6e5559c5199eef9ab2e708115b570a5"
+    "bai_giang_sha256": "bdc5478b772d42c7d725fd1671c1bc1d8fca6b5f06a2b898516937e098432aa0"
   },
   "examples": [
     {
@@ -70,15 +70,14 @@
     },
     {
       "ja": "このお皿から運べばいいですか。",
-      "vi": "Tôi nên mang đĩa này trước phải không ạ?",
+      "vi": "Tôi mang đĩa này trước nhé?",
       "section": "Mẫu ngữ pháp cần nắm",
       "origin": "v11",
       "ref": {
         "situation_uid": "246578c6-1677-5543-99be-13476f2870da",
         "turn": 2
       },
-      "source_vi": "Được chứ. Tôi mang đĩa này trước nhé?",
-      "vi_note": "Chỉ trích câu hỏi ở cuối lượt lời. Dịch rõ sắc thái hỏi lại thứ tự nên làm của 〜ばいいですか để khớp mục ngữ pháp."
+      "vi_note": "Trích câu hỏi ở cuối lượt lời và giữ bản dịch tương ứng của V11."
     },
     {
       "ja": "よかったら、夕飯も食べていきませんか。",
@@ -247,14 +246,15 @@
     },
     {
       "ja": "これ、近くのお店で買った焼き菓子です。前に甘いものがお好きだと聞いたので。",
-      "vi": "Đây là ít bánh nướng tôi mua ở tiệm gần nhà. Lần trước nghe anh bảo thích đồ ngọt.",
+      "vi": "Đây là ít bánh nướng tôi mua ở tiệm gần đây. Lần trước tôi nghe nói anh thích đồ ngọt.",
       "section": "Các tình huống có thể gặp",
       "origin": "v11",
       "ref": {
         "situation_uid": "eef04c0d-51b5-563e-855c-5a2cb14998f8",
         "turn": 1
       },
-      "vi_note": "giữ nguyên"
+      "source_vi": "Đây là ít bánh nướng tôi mua ở tiệm gần nhà. Lần trước nghe anh bảo thích đồ ngọt.",
+      "vi_note": "Gần đây giữ 近く ở nghĩa gần mà không mặc định gần nhà. Nghe nói giữ nguồn thông tin ngầm, vì câu Nhật không nêu ai đã kể."
     },
     {
       "ja": "お断りするのは失礼かと思ったのですが、エビが食べられなくて。ほかのものをいただいてもいいですか。",
@@ -442,28 +442,6 @@
         "turn": 1
       },
       "vi_note": "giữ nguyên"
-    },
-    {
-      "ja": "ほかのものをいただいてもいいですか。",
-      "vi": "Tôi dùng món khác được chứ?",
-      "section": "Tổng kết",
-      "origin": "v11",
-      "ref": {
-        "situation_uid": "043112bc-7a3e-5592-9c6c-66302bc30edc",
-        "turn": 2
-      },
-      "vi_note": "giữ nguyên"
-    },
-    {
-      "ja": "先週はごちそうさまでした。",
-      "vi": "Cảm ơn anh vì bữa ăn tuần trước.",
-      "section": "Tổng kết",
-      "origin": "v11",
-      "ref": {
-        "situation_uid": "e1012d06-bf0b-53ab-9252-0b898b207408",
-        "turn": 1
-      },
-      "vi_note": "giữ nguyên"
     }
   ],
   "grammar": [
@@ -489,13 +467,13 @@
     },
     {
       "heading": "〜ないといけない: \"phải …\"",
-      "jlpt_hint": "N4",
-      "bunpou_ref": "N5/N5_なければなりません_v01.md (mẫu gần nghĩa)"
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_「Thểない」といけない・だめだ_v01.md"
     },
     {
       "heading": "〜てしまう: lỡ làm",
       "jlpt_hint": "N4",
-      "bunpou_ref": ""
+      "bunpou_ref": "N4/N4_てしまいました_v01.md"
     },
     {
       "heading": "〜ばよかった: \"lẽ ra nên …\"",
@@ -530,14 +508,14 @@
       "sources": []
     },
     {
-      "point": "Dị ứng thực phẩm: báo sớm, hỏi dụng cụ nấu",
+      "point": "Dị ứng thực phẩm: báo chủ nhà trước khi ăn và hỏi nguyên liệu, cách chuẩn bị món",
       "basis": "official",
       "sources": [
         {
-          "url": "https://www.foodallergy.org/resources/avoiding-cross-contact",
-          "title": "Food Allergy Research & Education — Avoiding Cross-Contact",
-          "checked_on": "2026-11-16",
-          "note": "kế thừa từ V11 admin_sources của T-002, chưa kiểm lại trong lượt này"
+          "url": "https://www.foodauthority.nsw.gov.au/consumer/food-allergies/living-food-allergy/safe-eating",
+          "title": "NSW Food Authority — Safe eating",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Hướng dẫn của cơ quan an toàn thực phẩm bang New South Wales (Úc) nêu rằng nguy cơ có nguyên liệu ẩn hoặc tiếp xúc chéo áp dụng cả với món do bạn bè hoặc người thân chuẩn bị. Trang khuyên nói rõ dị ứng và điều cần tránh, hỏi trước khi ăn và bỏ qua món nếu vẫn không chắc. Mục Food at home và Keep it clean nêu nguy cơ dùng chung dụng cụ và lưu ý dụng cụ chưa được làm sạch kỹ."
         }
       ]
     },
@@ -553,8 +531,9 @@
     }
   ],
   "notes": [
-    "Câu \"Ở Nhật mấy năm, số lần mình được mời…\" là giọng nhân vật, không phải trải nghiệm có thật.",
-    "Bản mẫu được chủ dự án duyệt bố cục và giọng văn ngày 2026-11-29; lượt này chuyển sang định dạng H5/H6, bỏ blockquote và thêm Tổng kết.",
-    "Mục \"Câu bỏ lửng\" và \"Kính ngữ\" là mục gộp nên không đủ ba nhãn Cấu trúc/Ý nghĩa/Dùng khi nào; giữ có chủ đích."
+    "Mở đầu và lời bình xưng mình là giọng nhân vật. Bố cục và giọng văn theo bản mẫu được chủ dự án duyệt ngày 2026-11-29.",
+    "Đã xử lý R01–R09 trong review.json và rà lại 25 tình huống, gồm bốn cặp nối tiếp, theo vai, thì, điều kiện và mức chắc chắn trong V11.",
+    "Mục kính ngữ đối chiếu 敬語の指針 của 文化庁, Chương 2, mục 謙譲語Ⅰ và 補足イ, về dạng お／ご…する và người mà hành động hướng tới. https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93927001_09.pdf",
+    "NSW Food Authority là căn cứ chính thức cho lưu ý dị ứng, với phạm vi gồm món làm ở nhà riêng. Đã mở lại FARE trong hồ sơ V11, phần Smart Cooking at Home xác nhận vai trò của dụng cụ khi chuẩn bị ở nhà. FARE là tổ chức phi lợi nhuận."
   ]
 }

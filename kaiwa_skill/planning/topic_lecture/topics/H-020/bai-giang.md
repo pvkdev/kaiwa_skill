@@ -1,30 +1,30 @@
 # Họp: tham gia, đề xuất & phản biện
 
-Đi làm ở Nhật được vài năm, mình nhận ra họp ở đây có nhịp riêng. Ít khi có ai đập bàn nói "tôi không đồng ý", nhưng một câu hỏi rất nhẹ như "con số này đã kiểm tới đâu rồi ạ?" có thể làm cả phòng dừng lại. Ở mức này, cái khó là nêu được điểm yếu của một phương án, kể cả phương án của sếp, mà không làm ai mất mặt, rồi vẫn chốt được ai làm gì sau buổi họp.
+Đi làm ở Nhật được vài năm, mình quen dần với những câu hỏi như “con số này đã kiểm tới đâu rồi ạ?”. Có khi cả phòng đang bàn xem nên chọn phương án nào, nghe câu đó mới nhận ra mỗi người đang hiểu bảng số liệu một kiểu. Cái khó là hỏi đủ rõ để cả nhóm biết còn phải kiểm gì, mà người vừa trình bày vẫn thấy thoải mái nói tiếp.
 
 ## Tổng quan chủ đề
 
-Chủ đề đi theo một cuộc họp có ra quyết định, từ lúc chuẩn bị cho tới sau khi họp xong. Có năm phần:
+Chủ đề theo chân một thành viên nhóm từ lúc chuẩn bị phát biểu tới khi báo lại việc phát sinh sau họp.
 
-- Chuẩn bị ý: hỏi hôm nay cần quyết tới đâu, số liệu nào đã được kiểm, nêu một rủi ro trước khi nhóm chốt hướng.
-- Đưa đề xuất: nêu phương án, lý do và điều kiện thành công; xử lý khi người quyết chỉ muốn thử nhỏ, hoặc khi bộ phận phải làm trực tiếp chưa được hỏi ý.
-- Phản biện và bị phản biện: hỏi căn cứ của một con số, gỡ khi người kia tưởng mình nghi ngờ họ, ghi nhận phản biện rồi sửa đề xuất.
-- Khi ý kiến của mình không được chọn: hỏi lý do, hỗ trợ phương án chung, giữ ý mình làm dự phòng và chốt dấu hiệu để mở lại cuộc bàn.
-- Sau cuộc họp: nói lại quyết định và phần việc của mình, gỡ khi hai người hiểu khác nhau, báo đúng người khi có dữ kiện mới.
+- Khi chuẩn bị ý, bạn hỏi hôm nay cần quyết tới đâu và số liệu đã được kiểm đến mức nào. Có rủi ro thì nêu trước khi nhóm chốt hướng.
+- Khi đưa đề xuất, bạn nói lý do và điều kiện thành công. Người quyết có thể chỉ cân nhắc thử nhỏ hoặc muốn đợi ý kiến của bộ phận trực tiếp làm.
+- Khi phản biện, bạn hỏi căn cứ của con số và làm rõ điều mình cần kiểm nếu người kia hiểu nhầm. Khi được góp ý, bạn ghi nhận rồi sửa đề xuất.
+- Nếu đề xuất của mình chưa được chọn, bạn hỏi lý do và nhận phần việc trong phương án chung. Bạn cũng có thể hỏi khi nào nên đem phương án dự phòng ra bàn lại.
+- Sau cuộc họp, bạn nhắc lại việc đã chốt và phần mình nhận. Nếu xác nhận có người nộp đề nghị bị ảnh hưởng, bạn báo trưởng nhóm.
 
-Người bạn nói chuyện là trưởng bộ phận (người chủ trì và ra quyết định), đồng nghiệp ngang cấp, và trưởng nhóm trực tiếp của bạn. Tiếng Nhật ở đây là tiếng Nhật công sở: です・ます, khiêm nhường ngữ với cấp trên, nhiều cách hỏi mềm và cách nói giảm nhẹ.
+Bạn trao đổi với trưởng bộ phận chủ trì và ra quyết định, với đồng nghiệp ngang cấp và với trưởng nhóm trực tiếp. Nói với đồng nghiệp, đuôi です・ます thường đã đủ lịch sự. Khi hỏi ý kiến hoặc nhờ trưởng bộ phận làm gì, bạn sẽ gặp thêm những cách nói như 伺う và 〜ていただけませんか.
 
-Học xong chủ đề, bạn tham gia được một cuộc họp ra quyết định mà vẫn giữ tách bạch ba thứ: điều đã kiểm, điều còn là ước tính, và điều mình đề xuất. Bạn phản biện bằng câu hỏi về căn cứ, nhận phản biện mà không phòng thủ, và biết chốt việc sau họp. Chủ đề dừng ở vai một thành viên có chuyên môn. Cách dẫn dắt cuộc họp với vai chủ trì, và kỹ năng họp cơ bản hơn (nghe, hỏi lại, phát biểu ngắn) nằm ở các chủ đề khác.
+Khi phát biểu, bạn sẽ nói được số nào đã kiểm, mình đang dựa vào giả định gì và muốn thử theo cách nào. Khi có ý kiến trái chiều, bạn có thể hỏi căn cứ, sửa phần chưa ổn của đề xuất rồi xác nhận ai phụ trách bước tiếp theo. Bạn luyện ở vai thành viên. Cách điều hành cuộc họp và những kỹ năng cơ bản như xin lượt phát biểu ngắn thuộc các chủ đề khác.
 
 ## Mẫu ngữ pháp cần nắm
 
-Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm mềm câu, nêu điều kiện, xác nhận cách hiểu. Ở mức này, chọn sai mẫu hiếm khi làm câu sai ngữ pháp, nhưng dễ làm người nghe thấy mình bị công kích hoặc bị ép.
+Lúc nghe một con số chưa rõ căn cứ, hỏi mềm giúp bạn mở lời. Khi đề nghị sửa cách làm hoặc hoãn quyết định, hãy nói rõ mình dựa vào điều gì và còn cần hỏi ai.
 
 ### 〜でしょうか: hỏi mềm
 
-**Cấu trúc:** Động từ, tính từ đuôi い thể thường ＋ でしょうか · Danh từ, tính từ đuôi な ＋ でしょうか
+**Cấu trúc:** Thể thường ＋ でしょうか. Với danh từ và tính từ đuôi な ở khẳng định hiện tại, bỏ だ trước でしょうか.
 
-**Ý nghĩa:** Cách hỏi lịch sự và nhẹ hơn ですか, gần như đang xin phép được hỏi.
+**Ý nghĩa:** でしょうか giúp câu hỏi nghe mềm và dè dặt hơn. Trong ví dụ đầu, bạn hỏi trưởng bộ phận dự tính chốt tới đâu. Khi muốn xin phép đặt câu hỏi, bạn có thể dùng 伺ってもよろしいでしょうか như ở mục xin lượt nói bên dưới. Ý xin phép nằm ở 〜てもよろしい.
 
 **Dùng khi nào:** Hỏi cấp trên, hoặc hỏi điều có thể làm người kia khó trả lời: hôm nay quyết tới đâu, đã hỏi ý bộ phận kia chưa, cần báo trước những gì.
 
@@ -35,22 +35,6 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 ##### 実際に受付を担う総務部には、この案を相談済みでしょうか。
 
 ###### → Đề xuất này đã được trao đổi với phòng Tổng vụ, nơi trực tiếp tiếp nhận yêu cầu, chưa ạ?
-
-### 〜させてください: xin phép được làm
-
-**Cấu trúc:** Động từ thể sai khiến (確認する → 確認させる) ＋ てください
-
-**Ý nghĩa:** "Cho tôi được…". Bạn xin lượt nói hoặc xin làm một việc mà vẫn giữ lịch sự.
-
-**Dùng khi nào:** Chen vào để nêu một điểm trước khi nhóm chốt, hoặc mở đầu khi muốn xác nhận lại quyết định với người khác.
-
-##### 方向を決める前に、一点だけ確認させてください。
-
-###### → Trước khi chốt hướng, cho tôi làm rõ một điểm ạ.
-
-##### 松本さん、今日の決定を確認させてください。
-
-###### → Anh Matsumoto, cho tôi xác nhận quyết định hôm nay.
 
 ### 〜という理解でよいですか: xác nhận cách hiểu
 
@@ -70,11 +54,11 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 
 ### 〜済み, 暫定, 未確認: gọi đúng tình trạng của thông tin
 
-**Cấu trúc:** Danh từ ＋ 済み (確認済み, 相談済み) · 暫定, 概算, 未確認, 未承認 dùng như danh từ hoặc đặt trước danh từ
+**Cấu trúc:** Danh từ chỉ việc làm ＋ 済み (確認済み, 相談済み). Bạn cũng có thể dùng riêng các nhãn 暫定, 概算, 未確認, 未承認 hoặc dùng trong những cụm như 暫定値 và 概算額.
 
 **Ý nghĩa:** 済み là "đã xong", 暫定 là "tạm tính", 概算 là "ước tính sơ bộ", 未確認 là "chưa kiểm", 未承認 là "chưa duyệt".
 
-**Dùng khi nào:** Mỗi khi đưa ra một con số hay một thông tin trong họp. Gắn nhãn rõ ràng thì người nghe biết điều gì dùng được để quyết, điều gì còn phải chờ.
+**Dùng khi nào:** Khi người nghe có thể nhầm số ước tính với số đã kiểm, hoặc nhầm số liệu dùng để so sánh với một khoản đã được duyệt. Mình thấy nói rõ nhãn ngay lúc đọc bảng thì người nghe dễ biết còn phải hỏi gì.
 
 ##### 会議では百二十件を確認済み、四十件は暫定と分けて話します。
 
@@ -86,11 +70,11 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 
 ### 確かに〜: ghi nhận trước khi đáp
 
-**Cấu trúc:** 確かに ＋ phần đúng trong ý người kia。＋ ý của mình
+**Cấu trúc:** Đặt 確かに đầu câu rồi nêu phần bạn thấy có lý. Nếu cần nói thêm một ý khác, bạn có thể bắt đầu câu sau bằng ただ.
 
 **Ý nghĩa:** "Đúng là…". Công nhận phần hợp lý trong ý người kia trước khi nói phần mình nghĩ khác.
 
-**Dùng khi nào:** Khi bị phản biện, hoặc khi phải sửa một hiểu lầm mà không muốn người kia mất mặt. Ý sau có thể nối bằng ただ, hoặc nói thẳng điểm khác như ví dụ dưới.
+**Dùng khi nào:** Khi bạn thấy một ý phản biện có cơ sở hoặc hiểu vì sao người nghe lại nghĩ như vậy. Ở ví dụ về bảng chi phí, 確かに ghi nhận cách hiểu của người khác, còn かもしれません giữ ý “có thể”.
 
 ##### 確かに、その懸念はもっともです。全件を移すつもりではありません。
 
@@ -102,9 +86,9 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 
 ### 〜わけではありません: không phải là…
 
-**Cấu trúc:** Thể thường ＋ わけではありません
+**Cấu trúc:** Động từ hoặc tính từ đuôi い ở thể thường ＋ わけではありません. Với tính từ đuôi な ở khẳng định hiện tại, nối bằng な. Danh từ ở khẳng định hiện tại có thể nối bằng な hoặc の. Các dạng như だった và ではない nối trực tiếp.
 
-**Ý nghĩa:** Phủ nhận một cách hiểu mà người kia có thể đang có. Nhẹ hơn nói thẳng "không".
+**Ý nghĩa:** Gỡ một kết luận mà người nghe có thể đã rút ra từ lời bạn vừa nói. Dạng 〜ではありません giữ giọng lịch sự.
 
 **Dùng khi nào:** Khi câu hỏi của bạn bị hiểu thành nghi ngờ cá nhân, hoặc khi đề xuất của bạn bị hiểu rộng hơn ý bạn.
 
@@ -138,7 +122,7 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 
 ### 〜た上で: sau khi… rồi mới
 
-**Cấu trúc:** Động từ thể た ＋ 上で
+**Cấu trúc:** Động từ thể た ＋ 上で. Danh từ chỉ việc làm như 確認 hoặc 相談 có thể đi với の上で.
 
 **Ý nghĩa:** Làm xong việc trước rồi mới làm việc sau, nhấn rằng việc trước là điều kiện.
 
@@ -150,11 +134,11 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 
 ### 〜ずに: mà không…
 
-**Cấu trúc:** Động từ thể ない bỏ ない ＋ ずに (する → せずに)
+**Cấu trúc:** Động từ thể ない bỏ ない ＋ ずに (する → せずに, 来る → 来ずに).
 
 **Ý nghĩa:** Làm việc này mà không làm việc kia. Trang trọng hơn 〜ないで. Khi đứng giữa câu có thể chỉ còn 〜ず.
 
-**Dùng khi nào:** Nói bạn sẽ hành động ngay mà không chờ tới mốc thường lệ, hoặc nói rõ điều bạn sẽ tránh. Ví dụ thứ hai có thêm かのように, nghĩa là "như thể".
+**Dùng khi nào:** Khi đã xác nhận có ảnh hưởng và cần báo sớm, 次の会議を待たずに nói rõ bạn sẽ báo trước cuộc họp sau. Mẫu này cũng dùng để nói rõ điều mình sẽ tránh. Ví dụ thứ hai có かのように, nghĩa là “như thể”.
 
 ##### 影響が確認された場合は、次の会議を待たずに松本さんへ知らせます。
 
@@ -164,27 +148,33 @@ Phần lớn là cách nói lịch sự và các mẫu N3, N2 dùng để làm m
 
 ###### → Tôi sẽ chia sẻ đây là việc của tháng này, không nói như thể đợt thử đã được chốt.
 
-### Kính ngữ công sở hay gặp
+### Xin lượt nói và nhờ cấp trên
 
-Với cấp trên, việc mình làm thì nói khiêm, việc người kia làm thì nói tôn kính. Trong chủ đề này hay gặp: 伺う (khiêm nhường của "hỏi" và "nghe"), おっしゃる (tôn kính của "nói"), 〜ていただけませんか (nhờ cấp trên làm gì đó), 承知しました (đã hiểu, sẽ làm theo).
+**Cấu trúc:** Động từ thể sai khiến ở dạng て ＋ ください (確認する → 確認させてください). Động từ thể て có thể đi với もよろしいでしょうか hoặc いただけませんか.
+
+**Ý nghĩa:** 〜させてください và 〜てもよろしいでしょうか đều dùng để xin phép làm việc gì. 伺う là cách nói khiêm nhường của “hỏi” trong 伺ってもよろしいでしょうか. Với 〜ていただけませんか, người bạn đang nhờ sẽ làm việc ở trước mẫu.
+
+**Dùng khi nào:** Muốn xen vào để làm rõ một điểm, bạn có thể mở lời bằng 確認させてください. Khi xin hỏi lý do một quyết định, 伺ってもよろしいでしょうか cho người nghe một nhịp trước câu trả lời. Trong ví dụ cuối, người nói nhận việc xác minh, còn trưởng bộ phận là người được nhờ đợi thông tin rồi quyết. Khi nhắc lại lời cấp trên, bạn có thể dùng おっしゃる, cách nói tôn kính của 言う.
+
+##### 方向を決める前に、一点だけ確認させてください。
+
+###### → Trước khi chốt hướng, cho tôi làm rõ một điểm ạ.
 
 ##### 高橋部長、今回、私の試行案を見送った理由を伺ってもよろしいでしょうか。
 
 ###### → Trưởng bộ phận Takahashi, cho tôi hỏi vì sao lần này chưa chọn phương án thử của tôi được không ạ?
 
-##### 担当者に負担と受付条件を聞いてから、試行の可否を決めていただけませんか。
+##### 担当者に負担と受付条件を聞いてから、試行の可否を決めていただけませんか。私が確認します。
 
-###### → Hay là ta chờ hỏi người phụ trách về khối lượng việc và điều kiện tiếp nhận rồi mới quyết có chạy thử không ạ?
+###### → Anh đợi tôi hỏi người phụ trách về khối lượng việc và điều kiện tiếp nhận rồi mới quyết có chạy thử hay không, được không ạ? Tôi sẽ liên hệ.
 
 ## Lưu ý thực tế
 
-**Bàn trước khi họp.** Ở nhiều công ty Nhật, đề xuất quan trọng thường được trao đổi riêng với những người liên quan trước cuộc họp, gọi là 根回し. Vì vậy câu hỏi "đã hỏi ý bộ phận đó chưa" rất bình thường, và một đề xuất chưa qua bước này dễ bị gác lại dù nội dung tốt.
+**Bàn trước khi họp.** Ở một số công ty Nhật, người đưa đề xuất trao đổi riêng với những người liên quan để nghe góp ý trước khi trình chính thức. Bạn có thể nghe người ta gọi bước này là 根回し. Nếu việc mới đụng tới cách làm của đội khác, hãy hỏi người trực tiếp làm xem họ vướng ở đâu, để còn sửa phương án trước buổi họp.
 
-**Họp để quyết hay để bàn.** Có cuộc họp chỉ để chọn hướng, có cuộc để duyệt triển khai. Hỏi rõ ngay từ đầu giúp bạn chuẩn bị đúng mức chi tiết, và tránh để người khác tưởng một việc đã được duyệt.
+**Một khoảng im lặng trong họp.** Người nghe có thể đang cân nhắc câu trả lời hoặc đang ngại nêu băn khoăn ngay trước mọi người. Cho họ một nhịp rồi hỏi còn điểm nào cần kiểm trước khi chốt. Nếu bạn là người đang cân nhắc, nói rõ mình cần xem lại chỗ nào và khi nào trả lời được.
 
-**Im lặng có khi bị hiểu là đồng ý.** Có điểm cần làm rõ thì nên nói trong họp hoặc ngay sau đó, đừng đợi tới khi việc đã triển khai.
-
-**Tóm tắt sau họp.** Nhiều nơi gửi biên bản hoặc tóm tắt sau cuộc họp, gọi là 議事録. Ghi rõ điều đã quyết, điều đang chờ quyết, ai làm gì và hạn khi nào sẽ đỡ rất nhiều hiểu lầm về sau.
+**Biên bản sau họp.** Nếu nhóm dùng 議事録, lúc đọc lại bạn nên nhìn cả mục đã quyết và mục đang chờ quyết. Với phần việc của mình, kiểm người phụ trách và hạn trả lời. Thấy biên bản ghi khác điều bạn nghe trong họp thì hỏi lại người chủ trì trước khi làm tiếp.
 
 ## Các tình huống có thể gặp
 
@@ -198,7 +188,7 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ###### → Tôi hiểu rồi. Tôi sẽ trình bày riêng kết luận và các điểm chưa kiểm tra.
 
-**2. Có người tưởng hôm nay duyệt cả chi phí.** Nối tiếp tình huống 1. Một người dự họp thấy bảng chi phí nên tưởng hôm nay chốt luôn ngân sách. Bạn xác nhận lại với chủ trì là chỉ chốt hướng, nói sẽ nêu rõ điều này khi trình bày và ghi lên bảng.
+**2. Có người hỏi hôm nay có duyệt cả chi phí.** Nối tiếp tình huống 1. Trưởng bộ phận kể có người hỏi hôm nay có chốt ngân sách không, có lẽ vì thấy bảng chi phí. Bạn sẽ nói khi trình bày rằng cuộc họp chỉ chốt hướng đi và ghi rõ trên bảng là ước tính chưa được duyệt.
 
 ##### では、方向性が決まっても、着手の許可ではないと発表で明言します。
 
@@ -210,7 +200,7 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ###### → Con số “120 yêu cầu tháng trước” trong tài liệu đã được kiểm tra đến mức nào ạ?
 
-**4. Nêu một rủi ro trước khi chốt.** Giữa cuộc họp, bạn xin nêu một điểm: mỗi bộ phận có điều kiện tiếp nhận khác nhau, nên câu trả lời chung có thể dẫn tới hướng dẫn sai. Điều kiện mới kiểm được ở một bộ phận, nên bạn đề nghị chưa quyết theo hướng triển khai toàn công ty.
+**4. Nêu một rủi ro trước khi chốt.** Bạn xin làm rõ nguy cơ hướng dẫn sai nếu các bộ phận có điều kiện tiếp nhận khác nhau mà nhóm lại dùng chung một câu trả lời. Bạn mới kiểm được điều kiện của một bộ phận. Trưởng bộ phận đồng ý bàn hướng đi, còn phạm vi sẽ quyết sau khi kiểm xong.
 
 ##### 一部署分だけです。残りは未確認なので、全社展開を前提にした決定は避けたいです。
 
@@ -218,13 +208,13 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ### Đưa đề xuất
 
-**5. Nêu phương án, lý do và điều kiện thành công.** Bạn đề xuất thống nhất câu trả lời ban đầu và thử trước ở phòng Tổng vụ. Bạn giải thích vì sao chọn nơi đó, rồi nêu tiêu chí thành công: không có hướng dẫn sai, thời gian kiểm lại của nhân viên giảm. Chủ trì hỏi thêm nếu có sai sót thì xử lý thế nào.
+**5. Nêu phương án, lý do và điều kiện thành công.** Bạn đề xuất dùng chung mẫu trả lời ban đầu tại phòng Tổng vụ vì mới kiểm được điều kiện tiếp nhận ở đó. Bạn đặt việc tránh hướng dẫn sai lên trước và muốn xem thời gian kiểm lại của nhân viên có giảm không. Chủ trì sẽ cân nhắc đề xuất và nhờ bạn làm rõ cách đo.
 
 ##### 一次回答の文面を共通化し、まず総務部だけで試す案を提案します。
 
 ###### → Tôi đề xuất thống nhất câu trả lời ban đầu và thử trước ở riêng phòng Tổng vụ.
 
-**6. Người quyết chỉ muốn thử nhỏ.** Nối tiếp tình huống 5. Trưởng bộ phận chưa quyết triển khai toàn công ty, nhưng có thể cân nhắc thử ở phòng Tổng vụ. Bạn hỏi cần đáp ứng điều kiện gì trước khi thử, và nói thẳng rằng hai tuần có thể chưa đủ để đánh giá hiệu quả.
+**6. Người quyết cân nhắc thử nhỏ.** Nối tiếp tình huống 5. Trưởng bộ phận có thể cân nhắc thử ở phòng Tổng vụ. Anh ấy cần phòng Tổng vụ đồng ý và cần biết cách phát hiện hướng dẫn sai. Bạn nói có thể gửi số liệu hai tuần đầu, còn để đánh giá hiệu quả thì có lẽ cần thêm thời gian.
 
 ##### ありがとうございます。試行を始める前に、何を満たせばよいでしょうか。
 
@@ -236,15 +226,15 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ###### → Nếu mới chỉ gửi thông tin thì chưa thể nói là họ vận hành được, đúng không ạ?
 
-**8. Chưa hỏi được họ, đề nghị quyết sau.** Nối tiếp tình huống 7. Bạn đề nghị chờ hỏi người phụ trách về khối lượng việc rồi mới quyết có thử không, và nhận việc liên hệ. Bạn hỏi phải có phản hồi trước khi nào để kịp lần quyết định tiếp theo.
+**8. Chưa hỏi được họ, đề nghị quyết sau.** Nối tiếp tình huống 7. Bạn nhờ trưởng bộ phận đợi mình hỏi về khối lượng việc và điều kiện tiếp nhận rồi mới quyết có thử hay không. Anh ấy đồng ý, giới thiệu đầu mối là Kobayashi và hẹn bạn gửi phản hồi trước chiều tối thứ Năm để thứ Sáu xem xét.
 
-##### 小林さんですね。回答はいつまでに共有すれば次の判断に間に合いますか。
+##### 担当者に負担と受付条件を聞いてから、試行の可否を決めていただけませんか。私が確認します。
 
-###### → Kobayashi ạ. Tôi cần chia sẻ phản hồi trước khi nào để kịp lần quyết định tiếp theo?
+###### → Anh đợi tôi hỏi người phụ trách về khối lượng việc và điều kiện tiếp nhận rồi mới quyết có chạy thử hay không, được không ạ? Tôi sẽ liên hệ.
 
 ### Phản biện và bị phản biện
 
-**9. Hỏi căn cứ của một con số.** Anh Tanaka nói khoảng một phần ba số yêu cầu là trùng. Bạn hỏi căn cứ, và biết đó là số anh tự lọc nhanh, việc phân loại chưa xong. Bạn nói tỷ lệ này nên được ghi là tạm tính.
+**9. Hỏi căn cứ của một con số.** Anh Tanaka nói khoảng một phần ba số yêu cầu là trùng. Bạn hỏi căn cứ và xác nhận tỷ lệ này là tạm tính vì anh mới lọc nhanh, vẫn đang phân loại. Anh Tanaka nhận ghi chú như vậy vào tài liệu hôm nay.
 
 ##### 百二十件は受付台帳で確認済みと聞いています。三分の一の根拠はどこでしょうか。
 
@@ -260,13 +250,13 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ###### → Tiêu chí xếp vào nhóm “cùng một câu hỏi” ạ. Nếu tiêu chí khác thì ước tính một phần ba cũng thay đổi.
 
-**11. Nghe phản biện về nguồn lực.** Anh Tanaka cho rằng phòng Tổng vụ không đủ người để nhận việc. Bạn công nhận mối lo đó trước, rồi nói mình không định chuyển toàn bộ, mà muốn thu hẹp đối tượng để đánh giá đúng khối lượng việc.
+**11. Nghe phản biện về nguồn lực.** Anh Tanaka lo với số người hiện có, phòng Tổng vụ khó nhận toàn bộ yêu cầu từ tháng sau. Bạn công nhận lo ngại ấy rồi làm rõ phạm vi mình định thử. Khi anh nói thu hẹp rồi vẫn sẽ tăng việc kiểm tra, bạn nêu câu hỏi về đề nghị cấp đồ dùng làm một lựa chọn để xem xét.
 
-##### はい。現場の負担を確かめるためにも、まず対象を絞る必要があります。
+##### 確かに、その懸念はもっともです。全件を移すつもりではありません。
 
-###### → Vâng. Để đánh giá khối lượng việc thực tế, trước hết ta cần thu hẹp đối tượng.
+###### → Đúng là mối lo đó có cơ sở. Tôi không định chuyển toàn bộ yêu cầu sang đó.
 
-**12. Sửa đề xuất, thu hẹp phạm vi.** Nối tiếp tình huống 11. Bạn thu hẹp đợt thử còn một loại câu hỏi, rồi hỏi lại anh Tanaka xem phạm vi mới đã giải quyết được mối lo của anh chưa.
+**12. Sửa đề xuất, thu hẹp phạm vi.** Nối tiếp tình huống 11. Bạn thu hẹp đợt thử còn một loại câu hỏi về đề nghị cấp đồ dùng rồi hỏi xem anh Tanaka còn lo toàn bộ yêu cầu sẽ chuyển sang phòng Tổng vụ hay không. Anh hết lo điểm đó, nhưng khối lượng việc của người trực tiếp làm vẫn cần kiểm lại.
 
 ##### ありがとうございます。範囲の修正で、全件移管への懸念は解消しますか。
 
@@ -274,7 +264,7 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ### Khi ý kiến của mình không được chọn
 
-**13. Hỏi vì sao phương án không được chọn.** Sau họp, bạn hỏi trưởng bộ phận vì sao lần này chưa chọn phương án thử. Anh ấy nói đề xuất có ích, nhưng tháng này không thể thêm thay đổi ở khâu tiếp nhận. Bạn xác nhận cách hiểu và hỏi có thể trình lại vào tháng sau không.
+**13. Hỏi vì sao phương án không được chọn.** Sau họp, bạn hỏi trưởng bộ phận vì sao lần này chưa chọn phương án thử. Anh ấy nói đề xuất có ích, nhưng tháng này không thể thêm thay đổi ở khâu tiếp nhận và vẫn chưa kiểm khối lượng việc của phòng Tổng vụ. Bạn hỏi nếu kiểm xong khối lượng việc thì có thể trình lại vào cuộc họp tháng sau không.
 
 ##### 高橋部長、今回、私の試行案を見送った理由を伺ってもよろしいでしょうか。
 
@@ -286,13 +276,13 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ###### → Đúng như anh nói. Tháng này không nên thêm thay đổi ở khâu tiếp nhận.
 
-**15. Giữ ý mình làm dự phòng.** Nối tiếp tình huống 13. Bạn hỏi nếu giữ phương án thử làm dự phòng thì dấu hiệu nào sẽ khiến nhóm xem xét lại. Chủ trì dặn khi thấy câu trả lời bị khác nhau thì kiểm thực tế trước, có ảnh hưởng mới báo ngay.
+**15. Giữ ý mình làm dự phòng.** Nối tiếp tình huống 13. Bạn hỏi khi nào nên bàn lại phương án thử. Chủ trì nêu dấu hiệu là các bộ phận vẫn trả lời khác nhau cho cùng một câu hỏi dù đã chỉnh cách kiểm tra. Anh dặn bạn kiểm sự việc trước và báo ngay cho anh nếu xác nhận có ảnh hưởng.
 
 ##### 試行案を予備案として残すなら、どんな変化があれば再検討しますか。
 
 ###### → Nếu giữ phương án thử làm dự phòng, có thay đổi nào thì ta sẽ xem xét lại ạ?
 
-**16. Dấu hiệu xuất hiện, xin mở lại cuộc bàn.** Nối tiếp tình huống 15. Hai bộ phận hướng dẫn khác nhau về cách nộp đề nghị cấp đồ dùng. Bạn báo đã kiểm nội dung hai câu trả lời, còn ảnh hưởng thì đang tìm hiểu, rồi đề nghị mở cuộc họp khi có kết quả.
+**16. Dấu hiệu xuất hiện, xin mở lại cuộc bàn.** Nối tiếp tình huống 15. Bạn đã kiểm và thấy hai bộ phận hướng dẫn khác nhau về cách nộp đề nghị cấp đồ dùng. Bạn xin họp lại khi có kết quả kiểm tra ảnh hưởng. Trưởng bộ phận nói nếu xác nhận có ảnh hưởng, anh sẽ xem kết quả rồi mới quyết có họp hay không.
 
 ##### 両部署の回答文は確認しました。申請者への影響は今、調べています。
 
@@ -300,59 +290,59 @@ Có 20 tình huống, cùng xoay quanh một đề xuất: thống nhất câu t
 
 ### Sau cuộc họp
 
-**17. Nói lại quyết định và việc mình nhận.** Bạn xác nhận với trưởng nhóm Matsumoto quyết định hôm nay và phần việc của mình: liệt kê những câu hỏi dễ gây lúng túng, chia sẻ vào thứ Sáu, chưa gửi đề nghị thử cho phòng Tổng vụ.
+**17. Nói lại quyết định và việc mình nhận.** Bạn hỏi lại trưởng nhóm Matsumoto xem mình hiểu đúng quyết định tháng này là giữ đầu mối và chỉnh cách kiểm câu trả lời chưa. Bạn nhắc sẽ liệt kê những câu hỏi dễ gây lúng túng rồi chia sẻ vào thứ Sáu. Anh dặn bạn khoan gửi đề nghị thử cho phòng Tổng vụ.
 
 ##### 現行窓口で迷いやすい質問を洗い出し、金曜に共有します。
 
 ###### → Tôi sẽ liệt kê những câu hỏi dễ gây lúng túng ở đầu mối hiện tại và chia sẻ vào thứ Sáu.
 
-**18. Hai người hiểu khác về phạm vi phê duyệt.** Nối tiếp tình huống 17. Có người dự họp nói với anh Matsumoto là đợt thử đã được duyệt. Bạn hỏi lại trưởng bộ phận để chắc chỉ cách kiểm câu trả lời được duyệt, rồi nhận việc giải thích lại cho hai người kia.
+**18. Hai người hiểu khác về phạm vi phê duyệt.** Nối tiếp tình huống 17. Có người dự họp nói với anh Matsumoto là đợt thử đã được duyệt. Bạn hỏi lại trưởng bộ phận. Anh xác nhận mới duyệt cách kiểm câu trả lời, nên bạn nhận giải thích lại cho hai người kia rằng đợt thử vẫn đang chờ quyết định.
 
 ##### 分かりました。松本さんとその出席者にも、二つを分けて伝えます。
 
 ###### → Tôi hiểu. Tôi sẽ giải thích rõ hai việc này cho anh Matsumoto và người dự họp đó.
 
-**19. Hỏi điều gì phải báo trước lần bàn tiếp theo.** Bạn hỏi trưởng nhóm cần báo trước những thay đổi nào. Anh dặn báo khi câu trả lời bị khác nhau và khi người nộp đề nghị bị ảnh hưởng; số chưa chốt thì phải ghi là tạm tính.
+**19. Hỏi điều gì phải báo trước lần bàn tiếp theo.** Trưởng nhóm muốn biết các câu trả lời khác nhau ở đâu và người nộp đề nghị có bị ảnh hưởng hay không. Anh dặn nếu báo số trường hợp trùng trước khi chốt thì phải ghi là tạm tính. Bạn xác nhận sẽ báo ngay cho anh nếu đã kiểm và thấy có ảnh hưởng.
 
 ##### 次の検討までに、どんな変化を先に報告すべきでしょうか。
 
 ###### → Trước lần bàn tiếp theo, tôi cần báo trước những thay đổi nào ạ?
 
-**20. Có dữ kiện mới, báo đúng người.** Nối tiếp tình huống 19. Một người xin cấp đồ dùng đã phải hỏi lại vì hai bộ phận nói khác nhau. Bạn báo trưởng nhóm, tách riêng sự việc và ảnh hưởng, rồi ngỏ ý cùng tham gia khi báo lên trưởng bộ phận.
+**20. Xác nhận có ảnh hưởng, báo trưởng nhóm.** Nối tiếp tình huống 19. Bạn báo cho trưởng nhóm là một người xin cấp đồ dùng đã phải hỏi lại vì hai bộ phận hướng dẫn khác nhau. Anh nhận báo trưởng bộ phận và hẹn chiều nay ba người cùng bàn cách xử lý.
 
-##### 私が直接お伝えしたほうがよければ、同席します。
+##### 松本さん、備品申請で総務部は専用フォーム、営業部は口頭でよいと案内し、申請者一人が確認し直しました。
 
-###### → Nếu cần tôi trực tiếp trình bày, tôi sẽ cùng tham gia.
+###### → Anh Matsumoto, phòng Tổng vụ bảo dùng mẫu riêng, phòng Kinh doanh lại bảo chỉ cần báo miệng, nên một người xin cấp đồ dùng đã phải hỏi lại.
 
 ## Tổng kết
 
-Xuyên suốt chủ đề là một thói quen: tách điều đã kiểm khỏi điều còn là ước tính, và tách nội dung đề xuất khỏi người đưa ra nó. Giữ được hai sự tách bạch đó thì phản biện bớt căng thẳng đi nhiều, cho cả mình lẫn người nghe.
+Khi mới vào họp, bạn hỏi nhóm cần chốt tới đâu. Khi bàn một phương án, hãy nói điều mình đã kiểm và chỉ rõ điều còn phải xác minh. Làm rõ được hai việc đó thì lúc có ý kiến trái chiều, cả nhóm biết cần quay lại số liệu nào hay hỏi thêm ai.
 
 - Đầu họp, hỏi rõ hôm nay quyết tới đâu bằng 〜でしょうか, và gọi đúng tình trạng thông tin bằng 確認済み, 暫定, 未確認.
 - Nêu rủi ro bằng 〜恐れがあります, đề nghị lùi quyết định bằng 〜た上で.
 - Phản biện bằng câu hỏi về căn cứ. Khi bị hiểu là nghi ngờ cá nhân, gỡ bằng 〜わけではありません.
-- Bị phản biện thì nói 確かに… trước, rồi sửa đề xuất 〜を踏まえ.
+- Khi một ý phản biện có cơ sở, bạn có thể ghi nhận bằng 確かに… rồi dùng 〜を踏まえ để cho thấy góp ý ấy đã làm đề xuất thay đổi thế nào.
 - Không được chọn thì hỏi lý do bằng 伺ってもよろしいでしょうか, xác nhận cách hiểu bằng 〜という理解でよいですか, và chốt dấu hiệu để mở lại cuộc bàn.
-- Sau họp, nói lại quyết định và việc mình nhận. Có dữ kiện mới thì báo ngay, không đợi tới cuộc họp sau.
+- Sau họp, nói lại quyết định và phần việc mình nhận. Nếu đã xác nhận người nộp đề nghị bị ảnh hưởng, báo ngay cho trưởng nhóm bằng cách nói có 次の会議を待たずに. Số trường hợp trùng báo trước khi chốt cần ghi rõ là 暫定.
 
-Mấy câu nên nói được thật trôi:
+Mình chọn mấy câu để bạn tập nói cho trôi trước khi đi họp.
 
 ##### 方向を決める前に、一点だけ確認させてください。
 
 ###### → Trước khi chốt hướng, cho tôi làm rõ một điểm ạ.
 
-##### 三分の一の根拠はどこでしょうか。
+##### 百二十件は受付台帳で確認済みと聞いています。三分の一の根拠はどこでしょうか。
 
-###### → Còn căn cứ cho “một phần ba” là ở đâu ạ?
+###### → Tôi nghe nói 120 là số đã kiểm trong sổ tiếp nhận. Còn căn cứ cho “một phần ba” là ở đâu ạ?
 
-##### 確かに、その懸念はもっともです。
+##### 確かに、その懸念はもっともです。全件を移すつもりではありません。
 
-###### → Đúng là mối lo đó có cơ sở.
+###### → Đúng là mối lo đó có cơ sở. Tôi không định chuyển toàn bộ yêu cầu sang đó.
 
 ##### 内容より、実施時期が合わなかったという理解でよいですか。
 
 ###### → Tôi hiểu là vướng thời điểm thực hiện hơn là nội dung đề xuất, đúng không ạ?
 
-##### 松本さん、今日の決定を確認させてください。
+##### 影響が確認された場合は、次の会議を待たずに松本さんへ知らせます。
 
-###### → Anh Matsumoto, cho tôi xác nhận quyết định hôm nay.
+###### → Nếu xác nhận có ảnh hưởng, tôi sẽ báo anh ngay, không chờ đến cuộc họp sau.
