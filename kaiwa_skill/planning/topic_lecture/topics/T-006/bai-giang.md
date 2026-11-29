@@ -12,7 +12,7 @@ Hồi mới sang Nhật, mình hay kể chuyện cuối tuần theo kiểu nhớ
 
 Các cuộc thoại diễn ra giữa hai người bạn, nên phần lớn dùng thể thường. Với đồng nghiệp chưa thân, mình vẫn kể theo trình tự ấy và dùng đuôi です・ます khi nói. Mình cũng để ý xem người kia có thời gian không. Nếu họ sắp vào lớp, nói ngay điều gì đã thay đổi và kết quả ra sao là đủ để lát nữa còn nối tiếp.
 
-Ở đây bạn tập kể một chuyện có bối cảnh, một bước ngoặt và một điều hiểu ra sau đó. Chuyện ngắn như kể vừa đi đâu hay vừa thử món gì thuộc phần kể trải nghiệm gần. Bạn cũng có thể nghe người kia hỏi, làm rõ đoạn họ hiểu khác và tìm chỗ dừng trước khi cả hai chuyển chuyện.
+Ở đây bạn tập kể một chuyện có bối cảnh, một bước ngoặt và một điều hiểu ra sau đó. Bạn cũng tập nghe người kia hỏi, làm rõ đoạn họ hiểu khác và tìm chỗ dừng trước khi cả hai chuyển chuyện. Chuyện ngắn như kể vừa đi đâu hay vừa thử món gì thuộc chủ đề kể trải nghiệm gần đây. Cách chọn chi tiết để chốt một hồi ức dài có chủ đề riêng.
 
 ## Mẫu ngữ pháp cần nắm
 
@@ -206,7 +206,7 @@ Có 25 tình huống, từ lúc nhắc chuyện triển lãm năm ngoái tới l
 
 ###### → Đến đây tớ đã kể địa điểm năm ngoái ở đâu chưa?
 
-**12. Giới thiệu Sato qua vai trò trong chuyện.** Yuta hỏi Sato mà bạn nhắc từ nãy là ai. Bạn nói đó là thành viên cùng nhóm ảnh, phụ trách liên lạc với nơi tổ chức. Yuta hiểu ban đầu hai người cùng lo việc đó, bạn nói về sau có thêm các thành viên khác giúp.
+**12. Giới thiệu Sato qua vai trò trong chuyện.** Yuta hỏi Sato mà bạn nhắc từ nãy là ai. Bạn nói Sato là thành viên cùng nhóm ảnh và phụ trách liên lạc với nơi tổ chức. Yuta hiểu lúc đầu bạn và Sato cùng chuẩn bị triển lãm, rồi nghe bạn kể rằng về sau có thêm các thành viên khác giúp.
 
 ##### 同じ写真グループのメンバーで、会場との連絡を担当してた人だよ。
 
@@ -222,7 +222,7 @@ Có 25 tình huống, từ lúc nhắc chuyện triển lãm năm ngoái tới l
 
 ##### たとえば、急に来られなくなった人の作業を、残った人で分けたんだ。
 
-###### → Ví dụ có người đột nhiên không đến được, bọn tớ chia phần việc ấy cho những người còn lại.
+###### → Ví dụ, có người đột nhiên không đến được, thế là những người còn lại chia nhau phần việc của người đó.
 
 **15. Kể tiếp xem hôm đó thế nào.** Nối tiếp tình huống 14. Yuta hỏi sau khi chia phần việc của người vắng thì nhóm có chuẩn bị kịp không. Bạn nói đến chiều hôm trước đã sắp ảnh xong. Khi Yuta hỏi về hôm triển lãm, bạn kể dù trời mưa, những người đến vẫn thong thả xem ảnh.
 

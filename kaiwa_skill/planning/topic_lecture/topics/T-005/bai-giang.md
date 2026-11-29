@@ -68,11 +68,11 @@ Khi nói với hàng xóm, có câu bạn dùng để mở lời, có câu cần
 
 **Ý nghĩa:** まで chỉ điểm kết thúc của một khoảng. までに đặt hạn để một việc xảy ra hoặc hoàn tất, như dọn thùng vào nhà chậm nhất lúc sáu giờ. まで cũng diễn tả phạm vi việc, như 準備までは, “tới cả phần chuẩn bị”.
 
-**Dùng khi nào:** Khi chưa mang thùng vào nhà ngay được, bạn báo việc mình làm ngay và mốc hoàn thành việc còn lại. Lúc từ chối phụ chuẩn bị buổi gặp, 準備までは引き受けられません cho người kia biết chính xác phần bạn chưa nhận được.
+**Dùng khi nào:** Khi chưa mang thùng vào nhà ngay được, bạn báo việc mình làm ngay và mốc hoàn thành việc còn lại. Khi bàn về tiếng đàn, 九時半までなら đặt chín rưỡi làm mốc muộn nhất cho buổi tập. Lúc từ chối phụ chuẩn bị buổi gặp, 準備までは引き受けられません cho người kia biết chính xác phần bạn chưa nhận được.
 
 ##### ご迷惑をおかけしています。今は子どもを迎えに出るところですが、通路からはすぐ寄せます。部屋に入れるのは六時までにします。
 
-###### → Xin lỗi vì đã gây phiền. Giờ tôi phải đi đón con, nhưng tôi sẽ kéo thùng khỏi lối ngay. Trước sáu giờ tôi mang vào phòng.
+###### → Xin lỗi vì đã gây phiền. Giờ tôi phải đi đón con, nhưng tôi sẽ kéo thùng khỏi lối ngay. Chậm nhất lúc sáu giờ tôi sẽ mang vào phòng.
 
 ##### 声をかけてくださってありがとうございます。ただ今週は予定が詰まっていて、準備までは引き受けられません。
 
@@ -80,7 +80,7 @@ Khi nói với hàng xóm, có câu bạn dùng để mở lời, có câu cần
 
 ##### 九時半までなら調整できそうです。音量も下げます。
 
-###### → Đến chín rưỡi thì chắc tôi thu xếp được. Tôi cũng sẽ giảm âm lượng.
+###### → Tôi nghĩ có thể thu xếp tập xong chậm nhất lúc chín rưỡi. Tôi cũng sẽ giảm âm lượng.
 
 ### 〜なら và 〜なければ để tính theo điều kiện
 
@@ -116,7 +116,7 @@ Khi nói với hàng xóm, có câu bạn dùng để mở lời, có câu cần
 
 **Ý nghĩa:** Gạt đi một cách hiểu có thể nảy ra trong cuộc nói chuyện, rồi nói tiếp điều mình thực sự muốn.
 
-**Dùng khi nào:** Khi nhờ công ty quản lý hỗ trợ chuyện tiếng ồn, 責めたいわけではなく giúp nói rõ mục đích của bạn. Phần sau mới là việc cần bàn với họ, chẳng hạn tìm một cách cả hai bên đều duy trì được.
+**Dùng khi nào:** Bạn nói với anh Sato, người hàng xóm cũng là đầu mối liên lạc với công ty quản lý. Với 責めたいわけではなく, bạn giúp anh hiểu rằng bạn muốn nhờ anh chuyển lời để tìm cách giải quyết mà cả hai bên đều có thể duy trì.
 
 ##### ありがとうございます。責めたいわけではなく、双方が続けやすい方法を相談したいです。
 
@@ -190,7 +190,7 @@ Có 25 tình huống, từ lúc làm quen qua buổi gặp cư dân đến nhữ
 
 ###### → Tôi hiểu. Xin lỗi vì hỏi đột ngột. Tôi sẽ hỏi hãng cách tự nhận.
 
-**10. Tới lấy lại kiện hàng.** Nối tiếp tình huống 8. Bạn tới lấy đồ và hỏi hàng xóm bây giờ nhận lại kiện hàng có tiện không. Anh ấy đưa kiện, nói chưa thấy vết hỏng trên vỏ ngoài. Bạn xác nhận đã nhận và cảm ơn vì đã làm phiền anh ấy.
+**10. Tới lấy lại kiện hàng.** Nối tiếp tình huống 8. Hãng giao hàng đã xác nhận cách nhận hộ và đổi lịch sang thứ Tư, nên anh Sato đã nhận được kiện hàng. Bạn đến lấy đúng giờ, hỏi anh có tiện đưa kiện ngay không rồi xác nhận đã nhận và cảm ơn anh.
 
 ##### お預かりいただいた荷物を取りに来ました。今、受け取っても大丈夫ですか。
 
@@ -214,7 +214,7 @@ Có 25 tình huống, từ lúc làm quen qua buổi gặp cư dân đến nhữ
 
 ##### ご迷惑をおかけしています。今は子どもを迎えに出るところですが、通路からはすぐ寄せます。部屋に入れるのは六時までにします。
 
-###### → Xin lỗi vì đã gây phiền. Giờ tôi phải đi đón con, nhưng tôi sẽ kéo thùng khỏi lối ngay. Trước sáu giờ tôi mang vào phòng.
+###### → Xin lỗi vì đã gây phiền. Giờ tôi phải đi đón con, nhưng tôi sẽ kéo thùng khỏi lối ngay. Chậm nhất lúc sáu giờ tôi sẽ mang vào phòng.
 
 **14. Báo đã chuyển thùng và hỏi lối đi.** Nối tiếp tình huống 13. Bạn nói thùng đã được mang vào phòng và hỏi hàng xóm giờ đi qua được chưa. Anh ấy xác nhận lối đi đã thông. Bạn cảm ơn vì được nhắc và nói sẽ để ý để đồ khỏi nằm lại ở hành lang.
 
@@ -242,27 +242,27 @@ Có 25 tình huống, từ lúc làm quen qua buổi gặp cư dân đến nhữ
 
 ###### → Cảm ơn anh, như vậy giúp tôi lắm. Để tôi xem vài hôm, nếu tiếng động vẫn làm tôi khó chịu, tôi trao đổi lại được chứ?
 
-**18. Bàn giờ kết thúc khi hàng xóm có buổi tập cố định.** Hàng xóm có mấy buổi tập đàn buổi tối và nói khó bỏ hết. Bạn cho biết mình bị ảnh hưởng nhất từ mười giờ trở đi và hỏi anh ấy có thể tập xong sớm hơn không. Anh ấy thấy có lẽ thu xếp được tới chín rưỡi và nói sẽ giảm âm lượng. Bạn muốn thử cách đó trước.
+**18. Bàn giờ kết thúc khi hàng xóm có buổi tập cố định.** Hàng xóm có mấy buổi tập đàn buổi tối và nói khó bỏ hết. Bạn cho biết mình bị ảnh hưởng nhất từ mười giờ trở đi và hỏi anh ấy có thể tập xong sớm hơn không. Anh ấy nghĩ có thể thu xếp tập xong chậm nhất lúc chín rưỡi và nói sẽ giảm âm lượng. Bạn muốn thử cách đó trước.
 
 ##### そうなんですね。私が特に困るのは十時以降です。それより前に練習を終えることはできますか。
 
-###### → Ra vậy. Tôi bị ảnh hưởng nhất sau mười giờ. Anh kết thúc trước giờ đó được không?
+###### → Ra vậy. Tôi bị ảnh hưởng nhất từ mười giờ trở đi. Anh kết thúc trước giờ đó được không?
 
 ##### 九時半までなら調整できそうです。音量も下げます。
 
-###### → Đến chín rưỡi thì chắc tôi thu xếp được. Tôi cũng sẽ giảm âm lượng.
+###### → Tôi nghĩ có thể thu xếp tập xong chậm nhất lúc chín rưỡi. Tôi cũng sẽ giảm âm lượng.
 
 **19. Nghe tiếng đàn trở lại sau giờ đã bàn.** Bạn nhắc lại mốc chín rưỡi và nói tối qua sau mười giờ vẫn nghe tiếng, đến nỗi không ngủ được. Bạn hỏi có gì khó thu xếp. Hàng xóm nói buổi tập kéo dài và sẽ hỏi công ty quản lý về chỗ tập.
 
 ##### 先日、九時半までに終えるとお話ししましたよね。昨夜は十時過ぎにも音が聞こえて、眠れなかったんです。何か難しいことがありましたか。
 
-###### → Hôm trước anh nói sẽ xong trước chín rưỡi. Tối qua sau mười giờ tôi vẫn nghe tiếng đàn, không ngủ được. Có gì khó sắp xếp à?
+###### → Hôm trước mình đã bàn là sẽ tập xong chậm nhất lúc chín rưỡi, đúng không anh? Tối qua sau mười giờ tôi vẫn nghe tiếng đàn, không ngủ được. Có gì khó thu xếp à?
 
-**20. Nhờ chuyển lời tới công ty quản lý.** Nối tiếp tình huống 19. Bạn nhắc với hàng xóm những lần nghe tiếng sau mười giờ và lần hai người đã bàn chuyện kết thúc sớm. Anh ấy xác nhận sau đó có một buổi tập kéo dài, nói sẽ tự kể lại phần đó và báo bạn khi bên quản lý trả lời. Bạn nói mình muốn tìm cách mà hai bên đều duy trì được.
+**20. Nhờ chuyển lời tới công ty quản lý.** Nối tiếp tình huống 19. Bạn kể với anh Sato về những tối nghe tiếng đàn từ mười giờ trở đi và nhắc chuyện tuần trước hai người đã bàn cách kết thúc buổi tập sớm hơn. Anh là hàng xóm kiêm đầu mối liên lạc với công ty quản lý, nên bạn nhờ anh chuyển lời để tìm cách mà hai bên đều duy trì được. Anh xác nhận có một buổi tập kéo dài sau lần bàn đó, nói sẽ tự kể lại phần ấy và báo bạn khi bên quản lý trả lời.
 
 ##### 管理会社に相談するため、これまでの経緯を確認してもいいですか。夜十時以降に音が聞こえた日が何度かあり、先週、時間を早める話をしました。
 
-###### → Để nhờ công ty quản lý hỗ trợ, tôi xác nhận diễn biến nhé. Có vài tối tôi nghe tiếng sau mười giờ; tuần trước ta đã bàn việc kết thúc sớm hơn.
+###### → Để nhờ công ty quản lý hỗ trợ, tôi xác nhận lại mọi chuyện nhé. Có vài tối tôi nghe tiếng đàn từ mười giờ trở đi. Tuần trước ta đã bàn việc tập xong sớm hơn.
 
 ### Hỏi cách dùng khu chung
 
@@ -284,7 +284,7 @@ Có 25 tình huống, từ lúc làm quen qua buổi gặp cư dân đến nhữ
 
 ###### → Nếu nội quy cho phép, tuần này tôi đổi lượt thứ Năm của mình với thứ Tư của anh được không?
 
-**24. Chốt lượt mới và cách báo khi cần đổi.** Nối tiếp tình huống 23. Bạn xác nhận tuần này mình dùng thứ Tư, hàng xóm dùng thứ Năm, và nói sẽ báo bên quản lý. Anh ấy đề nghị lần tới cần đổi thì báo nhau chậm nhất hôm trước, còn bạn đề nghị giữ lượt cũ nếu không liên lạc được.
+**24. Chốt lượt mới và cách báo khi cần đổi.** Nối tiếp tình huống 23. Công ty quản lý đã xác nhận hai người được đổi lượt phơi khi cả hai cùng đồng ý. Bạn chốt lại mình dùng thứ Tư, anh Sato dùng thứ Năm và nói sẽ báo cho bên quản lý. Lần tới nếu cần đổi, anh đề nghị báo nhau chậm nhất hôm trước, còn bạn đề nghị giữ lượt cũ nếu không liên lạc được.
 
 ##### 今週は私が水曜、佐藤さんが木曜でよろしいですか。管理会社にもそう伝えます。
 
@@ -322,7 +322,7 @@ Mấy câu nên nói được thật trôi
 
 ##### ご迷惑をおかけしています。今は子どもを迎えに出るところですが、通路からはすぐ寄せます。部屋に入れるのは六時までにします。
 
-###### → Xin lỗi vì đã gây phiền. Giờ tôi phải đi đón con, nhưng tôi sẽ kéo thùng khỏi lối ngay. Trước sáu giờ tôi mang vào phòng.
+###### → Xin lỗi vì đã gây phiền. Giờ tôi phải đi đón con, nhưng tôi sẽ kéo thùng khỏi lối ngay. Chậm nhất lúc sáu giờ tôi sẽ mang vào phòng.
 
 ##### 少しご相談してもいいですか。最近、夜九時ごろから音楽が聞こえて、寝る準備がしづらいんです。
 

@@ -39,9 +39,9 @@ Từ lúc xin nối máy đến lúc chốt một giờ gặp, bạn thường c
 
 **Cấu trúc:** Động từ thể て ＋ いただけますか hoặc いただけませんか. Với một số động từ có dạng お hoặc ご phù hợp, có thể đặt dạng đó ngay trước いただけますか, như お取り次ぎいただけますか.
 
-**Ý nghĩa:** Nhờ người kia làm một việc giúp mình. Dạng いただけませんか thường nghe dè dặt hơn, hợp khi bạn đang xin khách dành thời gian.
+**Ý nghĩa:** Nhờ người kia làm một việc giúp mình. Dạng いただけませんか thường nghe dè dặt hơn, chẳng hạn khi bạn nhờ phía đối tác thu xếp người thay.
 
-**Dùng khi nào:** Nhờ lễ tân nối máy hoặc nhờ khách nêu một vấn đề muốn bàn trước. Khi xin một buổi gặp, bạn cũng có thể đặt danh từ với を ngay trước いただけませんか, như 機会をいただけませんか để xin một cơ hội trình bày.
+**Dùng khi nào:** Bạn có thể nhờ lễ tân nối máy hoặc nhờ khách nêu một vấn đề muốn bàn trước. Khi giờ hẹn phải giữ nguyên, phía khách có thể dùng 同席していただけませんか để nhờ thu xếp một chuyên viên khác cùng dự. Để xin một cơ hội trình bày, bạn có thể dùng danh từ ＋ をいただけませんか, như 機会をいただけませんか ở tình huống 3.
 
 ##### 会議資料のご担当者にお取り次ぎいただけますか。
 
@@ -51,9 +51,9 @@ Từ lúc xin nối máy đến lúc chốt một giờ gặp, bạn thường c
 
 ###### → Thời gian của chị có hạn. Chị có thể cho tôi biết một vấn đề tôi nên hỏi trước để mình tận dụng được thời gian không ạ?
 
-##### まず御社で困っている点を伺い、関係がありそうなら十五分ほどご説明する機会をいただけませんか。
+##### 打ち合わせの日程が動かせないので、別の技術担当の方に同席していただけませんか。
 
-###### → Tôi muốn nghe trước điều bên chị đang vướng. Nếu thấy liên quan, chị có thể dành khoảng mười lăm phút để tôi trình bày không ạ?
+###### → Bên tôi không đổi lịch buổi gặp được, anh có thể nhờ một người khác bên kỹ thuật cùng dự không ạ?
 
 ### 〜たうえで: làm một bước rồi mới quyết bước sau
 
@@ -181,13 +181,13 @@ Có 16 tình huống, từ cuộc gọi đầu tiên đến lúc chốt được
 
 ###### → Tôi sẽ kiểm tra khả năng đó. Chậm nhất là chiều tối nay, tôi báo chị xem có người khác tham gia được không, được chứ ạ?
 
-**11. Khách chỉ gặp trực tuyến được.** Nối tiếp tình huống 9. Khách nói ba giờ thứ Năm chỉ gặp trực tuyến được. Bạn hỏi lại xem mục tiêu chính có phải là cùng làm rõ cách xác nhận bản tài liệu mới nhất không. Khách xác nhận sẽ giải thích cách họ đang làm qua màn hình. Bạn nói sẽ báo chuyên viên kỹ thuật, kiểm tra người dự rồi gọi lại trong ngày.
+**11. Khách chỉ gặp trực tuyến được.** Nối tiếp tình huống 9. Khách nói ba giờ thứ Năm chỉ gặp trực tuyến được. Bạn hỏi lại xem mục tiêu chính có phải là cùng làm rõ cách xác nhận bản tài liệu mới nhất không. Khách xác nhận mục tiêu và nói sẽ giải thích cách họ đang làm qua màn hình. Bạn nói sẽ báo chuyên viên kỹ thuật, kiểm tra người dự rồi gọi lại trong ngày.
 
 ##### 承知しました。最新版の確認方法を一緒に整理することが主な目的でよろしいでしょうか。
 
 ###### → Tôi hiểu. Mục tiêu chính vẫn là cùng xem cách xác nhận bản mới nhất, đúng không ạ?
 
-**12. Kiểm lại ai sẽ dự buổi trực tuyến.** Nối tiếp tình huống 11. Trước buổi gặp, bạn xác nhận phía mình có bạn và một chuyên viên, còn phía khách có một người. Khách nói sẽ chia sẻ màn hình để chỉ cách thay tài liệu. Bạn xin nghe cách họ đang làm trước rồi mới hỏi những điểm cần làm rõ, và khách đồng ý với thứ tự đó.
+**12. Kiểm lại ai sẽ dự buổi trực tuyến.** Nối tiếp tình huống 11. Bạn báo mình sẽ dự cùng Mai, người phụ trách kỹ thuật, rồi hỏi chị Sato có dự một mình không. Chị xác nhận và nói sẽ chia sẻ màn hình để chỉ cách thay tài liệu. Bạn xin nghe cách họ đang làm trước rồi mới hỏi những điểm cần làm rõ, và chị đồng ý với thứ tự đó.
 
 ##### 明日のオンライン打ち合わせですが、弊社からは私と技術担当のマイが参加します。御社は佐藤様お一人でしょうか。
 
@@ -199,7 +199,7 @@ Có 16 tình huống, từ cuộc gọi đầu tiên đến lúc chốt được
 
 ##### 承知しました。差し支えなければ、資料の運用を見直す時期があるかだけ伺えますか。
 
-###### → Tôi hiểu. Nếu không phiền, tôi xin hỏi bên chị có thời điểm nào thường xem lại cách vận hành tài liệu không ạ?
+###### → Tôi hiểu. Nếu không phiền, tôi chỉ xin hỏi xem bên chị có thời điểm nào sẽ xem lại cách quản lý tài liệu không ạ?
 
 **14. Khách đề nghị bạn đừng gọi thêm về việc này.** Nối tiếp tình huống 13. Bạn xác nhận đã hiểu ý khách, nói bên mình sẽ thôi chủ động gọi về việc đó và cảm ơn họ đã dành thời gian. Khách cảm ơn bạn đã hiểu.
 
@@ -224,7 +224,7 @@ Có 16 tình huống, từ cuộc gọi đầu tiên đến lúc chốt được
 Trong cuộc gọi đầu, bạn có thể mở lời bằng tên công ty và việc cần hỏi. Nếu khách muốn trao đổi tiếp, hãy nhắc lại đúng nội dung và giờ hai bên vừa bàn, nhất là khi lịch hay người dự thay đổi.
 
 - Tự xưng bằng と申します và nhờ lễ tân nối máy bằng お取り次ぎいただけますか.
-- Dùng 〜ていただけますか khi nhờ khách nêu một việc nên bàn trước. Có thể xin một cơ hội trình bày ngắn bằng 機会をいただけませんか.
+- Dùng 〜ていただけますか khi nhờ khách nêu một việc nên bàn trước. Khi cần nhờ thu xếp người khác cùng dự, phía khách có thể dùng 〜ていただけませんか.
 - Dùng 〜たうえで để nói rõ sẽ hỏi lịch phía khách rồi mới chốt giờ đổi.
 - Dùng 〜てもよろしいでしょうか để xin gọi lại. Khi đã có thông tin về người dự hoặc mục tiêu, dùng 〜という理解でよろしいでしょうか để hỏi lại cách mình hiểu.
 - Nghe khách nói 控える cùng với việc họ muốn bạn dừng. Nếu khách đề nghị dừng gọi về việc đó, bạn có thể đáp 承知しました rồi xác nhận sẽ làm theo.

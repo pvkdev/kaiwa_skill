@@ -4,13 +4,13 @@
   "title": "Điện thoại đối ngoại & hẹn gặp khách mới",
   "level": "Thượng",
   "skill": "kaiwa-topic-lecture",
-  "status": "needs_fix",
+  "status": "draft_self_reviewed",
   "inputs": {
     "v11": "kaiwa_skill/planning/v11/stages/H-003/dialogues.json",
     "v11_sha256": "4bea9ebf829d3fabe1adb888e53dd48d34c60621928ce854cac350b2e68ebae5",
     "v13": "kaiwa_skill/planning/v13/stages/H-003/shadowing.json",
     "v13_sha256": "2bffbe75403fc5fad9504e150042791d91359667e95acc0579cd9415505e9a33",
-    "bai_giang_sha256": "ca3218cd4424c7ad79eee82218303efcb1856ac8db9f7b868527a2fbb9e97e30"
+    "bai_giang_sha256": "b44a50a14a2d650afc8e072d7b051505a6a72085a8c3d852d9347164e3bf49d2"
   },
   "examples": [
     {
@@ -58,16 +58,14 @@
       "vi_note": "Nói rõ thời gian khách dành được có hạn và gắn lý do đó với việc xin chọn đúng một vấn đề ưu tiên."
     },
     {
-      "ja": "まず御社で困っている点を伺い、関係がありそうなら十五分ほどご説明する機会をいただけませんか。",
-      "vi": "Tôi muốn nghe trước điều bên chị đang vướng. Nếu thấy liên quan, chị có thể dành khoảng mười lăm phút để tôi trình bày không ạ?",
+      "ja": "打ち合わせの日程が動かせないので、別の技術担当の方に同席していただけませんか。",
+      "vi": "Bên tôi không đổi lịch buổi gặp được, anh có thể nhờ một người khác bên kỹ thuật cùng dự không ạ?",
       "section": "Mẫu ngữ pháp cần nắm",
-      "origin": "v11",
+      "origin": "v13",
       "ref": {
-        "situation_uid": "0db4ced7-4a5d-5e42-9453-d5b9d15fef38",
-        "turn": 2
+        "item_id": "H-003-V13-016"
       },
-      "source_vi": "Cảm ơn chị đã dành thời gian. Công ty chúng tôi hỗ trợ chia sẻ tài liệu họp. Tôi muốn nghe trước điều bên chị đang vướng; nếu thấy liên quan, chị có thể dành khoảng mười lăm phút để tôi trình bày không ạ?",
-      "vi_note": "Trích riêng phần xin nghe vấn đề và xin buổi gặp có điều kiện. Giữ bản Việt trùng với phần tương ứng của lượt đầy đủ."
+      "vi_note": "giữ nguyên"
     },
     {
       "ja": "一般的な紹介ではなく、今の進め方を伺ったうえで、比較する観点を二、三点用意します。",
@@ -217,14 +215,15 @@
     },
     {
       "ja": "承知しました。差し支えなければ、資料の運用を見直す時期があるかだけ伺えますか。",
-      "vi": "Tôi hiểu. Nếu không phiền, tôi xin hỏi bên chị có thời điểm nào thường xem lại cách vận hành tài liệu không ạ?",
+      "vi": "Tôi hiểu. Nếu không phiền, tôi chỉ xin hỏi xem bên chị có thời điểm nào sẽ xem lại cách quản lý tài liệu không ạ?",
       "section": "Các tình huống có thể gặp",
       "origin": "v11",
       "ref": {
         "situation_uid": "3d5a5557-ac62-5fca-8697-b2610d5557a4",
         "turn": 2
       },
-      "vi_note": "giữ nguyên"
+      "source_vi": "Tôi hiểu. Nếu không phiền, tôi xin hỏi bên chị có thời điểm nào thường xem lại cách vận hành tài liệu không ạ?",
+      "vi_note": "Bỏ 'thường' vì 見直す時期があるか hỏi mở xem có thời điểm nào để xem lại, không hàm ý việc này làm định kỳ. Thêm 'chỉ' để giữ sắc thái giới hạn câu hỏi của だけ."
     },
     {
       "ja": "承知しました。ご意向を尊重し、こちらからはお電話いたしません。お時間をいただき、ありがとうございました。",
@@ -296,6 +295,7 @@
   "notes": [
     "Đoạn mở đầu và lời bình xưng mình là giọng nhân vật người Việt đã làm việc ở Nhật.",
     "Đối chiếu xưng hô giữa hai công ty và mạch xin hẹn mới với hai chương B04/B15 ghi trong hồ sơ V11. Nội dung bài tập trung vào lựa chọn cách nói và các nhánh hư cấu, không có lưu ý thủ tục hay tập quán riêng cần nêu.",
-    "Đã đối chiếu từng mô tả với đúng lời thoại của 16 tình huống, giữ bốn chiều của cuộc gọi gồm chuyển máy, xác nhận người tham gia, phương án đổi hẹn và yêu cầu về liên lạc sau đó."
+    "Đã đối chiếu từng mô tả với lời thoại của 16 tình huống, kiểm vai nói, thời điểm, điều kiện và mức chắc chắn. Làm rõ lời xác nhận mục tiêu ở tình huống 11 và thứ tự hỏi rồi xác nhận người dự ở tình huống 12.",
+    "Sửa R01 bằng ví dụ H-003-V13-016, đúng dạng động từ thể て ＋ いただけませんか. Cách xin cơ hội bằng danh từ ＋ をいただけませんか vẫn có lời giải thích và ví dụ đầy đủ ở tình huống 3. R02 được xử lý trong bản dịch và vi_note của tình huống 13."
   ]
 }

@@ -8,7 +8,7 @@ Bạn sẽ kể với một người bạn về niềm vui nhỏ và chuyện l�
 
 Với bạn bè, ở thể thường bạn có thể nói mình đang vui hay mệt và thêm một lý do ngắn. Nói với đồng nghiệp, các cảnh dùng です・ます. Mình thường nói tới việc mình đang gặp khó trước, chẳng hạn phải sắp lại thứ tự chuẩn bị. Nếu cần người kia làm gì, mình nói rõ cần họ báo gì và lúc nào. Cũng có lúc mình chỉ muốn hỏi người kia có tiện nghe một chút không.
 
-Vào cuối chủ đề, bạn có thể nói rõ khi nào mình muốn được nghe và khi nào đang nhờ giúp. Nếu lời mình nghe thành trách móc, bạn có cách nói lại mục đích rồi trở về việc cần bàn. Phần an ủi người khác và phần bày tỏ bất mãn hay hoài nghi có chủ đề riêng.
+Cuối chủ đề, bạn có thể nói rõ khi nào mình muốn người kia nghe mình kể và khi nào cần họ giúp một việc. Nếu lời mình nghe thành trách móc, bạn có cách nói lại mục đích rồi trở về việc cần bàn. Phần an ủi người khác và phần bày tỏ bất mãn hay hoài nghi có chủ đề riêng.
 
 ## Mẫu ngữ pháp cần nắm
 
@@ -28,7 +28,7 @@ Hai chỗ đáng nghe kỹ là lý do đi với cảm xúc và lời nhờ theo 
 
 ##### 今週は忙しかったけど、ベランダの植物に新しい葉が出たんだ。ちょっとうれしくて。
 
-###### → Tuần này bận quá, nhưng cây ngoài ban công ra lá mới. Tớ thấy vui vui.
+###### → Tuần này bận quá, nhưng cây ngoài ban công ra lá mới. Tại tớ thấy vui vui ấy mà.
 
 ### 〜んだ và 〜んです để thêm bối cảnh
 
@@ -78,7 +78,7 @@ Hai chỗ đáng nghe kỹ là lý do đi với cảm xúc và lời nhờ theo 
 
 ###### → Tôi hiểu. Vậy khi thấy có khả năng đổi, anh báo sơ cho tôi trước được không?
 
-### 〜てもらえるとうれしい khi mình muốn được nghe
+### 〜てもらえるとうれしい khi nhờ bạn nghe mình kể
 
 **Cấu trúc:** Động từ thể て ＋ もらえる ＋ と ＋ うれしい. 〜てもらえる？ để hỏi thẳng người kia có làm giúp mình được không.
 
@@ -100,7 +100,7 @@ Hai chỗ đáng nghe kỹ là lý do đi với cảm xúc và lời nhờ theo 
 
 ### 〜って khi nhắc lại lời mình vừa nghe
 
-**Cấu trúc:** Lời vừa nghe hoặc ý nhắc lại ＋ って. Nếu tóm lại thành một mệnh đề, thường dùng thể thường trước って. Khi muốn kiểm tra cách mình hiểu, có thể nói tiếp bằng một đuôi như 〜んだよね.
+**Cấu trúc:** Lời vừa nghe hoặc ý nhắc lại ＋ って. Nếu tóm lại thành một mệnh đề, thường dùng thể thường trước って. Trong ví dụ dưới đây, って đứng sau phần nhắc lại, còn 〜んだよね kết thúc phần xác nhận, ngay sau 心配してくれてる.
 
 **Ý nghĩa:** Đánh dấu phần nhắc lại lời người khác. Khi kèm 〜んだよね, người nghe có dịp xác nhận hoặc nói rõ hơn điều họ định nói.
 
@@ -112,7 +112,7 @@ Hai chỗ đáng nghe kỹ là lý do đi với cảm xúc và lời nhờ theo 
 
 ### 〜なら khi chọn phần làm được hoặc lúc nói tiếp
 
-**Cấu trúc:** Động từ hoặc tính từ đuôi い ở thể thường ＋ なら. Danh từ hoặc tính từ đuôi な ở dạng khẳng định hiện tại ＋ なら, bỏ だ nếu có. Khi vế sau dự đoán mình có thể làm gì, có thể lấy động từ thể ます, bỏ ます rồi thêm そう. Chẳng hạn, 話せます thành 話せそう.
+**Cấu trúc:** Động từ hoặc tính từ đuôi い ở thể thường ＋ なら. Danh từ hoặc tính từ đuôi な ở dạng khẳng định hiện tại ＋ なら, bỏ だ nếu có. Để nói mình nghĩ có thể làm được việc gì, chuyển động từ sang dạng khả năng trước. Đưa dạng đó về thể ます, bỏ ます rồi thêm そう. Với 話す, ta có 話します → 話せます → 話せそう.
 
 **Ý nghĩa:** Chọn một phương án, thời điểm hay phần đang bàn để nói tiếp về nó. Ở câu hẹn, 話せそう cho biết người nói nghĩ là mình có thể nói chuyện được vào lúc đó.
 
@@ -124,7 +124,7 @@ Hai chỗ đáng nghe kỹ là lý do đi với cảm xúc và lời nhờ theo 
 
 ##### 明日の夜なら落ち着いて話せそう。
 
-###### → Tối mai có lẽ tớ sẽ nói chuyện bình tĩnh hơn.
+###### → Nếu để tối mai thì chắc tớ bình tĩnh nói chuyện được.
 
 ## Các tình huống có thể gặp
 
@@ -136,7 +136,7 @@ Có 15 tình huống, từ lúc kể chuyện với bạn, bàn cách phối h�
 
 ##### 今週は忙しかったけど、ベランダの植物に新しい葉が出たんだ。ちょっとうれしくて。
 
-###### → Tuần này bận quá, nhưng cây ngoài ban công ra lá mới. Tớ thấy vui vui.
+###### → Tuần này bận quá, nhưng cây ngoài ban công ra lá mới. Tại tớ thấy vui vui ấy mà.
 
 **2. Nói thêm vì sao một chiếc lá làm mình vui.** Bạn mình ngạc nhiên vì chỉ một chiếc lá mà bạn vui đến vậy. Bạn kể tuần này công việc có nhiều thứ không như ý và nhìn cây lớn từng chút khiến mình nhẹ lòng. Cậu ấy hiểu ra, rồi bạn hỏi dạo này cậu ấy có chuyện gì vui không.
 
@@ -196,7 +196,7 @@ Có 15 tình huống, từ lúc kể chuyện với bạn, bàn cách phối h�
 
 ### Nghe lời khuyên và nói rõ mình cần gì
 
-**11. Cảm ơn lời khuyên rồi nhờ bạn nghe trước.** Bạn mình khuyên bạn nói với cấp trên ngay. Bạn cảm ơn vì cậu ấy đã nghĩ giúp, rồi nói hôm nay mình chưa muốn quyết và muốn được nghe trước. Cậu ấy nhận ra mình vội đưa ra kết luận và bảo bạn kể tiếp.
+**11. Cảm ơn lời khuyên rồi nhờ bạn nghe trước.** Bạn mình khuyên bạn nói với cấp trên ngay. Bạn cảm ơn vì cậu ấy đã nghĩ giúp, rồi nói hôm nay mình chưa muốn quyết và nhờ cậu ấy nghe mình kể trước. Cậu ấy nhận ra mình vội đưa ra kết luận và bảo bạn kể tiếp.
 
 ##### 考えてくれてありがとう。ただ、今日はまだ決めずに、まず話を聞いてもらえるとうれしい。
 
@@ -228,7 +228,7 @@ Có 15 tình huống, từ lúc kể chuyện với bạn, bàn cách phối h�
 
 ## Tổng kết
 
-Khi nói về cảm xúc, kể rõ chuyện gì đã xảy ra và nó ảnh hưởng đến mình ra sao. Sau đó bạn có thể nói mình cần được nghe, nhờ một việc cụ thể hoặc chọn lúc khác để bàn tiếp.
+Khi nói về cảm xúc, kể rõ chuyện gì đã xảy ra và nó ảnh hưởng đến mình ra sao. Sau đó bạn có thể nói mình muốn người kia nghe mình kể, nhờ một việc cụ thể hoặc chọn lúc khác để bàn tiếp.
 
 - Nối hoàn cảnh với cảm xúc bằng 〜て hoặc 〜なくて. Khi cần giải thích thêm, dùng 〜んだ với bạn bè và 〜んです khi nói lịch sự.
 - Với bạn bè, dùng 〜てもらえるとうれしい nếu lúc này bạn chỉ muốn người kia nghe mình kể.

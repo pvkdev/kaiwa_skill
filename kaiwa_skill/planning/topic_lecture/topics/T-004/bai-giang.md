@@ -33,7 +33,7 @@ Bạn có thể tập các câu bằng chuyện giả định. Chủ đề dừn
 
 ##### そっか。準備した分、余計につらいんだね。
 
-###### → Ra vậy. Vì cậu đã chuẩn bị nhiều nên càng khó chịu.
+###### → Ra vậy. Cậu càng thấy buồn vì đã bỏ công chuẩn bị, đúng không?
 
 ### 〜てほしい và 〜ないでほしい khi nói mình cần gì
 
@@ -231,7 +231,7 @@ Có 25 tình huống, từ lúc một người muốn mở lời đến những 
 
 ###### → Tớ có nghe chút chuyện, nhưng đó là chuyện của Sato, tớ không tiện kể thay.
 
-**19. Hỏi bạn đã nghe gì trước khi giải thích.** Cậu ấy tưởng bạn đã kể chuyện riêng vì một người khác biết chuyện cậu ấy vắng mặt. Bạn hỏi người kia nói gì và có biết họ nghe từ đâu không. Nghe cậu ấy nói có lẽ người kia tự để ý thấy mình vắng, bạn mới nói rõ rằng mình chưa kể và sẽ tiếp tục giữ kín.
+**19. Hỏi bạn đã nghe gì trước khi giải thích.** Cậu ấy tưởng bạn đã kể chuyện riêng vì một người khác biết chuyện cậu ấy vắng mặt. Bạn hỏi người kia nói gì và có biết họ nghe từ đâu không. Nghe cậu ấy nói có lẽ người kia tự để ý thấy mình vắng, bạn mới nói rõ rằng mình chưa kể và sau này cũng sẽ không tự ý kể chuyện riêng của cậu ấy.
 
 ##### 佐藤さんは何と言っていた？どこから聞いたか分かる？
 

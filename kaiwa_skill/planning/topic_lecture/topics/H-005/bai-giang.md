@@ -128,7 +128,7 @@ Có lúc bạn chỉ cần đổi đuôi câu. Có lúc phải nói rõ hơn ph�
 
 ## Lưu ý thực tế
 
-**Nói về người cùng công ty trước đối tác.** Trong cuộc trao đổi với đối tác, người Nhật thường nói họ của người bên mình hoặc đặt chức vụ trước họ, như 部長の田中. Khi nói trực tiếp với cùng người ấy trong công ty, bạn có thể nghe 田中部長. Cách gọi còn tùy môi trường. Chẳng hạn, khi nói về đồng nghiệp cùng trường với phụ huynh, nhiều người vẫn dùng 先生 để gọi theo vai trò của người đó đối với học sinh.
+**Nói về người bên mình với người ngoài.** Khi nói với đối tác về trưởng phòng bên mình, bạn có thể gọi theo họ, như 田中, hoặc nêu chức vụ trước họ, như 部長の田中. Trong công ty, khi nói trực tiếp với người ấy, bạn có thể nghe 田中部長. Ở trường học, cách gọi có thể khác. Khi giáo viên báo với phụ huynh qua điện thoại rằng một đồng nghiệp đang vắng mặt, nhiều người được khảo sát ủng hộ cách gọi 田中先生. Cục Văn hóa Nhật Bản cho rằng có thể người ta ưu tiên vai trò của giáo viên đối với học sinh trong hoàn cảnh đó.
 
 ## Các tình huống có thể gặp
 
@@ -180,7 +180,7 @@ Có 25 tình huống, từ những lần gặp lại người quen trong hoàn c
 
 ###### → Cách tôi nói trong họp có điểm nào khiến chị băn khoăn không? Tôi muốn hỏi trực tiếp chứ không tự đoán.
 
-**8. Lời khen nghe hơi mỉa mai.** Đồng nghiệp nói câu さすがですね nghe hơi mỉa mai. Bạn xin lỗi và giải thích rằng bạn khen cách chị ấy trả lời câu hỏi khó. Chị ấy muốn nghe cụ thể hơn, và bạn nói lần sau sẽ chỉ rõ phần mình thấy hay.
+**8. Lời khen nghe hơi mỉa mai.** Đồng nghiệp nói câu さすがですね nghe hơi mỉa mai. Bạn xin lỗi và giải thích rằng bạn khen cách chị ấy trả lời câu hỏi khó. Chị ấy nói lời khen cụ thể thì dễ đón nhận hơn. Bạn nói lần sau sẽ chỉ rõ phần mình thấy hay.
 
 ##### そう聞こえたなら申し訳ありません。難しい質問への答え方が的確だと思って言いました。
 
@@ -192,7 +192,7 @@ Có 25 tình huống, từ những lần gặp lại người quen trong hoàn c
 
 ###### → Tôi hiểu. Chị không cần trả lời ngay. Tuần sau tôi hỏi lại được không?
 
-**10. Gặp lại và kiểm xem lời giải thích đã rõ chưa.** Nối tiếp tình huống 9. Bạn hỏi đồng nghiệp có tiện nói lúc này không, rồi nhắc lại lời nhận xét về giả định của số liệu. Chị ấy nói giờ đã tiện và đã hiểu bạn chỉ nói về điểm ấy. Bạn nói lần sau sẽ chỉ rõ đang bàn đến phần nào ngay từ đầu.
+**10. Gặp lại và kiểm xem lời giải thích đã rõ chưa.** Nối tiếp tình huống 9. Bạn hỏi đồng nghiệp có tiện nói lúc này không, rồi nhắc lại lời nhận xét về giả định của số liệu. Chị ấy nói giờ có thể trao đổi và đã hiểu rằng bạn không bác bỏ toàn bộ ý kiến của chị. Bạn nói lần sau sẽ chỉ rõ đang bàn đến phần nào ngay từ đầu.
 
 ##### 今、お話ししても大丈夫ですか。先週の会議で数字の前提について私が言ったことですが、意見全体を否定したわけではないと伝わりましたか。
 
@@ -224,7 +224,7 @@ Có 25 tình huống, từ những lần gặp lại người quen trong hoàn c
 
 ###### → Tôi có thể tiếp nhận phương án lịch, nhưng điều kiện gồm chi phí thì bây giờ tôi chưa thể đồng ý. Tôi sẽ hỏi trong công ty và trả lời trước trưa mai.
 
-**15. Nhắc lại điểm có thể xác nhận ngay.** Nối tiếp tình huống 14. Bạn xác nhận bên mình đã nhận phương án lịch. Đối tác nhắc rằng chi phí và ngày thực hiện đều chờ phản hồi hôm sau. Bạn nói sẽ trả lời từng điểm sau khi hỏi trong công ty.
+**15. Nhắc lại điểm có thể xác nhận ngay.** Nối tiếp tình huống 14. Bạn nhắc lại việc bên mình đã nhận phương án lịch và nói phần xác nhận hôm nay dừng ở đó. Đối tác nhắc rằng chi phí và ngày thực hiện đều chờ phản hồi hôm sau. Bạn nói sẽ trả lời từng điểm sau khi hỏi trong công ty.
 
 ##### 念のため確認します。今日確定できるのは、こちらが日程の候補を受け取ったことまでです。
 
@@ -282,7 +282,7 @@ Có 25 tình huống, từ những lần gặp lại người quen trong hoàn c
 
 ###### → Tôi hiểu. Với công việc, tôi sẽ nói rõ chỗ có vấn đề. Còn chuyện riêng, tôi sẽ hỏi trước xem mình có thể nói về chuyện đó không.
 
-**24. Người kia không thoải mái với cách gọi vừa rồi.** Đồng nghiệp nói chị không thích cách gọi お姉さん và hỏi bạn có thể dùng tên thay được không. Bạn xin lỗi rồi hỏi dùng 秋山さん có được không. Chị ấy thấy vậy tự nhiên nhất. Bạn nói sẽ hỏi ý chị trước khi nói lại về cách gọi với người khác.
+**24. Người kia không thoải mái với cách gọi vừa rồi.** Đồng nghiệp nói chị thấy hơi không thoải mái khi được gọi là お姉さん và xin bạn gọi theo tên. Bạn xin lỗi rồi hỏi dùng 秋山さん có được không. Chị ấy thấy vậy tự nhiên nhất. Bạn nói sẽ hỏi ý chị trước khi nói lại về cách gọi với người khác.
 
 ##### 気づかずに言ってしまって、すみません。秋山さん、とお呼びすればよろしいですか。
 

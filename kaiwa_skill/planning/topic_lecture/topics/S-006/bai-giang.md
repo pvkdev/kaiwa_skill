@@ -35,11 +35,11 @@ Với người cùng nhà, bạn hay phải nói hai việc rất cụ thể: m�
 
 **Ý nghĩa:** Hỏi xem mình có thể làm việc đó được không.
 
-**Dùng khi nào:** Hỏi chủ nhà có thể gọi họ bằng những tên bạn vừa nhắc không. Khi muốn dùng máy sấy hoặc mượn máy sau, bạn cũng dùng mẫu này. Nếu chủ nhà nói đang cần dùng, bạn hỏi lại về một lúc khác.
+**Dùng khi nào:** Nếu bạn muốn gọi cô Yumi là ユミさん, bạn có thể xin phép như câu đầu bên dưới. Bạn cũng dùng mẫu này để xin dùng máy sấy. Nếu chủ nhà đang cần dùng máy, bạn hỏi xem mình có thể mượn sau không.
 
-##### 田中さん、ユミさんと呼んでいいですか。
+##### ユミさんと呼んでもいいですか。
 
-###### → Cháu gọi bác là bác Tanaka và cô ấy là cô Yumi được không ạ?
+###### → Cháu gọi là cô Yumi được không ạ?
 
 ##### ドライヤーを使ってもいいですか。
 
@@ -263,7 +263,7 @@ Có 16 tình huống, từ lần đầu gặp gia đình chủ nhà đến nhữ
 
 ###### → Cháu hiểu. Khi nào bác tiện ạ?
 
-**15. Báo vắng một tối và hỏi cách liên lạc.** Bạn báo tối mai ngủ lại nhà bạn và nhắn bác Tanaka rằng không cần chuẩn bị bữa tối cho mình. Bác bảo có việc thì gọi. Bạn xin kiểm tra lại số điện thoại và bác hẹn lát nữa cùng kiểm.
+**15. Báo vắng một tối và hỏi cách liên lạc.** Bạn báo với bác Tanaka rằng tối mai mình ngủ lại nhà bạn và bác không cần chuẩn bị phần ăn tối cho mình. Bác bảo có việc thì gọi. Bạn xin kiểm tra lại số điện thoại và bác hẹn lát nữa cùng kiểm.
 
 ##### 明日の夜は友達の家に泊まります。晩ご飯は用意しなくて大丈夫です。
 
@@ -284,7 +284,7 @@ Những ngày đầu ở cùng nhà, bạn sẽ gặp nhiều câu hỏi nhỏ. 
 - Dùng 何時ごろ để hỏi giờ ước chừng. Nghe 〜から〜まで thì giữ cả hai đầu của khoảng giờ.
 - Nếu chưa ăn được món nào, bạn có thể cảm ơn rồi nói まだ食べられません. Nếu đã no, nói もうおなかがいっぱいです.
 - Khi chủ nhà bận, hỏi いつなら大丈夫ですか. Nếu bạn sẽ vắng bữa, 〜なくて大丈夫です giúp báo rõ việc chủ nhà không cần làm.
-- Người kia đã chỉ cho bạn cách làm thì dùng 〜てくださって、ありがとうございます để cảm ơn, rồi báo kết quả nếu việc đã xong.
+- Nếu việc đã xong, bạn có thể báo kết quả trước rồi dùng 〜てくださって、ありがとうございます để cảm ơn người đã chỉ cho mình.
 
 Mấy câu dùng nhiều khi mới đến ở:
 
