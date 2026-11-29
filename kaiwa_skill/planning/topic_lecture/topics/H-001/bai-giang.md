@@ -138,7 +138,7 @@ Khi nói với người mới gặp, bạn có thể giữ câu ngắn và để
 
 ##### 必要なら、最初の顔合わせだけご一緒します。
 
-###### → Nếu cần, tôi có thể cùng dự buổi gặp đầu.
+###### → Nếu cần, tôi sẽ dự cùng anh buổi gặp đầu thôi.
 
 ## Lưu ý thực tế
 
@@ -162,7 +162,7 @@ Có 16 tình huống, đi từ lúc vào nhóm mới và gặp đối tác tới
 
 ###### → Tôi đã nói chưa rõ. Tôi chỉ tiếp quản bảng tiến độ và việc liên lạc với bên ngoài thôi.
 
-**3. Hỏi nhóm trước đây báo việc chậm cho ai.** Trước khi đổi cách làm, bạn hỏi trưởng nhóm ai được báo trước khi có việc chậm. Chị nói người phụ trách trao đổi với nhau rồi mới báo lên. Bạn hỏi mình nên tham gia khi nào, chị đề nghị bạn cùng xem lịch lúc có dấu hiệu ảnh hưởng sang bộ phận khác.
+**3. Hỏi nhóm trao đổi với ai khi tiến độ bị chậm.** Trước khi đổi cách làm, bạn hỏi trưởng nhóm xem lâu nay khi có việc chậm thì mọi người trao đổi với ai trước. Chị nói những người phụ trách trao đổi với nhau rồi mới báo lên cho chị. Khi bạn hỏi mình nên tham gia ở bước nào, chị đề nghị bạn cùng xem lịch lúc có dấu hiệu ảnh hưởng sang bộ phận khác.
 
 ##### 進め方を変える前に、これまでのやり方を伺いたいです。遅れが出たときは、誰に最初に相談していますか。
 
@@ -176,7 +176,7 @@ Có 16 tình huống, đi từ lúc vào nhóm mới và gặp đối tác tới
 
 ### Gặp đối tác lần đầu
 
-**5. Giới thiệu vai của mình và đầu mối kỹ thuật.** Bạn giới thiệu mình phụ trách điều phối dự án, rồi cảm ơn phía khách đã dành thời gian. Khi khách hỏi có thể gửi câu hỏi kỹ thuật cho bạn không, bạn nói mình nhận câu hỏi và sẽ trao đổi với chị Mai đang dự họp trước khi trả lời. Khách chuyển sang trình bày vấn đề hiện tại.
+**5. Giới thiệu vai của mình và đầu mối kỹ thuật.** Bạn giới thiệu mình phụ trách điều phối dự án, rồi cảm ơn phía khách đã dành thời gian. Khi khách hỏi có thể gửi câu hỏi kỹ thuật cho bạn không, bạn nói mình nhận câu hỏi và sẽ trao đổi với chị Mai đang dự họp trước khi trả lời. Khách nói trước hết sẽ chia sẻ vấn đề hiện tại.
 
 ##### ご質問は私が承りますが、技術上の判断は同席しているマイと確認してからお答えします。
 
@@ -240,7 +240,7 @@ Có 16 tình huống, đi từ lúc vào nhóm mới và gặp đối tác tới
 
 ###### → Chiều thứ Sáu tôi có thể dành ba mươi phút. Trước đó anh chọn rõ những điểm cần bàn được không?
 
-**15. Từ chối theo sát hằng tuần và chỉ đúng người.** Nối tiếp tình huống 14. Sau buổi trao đổi thứ Sáu, người nhờ hỏi bạn có thể theo sát thêm một tháng không. Bạn nói khó tham gia hằng tuần và chỉ anh Sato là người phụ trách quyết về lịch. Người nhờ sẽ tự trao đổi hai điểm vừa thống nhất với anh Sato, còn bạn đề nghị cùng dự buổi gặp đầu nếu cần.
+**15. Từ chối theo sát hằng tuần và chỉ đúng người.** Nối tiếp tình huống 14. Sau buổi trao đổi thứ Sáu, người nhờ hỏi bạn có thể tiếp tục theo sát trong tháng tới không. Bạn nói khó tham gia hằng tuần và chỉ anh Sato là người phụ trách quyết về lịch. Người nhờ nói sẽ tự trao đổi hai điểm vừa thống nhất với anh Sato, còn bạn nói nếu cần thì mình sẽ cùng dự buổi gặp đầu thôi.
 
 ##### 申し訳ありません。毎週は難しいです。日程の判断なら、担当の佐藤さんに相談するのが確実です。
 
@@ -248,7 +248,7 @@ Có 16 tình huống, đi từ lúc vào nhóm mới và gặp đối tác tới
 
 ##### 必要なら、最初の顔合わせだけご一緒します。
 
-###### → Nếu cần, tôi có thể cùng dự buổi gặp đầu.
+###### → Nếu cần, tôi sẽ dự cùng anh buổi gặp đầu thôi.
 
 **16. Trao đổi với đầu mối mới về việc cần quyết.** Nối tiếp tình huống 15. Trở lại vai người nhờ, bạn gặp anh Sato, người đã nghe chị Yuki báo trước về việc bạn muốn xin ý kiến về lịch. Anh Sato mời bạn nêu điểm chính, và bạn nói trước về lịch trùng công việc của bộ phận khác. Anh đề nghị hỏi các bộ phận liên quan xem có thể điều chỉnh được không. Bạn sẽ tổng hợp phần việc bị trùng và ngày mong muốn để báo lại.
 
