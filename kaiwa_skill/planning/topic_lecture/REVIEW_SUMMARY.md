@@ -65,7 +65,10 @@
 | S-060 | đạt | 0 | 1 | 0 |  |
 | S-061 | đạt | 0 | 1 | 0 |  |
 | S-062 | đạt | 0 | 1 | 0 |  |
+| S-063 | đạt | 0 | 0 | 0 |  |
 | S-064 | đạt | 0 | 0 | 0 |  |
+| S-065 | đạt | 0 | 1 | 0 |  |
+| S-066 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -128,6 +131,8 @@
 | T-060 | đạt | 0 | 0 | 0 |  |
 | T-061 | đạt | 0 | 0 | 0 |  |
 | T-062 | đạt | 0 | 1 | 0 |  |
+| T-063 | đạt | 0 | 1 | 0 |  |
+| T-065 | đạt | 0 | 0 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -176,6 +181,8 @@
 | H-046 | đạt | 0 | 1 | 0 |  |
 | H-047 | đạt | 0 | 1 | 1 |  |
 | H-048 | đạt | 0 | 2 | 0 |  |
+| H-049 | đạt | 0 | 1 | 0 |  |
+| H-050 | đạt | 0 | 2 | 0 |  |
 
 ## S-001
 
@@ -568,11 +575,29 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tình huống (dòng 173):** Bản dịch giữ đúng người và bộ phận ở V11. Sau câu hỏi có phải Kato không, chữ Dạ đứng riêng dễ được nghe như lời xác nhận, trong khi いえ là lời phủ định nhẹ trước khi đính chính. Gợi ý: Có thể dịch là Dạ không, tôi có hẹn với chị Sato ở phòng kinh doanh ạ.
 
+## S-063
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## S-064
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## S-065
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 124):** Bản dịch giữ đúng giờ và quán, theo V11. Trong mục dạy ですね, câu có thể nghe như chỉ nhắc thông tin. Ở cảnh 2 đây là lượt nhắc lại để người mời xác nhận. Gợi ý: Có thể dịch thành Vậy sáu giờ ở quán Sakura, đúng không ạ? để người học nghe được chức năng của ですね.
+
+## S-066
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 26):** 一番好きだった nêu ý ‘đã thích nhất’. Ý hỏi cảnh nào đến từ どの場面が ở đầu câu. Chỉ nêu mẩu cuối có thể khiến người học chưa thấy cách hỏi mở về cảnh yêu thích. Gợi ý: Nêu đủ どの場面が一番好きだった？ như cảnh 12 khi nhắc cách hỏi bạn thích đoạn nào nhất.
 
 ## T-001
 
@@ -981,6 +1006,18 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Tình huống (dòng 211):** Câu có thể khiến người đọc hiểu người phụ trách năm sau đã được xác định và đang chờ chốt một cái tên. V11 cho biết hiện người đi trước cùng nhóm hướng dẫn, còn chưa xác định ai phụ trách năm sau. Gợi ý: Đổi thành “Năm sau ai phụ trách thì vẫn chưa chốt.”
 
+## T-063
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 347):** Cách diễn đạt phù hợp với 条件の合う, nhưng bản Việt V11 nói hai tin có vẻ phù hợp và lượt kế tiếp vẫn cần kiểm giờ làm, đường đi. Bản dịch hiện tại dễ được hiểu là đã kiểm xong hai điều kiện này. Gợi ý: Cân nhắc giữ từ có vẻ khi giới thiệu hai tin ở bản dịch và câu mô tả ngay trước đó.
+
+## T-065
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1296,3 +1333,16 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tình huống (dòng 315):** V11 dùng 予約するのは難しい, cách nói dè dặt khi nêu giới hạn thương lượng. ‘Không thể đặt’ có thể nghe như một trở ngại tuyệt đối, trong khi phần mô tả và phản hồi của Haru giữ cách nói mềm và hỏi cách kiểm âm thanh. Gợi ý: Có thể dùng ‘đặt chỗ khi hàng ghế sau vẫn nghe lời thoại không rõ thì tớ thấy khó chấp nhận’ để giữ sắc thái mà vẫn nêu được giới hạn.
 - **Nên xem · Tình huống (dòng 399):** Mô tả và câu ví dụ giữ đúng ý Aki, nhưng bối cảnh V11 còn ghi đây là phần Aki đã cho phép nói lại với nhóm. Nhắc rõ điều đó sẽ giữ mạch với giới hạn vừa chốt ở cảnh 23 và 24. Gợi ý: Có thể thêm rằng Mai chỉ nói lại với nhóm phần Aki đã đồng ý cho chia sẻ, rồi nêu các thông tin đã hỏi được.
+
+## H-049
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 167):** 予定に入れなくていいよ nói Khoa khỏi dành thời gian trong lịch để giúp dọn nhà mới. “Không cần giữ lịch” có thể bị hiểu thành em khỏi giữ lịch riêng, trong khi mục đích của câu là để em giữ nguyên kế hoạch của mình. Gợi ý: Dịch “Dọn nhà mới chị tự lo, em không cần dành thời gian để giúp việc đó” và giữ cùng bản dịch ở các dòng 363 và 395.
+
+## H-050
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 215):** 引き受ける余裕があるか nhấn việc Aki có thời gian và khả năng thu xếp hay không. Có muốn nhận thiên về mong muốn. Phần mô tả tình huống nêu đúng việc hỏi Aki có thời gian, rồi đợi bạn ấy đồng ý. Gợi ý: Dịch tớ hỏi xem bạn ấy có thu xếp nhận được không nhé? và giữ cùng cách dịch ở lượt lặp trong mục ngữ pháp.
+- **Nên xem · Mẫu ngữ pháp (dòng 247):** Câu Nhật hỏi Haru đã có thể quyết ngay việc có nhận ghi chú hay không. Bản Việt hỏi thẳng điều Haru muốn, làm mờ 今決められる, chi tiết giải thích vì sao Haru trả lời hôm nay chưa quyết. Gợi ý: Dùng Giờ cậu quyết được là có nhận ghi chú nội dung của tớ hay không chưa? rồi giữ cùng cách dịch ở lượt lặp trong mục ngữ pháp.

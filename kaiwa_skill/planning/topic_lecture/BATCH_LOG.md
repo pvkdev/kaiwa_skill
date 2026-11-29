@@ -934,3 +934,37 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 20 `241b647a`.
+
+## Mốc lấp slot 21 · 2026-11-29 21:30 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-049 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan và sáu mô tả. Bám việc nhờ người thân, hỏi khả năng trước khi chốt, giữ giới hạn 9–11, phân thùng theo người và khép lời nhờ. Không có lưu ý thực tế vì tình huống gia đình giả định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-050 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan tách lời nhờ khó ngoài gia đình. Sáu cảnh giữ đầu ra, mốc trả lời, giới hạn một giờ, trạng thái chưa nhận và vai Haru/Aki. Có thể rà riêng hai mốc trưa và 18 giờ ở cảnh 5. Không có lưu ý thực tế vì triển lãm giả định.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-063 · codex-ra-103 · approved.
+  - Worker codex-viet-so-91. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về hỏi nội dung, xác nhận dạng tệp trong cảnh, nhận việc và thời hạn, ai xem/gửi, ai nhận báo cáo. Không có phần lưu ý thực tế riêng, phù hợp chủ đề họp giả định. PDF giữ trong đối thoại, nhờ rà chú ý tách người gửi 誰が và người nhận 誰に.
+  - Worker codex-viet-so-91. Đọc kiểm của root so. R01 giới hạn thể từ điển trong nghĩa kéo dài đến mốc và nêu 返事があるまで, phần までに khớp mục đích ở câu cũ. Metadata dẫn Irodori L12-17. Tổng quan và năm cảnh kiểm lại khớp V10/V11.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-065 · codex-ra-106 · approved.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh đúng vai người tham gia: hỏi nơi, chào người mới, cảm ơn tại tất niên và sau tiệc, hỏi hạn một việc đã nhắc. Đối chiếu Irodori mục 送別会 qua chỉ mục vì PDF toàn bộ vượt giới hạn web, MHLW có hướng dẫn chính thức tránh ép uống, nhờ rà lại đúng PDF được trích.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-066 · codex-ra-100 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về tần suất, lý do thích, chốt chơi, chọn bản phim và nhắc kế hoạch. Bản Việt cảnh 20 tách đúng điều ở câu người học và phần xem mọi người tập ở lượt đáp. Kōtō xác nhận chương trình cá nhân và dụng cụ tự mang, nhờ rà xem bảng giờ để giữ đúng phạm vi theo địa điểm. Hai cảnh báo chìa khóa trong cảnh 13 chỉ đồ vật.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-063 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 20 cảnh, 4 cụm, 15 nhánh, 8 mẫu, 61 cặp, 42 lượt riêng V11, 0 câu mới, 0 lỗi/cảnh báo, 2 vi_note. Ba lưu ý, bốn nguồn chính thức. Đọc tổng quan, ba lưu ý và các cảnh 1, 6, 11, 15, 20. Phân vai Mai và tư vấn viên, tinh chỉnh tiêu chí 40 phút, giữ 16 giờ gồm đúng mốc, thời điểm trả lời đang chờ và lịch đã hẹn.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-065 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 3 cụm, 15 cảnh, 9 nhánh, 9 mẫu, 45 cặp, 27 lượt riêng V11, 0 câu mới/cảnh báo. Một lưu ý MHLW, 3 vi_note, UTF-8 LF. Đọc tổng quan, lưu ý và 5 cảnh 1, 5, 8, 11, 15. Giữ vai ứng viên/kho/nhóm tuyển, công cụ mới chỉ tập, thứ Sáu dự kiến và hồi đáp chiều mai về phần xác minh được. Phạm vi hướng dẫn tuyển theo công việc.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 7 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
