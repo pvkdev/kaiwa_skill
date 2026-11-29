@@ -1,0 +1,844 @@
+{
+  "code": "T-118",
+  "stage_uid": "e0919099-7532-533c-995d-e83a34f47052",
+  "title": "Làm người phụ trách chuyến du lịch công ty",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-118/dialogues.json",
+    "v11_sha256": "7b03dd69cb5793daabebb0460b26551646473139044c7650f0eb0f9530d361c8",
+    "v13": "kaiwa_skill/planning/v13/stages/T-118/shadowing.json",
+    "v13_sha256": "73dc0785a263f80b9071abef61d1c5a961b0f714d425445d9185698f058596e6",
+    "bai_giang_sha256": "c99055601b7838c2cbcf49886062ddb6bb3fd88befb3a010b743ea48921485ee"
+  },
+  "examples": [
+    {
+      "ja": "土曜は参加できるんですが、日曜は難しいです。見学のあと、途中で失礼してもよろしいでしょうか。",
+      "vi": "Thứ Bảy tôi đi được nhưng Chủ nhật thì khó. Sau buổi tham quan, tôi xin phép tách đoàn về trước được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0082b628-2aa4-557c-a5d6-1ac37368e487",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "えびのアレルギーがあることと、油を共用しているか知りたいことを、お店の食事担当の方に伝えてもいいですか。",
+      "vi": "Tôi báo với người phụ trách bữa ăn ở nhà hàng là anh dị ứng tôm và muốn biết họ có dùng chung dầu không, được chứ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7500fc48-c830-5e94-acdd-b2707cba91e9",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では私は「日曜のバス」と見出しを付けて、9時に正面玄関前から出ると伝えます。夕食会の問い合わせは石井さんにお願いしてもいいですか。",
+      "vi": "Vậy tôi sẽ đặt tiêu đề “Xe ngày Chủ nhật” và báo xe khởi hành lúc 9 giờ trước cửa chính khách sạn. Tôi nhờ anh phụ trách các câu hỏi về tiệc tối được chứ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "21c00da3-bb17-567d-87ef-795fcd197119",
+        "turn": 3
+      },
+      "source_vi": "Vậy tôi sẽ đặt tiêu đề “Xe ngày Chủ nhật” và ghi xe khởi hành lúc 9 giờ ở điểm đón trước cửa chính khách sạn. Các câu hỏi về tiệc tối tôi chuyển cho anh được chứ?",
+      "vi_note": "夕食会の問い合わせは石井さんにお願いしてもいいですか là xin phép nhờ Ishii nhận các câu hỏi về tiệc; không diễn đạt như đã chuyển trước đó."
+    },
+    {
+      "ja": "予算内でも、予約は神田さんの承認を待つということですね。出発時刻の候補は私のほうで絞ってもいいですか。",
+      "vi": "Tức là dù trong ngân sách, tôi vẫn chờ anh duyệt mới đặt. Còn các khung giờ khởi hành thì tôi có thể chọn ra vài khung phù hợp chứ ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2369cd2c-25b6-58d6-8083-e21bea893fbb",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。今は希望を聞いているところなので、土曜だけでも、今回は参加しなくても大丈夫です。いつごろならわかりそうですか。",
+      "vi": "Được chứ. Bây giờ tôi mới hỏi nguyện vọng. Anh chỉ đi thứ Bảy hoặc lần này không đi cũng được. Khoảng khi nào anh biết lịch ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "da57bfb3-4ea6-564a-8433-34d329389a68",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の午後3時までなら、ツインのお部屋を押さえておけます。",
+      "vi": "Chúng tôi có thể giữ phòng hai giường tới 3 giờ chiều mai.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8762c434-ae8a-575f-abce-83163f9a6b48",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、明日の午後2時までに、変更できるかどうかをご連絡します。それまでは仮押さえでお願いします。",
+      "vi": "Vậy chậm nhất 2 giờ chiều mai tôi sẽ báo có đổi được không. Đến lúc đó, nhờ anh giữ phòng tạm giúp tôi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8762c434-ae8a-575f-abce-83163f9a6b48",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。資料館の組は11時45分までにホテルに戻ります。昼食は予定どおり12時です。",
+      "vi": "Vâng. Nhóm tham quan sẽ về khách sạn chậm nhất 11 giờ 45. Bữa trưa vẫn vào 12 giờ như dự kiến.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8dab039b-84cd-50e1-a1c6-3498936a7a84",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、今の手配だと、乗り場に車が着くのは何時で、そこを出るのは何時でしょうか。",
+      "vi": "Vậy theo lịch hiện tại, xe tới điểm đón lúc mấy giờ và rời đó lúc mấy giờ ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "64138ac9-7e14-5c87-918b-97c153e06e58",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "乗り場までは点呼のあと、皆さんで移動します。バスが出るのは8時40分です。",
+      "vi": "Sau khi điểm danh, cả đoàn sẽ đi cùng nhau tới điểm đón. Xe chạy lúc 8 giờ 40.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8dfb2aaf-26f6-59d2-93f6-bb4cf6063af7",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "見学後に東山駅で降りられるか、バス会社に聞きますね。駅に寄れるかと、着く時刻がわかったら、両方お知らせします。",
+      "vi": "Tôi sẽ hỏi hãng xe xem tham quan xong anh có thể xuống ở ga Higashiyama không. Khi biết xe có ghé ga được không và tới mấy giờ, tôi sẽ báo anh cả hai.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0082b628-2aa4-557c-a5d6-1ac37368e487",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ホテルのフロントに、青い布の袋が一つ届いているそうです。森さんのものかどうか、フロントに直接電話して確認してもらえますか。",
+      "vi": "Tôi nghe nói quầy lễ tân khách sạn đã nhận được một chiếc túi vải màu xanh dương. Anh có thể gọi thẳng cho lễ tân để xác nhận xem có phải túi của mình không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ffa44028-8a92-52f3-bf57-81105cae6d08",
+        "turn": 1
+      },
+      "source_vi": "Lễ tân khách sạn đang giữ một chiếc túi vải màu xanh dương giống như anh mô tả. Anh gọi trực tiếp cho họ để xác nhận có phải túi anh không nhé?",
+      "vi_note": "Giữ sắc thái thông tin được báo lại của そうです và tình trạng chưa xác nhận chủ túi."
+    },
+    {
+      "ja": "人数と料金はそのままで、2名が同室になるのが変更点ですね。社内で確認するので、条件をメールで送っていただけますか。",
+      "vi": "Số người và giá giữ nguyên, thay đổi là hai người sẽ ở chung phòng. Tôi cần xác nhận nội bộ, anh gửi các điều kiện qua email giúp tôi được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fb46c767-ae60-592a-8f1a-3bbafb88d7b8",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "次の旅行の参考にしたいんですが、今回、参加しやすかった企画と、少しきつかったところを一つずつ教えてもらえますか。",
+      "vi": "Tôi muốn rút kinh nghiệm cho chuyến sau. Anh kể giúp một hoạt động anh thấy dễ tham gia và một phần lịch trình thấy hơi vất vả được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "db10ae9f-b0ca-532a-b0e7-42703d111d92",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。訂正版が届いたら、その表を使います。",
+      "vi": "Cảm ơn anh. Khi nhận bản sửa tôi sẽ dùng bản đó.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b123315c-d850-56c7-b078-6dd699544ded",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。確認が取れ次第、私からお電話します。",
+      "vi": "Cảm ơn anh. Tôi sẽ gọi ngay khi xin được các xác nhận cần thiết.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8762c434-ae8a-575f-abce-83163f9a6b48",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お待たせしました。土曜は見学のあと、東山駅の西口で降りられます。駅には16時ごろ着く予定です。",
+      "vi": "Cảm ơn anh đã chờ. Thứ Bảy sau buổi tham quan, anh có thể xuống xe ở cửa Tây ga Higashiyama. Xe dự kiến tới ga khoảng 16 giờ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67b4dd3d-3581-5169-a483-203f932b41d0",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "バスが西側の乗り場に着きました。これから乗車します。ホテルには16時20分ごろ着く見込みです。",
+      "vi": "Xe đã tới điểm đón phía Tây. Bây giờ mình lên xe. Dự kiến khoảng 16 giờ 20 sẽ tới khách sạn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "37ce0c95-c5cf-59fa-b8c0-b61f34be96bb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。行きは皆さんと同じバスで、帰りは東山駅で別れるということで登録しますね。",
+      "vi": "Được. Tôi sẽ ghi lúc đi anh đi cùng xe với cả đoàn, lúc về anh tách đoàn ở ga Higashiyama.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67b4dd3d-3581-5169-a483-203f932b41d0",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "変更案のメール、受け取りました。社内の承認と、同室になる方の確認が必要なので、まだ確定せずにお待ちいただいてもよろしいですか。",
+      "vi": "Tôi đã nhận email về phương án thay đổi. Tôi cần xin duyệt nội bộ và hỏi hai người sẽ ở chung. Anh đợi giúp và khoan chốt thay đổi được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8762c434-ae8a-575f-abce-83163f9a6b48",
+        "turn": 1
+      },
+      "source_vi": "Tôi đã nhận email về phương án thay đổi. Tôi cần xin duyệt nội bộ và hỏi hai người sẽ ở chung. Anh giữ giúp phương án này, chưa xác nhận thay đổi vội được không ạ?",
+      "vi_note": "Làm rõ hai hành động ở まだ確定せずにお待ちいただく: khách sạn đợi và chưa chốt thay đổi."
+    },
+    {
+      "ja": "階段は上がらず、同じ階で右です。出口を出るとすぐ時計が見えます。時計の下で待っています。",
+      "vi": "Anh rẽ phải ngay ở tầng này, không lên cầu thang. Ra cửa là thấy đồng hồ ngay. Tôi đang đợi bên dưới đồng hồ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0f671e8f-c8f2-5dd7-9ea6-6da095579569",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今ここから電話します。急に悪化して救急車が必要になったら、フロントの方を待たずにすぐ119番に電話しますね。",
+      "vi": "Tôi hiểu rồi. Tôi sẽ gọi ngay từ đây. Nếu tình trạng đột ngột nặng lên và cần xe cấp cứu, tôi sẽ gọi 119 ngay, không đợi nhân viên lễ tân đến.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "71d53e5e-dc54-5a58-ba3e-b4ea7e10291a",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "社員旅行の案内を作る前に、今回の目的と、どなたに声をかけるかを確認させてください。",
+      "vi": "Trước khi soạn thông báo chuyến đi, tôi muốn xác nhận mục đích chuyến này và phạm vi mời.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ac7a9fed-ca4b-538d-8092-71499258c79c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "交流が目的なんですね。勤務の予定も人によって違いますし、参加は任意と書いてよろしいですか。",
+      "vi": "Mục đích là giao lưu, tôi hiểu rồi. Lịch làm của mỗi người cũng khác nhau. Tôi ghi rõ mọi người tự chọn có tham gia hay không được chứ ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ac7a9fed-ca4b-538d-8092-71499258c79c",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "旅行会社に見積もりを頼みたいのですが、会社負担の上限はいくらですか。",
+      "vi": "Tôi muốn xin báo giá của công ty du lịch. Công ty mình chi tối đa bao nhiêu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2369cd2c-25b6-58d6-8083-e21bea893fbb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "見学ツアーを一つ入れましょうか。歩き続けるのがきつい方もいるので、見学中はロビーで休める案にしたいです。",
+      "vi": "Mình đưa một buổi tham quan vào nhé? Có người sẽ thấy mệt nếu phải đi bộ suốt, nên tôi muốn để ai cần có thể nghỉ ở sảnh trong lúc đoàn tham quan.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "32e5fc8e-f597-5ffc-ab54-a7990e0224f8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "見学が終わったら、見学組のほうがロビーに戻るように組みます。そうすれば休んでいる人に移動してもらわずに済みます。",
+      "vi": "Tôi sẽ xếp để nhóm tham quan quay về sảnh khi kết thúc. Như vậy người nghỉ ở đó không cần di chuyển.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "32e5fc8e-f597-5ffc-ab54-a7990e0224f8",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私がその場を離れている間、ほかの参加者が神田さんに直接連絡できるようにしてもよろしいですか。",
+      "vi": "Trong lúc tôi rời đoàn, tôi để những người còn lại liên lạc trực tiếp với anh Kanda được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de300bc3-9733-55b3-88fd-7f13f5d1b207",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、車の手配先と、社内の当日連絡先を分けて載せますね。救急車が必要な場合は、すぐに１１９番に連絡することも書いておきます。",
+      "vi": "Vậy tôi sẽ ghi riêng số liên hệ bên xe và số nội bộ trong ngày đi. Tôi cũng sẽ ghi rõ khi cần xe cấp cứu thì gọi ngay 119.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de300bc3-9733-55b3-88fd-7f13f5d1b207",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "社員旅行の日程を決める前に聞いておきたいんですが、土曜の朝から日曜の夕方までだと、佐野さんはどの時間帯なら参加できそうですか。",
+      "vi": "Trước khi chốt lịch chuyến đi, tôi muốn hỏi anh Sano một chút. Nếu đi từ sáng thứ Bảy đến chiều Chủ nhật thì anh có thể tham gia khung nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "da57bfb3-4ea6-564a-8433-34d329389a68",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "予定を見たんですが、今回は遠慮しておきます。欠席の欄に理由も書きますか。",
+      "vi": "Tôi xem lịch rồi. Lần này tôi xin phép không đi. Ở ô không tham gia có phải ghi cả lý do không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb9947cb-af63-5906-b252-7258690af2a1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、理由は書かなくて大丈夫です。「不参加」だけ選んでください。",
+      "vi": "Không cần ghi lý do đâu anh. Anh chỉ cần chọn “không tham gia”.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb9947cb-af63-5906-b252-7258690af2a1",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "16時半の電車に乗りたいので、16時15分には駅に着いていたいです。",
+      "vi": "Tôi muốn đi chuyến tàu 16 giờ 30 nên muốn có mặt ở ga chậm nhất lúc 16 giờ 15.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0082b628-2aa4-557c-a5d6-1ac37368e487",
+        "turn": 3
+      },
+      "source_vi": "Tôi muốn đi chuyến tàu 16 giờ 30 nên muốn có mặt ở ga lúc 16 giờ 15.",
+      "vi_note": "16時15分には駅に着いていたい diễn đạt muốn đã có mặt vào mốc đó để kịp tàu."
+    },
+    {
+      "ja": "分かりました。お店が確認できたことと、まだ分からないことを佐野さんにお伝えします。それを聞いて、その食事を取るかどうかは佐野さんに決めていただきます。",
+      "vi": "Tôi hiểu rồi. Tôi sẽ báo anh những gì nhà hàng xác nhận được và những điểm còn chưa rõ. Anh sẽ dựa vào đó để quyết định có dùng bữa đó hay không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7500fc48-c830-5e94-acdd-b2707cba91e9",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "8時30分に車を入れて、8時40分に出発の予定です。",
+      "vi": "Xe dự kiến vào đón lúc 8 giờ 30 và khởi hành lúc 8 giờ 40.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "64138ac9-7e14-5c87-918b-97c153e06e58",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほどのバスですが、南口を出るのは8時40分と伺いました。今届いた手配表に8時20分とあるのは、どこの出発時刻でしょうか。",
+      "vi": "Về chuyến xe lúc nãy, tôi được báo xe rời lối Nam lúc 8 giờ 40. Trong bảng lịch vừa nhận có ghi 8 giờ 20. Đó là giờ xuất phát từ đâu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b123315c-d850-56c7-b078-6dd699544ded",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "8時20分は車庫を出る時刻です。お客様が乗る南口の出発時刻は8時40分で変わりません。",
+      "vi": "8 giờ 20 là giờ xe rời bãi. Giờ chở khách khởi hành từ lối Nam vẫn là 8 giờ 40.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b123315c-d850-56c7-b078-6dd699544ded",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "シングル16室と、2人で使うツイン1室になるんですね。全室禁煙のままですか。料金は変わりますか。",
+      "vi": "Tức là còn 16 phòng đơn và một phòng hai giường cho hai người dùng chung. Tất cả vẫn là phòng không hút thuốc chứ ạ? Giá có thay đổi không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fb46c767-ae60-592a-8f1a-3bbafb88d7b8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お待たせしました。社内の承認が出て、同室になる2名にも確認が取れました。ご提案どおり、変更をお願いします。",
+      "vi": "Cảm ơn anh đã chờ. Công ty đã duyệt và hai người ở chung phòng cũng đã đồng ý. Nhờ anh đổi theo phương án đã đề xuất ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "39cca268-622f-5056-a09b-870f7da13638",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。全室禁煙で、宿泊代の合計も変わらないということでよろしいですね。",
+      "vi": "Cảm ơn anh. Tất cả vẫn là phòng không hút thuốc và tổng tiền lưu trú cũng giữ nguyên, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "39cca268-622f-5056-a09b-870f7da13638",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "南口を出たところに大きな時計があります。その下に8時25分に集まってください。私は会社名の入った札を持っています。",
+      "vi": "Ngay ngoài lối Nam có một chiếc đồng hồ lớn. Anh tập trung bên dưới đồng hồ lúc 8 giờ 25 nhé. Tôi sẽ cầm bảng có tên công ty.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8dfb2aaf-26f6-59d2-93f6-bb4cf6063af7",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "連絡ありがとうございます。今どこですか。中央駅に着く時刻はわかりますか。",
+      "vi": "Cảm ơn anh đã báo. Anh đang ở đâu? Anh có biết mấy giờ tới ga Chūō không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "260dcfe9-c9aa-5f61-ade7-369e52ca0cc0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "バスは8時40分発なので、今の予定だと間に合いませんね。現地で合流できる場所を確認して折り返します。",
+      "vi": "Xe khởi hành lúc 8 giờ 40. Theo giờ vừa báo thì anh không kịp rồi. Tôi sẽ kiểm tra xem tới nơi có thể gặp nhau ở đâu rồi gọi lại.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "260dcfe9-c9aa-5f61-ade7-369e52ca0cc0",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お待たせしました。バスは予定どおり8時40分に出ます。後から来られそうなら、11時に東山資料館の入口で合流できます。",
+      "vi": "Cảm ơn anh đã chờ. Xe vẫn chạy lúc 8 giờ 40 như dự kiến. Nếu anh tới sau được, mình có thể gặp lúc 11 giờ ở lối vào nhà trưng bày Higashiyama.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86cf2293-a254-5889-8553-e54b21cdd966",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、道路側の正面入口です。着いたら私に電話をください。乗り継ぎのあとで11時を過ぎそうなら、その時点で連絡してください。",
+      "vi": "Đúng rồi, lối vào chính phía mặt đường. Anh tới thì gọi cho tôi nhé. Nếu đổi tàu xong thấy sẽ tới sau 11 giờ thì anh báo ngay lúc đó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86cf2293-a254-5889-8553-e54b21cdd966",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そこではなく「南口・正面」のほうです。駅の中に戻って、券売機の前を通れますか。",
+      "vi": "Chỗ mình hẹn là cửa ghi “lối Nam, cửa chính”. Anh quay vào trong ga rồi đi qua chỗ máy bán vé được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0f671e8f-c8f2-5dd7-9ea6-6da095579569",
+        "turn": 2
+      },
+      "source_vi": "Chỗ mình hẹn là cửa ghi “南口・正面” (lối Nam, cửa chính). Anh quay vào trong ga rồi đi qua chỗ máy bán vé được không?",
+      "vi_note": "Dịch nội dung biển sang tiếng Việt ở H6. Chữ chính xác trên biển vẫn có ở câu Nhật và mô tả cảnh để dùng khi hỏi đường."
+    },
+    {
+      "ja": "雨が強くなったので、湖の散策は取りやめます。代わりに、10時半から資料館を見るか、ホテルのロビーで休むか、選べます。",
+      "vi": "Mưa nặng hạt hơn nên mình hủy phần đi dạo ven hồ nhé. Thay vào đó, anh có thể chọn tham quan nhà trưng bày từ 10 giờ 30 hoặc nghỉ ở sảnh khách sạn.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8dab039b-84cd-50e1-a1c6-3498936a7a84",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "10時15分までに私に知らせてください。見学に行く人数をそこで確認します。",
+      "vi": "Mọi người báo tôi chậm nhất lúc 10 giờ 15 nhé. Lúc đó tôi sẽ xác nhận số người đi tham quan.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8dab039b-84cd-50e1-a1c6-3498936a7a84",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、ロビーで休むのは3人ですね。11時45分に、ロビーの受付の前で合流しましょう。",
+      "vi": "Vậy có ba người nghỉ ở sảnh nhỉ. 11 giờ 45 mình gặp lại trước quầy lễ tân ở sảnh nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fc1dff01-d2e2-5512-ad73-ddba6431312a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。もし11時45分に戻れそうにない場合は、わかった時点で私に連絡してください。12時の昼食には一緒に移動します。",
+      "vi": "Được. Nếu thấy không kịp quay lại lúc 11 giờ 45 thì anh báo tôi ngay khi biết nhé. Mình sẽ đi cùng cả đoàn tới chỗ ăn trưa để dùng bữa lúc 12 giờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fc1dff01-d2e2-5512-ad73-ddba6431312a",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "東山資料館でお迎えのバスですが、到着済みと連絡をいただいたのに、西側の駐車場には見当たりません。車は今どこにいますか。",
+      "vi": "Về xe đón ở nhà trưng bày Higashiyama, tôi được báo xe đã đến nhưng không thấy ở bãi phía Tây. Xe hiện đang ở đâu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0c964527-dec4-532a-9fdd-4682002fcf0c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、18名とも西側の団体バス乗り場にいます。こちらに回っていただけるか、運転手さんに確認をお願いします。",
+      "vi": "Vâng, cả 18 người đang ở điểm đón xe đoàn phía Tây. Nhờ anh hỏi tài xế có thể vòng sang đây không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0c964527-dec4-532a-9fdd-4682002fcf0c",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、元の到着予定は16時でした。ホテルには到着が遅れると伝えました。着いたらどうするかは、まだ返事を待っています。",
+      "vi": "Đúng, lịch cũ là tới lúc 16 giờ. Tôi đã báo khách sạn đoàn đến trễ. Còn đến nơi sẽ làm thủ tục thế nào thì tôi vẫn đang chờ họ trả lời.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "37ce0c95-c5cf-59fa-b8c0-b61f34be96bb",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。そばにいますね。フロントの人に来てもらいましょうか。それとも、まず私にしてほしいことはありますか。",
+      "vi": "Được chứ. Tôi sẽ ở cạnh anh. Tôi nhờ người ở quầy lễ tân đến nhé? Hay trước hết anh muốn tôi giúp gì?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "71d53e5e-dc54-5a58-ba3e-b4ea7e10291a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "森さん、資料館でバスに乗るとき、人数を一緒に数えてくれて助かりました。急にお願いしたのに、ありがとうございました。",
+      "vi": "Anh Mori, cảm ơn anh đã kiểm đếm người cùng tôi khi lên xe ở nhà trưng bày. Lúc đó tôi nhờ đột xuất, may có anh giúp.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "325dd7d3-8188-5830-a5a1-476eb884e076",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そこは先に伝えるべきでしたね。次は、数えるのを手伝ってもらって、最後の確認と運転手さんへの連絡は私がすると伝えます。",
+      "vi": "Lẽ ra tôi nên nói trước việc đó. Lần sau tôi sẽ nhờ người hỗ trợ đếm, rồi nói rõ tôi là người xác nhận lần cuối và báo tài xế.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "325dd7d3-8188-5830-a5a1-476eb884e076",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "見学の内容はよくて、次の移動までに休む時間が欲しかったんですね。もし15分ほど座れる時間があったらどうですか。",
+      "vi": "Anh thích nội dung tham quan và muốn có thời gian nghỉ trước khi di chuyển tiếp, đúng không? Nếu có khoảng 15 phút ngồi nghỉ thì sao?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "db10ae9f-b0ca-532a-b0e7-42703d111d92",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日、団体で宿泊した者です。ロビーの窓側の椅子に、青い布の袋を置き忘れたかもしれないと参加者から連絡がありました。届いていませんか。",
+      "vi": "Chúng tôi là đoàn ở khách sạn hôm qua. Một người trong đoàn báo có lẽ anh ấy bỏ quên túi vải màu xanh dương trên ghế cạnh cửa sổ ở sảnh. Có ai nhặt được và gửi ở lễ tân không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "62ad64a0-c1ec-5a8f-a272-8d5d9fb29be2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "似た袋をフロントでお預かりしています。ご本人から中身を伺って、持ち主かどうか確認いたします。",
+      "vi": "Quầy lễ tân đang giữ một chiếc túi giống mô tả. Chúng tôi sẽ hỏi người mất bên trong có gì để xác nhận có phải chủ túi không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "62ad64a0-c1ec-5a8f-a272-8d5d9fb29be2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、送料や送り先はフロントと直接やり取りしてください。連絡先を今お送りしますね。",
+      "vi": "Vâng, phí gửi và địa chỉ nhận anh trao đổi thẳng với quầy lễ tân nhé. Tôi gửi số liên hệ cho anh ngay.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ffa44028-8a92-52f3-bf57-81105cae6d08",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "出口の表示をそのまま書いて、時計の写真を一枚つけたいです。集合時刻とバスの出発時刻も別々の行にします。",
+      "vi": "Tôi muốn ghi đúng chữ trên biển cửa ra và kèm một ảnh chiếc đồng hồ. Giờ tập trung và giờ xe chạy tôi cũng sẽ tách thành hai dòng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9c028cb8-a016-5c7c-9607-175349c985b8",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。今週中に作ります。送る前に一度、初めて来る人にも見てもらいます。",
+      "vi": "Vâng. Tôi sẽ làm trong tuần này. Trước khi gửi, tôi sẽ nhờ một người chưa từng tới đó đọc thử.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9c028cb8-a016-5c7c-9607-175349c985b8",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "行程や申込みは私が担当していますが、勤怠の扱いは私のほうでは判断できません。人事の勤怠窓口に確認してもらえますか。",
+      "vi": "Tôi phụ trách lịch trình và đăng ký. Phần chấm công tôi không quyết được. Anh hỏi đầu mối chấm công bên nhân sự nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a8b61240-0e80-5eb6-900c-5b28efc0a598",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "旅行の日付と、案内に書いてある参加の条件を伝えてください。案内の最新版が手元になければ、私から送ります。",
+      "vi": "Anh báo ngày đi và điều kiện tham gia ghi trên thông báo. Nếu anh chưa có bản thông báo mới nhất, tôi sẽ gửi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a8b61240-0e80-5eb6-900c-5b28efc0a598",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、見学は希望する方だけです。旅行に申し込んで、見学の時間はホテルで休むという選び方もできます。",
+      "vi": "Không đâu. Ai muốn thì đi tham quan. Anh có thể đăng ký chuyến đi rồi nghỉ ở khách sạn trong giờ tham quan.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "990ad285-3b4e-5b98-9209-3833304e1112",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "紛らわしかったですね。見学の欄に「希望者のみ」と入れます。お昼は皆さんで集まるので、休む方には合流の時間と場所をお知らせします。",
+      "vi": "Chỗ đó dễ đọc nhầm thật. Tôi sẽ thêm “chỉ dành cho người muốn tham gia” ở mục tham quan. Bữa trưa cả đoàn gặp lại, nên tôi sẽ báo giờ và chỗ gặp cho những ai nghỉ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "990ad285-3b4e-5b98-9209-3833304e1112",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そうしましょう。夕食会は土曜の18時半、ホテル2階の会場前と、私から案内します。",
+      "vi": "Được. Tôi sẽ thông báo tiệc tối tập trung lúc 18 giờ 30 thứ Bảy trước phòng tiệc ở tầng hai khách sạn.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "21c00da3-bb17-567d-87ef-795fcd197119",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜てもいいですか・〜てもよろしいですか／でしょうか",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "〜ても・〜なくても・〜でも",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_ても・〜でも（dù…vẫn…）_v01.md"
+    },
+    {
+      "heading": "〜まで・〜までに",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜のは何時ですか・〜のは何時でしょうか",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_のは・のが・のを_v01.md"
+    },
+    {
+      "heading": "〜か・〜かどうか trong câu hỏi gián tiếp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか・〜てもらえますか",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md ; N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md"
+    },
+    {
+      "heading": "〜たら・〜次第",
+      "jlpt_hint": "N4–N2",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md ; N2/N2_次第_v01.md"
+    },
+    {
+      "heading": "〜予定です・〜見込みです",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_予定です_v01.md"
+    },
+    {
+      "heading": "〜ということですね・〜ということで",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_ということだ_v01.md"
+    },
+    {
+      "heading": "〜ずに・〜ず",
+      "jlpt_hint": "N3–N2",
+      "bunpou_ref": "N2/N2_ずにすむ_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Khi hỏi nhà hàng về dị ứng.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/efforts/assets/food_labeling_cms204_240509_05.pdf",
+          "title": "食物アレルギーのお客様との会話で困った経験ありませんか｜消費者庁",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang in 7 mục 気をつけなくてはいけないこと nêu khả năng dị nguyên vô tình lẫn sang món khác khi dùng chung dầu chiên hoặc dụng cụ. Hướng dẫn yêu cầu trả lời theo phạm vi có thông tin chính xác, nói rõ nếu chưa biết và để khách dùng thông tin tự quyết định."
+        }
+      ]
+    },
+    {
+      "point": "Khi cần xe cấp cứu tại Nhật.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.fdma.go.jp/mission/enrichment/kyukyumusen_kinkyutuhou/119.html",
+          "title": "119番緊急通報｜総務省消防庁",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Các mục ～お願い～119番は、助けが必要な方のための緊急通報です！ và 119番通報を頼まれたら？ cho biết 119 là số khẩn khi cần xe cấp cứu, người trực hỏi địa chỉ, tên và số liên lạc của người gọi. Nếu chưa biết địa chỉ, có thể cho biết mốc như tòa nhà lớn hoặc giao lộ gần đó."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở bài dùng giọng nhân vật biên tập. Bài theo bảy cụm V10, 31 cảnh và 14 mối nối V11. Các con số, lịch, điều kiện và phân công trong hội thoại là của chuyến giả định. S029 để nhân sự xác nhận cách chấm công cho trường hợp cụ thể.",
+    "S006 và S007 rẽ riêng từ S005. S009 chỉ nối S007. Việc ghé lối Tây ga Higashiyama đã xác nhận, còn khoảng 16 giờ là giờ đến dự kiến. S007 giữ mong muốn có mặt chậm nhất 16 giờ 15 để đi tàu 16 giờ 30. S012–S014 là nhánh đoàn lưu trú 18 người, tách với phương án chỉ đi thứ Bảy ở S009.",
+    "S010–S011 phân biệt xe rời bãi 8:20, vào điểm đón 8:30 và rời lối Nam 8:40. S013 khách sạn có thể giữ phòng tới 15 giờ ngày mai, An nhận báo chậm nhất 14 giờ. S014 đã có cả duyệt nội bộ và đồng ý của hai người ở chung. S016–S017 là nhánh tàu đến muộn ở ga Aoba, còn S015–S018 là nhánh đi nhầm cửa khi đã tới ga Chūō.",
+    "S019–S020 tách hạn chọn 10:15, giờ bắt đầu tham quan 10:30, mốc về/nhập đoàn 11:45 và bữa trưa 12:00. S021–S022 là nhánh xe tới nhầm bãi, khoảng 16:20 là giờ khách sạn mới ước tính, thủ tục vẫn đợi xác nhận. S026–S027 khách sạn giữ túi giống mô tả và Mori tự xác nhận chủ túi.",
+    "Tài liệu bunpou ていただけませんか, てもらう và のは dùng đối chiếu phần nối. Câu V11 sử dụng hỏi khẳng định いただけますか, dạng khả năng もらえますか và đuôi hỏi giờ sau のは. Với ずに, đối chiếu phần nối phủ định ở ずにすむ và giữ ví dụ V11 riêng cho せずに, 上がらず và 待たずに."
+  ]
+}

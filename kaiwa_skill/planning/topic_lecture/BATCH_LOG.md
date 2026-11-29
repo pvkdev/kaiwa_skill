@@ -1373,3 +1373,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 34 `f8cb1b4e`.
+
+## Mốc lấp slot 35 · 2026-11-29 23:12 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-117 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-153. Đọc kiểm của root thuong. Đọc tổng quan, ba lưu ý và sáu cảnh. Giữ tự nguyện, ngân sách hỗ trợ, hủy một phần, bàn giao người dẫn và nguyện vọng không nêu tên. Nguồn chính thức khớp việc hỏi chính sách hủy, tránh nài uống và thông tin về lẫn chất gây dị ứng.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-118 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 31 cảnh, 7 cụm, 14 nhánh, 10 mẫu, 90 cặp, 67 lượt V11, 0 câu mới/cảnh báo, 5 vi_note. Hai lưu ý CAA và FDMA. Đọc tổng quan, hai lưu ý và cảnh 1/9/16/23/31. Phân tự nguyện, lối Tây, giờ xe, hỗ trợ theo nhu cầu và điều kiện gọi 119, hai thông báo tách riêng.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-119 · codex-ra-141 · approved.
+  - Worker codex-viet-trung-156. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và chín cảnh. Quyền khách chọn món sau khi kiểm dị ứng, hai nhánh thanh toán, việc hủy và phí còn chờ đều được giữ. CAA xác nhận cung cấp thông tin chính xác, thông báo khả năng lẫn và để khách quyết.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-120 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về áo theo dịp, màu thay thế, dự kiến chuyển hàng chưa xác minh, nghe báo lỗi và kiểm phụ kiện. Lưu ý dẫn quy trình riêng Uniqlo, khác cửa hàng giả định. URL hàng lỗi web root hết thời gian, nhờ reviewer mở từ liên kết trong trang đổi trả hoặc thử trực tiếp lại.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-121 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan, ba lưu ý và năm cảnh khớp V10/V11 về hỏi túi/đũa, chỉ hâm phần có nhãn phù hợp, chưa hứa tìm thấy, hỏi bước xử lý hàng lỗi và đối chiếu mã khi đã tìm được kiện. Lưu ý giới hạn đúng từng hãng/phương thức. Nhờ reviewer xác nhận ba mục nguồn trực tiếp.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-122 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 20 cảnh, 5 cụm, 13 nhánh, 9 mẫu, 65 cặp, 43 lượt V11, 0 câu mới/cảnh báo, 1 vi_note. Ba lưu ý từ ba nhà cung cấp. Đọc tổng quan, ba lưu ý và cảnh 1/6/11/15/20. Giữ phòng, giờ, cỡ chưa chọn, 18 giờ báo tình hình và nơi trả. Phụ thu và nhạc cụ theo chính sách từng chỗ.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

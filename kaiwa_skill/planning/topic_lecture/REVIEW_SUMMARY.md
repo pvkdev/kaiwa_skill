@@ -199,6 +199,12 @@
 | T-113 | đạt | 0 | 0 | 0 |  |
 | T-114 | đạt | 0 | 1 | 0 |  |
 | T-115 | đạt | 0 | 2 | 0 |  |
+| T-117 | đạt | 0 | 2 | 0 |  |
+| T-118 | đạt | 0 | 2 | 0 |  |
+| T-119 | đạt | 0 | 1 | 0 |  |
+| T-120 | đạt | 0 | 0 | 0 |  |
+| T-121 | đạt | 0 | 1 | 0 |  |
+| T-122 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1510,6 +1516,44 @@ Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Bám chủ đề (dòng 3):** ‘Đã lỡ hẹn’ gợi một cuộc hẹn đã bị bỏ lỡ. Câu sau và cảnh 3 nói về buổi báo cáo đã có lịch, sắp trùng ngày đầu ở chi nhánh mới và đang được thu xếp. Gợi ý: Có thể đổi thành ‘những việc đã có lịch ở nhóm cũ’ để câu mở giữ đúng thời điểm của tình huống.
 - **Nên xem · Mẫu ngữ pháp (dòng 123):** Trong 担当が決まるまでに, thời điểm xác định người phụ trách là hạn chuẩn bị xong. ‘Trước khi’ hợp với ý chuẩn bị trước của まとめておきます, nhưng dễ làm mờ vai trò hạn hoàn thành của までに. Gợi ý: Có thể viết ‘Đến lúc chốt người phụ trách, tôi sẽ chuẩn bị xong tài liệu và các câu khách hỏi lần trước.’
+
+## T-117
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 176):** Lưu ý đúng theo trang 7 cẩm nang CAA. Trong supports_vi của báo cáo CAA bổ sung, mục 4.1 thuộc phần khảo sát mức độ biết và dùng tài liệu, trong khi mục 7.1 mới trực tiếp xác nhận việc người tham gia hỏi về bếp chiên chung, cách rửa và dùng riêng dụng cụ. Gợi ý: Giữ phần lưu ý trong bài. Trong supports_vi của báo cáo, bỏ dẫn mục 4.1 và giữ mục 7.1 về câu hỏi bếp chiên, vệ sinh và dùng riêng dụng cụ.
+- **Nên xem · Tình huống (dòng 289):** Lượt 3 đúng là để Mai tự chọn có nói hay không. Lượt 4–5 làm rõ Mai thấy chào ngắn tại bàn thì được và Loan sẽ bố trí theo cách đó, không mời Mai đứng trước mọi người. Mô tả gộp hai bước nên dễ bỏ qua phương án Loan đã chốt để thu xếp. Gợi ý: Nêu trước rằng Mai được tự chọn có nói hay không, rồi ghi hai bên thống nhất nếu chào thì chào ngắn tại bàn.
+
+## T-118
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 148):** Cụm “có thể giữ” dễ khiến người học hiểu だ tùy ý với vị ngữ danh từ hoặc tính từ đuôi な trong mệnh đề khẳng định đầy đủ. Hai ví dụ đều dùng vị ngữ động từ nên không làm sáng tỏ cách nối đang nêu. Gợi ý: Nêu cách nối thông thường của mệnh đề đầy đủ ở đây là だ＋ということ khi vị ngữ là danh từ hoặc tính từ đuôi な ở khẳng định hiện tại.
+- **Nên xem · Tình huống (dòng 256):** Cụm “hai thông tin đó” có thể chỉ thành phần và việc dùng chung dầu ở ngay trước. Lượt V11 nêu hai mục xin phép chuyển là việc Sano dị ứng tôm và việc anh muốn biết có dùng chung dầu. Sano đồng ý chỉ chuyển cho phía nhà hàng. Gợi ý: Gọi tên hai mục như câu mẫu. An xin phép nói Sano dị ứng tôm và hỏi nhà hàng có dùng chung dầu chiên không.
+
+## T-119
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 17):** Tiêu đề chỉ gọi dạng khẳng định có が. Ví dụ thứ hai ở dòng 29 dùng は và ございますか để hỏi khách có cần thêm gì. Phần cấu trúc và cách dùng đã giải thích câu hỏi, còn tiêu đề dễ khiến người học tìm が trong cả hai ví dụ. Gợi ý: Có thể đổi tiêu đề thành “〜がございます／〜はございますか để báo có hoặc hỏi còn cần gì” và nêu rõ dạng hỏi trong cấu trúc.
+
+## T-120
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-121
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** ‘Trước khi chuyển lên kệ’ trong 棚に移す前の荷物の置き場 đi với chỗ để hàng, chỉ vị trí ca sau cần kiểm. Trong câu Việt, cụm này cũng có thể được đọc là ca sau sẽ đưa kiện lên kệ trước khi gọi. Mô tả cảnh 19 ở dòng 287 có cách nói gần giống. Gợi ý: Có thể dùng ‘Em kiểm sổ hàng tới và khu để các kiện chưa lên kệ, rồi sẽ gọi khách’ và diễn đạt cùng cách ở mô tả cảnh 19.
+
+## T-122
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 149):** Bản dịch giữ thứ tự nhưng làm mờ việc báo ngay khi đã chốt được lịch, là sắc thái 次第 mà mục này đang dạy. Câu lặp ở cảnh 19 cũng dùng cách dịch đó. Gợi ý: Ở cả hai chỗ, có thể dịch “Ngay khi chốt được lịch cho lần sau, anh báo giúp số người và giờ muốn kết thúc nhé.”
 
 ## H-001
 
