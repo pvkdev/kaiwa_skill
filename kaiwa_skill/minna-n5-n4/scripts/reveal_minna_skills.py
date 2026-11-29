@@ -73,7 +73,8 @@ def save_items(dest, url, items, keys, returned):
     write_json(dest, {"source_url": url, "items": items})
 
 
-def capture_reveal(page, number, family, entry, interval_ms=3800, probe_only=False, observed_sources=None):
+def capture_reveal(page, number, family, entry, interval_ms=3800, probe_only=False,
+                   observed_sources=None, ui_only=False):
     path = ROOT / entry["snapshot"]
     dest = path.with_suffix(".reveal.json")
     ids = item_ids(path, family)
@@ -94,7 +95,7 @@ def capture_reveal(page, number, family, entry, interval_ms=3800, probe_only=Fal
     pending = [key for key in pending if key in live_ids]
     if not pending:
         return len(ids), len(items)
-    source = None if probe_only or observed_sources is None else observed_sources.get(family)
+    source = None if ui_only or probe_only or observed_sources is None else observed_sources.get(family)
     if not source:
         first = pending.pop(0)
         source, returned = request_ui_reveal(page, family, first)
@@ -105,7 +106,7 @@ def capture_reveal(page, number, family, entry, interval_ms=3800, probe_only=Fal
             observed_sources[family] = source
     if probe_only:
         return len(ids), len(items)
-    if not source:
+    if ui_only or not source:
         for key in pending:
             page.wait_for_timeout(interval_ms)
             _, returned = request_ui_reveal(page, family, key)
@@ -147,11 +148,16 @@ def main(args):
                     continue
                 try:
                     total, count = capture_reveal(page, int(number), family, entry, args.interval_ms,
-                                                  args.probe_only, observed_sources)
+                                                  args.probe_only, observed_sources, args.ui_only)
                     entry["reveal"] = {"expected": total, "received": count}
                     consecutive_denials = 0
                 except (ValueError, BrowserError, AccessStopped) as exc:
-                    entry["reveal"] = {"reason": str(exc).splitlines()[0]}
+                    snapshot = ROOT / entry["snapshot"]
+                    sidecar = snapshot.with_suffix(".reveal.json")
+                    saved = json.loads(sidecar.read_bytes()).get("items", {}) if sidecar.exists() else {}
+                    keys = set(item_ids(snapshot, family))
+                    entry["reveal"] = {"reason": str(exc).splitlines()[0],
+                                       "expected": len(keys), "received": len(keys.intersection(saved))}
                     if isinstance(exc, AccessStopped):
                         consecutive_denials += 1
                         entry["reveal"].update(http_status=exc.status, retry_after=exc.retry_after)
@@ -171,6 +177,8 @@ if __name__ == "__main__":
     parser.add_argument("--family", action="append", choices=CONTROLS)
     parser.add_argument("--interval-ms", type=int, default=3800)
     parser.add_argument("--probe-only", action="store_true")
+    parser.add_argument("--ui-only", action="store_true",
+                        help="Open each public answer control individually")
     parser.add_argument("--skip", type=int, action="append", default=[])
     parser.add_argument("--record-access-gaps", action="store_true",
                         help="Skip one isolated forbidden reveal; stop on rate limits")

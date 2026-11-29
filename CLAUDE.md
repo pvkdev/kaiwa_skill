@@ -16,3 +16,6 @@ Với danh sách từ vựng chặng topic (V12), dùng .agents/skills/kaiwa-top
 
 Với bài giảng chủ đề (text), dùng .agents/skills/kaiwa-topic-lecture/SKILL.md.
 Rà nội dung bài giảng chủ đề dùng .agents/skills/kaiwa-topic-lecture-review/SKILL.md.
+Chạy hàng loạt bài giảng chủ đề dùng .agents/skills/kaiwa-topic-lecture-batch/SKILL.md.
+Với bài giảng chuyên đề Speak Japanese (text), dùng .agents/skills/kaiwa-chuyen-de-lecture/SKILL.md.
+Với kịch bản video NotebookLM cho từng chặng, dùng .agents/skills/kaiwa-video-script/SKILL.md.

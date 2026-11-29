@@ -108,26 +108,22 @@ def cmd_scan(code):
                 if not any(stem(t) in ex for t in tokens):
                     hints.append(f"mẫu '{head}': ví dụ không thấy dấu hiệu của mẫu, xem có minh họa đúng không: {ex}")
 
-    # C. tổng kết nhắc tiếng Nhật chưa có trong phần trên
-    tk = section(text, "Tổng kết")
-    before = text[: text.find("## Tổng kết")] if "## Tổng kết" in text else text
-    for line in tk.splitlines():
-        if re.match(r"^\s*[-*] ", line):
-            for tok in JA_RUN.findall(line):
-                if tok not in before:
-                    hints.append(f"Tổng kết nhắc '{tok}' nhưng phần trên của bài chưa có")
+    # C. cảnh báo nội dung của lecture.py check (tổng kết, tuyệt đối hóa, bản dịch lệch nhau, nguồn)
+    _, _, warns, _ = L.run_check(code)
+    keys = ("Tổng kết nhắc", "tuyệt đối hóa", "bản dịch", "supports_vi", "lưu ý thực tế")
+    for w in warns:
+        if any(k in w for k in keys):
+            hints.append(f"(từ check) {w}")
 
     # D. lưu ý thực tế và nguồn
     src_path = L.lecture_dir(code) / "sources.json"
     src = json.loads(src_path.read_text(encoding="utf-8")) if src_path.exists() else {}
     notes_md = section(text, "Lưu ý thực tế")
-    n_md = len(re.findall(r"^\*\*[^*]+\*\*", notes_md, re.M))
-    n_src = len(src.get("practical_notes", []))
-    if notes_md and n_md != n_src:
-        hints.append(f"bài có {n_md} lưu ý thực tế, sources.json ghi {n_src}")
     for p in src.get("practical_notes", []):
-        if p.get("basis") == "official" and not p.get("sources"):
-            hints_sure.append(f"lưu ý '{p.get('point')}' là thủ tục/quy định nhưng chưa có nguồn")
+        for s in p.get("sources", []):
+            hints.append(f"mở nguồn của lưu ý '{p.get('point')}' và kiểm trang có xác nhận đúng câu trong bài không: {s.get('url')}")
+    if notes_md and re.search(r"[Tt]rong (cuộc trao đổi|tình huống|cảnh) (này|trên)|[Nn]ối tiếp tình huống", notes_md):
+        hints.append("mục Lưu ý thực tế có vẻ kể lại diễn biến tình huống; lưu ý phải là điều ngoài đời")
     if not notes_md:
         hints.append("bài không có mục Lưu ý thực tế; xem chủ đề có điều gì thật sự cần lưu ý không")
 
@@ -197,8 +193,8 @@ def validate(code, quiet=False):
             E.append("verdict không khớp: can_sua khi và chỉ khi có phát hiện mức lech")
         if r.get("bai_giang_sha256") != L.sha256(md_path):
             W.append("bài đã đổi sau lần rà; cần rà lại")
-        if "cùng phiên" in str(r.get("independence", "")):
-            W.append("review chưa độc lập (cùng phiên với người viết)")
+        if str(r.get("independence", "")).strip().startswith("cùng"):
+            W.append("review chưa độc lập (cùng tác nhân hoặc cùng phiên với người viết)")
     if not quiet:
         for e in E:
             print(f"LỖI  {e}")
@@ -216,7 +212,9 @@ QNAME = {1: "Bám chủ đề", 2: "Mẫu ngữ pháp", 3: "Lưu ý thực tế"
 
 def cmd_summary(codes):
     if not codes:
-        codes = sorted(p.parent.name for p in L.OUT.glob("*/review.json"))
+        found = {p.parent.name for d in (L.TOPICS, L.PILOT) for p in d.glob("*/review.json")}
+        order = [r["display_code"] for r in L.all_topics()]
+        codes = [c for c in order if c in found]
     rows, blocks = [], []
     for code in codes:
         r, E, W = validate(code, quiet=True)
@@ -244,7 +242,7 @@ def cmd_summary(codes):
     out = ["# Tổng hợp rà bài giảng chủ đề", "",
            "| Chủ đề | Kết quả | Lệch | Nên xem | Ghi chú | Lưu ý |",
            "|---|---|---|---|---|---|", *rows, "", *("\n\n".join(blocks).splitlines())]
-    path = L.OUT / "REVIEW_SUMMARY.md"
+    path = L.BASE / "REVIEW_SUMMARY.md"
     path.write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out[:4 + len(rows)]))
     print(f"\nĐã ghi {L.rel(path)}")
