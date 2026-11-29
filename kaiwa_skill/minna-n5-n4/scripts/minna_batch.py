@@ -7,13 +7,14 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from curriculum_templates import convert, storage_content
-from grammar_upload import baseline
+from grammar_upload import baseline, parse
 
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "exports/giao-trinh"
 DEST = ROOT / "exports/minna-batch"
 BINDINGS = ROOT / "authored/minna-mapped/bindings.json"
+NEW_GRAMMAR = ROOT / "authored/grammar-upload/minna-missing"
 MEDIA_BY_NODE = {
     "shadowing": ("shadowing",),
     "listening": ("listening_exercises",),
@@ -36,6 +37,8 @@ def encode(value):
 
 def binding_index(rows, pool):
     index = {}
+    new_entries = {}
+    new_names = {}
     for row in rows:
         key = row["lesson"], row["ref"]
         if key in index or not row["evidence"].strip():
@@ -43,6 +46,22 @@ def binding_index(rows, pool):
         ids = [row["pool_id"], *row.get("supporting_pool_ids", [])]
         if ids != [None] and (len(ids) != len(set(ids)) or any(uid not in pool for uid in ids)):
             raise ValueError(f"Invalid pool UUIDs: {key} {ids}")
+        if new := row.get("new_entry"):
+            file = Path(new["file"])
+            if (ids != [None] or new["level"] not in {"N5", "N4"}
+                    or file.parts != (new["level"], file.name) or not file.name.endswith("__new.md")):
+                raise ValueError(f"Invalid new grammar reference: {key}")
+            if new["key"] not in new_entries:
+                meta, _ = parse(NEW_GRAMMAR / file)
+                if (meta["id"], meta["jlpt"], meta["name"]) != ("new", new["level"], new["name"]):
+                    raise ValueError(f"New grammar Markdown metadata does not match binding: {key}")
+                name = new["level"], new["name"].casefold()
+                if name in new_names:
+                    raise ValueError(f"Repeated name with separate new grammar keys: {key}")
+                new_names[name] = new["key"]
+                new_entries[new["key"]] = new
+            if new_entries[new["key"]] != new:
+                raise ValueError(f"Conflicting references to the same new grammar: {key}")
         index[key] = row
     return index
 
@@ -89,11 +108,12 @@ def project(lesson, rows, pool, pilot_dir):
     for ref, point in source.items():
         row = rows.pop((number, ref))
         ids = [row["pool_id"], *row.get("supporting_pool_ids", [])]
-        if ids == [None]:
+        new = row.get("new_entry")
+        if ids == [None] and not new:
             unresolved.append({"ref": ref, "title": point["title"], "reason": row["evidence"]})
         targets[ref] = []
         for part, uid in enumerate(ids, 1):
-            identity = uid or ref
+            identity = new["key"] if new else uid or ref
             if identity not in entries:
                 filename, pool_level, title = pool[uid] if uid else (None, None, point["title"])
                 suffix = f".part{part:02}" if part > 1 else ""
@@ -102,6 +122,10 @@ def project(lesson, rows, pool, pilot_dir):
                     "title": title, "file": f"{pool_level}/{filename}" if filename else None,
                     "source_points": [],
                 }
+                if new:
+                    entries[identity].update(
+                        new_entry=new, pool_level=new["level"], title=new["name"], file=new["file"],
+                    )
             entries[identity]["source_points"].append({
                 "ref": ref, "title": point["title"], "evidence": row["evidence"],
             })
@@ -125,14 +149,20 @@ def project(lesson, rows, pool, pilot_dir):
     nodes = [{**vocabulary[0], "content_ref": lesson["vocabulary"]["path"]}]
     exercises = []
     for identity, entry in entries.items():
-        mapped = entry["pool_entry_id"] is not None
-        nodes.append({"id": entry["id"], "kind": "grammar" if mapped else "pending_grammar",
-                      "entry_id": entry["id"], "status": "mapped" if mapped else "pending_pool_binding"})
+        status = "pending_library_import" if entry.get("new_entry") else "pending_pool_binding"
+        if entry["pool_entry_id"]:
+            status = "mapped"
+        nodes.append({"id": entry["id"], "kind": "pending_grammar" if status == "pending_pool_binding" else "grammar",
+                      "entry_id": entry["id"], "status": status})
         if by_entry[identity]:
             exercise_id = f"{entry['id']}.practice"
             pending = any(unresolved_refs.intersection(item["grammar_refs"]) for item in by_entry[identity])
+            awaits_new = any(entries[required].get("new_entry")
+                             for item in by_entry[identity] for ref in item["grammar_refs"]
+                             for required in targets[ref])
+            exercise_status = "pending_library_import" if awaits_new else "authored_preview"
             nodes.append({"id": exercise_id, "kind": "grammar_practice", "exercise_id": exercise_id,
-                          "status": "pending_pool_binding" if pending else "authored_preview"})
+                          "status": "pending_pool_binding" if pending else exercise_status})
             exercises.append({"id": exercise_id, "kind": "grammar_practice", "items": by_entry[identity]})
 
     supplements = lesson.get("supplements", {})
@@ -159,9 +189,9 @@ def project(lesson, rows, pool, pilot_dir):
     return unit, roadmap
 
 
-def package(path, files, kind, courses):
+def package(path, files, kind, courses, revision):
     manifest = {
-        "format": "minna-mapped-draft/v1", "kind": kind, "revision": 1,
+        "format": "minna-mapped-draft/v1", "kind": kind, "revision": revision,
         "status": "draft", "courses": courses,
         "sha256": {name: hashlib.sha256(data).hexdigest() for name, data in files.items()},
     }
@@ -173,7 +203,7 @@ def package(path, files, kind, courses):
             raise ValueError(f"ZIP integrity check failed: {path}")
 
 
-def build(pilot_dir, output):
+def build(pilot_dir, output, revision):
     pool = baseline()
     rows = binding_index(load(BINDINGS), pool)
     course_packages = {}
@@ -196,6 +226,7 @@ def build(pilot_dir, output):
             files.update({name: (local / name).read_bytes() for name in sorted(names)})
             report[str(number)] = {
                 "mapped_entries": sum(entry["pool_entry_id"] is not None for entry in unit["grammar_entries"]),
+                "new_entries_awaiting_import": sum("new_entry" in entry for entry in unit["grammar_entries"]),
                 "unresolved_grammar": unit["unresolved_grammar"],
                 "grammar_questions": sum(len(exercise.get("items", [])) for exercise in unit["exercises"]),
                 "pending_nodes": [node["kind"] for node in roadmap["nodes"]
@@ -206,8 +237,8 @@ def build(pilot_dir, output):
         raise ValueError(f"Bindings outside the 50-lesson catalog: {sorted(rows)}")
     output.mkdir(parents=True, exist_ok=True)
     for course, files in course_packages.items():
-        package(output / f"{course}-curriculum-draft.zip", files, "curriculum", [course])
-    package(output / "Minna-N5-N4-roadmap-draft.zip", route_files, "roadmap", list(course_packages))
+        package(output / f"{course}-curriculum-draft.zip", files, "curriculum", [course], revision)
+    package(output / "Minna-N5-N4-roadmap-draft.zip", route_files, "roadmap", list(course_packages), revision)
     (output / "coverage.json").write_bytes(encode(report))
 
 
@@ -215,5 +246,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pilot_dir", type=Path)
     parser.add_argument("--output", type=Path, default=DEST)
+    parser.add_argument("--revision", type=int, default=2)
     args = parser.parse_args()
-    build(args.pilot_dir, args.output)
+    build(args.pilot_dir, args.output, args.revision)
