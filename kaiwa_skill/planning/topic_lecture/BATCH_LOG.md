@@ -1122,3 +1122,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 26 `bd422f1d`.
+
+## Mốc lấp slot 27 · 2026-11-29 22:10 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-062 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan và sáu mô tả. Bám câu hỏi nghiên cứu, tách định nghĩa, dữ liệu chưa đủ, hai đợt và việc sẽ hỏi Mori về kiểm định. Không có lưu ý thực tế vì seminar và nghiên cứu giả định.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- S-076 · codex-ra-103 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan, sáu lưu ý và năm cảnh khớp V10/V11: nhà ga/quầy, một vật dễ vỡ theo chỉ dẫn riêng, lỡ lên máy bay, giờ dự kiến đang xem lại và hai mã hành lý/hồ sơ. ANA xác nhận 10 kg là tổng hai món. Lưu ý gắn theo hãng/sân bay. Cảnh báo tiêu đề giữ tên chính thức V10.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-077 · codex-ra-100 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan, bốn lưu ý và năm cảnh khớp V10/V11: phân biệt sân bay, quầy/lầu, nhắc loa, thuật lại điều quầy dặn và chốt điểm chờ nếu trễ. Vi_note cảnh 12 và 16 giữ đúng sắc thái. Nhờ rà xác nhận taxi thường và đúng phạm vi sảnh đi 3F của cặp đồng hồ.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-078 · codex-ra-106 · approved.
+  - Worker codex-viet-so-91. Đọc kiểm của root so. Tổng quan, ba lưu ý và năm cảnh khớp V10/V11, giữ riêng giờ Koganeyu và giờ cơ sở giả định, tách nhận khách/đóng, khăn ngoài bồn, nhận đúng túi. Đã mở Koganeyu, Toshima và hiệp hội Tokyo. Nhờ rà giữ rõ cảnh dùng 600 yên + 200 yên và điều kiện tại đúng cơ sở.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-079 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 9 mối nối, 9 mẫu, 34 cặp, 23 lượt V11, 0 câu mới/cảnh báo, 4 vi_note. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Giữ số 12/20/8, giờ tới kho tách giờ giao, giờ giao khách chưa chốt theo nhánh và cổng B xác nhận 16:40.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-080 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 16 cảnh, 4 cụm, 11 nhánh, 8 mẫu, 37 cặp, 24 lượt V11, 0 câu mới/cảnh báo. Không lưu ý riêng. Đọc tổng quan, mục lưu ý trống và cảnh 1/5/9/12/16. Giữ bản kiểm/demo/phạm vi chưa quyết, hai hạn 15:00/15:30, tiêu chí ba phút và quyền Mizuno quyết.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 8 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 5/6
+- Kết luận: trong ngưỡng

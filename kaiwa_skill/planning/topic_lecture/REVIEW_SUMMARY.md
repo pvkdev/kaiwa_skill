@@ -78,6 +78,9 @@
 | S-073 | đạt | 0 | 1 | 0 |  |
 | S-074 | đạt | 0 | 2 | 0 |  |
 | S-075 | đạt | 0 | 2 | 0 |  |
+| S-076 | đạt | 0 | 1 | 0 |  |
+| S-077 | đạt | 0 | 0 | 0 |  |
+| S-078 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -155,6 +158,8 @@
 | T-075 | đạt | 0 | 0 | 0 |  |
 | T-076 | đạt | 0 | 1 | 0 |  |
 | T-077 | đạt | 0 | 1 | 0 |  |
+| T-079 | đạt | 0 | 1 | 0 |  |
+| T-080 | đạt | 0 | 0 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -214,6 +219,7 @@
 | H-057 | đạt | 0 | 1 | 0 |  |
 | H-058 | đạt | 0 | 1 | 0 |  |
 | H-059 | đạt | 0 | 1 | 0 |  |
+| H-062 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
 
@@ -686,6 +692,24 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 60):** Bản dịch gọn và đúng thông tin phòng còn trống. Trong mục dạy なら, cách này gộp hai câu Nhật và làm nhẹ sắc thái nêu một phương án thay thế. Gợi ý: Có thể dịch Nếu chọn phòng double thì còn ạ. Phòng có một giường đôi để người học thấy phần phương án đi với なら.
 - **Nên xem · Tình huống (dòng 280):** Mô tả nói đúng là chăn chưa tới. Bối cảnh V11 còn cho biết đã đợi hai mươi phút sau khi được hẹn khoảng mười lăm phút, giúp giải thích vì sao khách gọi lại lúc này. Gợi ý: Có thể thêm một vế là đã qua khoảng thời gian lễ tân hẹn rồi, hoặc nêu mốc hai mươi phút trong bối cảnh gốc.
+
+## S-076
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 152):** Tổng 10 kg và cách tính hai món khớp nguồn. Bảng ANA phân giới hạn kích thước theo số ghế trên máy bay, với hai nhóm từ 100 ghế và dưới 100 ghế. ‘Tùy loại máy bay’ là cách nói gần đúng nhưng chưa nêu tiêu chí người đọc cần đối chiếu. Gợi ý: Có thể viết ‘Giới hạn kích thước kiện xách tay tùy số ghế của máy bay.’
+
+## S-077
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-078
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 250):** Diễn biến và hai mốc giờ khớp V11. Đây là nhà tắm trong ví dụ, trong khi cảnh 7 vừa gọi đích danh Koganeyu và Koganeyu không đặt giờ vào cuối như cảnh này. Gợi ý: Có thể mở cảnh bằng Ở một nhà tắm khác, bạn thấy bảng ghi hai mốc để người đọc biết đây là thiết lập khác.
 
 ## T-001
 
@@ -1185,6 +1209,18 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Tình huống (dòng 215):** V11 đặt câu xin gọi người phụ trách vào trường hợp nhận một cuộc gọi gấp đã có người đứng tên. Lời nhắc cuối nói rộng hơn về việc báo Toda khi có việc gấp mà không liên hệ được. Viết chung là việc gấp có thể làm hai phạm vi này lẫn nhau. Gợi ý: Có thể viết “Nếu nhận cuộc gọi gấp mà mục đã có người phụ trách, Linh sẽ gọi người đó trước. Nếu không liên hệ được thì báo anh Toda.”
 
+## T-079
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 241):** Câu có thể đọc đúng khi ngắt sau lái xe, nhưng cụm và cùng đại từ họ làm mờ ai đã báo cập nhật. V11 chỉ ghi người điều xe xác nhận đã cập nhật. Với lái xe, Rika cho biết cô đã gửi lại hướng dẫn. Gợi ý: Tách hai vế thành hai câu và để người điều xe làm chủ ngữ của câu báo đã cập nhật cổng B.
+
+## T-080
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1573,3 +1609,11 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 111):** Đây là ví dụ duy nhất trong mục 〜ようです／〜ようですね. Cụm “theo bác” giữ nguồn lời kể, còn bản dịch làm mờ mức suy đoán của よう và lời mời xác nhận qua ね. Câu dịch lặp lại ở cảnh 17 và tổng kết. Gợi ý: Có thể dịch “Bảng ghi ‘việc chỉnh trang diễn ra trong một năm’, còn theo lời bác thì có vẻ các tiệm giảm dần trong thời gian dài hơn, đúng không ạ?”. Nếu chỉnh, giữ cùng bản dịch ở dòng 111, 337 và 503.
+
+## H-062
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 27):** Động từ chọn truyền được ý chọn tài liệu nhưng làm mờ thao tác thu hẹp phạm vi mà 〜に絞ります đang minh họa. Gợi ý: Diễn đạt Em sẽ giới hạn phạm vi ở thông báo lớp học công khai của trung tâm và đồng bộ các bản dịch lặp.
+- **Nên xem · Mẫu ngữ pháp (dòng 119):** Câu Việt đủ thông tin về số người nhưng chưa cho thấy sắc thái nhờ hai người hỗ trợ của 協力してもらって trong mục đang giảng. Gợi ý: Viết rõ Ngày mai em sẽ nhờ hai người hỗ trợ thử quy trình mới và đồng bộ với bản dịch ở S015.
+- **Nên xem · Tình huống (dòng 339):** S018 có だけ để giới hạn phần Kenta sẽ nói vào số người và cách thử. Câu tóm tắt nêu đúng hai phần nhưng còn có thể làm rõ giới hạn này. Gợi ý: Thêm chỉ trước bổ sung để giữ rõ phạm vi phát biểu của Kenta trong phần hỏi đáp.

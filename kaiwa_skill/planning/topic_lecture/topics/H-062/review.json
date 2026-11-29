@@ -1,0 +1,45 @@
+{
+  "code": "H-062",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "5725d3795f864f251e9c972c98eda83bba0e4acf4813cfe4f05c175bc9c175e2",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn sự kiện và phạm vi V10. Registry xác nhận đào tạo nghề V5P-075 hiển thị T-144. Bài giữ phạm vi trao đổi học thuật bằng lời.",
+    "q2": "Đã rà mười mục ngữ pháp và ví dụ, xác nhận tám tệp Bunpou được dẫn. Câu Kenta nói ở S008 có とは、今は言えません, minh họa đúng mẫu dù chèn 今は.",
+    "q3": "Nghiên cứu và dữ liệu hư cấu, không có lưu ý thực tế cần nguồn ngoài. Đã mở B25 bài 7 dòng 220–269 và lesson.md, practice.json mục sj-thuong-17-b24-3440-ex02 để đối chiếu phần mời phản hồi và cách nói khi dữ liệu chưa đủ.",
+    "q4": "Đã đối chiếu 19 cảnh và 11 đường nối V11, gồm lượt bốn người và lượt sáu người, giới hạn đo, lịch thử hai người ngày mai và hẹn thứ Sáu 15 giờ trong mười phút. Kiểm đúng hạn ngày trước buổi sau, giao bảng thứ Tư, chốt bản chậm nhất thứ Năm và gửi bảng đã sửa chậm nhất thứ Tư. Kiểm Kenta và Linh đổi vai theo từng nhánh, chưa đánh giá nguyên nhân, chưa kiểm định và hẹn hỏi Mori rồi trả lời.",
+    "q5": "Đã đối chiếu tổng kết, ví dụ lặp, cách gọi các vai và các mốc. 42 truy vết ví dụ có câu Nhật khớp chính xác lượt V11. SHA-256 của bài, V11 và V13 khớp sources.json. S017 dùng thứ tự nói trong V11 hiện hành."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 27,
+      "excerpt": "Em sẽ chọn thông báo lớp học công khai của trung tâm.",
+      "issue_vi": "Động từ chọn truyền được ý chọn tài liệu nhưng làm mờ thao tác thu hẹp phạm vi mà 〜に絞ります đang minh họa.",
+      "suggest_vi": "Diễn đạt Em sẽ giới hạn phạm vi ở thông báo lớp học công khai của trung tâm và đồng bộ các bản dịch lặp."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 119,
+      "excerpt": "Ngày mai em thử quy trình mới với hai người",
+      "issue_vi": "Câu Việt đủ thông tin về số người nhưng chưa cho thấy sắc thái nhờ hai người hỗ trợ của 協力してもらって trong mục đang giảng.",
+      "suggest_vi": "Viết rõ Ngày mai em sẽ nhờ hai người hỗ trợ thử quy trình mới và đồng bộ với bản dịch ở S015."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 339,
+      "excerpt": "Kenta bổ sung số người và cách thử.",
+      "issue_vi": "S018 có だけ để giới hạn phần Kenta sẽ nói vào số người và cách thử. Câu tóm tắt nêu đúng hai phần nhưng còn có thể làm rõ giới hạn này.",
+      "suggest_vi": "Thêm chỉ trước bổ sung để giữ rõ phạm vi phát biểu của Kenta trong phần hỏi đáp."
+    }
+  ]
+}
