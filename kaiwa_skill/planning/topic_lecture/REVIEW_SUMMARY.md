@@ -75,6 +75,9 @@
 | S-070 | đạt | 0 | 0 | 0 |  |
 | S-071 | đạt | 0 | 2 | 0 |  |
 | S-072 | đạt | 0 | 1 | 0 |  |
+| S-073 | đạt | 0 | 1 | 0 |  |
+| S-074 | đạt | 0 | 2 | 0 |  |
+| S-075 | đạt | 0 | 2 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -146,6 +149,9 @@
 | T-069 | đạt | 0 | 0 | 0 |  |
 | T-070 | đạt | 0 | 1 | 0 |  |
 | T-071 | đạt | 0 | 1 | 0 |  |
+| T-072 | đạt | 0 | 1 | 0 |  |
+| T-073 | đạt | 0 | 0 | 0 |  |
+| T-074 | đạt | 0 | 0 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -655,6 +661,26 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 - **Nên xem · Mẫu ngữ pháp (dòng 90):** Bản dịch giữ nội dung hỏi về khả năng đi nhưng làm mờ nét nhận định chưa chắc của 行けそう. Ví dụ kế tiếp về 落ち着けそう cũng có thể đọc như hỏi cảm giác đã có ở hiện tại. Đây là điểm chính đang được giảng. Gợi ý: Có thể thêm ‘liệu’ ở câu đi hiệu sách và diễn đạt câu sau theo ý dự đoán có ngồi thoải mái được không. Nếu chỉnh câu lặp ở tình huống 3, dùng cùng bản dịch và ghi lý do trong sources.json.
 
+## S-073
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 130):** Dạng có だ là đúng khi giữ nguyên mệnh đề đầy đủ. Cụm ‘giữ だ’ dễ khiến người học hiểu bắt buộc có だ trong mọi lời thuật lại thân mật. Bảng 6-3 của 語形から意味へ ghi だ có thể có ở vị ngữ danh từ trong cách dùng trích dẫn. Gợi ý: Có thể viết ‘Khi trích nguyên một mệnh đề khẳng định hiện tại với vị ngữ danh từ hoặc tính từ đuôi な, có thể giữ だ thành だって聞いた.’ Đối chiếu bảng 6-3 tại https://hermes-ir.lib.hit-u.ac.jp/hermes/ir/re/26938/lan020201400403.pdf
+
+## S-074
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 60):** Câu nêu dạng đúng nhưng chưa chỉ rõ だったら nối sau thân tính từ đuôi な. Người mới có thể giữ な trước だったら. Gợi ý: Nêu danh từ hoặc thân tính từ đuôi な, bỏ な trước だったら, hoặc thêm một ví dụ ngắn như 静かだったら.
+- **Nên xem · Mẫu ngữ pháp (dòng 148):** Bản dịch giữ ngày và địa điểm nhưng cách kết câu bằng ‘ạ’ làm mờ việc người nói đang nhắc lại để xác nhận với ですね. Đây là sắc thái đang được giảng ở mục này. Gợi ý: Có thể dịch câu đầu theo giọng xác nhận, chẳng hạn ‘Vậy là ngày 14 ở hội trường, đúng không ạ?’, và ghi căn cứ đổi bản Việt trong sources.json.
+
+## S-075
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 60):** Bản dịch gọn và đúng thông tin phòng còn trống. Trong mục dạy なら, cách này gộp hai câu Nhật và làm nhẹ sắc thái nêu một phương án thay thế. Gợi ý: Có thể dịch Nếu chọn phòng double thì còn ạ. Phòng có một giường đôi để người học thấy phần phương án đi với なら.
+- **Nên xem · Tình huống (dòng 280):** Mô tả nói đúng là chăn chưa tới. Bối cảnh V11 còn cho biết đã đợi hai mươi phút sau khi được hẹn khoảng mười lăm phút, giúp giải thích vì sao khách gọi lại lúc này. Gợi ý: Có thể thêm một vế là đã qua khoảng thời gian lễ tân hẹn rồi, hoặc nêu mốc hai mươi phút trong bối cảnh gốc.
+
 ## T-001
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1116,6 +1142,24 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 83):** Một lần là số lượt đã thỏa thuận trong cảnh tập, còn bản thân 〜てみる chỉ nêu việc làm thử để xem kết quả. Câu định nghĩa hiện tại có thể làm người học tưởng mẫu ngữ pháp quy định số lần. Gợi ý: Đổi phần nghĩa thành thử làm để xem kết quả hoặc xem cách đó có phù hợp không, rồi nêu một lượt là chi tiết riêng của cảnh luyện.
+
+## T-072
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 91):** Có thể hiểu đây là hoàn tất việc bàn giao, nhưng chữ xong cũng dễ làm người đọc nghĩ phải xử lý xong câu hỏi với kho. そこまで済んだら ở cảnh 10 chỉ cần bàn giao phần đang hỏi và báo kho chuyển phản hồi sang Sasaki. Phản hồi vẫn đang chờ khi Hùng chuyển sang sửa tài liệu. Gợi ý: Nêu rõ chuyển sang sửa tài liệu sau khi bàn giao danh sách, bàn giao câu hỏi đang chờ và báo kho chuyển phản hồi cho Sasaki.
+
+## T-073
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-074
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
 
 ## H-001
 

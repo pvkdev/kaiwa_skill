@@ -1,0 +1,36 @@
+{
+  "code": "S-074",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "1469a3a7db86328e4435ca8754b7022f8290af140df6be2901237095239fbb7f",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, bốn sự kiện và phạm vi V10. Bài bám mở chuyện về trời và mùa, lấy thông tin để tham dự rồi hỏi ở sự kiện.",
+    "q2": "Đã đối chiếu chín mục, cách nối và ví dụ với V11. Bản Việt câu hỏi 〜そう giữ ý dự đoán, nhất quán ở cảnh 2, có vi_note. Câu みたい được giới thiệu rõ là lời đáp theo dự báo để luyện nghe. Hai điểm nhỏ về nối だったら và sắc thái ですね đã ghi dưới đây.",
+    "q3": "Đã mở JNTO, JMA và trang quận Kōtō, đối chiếu từng supports_vi. JNTO nêu thường thấy hoa ở Tokyo cuối tháng Ba; JMA phân biệt 開花 và 満開 trên cây mẫu, chuẩn 1991–2020 tương ứng 24 và 31 tháng Ba. Kōtō xác nhận thông báo khi hủy do thời tiết xấu, lịch ngày 17/10/2026 từ 10 đến 16 giờ, công viên Kiba và kỳ 44 đã kết thúc.",
+    "q4": "Đã so đủ 20 mô tả, câu then chốt và ba mối nối với V10 và từng lượt, bối cảnh V11. Kiểm dự báo buổi chiều, giờ mới ở cổng công viên, lịch lễ hội Kōtō của cảnh 11, ngày chuẩn bị 13/ngày hội 14 ở mạch khác, hàng vào bên phải, suất 14 giờ và mốc bàn thông tin dưới đồng hồ.",
+    "q5": "Đã so tổng kết với phần đã giảng và tình huống, kiểm các câu lặp, tên, vai, ngày, giờ, cửa, lối và bên trái/phải. Trạng thái đề xuất, xác nhận và việc đã xảy ra nhất quán."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 60,
+      "excerpt": "Danh từ và tính từ đuôi な dùng だったら ở dạng khẳng định.",
+      "issue_vi": "Câu nêu dạng đúng nhưng chưa chỉ rõ だったら nối sau thân tính từ đuôi な. Người mới có thể giữ な trước だったら.",
+      "suggest_vi": "Nêu danh từ hoặc thân tính từ đuôi な, bỏ な trước だったら, hoặc thêm một ví dụ ngắn như 静かだったら."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 148,
+      "excerpt": "Ngày 14 ở hội trường ạ. Bắt đầu lúc mấy giờ?",
+      "issue_vi": "Bản dịch giữ ngày và địa điểm nhưng cách kết câu bằng ‘ạ’ làm mờ việc người nói đang nhắc lại để xác nhận với ですね. Đây là sắc thái đang được giảng ở mục này.",
+      "suggest_vi": "Có thể dịch câu đầu theo giọng xác nhận, chẳng hạn ‘Vậy là ngày 14 ở hội trường, đúng không ạ?’, và ghi căn cứ đổi bản Việt trong sources.json."
+    }
+  ]
+}

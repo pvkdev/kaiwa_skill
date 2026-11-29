@@ -1062,3 +1062,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 24 `e9d0314e`.
+
+## Mốc lấp slot 25 · 2026-11-29 21:58 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- S-073 · codex-ra-103 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về nêu ưu tiên và chốt cùng bạn, thử lời khuyên có giới hạn, để bạn tự chọn, và chỉ báo tin sau khi hỏi thầy. Không cần lưu ý riêng vì mốc/địa điểm/dụng cụ thuộc cảnh.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-074 · codex-ra-100 · approved.
+  - Worker codex-viet-so-130. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về nhận xét, mùa hoa, hỏi giờ lễ hội, nhắc đồ cần mang và kể phần vừa xem. JMA khớp hai mốc 开花/満開 và biến động. Quận Kōtō ghi kỳ 44 đã kết thúc và quy định báo hủy khi thời tiết xấu, bài giữ đúng mốc kỳ cũ.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-075 · codex-ra-106 · approved.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về lên lịch, giờ nhận/trả, phòng chưa sẵn sàng, gọi lại vì chăn chưa tới và kể điều đã lỡ. Hai lưu ý có trực tiếp ví dụ riêng theo cơ sở/gói, tách làm thủ tục với giờ vào phòng, và giữ sau trả phòng tùy nơi. Đã mở 3 URL.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-072 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 7 nhánh, 9 mẫu, 31 cặp, 19 lượt V11, 0 câu mới/cảnh báo, 2 vi_note. Không cần lưu ý thực tế riêng, nguồn JF cho まで. Đọc tổng quan, mục lưu ý trống và cảnh 1, 4, 7, 9, 12. Giữ người giao/nhận/kiểm và giới hạn tự thay nội dung, 4 giờ sau bàn so sánh, tám đơn còn lại và bản chỉ dùng nội bộ.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-073 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 38 cảnh, 7 cụm, 29 nhánh, 8 mẫu, 59 cặp, 45 lượt V11, 0 câu mới/cảnh báo. Một lưu ý MHLW về nghỉ nửa ngày. Sửa R01 mẫu Vて, R02 tách gửi ý chính, R03 trả máy tổng vụ. 59 cặp, 46 lượt riêng V11, 0 câu mới/cảnh báo. Đọc tổng quan, lưu ý và cảnh 1, 10, 19, 29, 38. Đủ yêu cầu giấy phép/phòng/máy/bản thử. Giữ mốc, còn chờ ở phòng demo và khách thêm yêu cầu thì chỉ thử trong giới hạn. Đọc lại tổng quan, lưu ý và 5 cảnh, xem thêm mẫu 見ていただけますか cùng phần trả máy và gửi ý chính; giữ cách nối, điều kiện và ngữ cảnh lặp.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-074 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 9 nhánh, 9 mẫu, 45 cặp, 26 lượt V11, 0 câu mới/cảnh báo. Hai vi_note, đối chiếu B16/B26/bunpou, không lưu ý riêng. Sửa R01 cảnh 8 và lời dẫn, 17 giờ ngày gọi khác 14 giờ thứ Sáu dự kiến và mã sau bàn giao. 0 cảnh báo/câu mới. Đọc tổng quan, mục lưu ý trống và cảnh 1, 4, 7, 9, 12. Giữ 64 cũ/46 mới, duyệt trước thay, 10 chiếc trước 9:30 và 20 chiếc 14 giờ, hai nhánh hẹn và điều kiện khác nhau. Đọc lại các phần và cảnh 8, đối chiếu ba ví dụ lặp giữ cùng mốc.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
