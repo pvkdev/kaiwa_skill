@@ -483,3 +483,36 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 3 lệch · trung bình 0.5/bài · đạt 4/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 6 `7c9ff061`.
+
+## Mốc lấp slot 7 · 2026-11-29 19:34 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-023 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan đủ sáu sự kiện, đúng vai người trình bày và phạm vi quyết, nhận diện H-48 là chính H-023. Không có lưu ý thực tế. Sáu mô tả giữ đúng mục tiêu, dữ liệu hiện trạng/ước tính, chi phí giả định theo tháng, nhóm chưa đủ chứng cứ và giới hạn của yêu cầu quyết lại. check 0 cảnh báo.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan đúng phạm vi và vai trình bày, không có lưu ý thực tế. Đã đọc chín mô tả. Cảnh 9 chỉ đề xuất mở rộng khi có căn cứ, cảnh 11 giữ rõ lời hẹn hỏi trước khi thử và cảnh 20 tách được duyệt với thực sự thử. Các mốc và vai đã kiểm. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- H-024 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan đúng sáu sự kiện, giữ trọng tâm tham vấn trước quyết định và tách bài thuyết phục theo khóa H-22. Không có mục lưu ý thực tế. Sáu cảnh khớp yêu cầu hỏi đủ nhóm, chỉ cân nhắc thử, tình trạng có điều kiện và việc chưa đưa thông báo tự động vào thử. check 0 cảnh báo.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan đúng phạm vi trao đổi trước quyết định, bài không có lưu ý thực tế. Tám cảnh đã đối chiếu. Cảnh 15 nói rõ Akari còn thiếu ca tối, cảnh 22 ghi đúng Inoue yêu cầu xem mốc bình thường, Akari đồng ý cùng đặt ngưỡng và quyền dừng chỉ nếu được duyệt thử. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- H-025 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan đúng sáu sự kiện của trao đổi riêng và giữ ranh giới với quyết định ngân sách, giao quyền. Không có lưu ý thực tế. Sáu cảnh giữ đúng giới hạn chuyện riêng, việc còn chờ người có thẩm quyền, việc thử cho phát triển và phân bổ hỗ trợ. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-033 · codex-ra-124 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan đủ lời rủ, chọn quán/món, trò chuyện và quay lại làm. Năm mô tả giữ giờ dự kiến, ranh giới về nguyên liệu, đề nghị hỏi nhân viên, hẹn kể công thức và kết quả họp đúng V11. Hai lưu ý nêu ví dụ theo CoCo Ichibanya và công thức MAFF, tránh khái quát thành mọi quán.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Đọc lại tổng quan, hai lưu ý có phạm vi rõ và năm mô tả khớp V11. Công thức và lời giải thích đã ghi thêm か vào 〜ましょう để thành 〜ましょうか, đúng ví dụ hẹn giờ.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-034 · codex-ra-106 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan đủ năm sự kiện, giữ dịch vụ tóc. Các mô tả khớp giờ ba, mái giữ, độ chênh mới là cảm nhận, và đã đổi ngôi trước lần xác nhận tiếp, bối cảnh V11 xác nhận đã thử đổi ngôi ở cảnh 24. Hai lưu ý giới hạn theo tiệm và dịch vụ, TOPS ghi đúng tách gội và mốc 10 ngày.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-031 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 4 nhánh, 9 mẫu, 51 cặp, 0 câu Nhật mới và 0 cảnh báo. Ba lưu ý có nguồn đã đối chiếu. Đọc tổng quan, ba lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 13 giữ cách báo đau và dừng, cảnh 25 giữ hai hạn của gói hướng dẫn và khu tự do. Lượt rà kiểm chính xác phạm vi nguồn về triệu chứng.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

@@ -34,6 +34,8 @@
 | S-030 | đạt | 0 | 1 | 0 |  |
 | S-031 | đạt | 0 | 1 | 1 |  |
 | S-032 | đạt | 0 | 1 | 0 |  |
+| S-033 | đạt | 0 | 0 | 0 |  |
+| S-034 | đạt | 0 | 2 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -65,6 +67,7 @@
 | T-028 | đạt | 0 | 2 | 0 |  |
 | T-029 | đạt | 0 | 3 | 0 |  |
 | T-030 | đạt | 0 | 2 | 0 |  |
+| T-031 | đạt | 0 | 3 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -88,6 +91,9 @@
 | H-020 | đạt | 0 | 1 | 1 |  |
 | H-021 | đạt | 0 | 1 | 0 |  |
 | H-022 | đạt | 0 | 2 | 0 |  |
+| H-023 | đạt | 0 | 0 | 0 |  |
+| H-024 | đạt | 0 | 0 | 0 |  |
+| H-025 | đạt | 0 | 2 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
 ## S-001
@@ -286,6 +292,19 @@ Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tá
 Rà ngày 2026-11-29 · gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 131):** Cách nhận ra 800 yên đúng với lượt thoại của tình huống 16. Cách viết hiện tại dễ khiến người học lấy số được đọc cuối làm tổng ngay cả khi thu ngân chỉ báo giá riêng từng món. Gợi ý: Nói rõ trong tình huống 16 thu ngân đọc hai giá riêng rồi báo tổng 800 yên.
+
+## S-033
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-034
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 273):** Mô tả giữ đúng yêu cầu và giới hạn cắt. Bối cảnh V11 còn có việc nhìn gương rồi mới thấy mái hơi dài hơn ý, giúp phân biệt tình huống này với yêu cầu tỉa mái ngay từ đầu. Gợi ý: Có thể thêm rằng sau khi nhìn gương và thấy mái hơi dài, bạn mới nhờ chỉnh một chút.
+- **Nên xem · Tổng kết, nhất quán (dòng 345):** Cách nói này dễ gợi việc kể các bước chăm tóc đã làm. Cảnh 19 tập nêu phần khó tự tạo dáng, còn cảnh 22 tập kể điều xảy ra sau lần cắt trước. Gợi ý: Có thể nói cụ thể là nêu chỗ khó tự tạo dáng ở nhà hoặc điều nhận thấy sau lần cắt trước, rồi nói mình muốn đổi gì.
 
 ## S-049
 
@@ -488,6 +507,14 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 53):** Cách nối な sau danh từ dùng được. Câu trình bày có thể khiến người học hiểu đây là cách nối duy nhất, trong khi bài Harumii được dẫn có ghi thêm dạng N のわけではない và nêu N なわけではない trong văn nói. Gợi ý: Cho biết N ＋ な là một cách nối trong hội thoại và giữ cách ghép な của tính từ đuôi な.
 - **Nên xem · Mẫu ngữ pháp (dòng 61):** Bản dịch truyền đạt đúng kiểu mi nhưng phần đính chính suy đoán của kỹ thuật viên trong わけではありません dễ bị đọc thành lời nêu sở thích đơn thuần. Câu này còn lặp ở tình huống 9 và tổng kết. Gợi ý: Có thể thêm “ý tôi” trong lời đính chính để giữ rõ việc người học đang sửa một cách hiểu, rồi dùng cùng bản dịch ở cả ba chỗ.
 
+## T-031
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 23):** Đây là quy tắc chung. Người học có thể áp dụng máy móc cho いい, từ xuất hiện trong cùng mục, trong khi cách chia đúng là よければ. Gợi ý: Ghi thêm いい → よければ cùng dòng để tránh suy ra dạng いければ từ tính từ いい.
+- **Nên xem · Mẫu ngữ pháp (dòng 131):** Bản Việt giữ được ý xin gợi ý nhưng làm mờ よさそうですか, câu hỏi về phương án có vẻ phù hợp trong mục đang dạy nhận định với そう. Gợi ý: Có thể dịch ‘Hôm nay bắt đầu từ động tác nào thì có vẻ phù hợp ạ?’ hoặc nói rõ sắc thái ngay ở lời giải thích phía trên.
+- **Nên xem · Tình huống (dòng 199):** Lượt 2 của V11 nói 個別の指導は別の料金です. ‘Có giá khác’ hơi mờ ở đúng điểm cần phân biệt khoản nào nằm trong phí tháng và khoản nào thu riêng. Gợi ý: Dùng ‘còn tập riêng với huấn luyện viên tính phí riêng’.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -636,6 +663,25 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 77):** Cách giải thích có thể khiến người học hiểu rằng cứ nghe 未承認 thì bên có thẩm quyền đang xem xét hoặc sẽ duyệt. Các từ này trước hết cho biết trạng thái chưa chốt hoặc chưa duyệt. Ở tình huống 16, việc xem xét sau đợt thử mới được nói thành một bước riêng. Gợi ý: Dùng ‘ngày chưa chốt’ và ‘khoản chưa được duyệt’ như bản dịch câu ví dụ. Nêu thời điểm xét tiếp khi có thông tin về bước đó.
 - **Nên xem · Tình huống (dòng 175):** Việc mời Aki nói nốt và báo lượt tiếp khớp V11. Thiếu chi tiết có người ngắt lời khiến cảnh dễ đọc như một lần mời phát biểu thông thường, trong khi bối cảnh V11 và tên V10 đặt trọng tâm ở việc giữ lượt nói. Gợi ý: Có thể thêm chi tiết Aki đang nói thì có người ngắt lời trước câu mô tả cách chủ trì xử lý.
+
+## H-023
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## H-024
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## H-025
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 75):** Trong lượt V11, Takeda đang giải thích ý của nhận xét vừa đưa. “Không định” có thể được hiểu là nói về dự định từ thời điểm này, làm mờ chức năng đính chính của 評価したつもりはありません. Gợi ý: Có thể dịch “Tôi không có ý đánh giá con người em khi nói vậy” và áp dụng cho các lần lặp ở dòng 207 và 315.
+- **Nên xem · Tình huống (dòng 223):** それができたら nối lại việc làm bản thử với một loại đã bàn ở cảnh 13. “Làm xong bộ ví dụ” có thể khiến người đọc nghĩ Aki đang hỏi về một bộ đã hoàn chỉnh. Gợi ý: Viết rõ Aki hỏi khi làm được bản thử cho một loại thì có thể phụ trách đào tạo người mới hay không.
 
 ## H-034
 

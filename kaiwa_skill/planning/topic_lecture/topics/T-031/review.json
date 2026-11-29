@@ -1,0 +1,45 @@
+{
+  "code": "T-031",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "eb7f7aec8039b5260abb1f3719bbc2827c54700c86bce3ceda821c5f0742468b",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so phần mở và tổng quan với mục tiêu, hai trọng tâm, năm cụm sự kiện và phạm vi V10. Bài giữ trọng tâm giao tiếp khi đăng ký, vào tập, đổi lịch và quyết định gói.",
+    "q2": "Đã so chín mục ngữ pháp với ví dụ V11. Ví dụ phù hợp ngữ cảnh và cấp. Có thể giữ rõ sắc thái nhận định của よさそう và ghi thêm cách chia いい trong mục 〜ば.",
+    "q3": "Đã mở đủ bốn trang nguồn official và đối chiếu supports_vi. Konami xác nhận giờ tham quan, yêu cầu đặt buổi thử và khác biệt theo cơ sở. REFIT xác nhận sự khác nhau giữa gói tự gia hạn và vé có thời hạn. Mục 4 của Bộ Y tế Nhật nêu đau mạnh ở cơ hoặc khớp, chóng mặt hoặc choáng khi tập và yêu cầu dừng ngay. Nội quy Konami xác nhận ngừng sử dụng và báo nhân viên. Lời nhắc nằm trong phạm vi dừng và báo khi đang tập.",
+    "q4": "Đã so từng mô tả với 25 hội thoại V11, gồm bốn nhánh 8→10, 14→15, 18→20 và 24→25. Các mốc, số lần và phạm vi của từng gói khớp. Cách diễn đạt phí buổi tập riêng có thể rõ hơn.",
+    "q5": "Đã so các ý tổng kết và năm cặp câu nhắc lại với bài. Tình trạng đau trong cảnh, lịch thứ Ba, hạn thứ Sáu và số buổi ở các nhánh nối nhất quán."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 131,
+      "excerpt": "Hôm nay tôi nên bắt đầu động tác nào?",
+      "issue_vi": "Bản Việt giữ được ý xin gợi ý nhưng làm mờ よさそうですか, câu hỏi về phương án có vẻ phù hợp trong mục đang dạy nhận định với そう.",
+      "suggest_vi": "Có thể dịch ‘Hôm nay bắt đầu từ động tác nào thì có vẻ phù hợp ạ?’ hoặc nói rõ sắc thái ngay ở lời giải thích phía trên."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 23,
+      "excerpt": "Tính từ đuôi い đổi い thành ければ.",
+      "issue_vi": "Đây là quy tắc chung. Người học có thể áp dụng máy móc cho いい, từ xuất hiện trong cùng mục, trong khi cách chia đúng là よければ.",
+      "suggest_vi": "Ghi thêm いい → よければ cùng dòng để tránh suy ra dạng いければ từ tính từ いい."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 199,
+      "excerpt": "còn tập riêng có giá khác",
+      "issue_vi": "Lượt 2 của V11 nói 個別の指導は別の料金です. ‘Có giá khác’ hơi mờ ở đúng điểm cần phân biệt khoản nào nằm trong phí tháng và khoản nào thu riêng.",
+      "suggest_vi": "Dùng ‘còn tập riêng với huấn luyện viên tính phí riêng’."
+    }
+  ]
+}

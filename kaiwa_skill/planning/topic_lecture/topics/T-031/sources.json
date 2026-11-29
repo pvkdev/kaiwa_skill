@@ -1,0 +1,517 @@
+{
+  "code": "T-031",
+  "stage_uid": "e727fa96-8d49-512a-97b4-c28334d6b8ca",
+  "title": "Đăng ký phòng gym và tập cùng huấn luyện viên",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-031/dialogues.json",
+    "v11_sha256": "71fa047aaaffdc9c924c0d9af8eebc4996a5f23641ef420b25b0294cb492c838",
+    "v13": "kaiwa_skill/planning/v13/stages/T-031/shadowing.json",
+    "v13_sha256": "d0d35d3fa25f5b977c3ecea688fe2c1b7d9ddaa4ebf073dd52952c63a4eec494",
+    "bai_giang_sha256": "eb7f7aec8039b5260abb1f3719bbc2827c54700c86bce3ceda821c5f0742468b"
+  },
+  "examples": [
+    {
+      "ja": "平日は仕事の後、夜七時以降なら来られます。週末は午前中がいいです。",
+      "vi": "Ngày thường sau giờ làm, từ 7 giờ tối tôi đến được. Cuối tuần tôi thích buổi sáng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4cf20930-906c-57a0-a99a-9f72c547c025",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "同じ内容で続けられるなら土曜がいいです。費用が変わる場合は先に教えてください。",
+      "vi": "Nếu có thể tiếp tục cùng nội dung, tôi muốn thứ Bảy. Nếu phí khác, xin báo trước.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7e0e6bc2-d0f0-5347-b854-28af0812fd93",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この動きはまだ難しいです。できれば、もう少し簡単な方法を教えてください。",
+      "vi": "Động tác này còn khó với tôi. Nếu có thể, xin chỉ cách dễ hơn một chút.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "35857cd3-8ca9-5655-b11a-682fcf68f5b8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まず見学してから、体験するか決めたいです。",
+      "vi": "Tôi muốn tham quan trước rồi mới quyết có tập thử.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1e4b4727-b204-52f0-92d1-51fc767fc56b",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "総額を聞いてから、会員になるか決めます。",
+      "vi": "Tôi sẽ nghe tổng tiền rồi mới quyết có đăng ký.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f15128d4-469f-5d94-bfd6-3376b3b79c42",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お願いします。候補を聞いてから決めます。",
+      "vi": "Nhờ anh/chị. Tôi sẽ nghe các lựa chọn rồi quyết.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f6a4e6c6-b9c6-5018-acb4-65587c01661c",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この器具は初めてです。使い方を言葉で説明して、一度見せてもらえますか。",
+      "vi": "Tôi mới dùng máy này lần đầu. Anh/chị giải thích bằng lời và làm mẫu một lần được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67bc6676-2a9e-5d40-97b7-6ef75fb12886",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私が一回試す時も、姿勢を見ていただけますか。",
+      "vi": "Khi tôi thử một lần, anh/chị xem tư thế giúp được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67bc6676-2a9e-5d40-97b7-6ef75fb12886",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まず週に二回、無理なく運動する習慣をつけたいです。器具はほとんど使ったことがありません。",
+      "vi": "Trước hết tôi muốn tập đều hai buổi mỗi tuần mà không quá sức. Tôi gần như chưa dùng máy tập.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c94fbfc4-68df-5c1f-ad24-bb812574004e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この動きをすると膝が痛いです。いったん止めたいです。",
+      "vi": "Làm động tác này tôi bị đau đầu gối. Tôi muốn dừng ở đây đã.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c4c4a8f9-5bbb-5d5c-8146-fc3d5f7cb53f",
+        "turn": 1
+      },
+      "source_vi": "Làm động tác này tôi đau đầu gối. Tôi muốn dừng lại ngay.",
+      "vi_note": "Giữ sắc thái いったん là dừng lại trước đã và giữ lời báo đau trực tiếp."
+    },
+    {
+      "ja": "はい。使い終わったら、設定を元に戻して備え付けの物で拭いてください。",
+      "vi": "Đúng. Dùng xong xin đưa cài đặt về như cũ và lau bằng vật dụng có sẵn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cfaee43b-1895-5f6f-b8c9-23c5e7b1737f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "重さは増やしません。痛みが出たら止めます。",
+      "vi": "Tôi sẽ không tăng mức nặng. Nếu đau tôi sẽ dừng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c0b66cce-8ee9-59a3-a3f5-624e567c3623",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週の火曜に仕事が入り、予約した指導に行けなくなりました。日付を変えられますか。",
+      "vi": "Thứ Ba tuần tới tôi có lịch làm nên không đến được buổi hướng dẫn đã đặt nữa. Tôi có thể đổi ngày không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f6a4e6c6-b9c6-5018-acb4-65587c01661c",
+        "turn": 1
+      },
+      "source_vi": "Tuần tới thứ Ba tôi có việc, không đến buổi hướng dẫn đã hẹn. Có thể đổi ngày không?",
+      "vi_note": "Thêm ‘nữa’ để thể hiện thay đổi khả năng tới buổi tập ở 行けなくなりました."
+    },
+    {
+      "ja": "今日はどの動きから始めるのがよさそうですか。初めてなので、見本を見たいです。",
+      "vi": "Hôm nay tôi nên bắt đầu động tác nào? Tôi mới tập nên muốn xem mẫu.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6721d6fb-539a-5853-9e26-13ae17038f49",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それなら続けられそうです。予約が必要な指導の時間は、別に確認します。",
+      "vi": "Như vậy có vẻ tôi duy trì được. Giờ hướng dẫn riêng cần hẹn tôi sẽ kiểm riêng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3fb68ab3-4269-5c0c-90cd-3b5c0425fddb",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "次のパッケージはまだ決めていません。申し込むなら、いつまでに伝えればいいですか。",
+      "vi": "Tôi vẫn chưa quyết định về gói tiếp theo. Nếu đăng ký thì chậm nhất khi nào tôi cần báo ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5d55f812-8a7f-5310-b99c-4b1712713e55",
+        "turn": 1
+      },
+      "source_vi": "Tôi vẫn chưa quyết định gói tiếp theo. Nếu đăng ký thì phải báo trước khi nào?",
+      "vi_note": "いつまでに hỏi hạn chót bao gồm mốc thay cho câu hỏi phải báo trước thời điểm nào."
+    },
+    {
+      "ja": "分かりました。予定を見て、金曜までに電話で返事します。",
+      "vi": "Tôi hiểu. Tôi sẽ xem lịch và gọi điện trả lời chậm nhất vào thứ Sáu.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5d55f812-8a7f-5310-b99c-4b1712713e55",
+        "turn": 5
+      },
+      "source_vi": "Tôi hiểu. Tôi sẽ xem lịch và gọi trả lời trước thứ Sáu.",
+      "vi_note": "金曜までに bao gồm đúng ngày thứ Sáu; tình huống sau có cuộc gọi vào ngày đó."
+    },
+    {
+      "ja": "分かりました。次の指導コースは申し込まず、今月末までは自由利用を続けます。",
+      "vi": "Tôi hiểu. Tôi không đăng ký gói hướng dẫn tiếp, và sẽ dùng khu tự do đến hết tháng này.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "252c7d50-67ac-5619-a5fc-2a4183b3c67a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "重さはまだ増やさずに、一回ずつ確認したいです。",
+      "vi": "Tôi muốn kiểm từng lần, chưa tăng mức nặng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6721d6fb-539a-5853-9e26-13ae17038f49",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今の残り一回は予定どおり使います。新しいコースは申し込まず、その後は自由利用を続けたいです。",
+      "vi": "Buổi còn lại tôi sẽ dùng như lịch. Tôi không đăng ký gói mới; sau đó muốn tiếp tục dùng khu tập tự do.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f04fe4b5-ac55-59b5-b309-e52d1e250906",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "入会前に施設を見学できますか。運動の体験もあるか知りたいです。",
+      "vi": "Trước khi đăng ký tôi có thể tham quan không? Tôi cũng muốn hỏi có buổi tập thử không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1e4b4727-b204-52f0-92d1-51fc767fc56b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "月会費には、最初に器具を教えてもらう時間が入っていますか。",
+      "vi": "Phí tháng có gồm thời gian được hướng dẫn máy tập buổi đầu không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f15128d4-469f-5d94-bfd6-3376b3b79c42",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週の土曜で空きがあればお願いしたいです。時間と持ち物を先に教えてください。",
+      "vi": "Nếu thứ Bảy tuần sau còn, tôi muốn đặt. Xin báo giờ và đồ cần mang trước.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8089a1bd-1184-552d-8dd3-b76a14ec279a",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "説明は分かりましたが、今の仕事の予定だと通えるかまだ分かりません。少し考えます。",
+      "vi": "Tôi hiểu giải thích rồi, nhưng với lịch làm hiện tại tôi chưa biết có đi tập đều được không. Cho tôi nghĩ thêm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5486302a-8213-5867-a392-7f5f93c38517",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "更衣室はどちらですか。荷物を置ける場所も教えてください。",
+      "vi": "Phòng thay đồ ở đâu ạ? Xin chỉ cả chỗ để đồ cá nhân.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f0b6301b-ec0a-5a23-97a5-10ea475cd7be",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、今いる自由利用のエリアは予約なしで使えるんですね。",
+      "vi": "Vậy khu tập tự do tôi đang đứng dùng không cần đặt nhỉ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8406bbd8-ac50-5642-b37d-709d7b48765e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "待つ間、ほかの器具を使っていても順番を保てますか。",
+      "vi": "Trong khi đợi, tôi dùng máy khác mà vẫn giữ lượt được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "95ce9b74-8b9b-527e-a554-a105efa77032",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "このエリアは予約不要で、使用中なら近くで順番を待つんですね。",
+      "vi": "Khu này không cần đặt; nếu có người dùng thì chờ gần đó đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cfaee43b-1895-5f6f-b8c9-23c5e7b1737f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "小さい動きなら無理なくできました。今日はこの方法を二回だけ練習したいです。",
+      "vi": "Với biên độ nhỏ tôi làm được mà không quá sức. Hôm nay tôi muốn tập theo cách này hai lần thôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c0b66cce-8ee9-59a3-a3f5-624e567c3623",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その時間は仕事です。土曜の午前に別の担当の方とできるか確認できますか。",
+      "vi": "Giờ đó tôi đi làm. Anh/chị kiểm giúp sáng thứ Bảy có thể tập với huấn luyện viên khác không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7e0e6bc2-d0f0-5347-b854-28af0812fd93",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私の控えでは、まだ二回残っています。今日まで何回使ったか、日付で確認できますか。",
+      "vi": "Theo ghi chú của tôi, còn hai buổi. Ta kiểm theo ngày xem đến hôm nay đã dùng mấy buổi được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fb237fd8-9e5a-5a9d-b37d-0fe7de17473d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今は仕事の予定が読めないので、長いコースは申し込みません。",
+      "vi": "Hiện tôi chưa biết trước lịch làm, nên lúc này tôi không đăng ký gói dài.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6ac992c-ffba-5b94-8ff0-03a1ba54e1c2",
+        "turn": 2
+      },
+      "source_vi": "Hiện tôi chưa đoán được lịch làm, nên chưa đăng ký gói dài.",
+      "vi_note": "Giữ 今は là phạm vi hiện tại và 申し込みません là lời từ chối rõ trong lần này."
+    },
+    {
+      "ja": "記録を確認しました。体験は別で、有料の四回のうち二回を使っています。残りは二回です。",
+      "vi": "Tôi đã kiểm hồ sơ. Buổi thử tách riêng; trong bốn buổi trả tiền đã dùng hai, còn hai.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b97ffa32-5841-5032-bfc4-137f1f414278",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。次は土曜の午前十時に一回、で予約できますか。",
+      "vi": "Cảm ơn. Tôi đặt một buổi tiếp theo lúc 10 giờ sáng thứ Bảy được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b97ffa32-5841-5032-bfc4-137f1f414278",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "最近は週に一回なら続けられています。最初より器具の使い方も分かりました。",
+      "vi": "Gần đây tôi duy trì được một buổi mỗi tuần. Tôi cũng hiểu cách dùng máy hơn lúc đầu.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ba62cb1a-3168-5be8-b779-342d8a860f04",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "週二回という目標を変えるか、時間を変えるか迷っています。",
+      "vi": "Tôi đang phân vân nên đổi mục tiêu hai buổi mỗi tuần hay đổi giờ tập.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3fb68ab3-4269-5c0c-90cd-3b5c0425fddb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜なら và 〜ば để đưa ra điều kiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜てから để làm một việc trước rồi mới quyết",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜てもらえますか và 〜ていただけますか để nhờ chỉ giúp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md ; N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜たいです để nói mình muốn làm gì",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_たい・たいです_v01.md"
+    },
+    {
+      "heading": "〜たら để nói điều gì cần làm khi có tình huống",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜なくなる để báo mình không còn làm được",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ようになる・〜なくなる_v01.md"
+    },
+    {
+      "heading": "〜そうです để nói điều có vẻ khả thi",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_そうに・そうな・そうです_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに để nói đúng mốc",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜ず và 〜ずに để làm tiếp mà bỏ một việc",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Có phòng gym cho tham quan trong giờ lễ tân và yêu cầu đặt trước khi tập thử. Khả năng đặt buổi thử trên mạng tùy cơ sở.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.konami.com/sportsclub/riyo/fitness/taiken/",
+          "title": "見学・体験 — コナミスポーツクラブ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Konami có mục riêng cho tham quan trong giờ lễ tân, có thể không cần đặt. Tập thử fitness cần đặt trước; có cơ sở không hỗ trợ đặt trải nghiệm qua mạng. Không đưa giá hoặc thời hạn riêng của Konami vào bài."
+        }
+      ]
+    },
+    {
+      "point": "Điều kiện gói sử dụng phòng tập và gói hướng dẫn riêng có thể khác nhau. Có gói tự gia hạn, còn vé tập riêng theo lượt có thể có hạn sử dụng.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://gym.okinawa/servis",
+          "title": "プラン・サービス利用説明 — REFIT",
+          "checked_on": "2026-11-29",
+          "supports_vi": "REFIT tách dịch vụ cơ bản dùng phòng tập khỏi các hình thức tập riêng. Trang mô tả điều kiện tự gia hạn của một số gói và thời hạn để sử dụng vé hướng dẫn riêng theo lượt. Bài chỉ nêu khả năng khác điều kiện, không áp mốc hay mức giá của REFIT chung."
+        }
+      ]
+    },
+    {
+      "point": "Khi đang tập mà bị đau mạnh ở khớp hoặc cơ, chóng mặt hay choáng, dừng lại ngay và báo nhân viên hoặc người đang hướng dẫn.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://kennet.mhlw.go.jp/information/information/exercise/s-00-008.html",
+          "title": "身体活動・運動を安全に行うためのポイント — 厚生労働省 e-ヘルスネット",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục ４．運動中の注意 của Bộ Y tế, Lao động và Phúc lợi Nhật Bản nêu các dấu hiệu như chóng mặt, choáng váng, đau mạnh ở cơ hoặc khớp và khuyến cáo dừng vận động ngay."
+        },
+        {
+          "url": "https://www.konami.com/sportsclub/members/member_rule/index02.html",
+          "title": "施設利用ルール — コナミスポーツクラブ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Quy tắc của nhà vận hành yêu cầu ngừng sử dụng ngay và báo nhân viên nếu cơ thể có dấu hiệu bất thường trong lúc sử dụng cơ sở."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Câu mở đầu và lời bình dùng giọng nhân vật người Việt sống lâu năm tại Nhật.",
+    "Đã đối chiếu 25 tình huống, năm sự kiện và bốn liên kết V10 với hội thoại đã rà. Tình huống 15 nối 14 về độ khó, không nối cảnh 13 báo đau.",
+    "Ngày, giờ, chi phí, cách đặt lịch và điều kiện gia hạn của nhân vật chỉ áp dụng cho phòng tập giả định. Tình huống 23 hẹn gọi chậm nhất vào thứ Sáu, bao gồm ngày thứ Sáu. Điều kiện gym nói chỉ cần quyết trước khi đặt buổi tiếp theo.",
+    "Gói bốn buổi trong cảnh 20 đã dùng hai, còn hai trước khi đặt. Buổi thứ Bảy được ghi thứ ba; tính cả buổi đã đặt thì còn một buổi khác. Cảnh 25 tách quyền sử dụng khu tập tự do khỏi lượt hướng dẫn.",
+    "Tham chiếu bài 〜ていただけませんか để kiểm cấu tạo và hướng của lời nhờ; bài giảng dùng dạng hỏi khẳng định 〜ていただけますか.",
+    "36 câu Nhật khác nhau đều trích nguyên văn V11. Năm bản dịch được điều chỉnh có ghi lý do ở vi_note."
+  ]
+}

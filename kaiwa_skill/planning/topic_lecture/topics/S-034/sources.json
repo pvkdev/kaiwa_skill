@@ -1,0 +1,480 @@
+{
+  "code": "S-034",
+  "stage_uid": "3b4a40f8-c6a7-510e-8b22-df587035284a",
+  "title": "Đi cắt tóc và trao đổi kiểu tóc",
+  "level": "Sơ",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/S-034/dialogues.json",
+    "v11_sha256": "dba87f7f67a5f04f69f5f692f433a9a73dcb569e8b70e71c21693544f07313ab",
+    "v13": "kaiwa_skill/planning/v13/stages/S-034/shadowing.json",
+    "v13_sha256": "a2173b89b1fc01ef558b4e97208b4c14c20346f50a097f08e2802f43f6d250be",
+    "bai_giang_sha256": "d31a61dedaa9331f03cb26e26b590bbdf44f83f88bba8101111f566e7cade4b8"
+  },
+  "examples": [
+    {
+      "ja": "シャンプーとカットをお願いします。",
+      "vi": "Cho tôi gội và cắt ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1563a38-aabd-5478-8fa4-c4e3610daf45",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。三時でお願いします。",
+      "vi": "Vâng. Cho tôi đặt 3 giờ ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3df7fc70-c3b6-5ba8-a04c-d55677f59a56",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "カットだけですか。シャンプーもしますか。",
+      "vi": "Anh/chị chỉ cắt thôi ạ? Anh/chị có gội nữa không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a1563a38-aabd-5478-8fa4-c4e3610daf45",
+        "turn": 1
+      },
+      "source_vi": "Anh/chị chỉ cắt hay gội rồi cắt ạ?",
+      "vi_note": "Tách hai câu hỏi theo nguyên văn Nhật để thấy だけ giới hạn dịch vụ cắt và も hỏi có thêm gội không. Lời Nhật không xác định thứ tự gội và cắt."
+    },
+    {
+      "ja": "明日の二時に、カットだけですね。",
+      "vi": "Ngày mai 2 giờ, chỉ cắt tóc đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c0f4142f-426e-5f33-807c-f6d802216397",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "髪を肩のあたりまで切ってください。",
+      "vi": "Nhờ anh cắt tóc cho tôi ngang vai ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v13",
+      "ref": {
+        "item_id": "S-034-V13-006"
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の五時までにお電話します。",
+      "vi": "Chậm nhất 5 giờ hôm nay tôi sẽ gọi ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "68858b74-c1c7-52f8-81d6-e870feb350a1",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "肩くらいの長さにしてください。前髪は今の長さを残したいです。",
+      "vi": "Xin cắt đến ngang vai. Tóc mái tôi muốn giữ độ dài hiện tại.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "26818d73-162a-53a3-8beb-8fc5a5d34aa8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、これ以上短くしないでください。",
+      "vi": "Không ạ, xin đừng cắt ngắn hơn nữa.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "936e7a09-db70-541f-9ad5-af984eceb094",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前回の後ろの形が好きでした。今回は少し長めにしたいです。",
+      "vi": "Tôi thích dáng tóc phía sau lần trước. Lần này muốn dài hơn chút.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "34abb57f-a39a-58e3-b7aa-29b961a65825",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "長さはあまり短くしたくありません。ほかに方法はありますか。",
+      "vi": "Tôi không muốn cắt ngắn nhiều. Còn cách nào khác không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c50b8f7b-503e-56bf-aea5-b812b31f6560",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "もう少し切る前に、長さを見てもいいですか。",
+      "vi": "Trước khi cắt thêm, tôi xem độ dài được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86e3227a-6141-5ef4-91dc-c07c9ccf27cc",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今の長さを見てから決めます。",
+      "vi": "Tôi xem độ dài hiện tại rồi quyết định ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86e3227a-6141-5ef4-91dc-c07c9ccf27cc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "家で手入れしやすいですか。",
+      "vi": "Ở nhà có dễ tự chăm không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2efa1242-7d93-5486-8c14-745ccd71bd4f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分け目を変えると、目にかかりにくいですね。",
+      "vi": "Đổi ngôi thì mái bớt chạm mắt nhỉ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b946ff89-6986-5d3b-b71f-fc21c4b7885d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "左のほうが右より短く見えます。確認していただけますか。",
+      "vi": "Bên trái trông ngắn hơn bên phải. Anh/chị kiểm tra giúp được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0e12cd33-8aea-59d4-8c53-a8ef5772fb38",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。肩より二センチくらい下でお願いします。",
+      "vi": "Vâng. Xin để dài hơn vai khoảng hai xăng ti mét.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "34abb57f-a39a-58e3-b7aa-29b961a65825",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前髪を少しだけ整えてもらえますか。",
+      "vi": "Xin chỉnh tóc mái một chút được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e6a761fd-af92-5db6-b683-72b9000b43d6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前髪は今の長さのままでお願いします。",
+      "vi": "Phần mái xin giữ nguyên độ dài ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v13",
+      "ref": {
+        "item_id": "S-034-V13-007"
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "眉より下のままで、ほんの少しお願いします。",
+      "vi": "Vẫn để dưới lông mày, chỉ một chút thôi ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e6a761fd-af92-5db6-b683-72b9000b43d6",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の午後、カットできる時間はありますか。",
+      "vi": "Chiều nay tiệm còn giờ cắt tóc không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3df7fc70-c3b6-5ba8-a04c-d55677f59a56",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その方にお願いできますか。",
+      "vi": "Tôi nhờ người đó được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "23107e6e-75bb-5c4e-9723-146ea4ef5785",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。いつごろ電話をいただけますか。",
+      "vi": "Tôi hiểu. Khoảng khi nào chị gọi lại cho tôi được ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "68858b74-c1c7-52f8-81d6-e870feb350a1",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。切る前に長さを見せてください。",
+      "vi": "Vâng. Trước khi cắt, xin cho tôi xem độ dài.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "567e338a-96e9-5142-89e0-9e6ee2934cdc",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、色は変えません。今日はカットだけです。",
+      "vi": "Không ạ, tôi không đổi màu. Hôm nay chỉ cắt thôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d808ef0c-2d49-50d9-b90d-f5c83d6eeec8",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "後ろを少し切って、前髪と色はそのままにしてください。",
+      "vi": "Xin cắt phần sau một chút, giữ nguyên mái và màu tóc.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49220865-2c1c-527f-bdfb-cee0bad8600f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "どのくらい短くなりますか。",
+      "vi": "Sẽ ngắn thêm khoảng bao nhiêu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "871de1f6-d041-5edf-93b8-8522f9860151",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "後ろの長さは好きです。でも、前髪が少し重く見えます。",
+      "vi": "Tôi thích độ dài phía sau. Nhưng mái trông hơi nặng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "77354040-f3a5-582e-9e60-4a387ddbd502",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それなら試したいです。長さは変わりませんね。",
+      "vi": "Vậy tôi muốn thử. Độ dài vẫn giữ nguyên chứ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ee3c203-8c6c-5d13-8323-4148106ffa7d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前髪が軽く見えます。これで気に入りました。",
+      "vi": "Mái trông nhẹ hơn. Tôi thích kiểu này rồi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "82250d4d-0331-567c-b6dd-8f5e4a443f54",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前髪です。もう一度伺って、やり方を聞けますか。",
+      "vi": "Phần mái ạ. Tôi ghé lại hỏi cách làm được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1585a088-144a-53f8-af29-d9f96fc0e86c",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "カットは三千円と聞きましたが、会計は四千円ですね。内訳を教えてください。",
+      "vi": "Tôi nghe giá cắt là 3.000 yên, nhưng hóa đơn là 4.000 yên. Xin giải thích từng khoản ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3317726e-3e84-5210-9155-42efeb656c9d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前回のあと、前髪が思ったより早く目にかかりました。",
+      "vi": "Sau lần trước, mái chạm mắt sớm hơn tôi tưởng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c50b8f7b-503e-56bf-aea5-b812b31f6560",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前の担当者は空いていないんですね。前回の髪型のメモはありますか。",
+      "vi": "Thợ lần trước không rảnh nhỉ. Tiệm có ghi chú kiểu tóc cũ không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e83137b1-a69b-5db2-80f3-a035ba4860fe",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。この分け目で、前髪の量だけ少し減らしてください。",
+      "vi": "Vâng. Giữ ngôi này và chỉ giảm độ dày mái một chút ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b946ff89-6986-5d3b-b71f-fc21c4b7885d",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜をお願いします và 〜でお願いします để đặt và chốt",
+      "jlpt_hint": "N5 (yêu cầu dịch vụ, chọn phương án)",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜だけ và 〜も để nói dịch vụ nào có trong lịch",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_だけ_v01.md; bunpou_skill/source/N5/N5_Trợtừも_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに để nghe đúng mốc",
+      "jlpt_hint": "N5 (まで), N4 (までに)",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜てください và 〜ないでください khi nói rõ giới hạn",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_てください_v01.md; bunpou_skill/source/N5/N5_Vないでください_v01.md; bunpou_skill/source/N5/N5_くします・にします_v01.md"
+    },
+    {
+      "heading": "〜たいです để nói mình muốn giữ hoặc đổi gì",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_たい・たいです_v01.md"
+    },
+    {
+      "heading": "〜前に và 〜てから để kiểm trước khi quyết",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_まえに_v01.md; bunpou_skill/source/N5/N5_てから〜_v01.md; bunpou_skill/source/N5/N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "〜やすい và 〜にくい khi tính chuyện chăm tóc",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_やすい_v01.md; bunpou_skill/source/N4/N4_にくい_v01.md"
+    },
+    {
+      "heading": "〜のほうが và 〜より để so độ dài",
+      "jlpt_hint": "N5 (so sánh), N4 (dạng trạng từ của tính từ)",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_のほうが〜より〜_v01.md; bunpou_skill/source/N4/N4_形容詞の副詞形（〜く・〜に）_v01.md"
+    },
+    {
+      "heading": "〜てもらえますか và 〜ていただけますか để nhờ thợ",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md; bunpou_skill/source/N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜まま để giữ nguyên một phần tóc",
+      "jlpt_hint": "N4 (〜まま)",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Tiền gội và sấy",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://jp.assort-hair.com/ja/",
+          "title": "ASSORT JAPAN：メニュー（カット）",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang của nhà vận hành ghi mục cắt gồm gội và sấy, ngay trước các mục giá Stylist Cut, Top Stylist Cut, Senior Stylist Cut và Kid's Cut."
+        },
+        {
+          "url": "https://tops-hair.com/menu",
+          "title": "美容室TOPS：メニュー",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Bảng của tiệm TOPS ghi mục cắt có sấy (カット［ブロー込み］). Gội trước khi cắt hoặc uốn được niêm yết thành một mục có giá riêng ở phần SHAMPOO."
+        }
+      ]
+    },
+    {
+      "point": "Hỏi về việc quay lại chỉnh",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://tops-hair.com/menu",
+          "title": "美容室TOPS：10日間の技術保証",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Phần dịch vụ cho biết tiệm TOPS nhận chỉnh khi khách chưa hài lòng với kết quả cắt, nhuộm hoặc uốn và báo cho tiệm trong vòng 10 ngày. Trang này không dùng để suy ra giá hay điều kiện của tiệm khác."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình ở Tổng quan dùng giọng nhân vật biên tập.",
+    "Đối chiếu 24 cảnh theo trình tự V10 và toàn bộ lượt Ja/Vi hiện hành. V11 ghi independent_review completed, nhưng cảnh 4, 8, 13, 16 đang ở drafted và hash đã rà khác hash hiện hành. Đã đọc bốn cảnh theo bản hiện hành, gồm hạn chậm nhất 5 giờ, mái trong ảnh dài hơn, xin chỉ vị trí sẽ cắt và mái trông nặng. Bài giảng còn chờ lượt rà độc lập.",
+    "Giờ hẹn, số tiền và mốc độ dài thuộc các tình huống giả định. Cảnh 19 còn chờ tiệm gọi lại, cảnh 20 còn chờ kiểm ghi chép và cảnh 23 chưa biết tiệm có ghi chú hay không.",
+    "Bunpou_ref ở mục nhờ thợ ghi hai bài đã đối chiếu về てもらう và cách nhờ với ていただく. Ví dụ ていただけますか dùng dạng hỏi khẳng định, đúng lời V11."
+  ]
+}
