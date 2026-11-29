@@ -1,0 +1,538 @@
+{
+  "code": "H-031",
+  "stage_uid": "6aa8916d-8f94-5446-9f50-0c5315912b97",
+  "title": "Làm leader khi xảy ra sự cố trong nhóm",
+  "level": "Thượng",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/H-031/dialogues.json",
+    "v11_sha256": "88021f07667528882681a6bd91cdfc49ce203db8d1f181e4d400c966d4e8ae9b",
+    "v13": "kaiwa_skill/planning/v13/stages/H-031/shadowing.json",
+    "v13_sha256": "193e29a26f7146544b808ebade2731ad90c8893a827dda542d39ebd18460cf8b",
+    "bai_giang_sha256": "1f8e2d225b054d4f4227de2f6465af5461f5a23ab0bc8db650a93538edf7e4c0"
+  },
+  "examples": [
+    {
+      "ja": "確認できた範囲で、誰に影響が出ていますか。",
+      "vi": "Trong phạm vi đã kiểm, ai bị ảnh hưởng?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "397fd10e-6391-5dba-bff3-251a6f7c8759",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今見た範囲では受付は続いています。ただし全件はまだ確認中です。",
+      "vi": "Trong phạm vi đã xem, việc nhận lịch vẫn chạy. Nhưng toàn bộ vẫn đang kiểm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8805e1b4-ab10-5e45-9ac8-4a2a128ef05f",
+        "turn": 8
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その可能性はあります。ただ、今確認できたのは一件の遅れだけです。",
+      "vi": "Có thể. Nhưng hiện ta mới xác nhận một trường hợp chậm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4040b224-f02b-5ead-a5fc-17aec7ce3cb0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まだ確認できていません。時刻が重なっただけで、因果関係は調査中です。",
+      "vi": "Chưa xác nhận. Chỉ mới trùng mốc thời gian, còn quan hệ nguyên nhân đang kiểm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2acc62c2-ac93-51bf-b63c-92e96727ded2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "あなたには通知が遅れた予約の範囲を調べてほしいです。アキには最後に変更した設定を確認してもらいます。",
+      "vi": "Tôi nhờ chị kiểm phạm vi các lịch bị chậm thông báo. Aki sẽ kiểm cấu hình vừa thay gần nhất.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f380e260-0d7b-58a3-86c7-050cb59857d2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十時半に一度集まりましょう。間に合わなければ、その時点の範囲だけ聞きます。",
+      "vi": "10 giờ 30 ta gặp một lần. Nếu chưa xong, tôi sẽ nghe phạm vi đã rõ lúc đó.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f380e260-0d7b-58a3-86c7-050cb59857d2",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十一時半に調査状況を報告します。復旧の見込みが出なければ、その点も明示します。",
+      "vi": "11 giờ 30 tôi sẽ báo tình hình kiểm. Nếu chưa có dự kiến khôi phục, tôi cũng sẽ nói rõ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e182930f-6227-5cfa-b7c1-0e63785c2aed",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まず、お客様が予約の状態を確認できるようにしたいです。原因の特定は並行して進めます。",
+      "vi": "Trước hết ta cần giúp khách kiểm được trạng thái lịch. Việc tìm nguyên nhân vẫn làm song song.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "43c0b802-cc19-5db5-9a72-96ad208b8466",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "技術側は十三時に通知の再開試験ができる見込みです。ただし、安定して動くと確認できたわけではありません。",
+      "vi": "Kỹ thuật dự kiến có thể thử bật lại thông báo lúc một giờ chiều. Nhưng chưa xác nhận sẽ chạy ổn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ffd317ce-be8d-5c7a-8a56-21396ac647f9",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。窓口に確認方法を渡してからでなければ実施しません。",
+      "vi": "Đúng. Chưa đưa cách kiểm cho bộ phận tiếp nhận thì ta chưa làm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f12d445-4090-5350-bcc0-e429338c88b1",
+        "turn": 8
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まず小さい案だけ認めます。費用は五万円まで、停止は通知部分だけ三十分以内です。",
+      "vi": "Trước mắt tôi chỉ duyệt phương án nhỏ: tối đa 50 nghìn yên, chỉ dừng phần thông báo không quá ba mươi phút.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c2074d53-d3bb-5513-ac3e-35fddca17f58",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "部長の判断は、通知部分の診断だけです。費用は五万円以内、停止は三十分以内です。",
+      "vi": "Trưởng bộ phận chỉ duyệt chẩn đoán phần thông báo. Chi phí tối đa 50 nghìn yên và thời gian dừng không quá ba mươi phút.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b49fd548-c9d6-5411-a637-094bb7a0f66c",
+        "turn": 1
+      },
+      "source_vi": "Trưởng bộ phận chỉ duyệt chẩn đoán phần thông báo: trong 50 nghìn yên và dừng không quá ba mươi phút.",
+      "vi_note": "Tách câu để thể hiện rõ hai giới hạn của 以内. Chi phí tối đa 50 nghìn yên và thời gian dừng không quá 30 phút đều tính cả mốc nêu."
+    },
+    {
+      "ja": "では、通知機能全体が戻ったとは言えませんね。",
+      "vi": "Vậy chưa thể nói toàn bộ chức năng thông báo đã trở lại nhỉ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "84608bc6-ae7c-5416-9d5d-0a86d93b4939",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "最初に確認したのは何時で、何を見ましたか。",
+      "vi": "Lần đầu em thấy lúc mấy giờ và đã thấy gì?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "3fc41859-49a1-545a-b4f8-13787f9ca6c4",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "「通知が未着」と「サーバーの状態を調査中」を分けてください。",
+      "vi": "Hãy tách “thông báo chưa đến” khỏi “đang kiểm máy chủ”.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4040b224-f02b-5ead-a5fc-17aec7ce3cb0",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。影響を二件とし、顧客の認識は未確認と報告します。",
+      "vi": "Tôi hiểu. Ta báo hai lịch bị ảnh hưởng, còn khách đã biết hay chưa thì ghi chưa kiểm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "397fd10e-6391-5dba-bff3-251a6f7c8759",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "重複通知を避けるため、私たちの画面からの再送操作は一度止めてください。予約受付は止めません。",
+      "vi": "Để tránh thông báo trùng, hãy tạm dừng thao tác gửi lại từ màn hình nhóm mình. Việc nhận lịch vẫn tiếp tục.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dcfb2e13-e88e-5102-b7a0-db8b845ce31a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。管理担当の佐々木さんに、調査の目的と必要な範囲を伝えて確認します。",
+      "vi": "Tôi hiểu. Tôi sẽ báo người quản trị Sasaki mục đích kiểm và phạm vi truy cập cần thiết.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ecf606f-812c-5348-a174-20ae8ea6b33e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "権限の返事が遅れた場合も、十時半には現状を聞かせてください。",
+      "vi": "Dù quyền truy cập trả lời chậm, 10 giờ 30 hãy báo tôi tình hình lúc đó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ecf606f-812c-5348-a174-20ae8ea6b33e",
+        "turn": 6
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。十時半は範囲の更新として予定に入れます。",
+      "vi": "Tôi hiểu. Tôi sẽ ghi 10 giờ 30 là mốc cập nhật phạm vi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e3ca08a6-0875-5114-ba2a-24894592f84a",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "五件が全体ですか。それとも確認済みの件数ですか。",
+      "vi": "Năm là toàn bộ hay chỉ số đã kiểm?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f989c60-b317-55c3-a568-2d44697d0e8b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。五件以上の可能性と、原因未確認をそのまま報告します。",
+      "vi": "Cảm ơn chị. Tôi sẽ báo có thể nhiều hơn năm và nguyên nhân chưa rõ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f989c60-b317-55c3-a568-2d44697d0e8b",
+        "turn": 6
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "よい案です。まず五件で試し、二重の通知にならないよう、連絡した時刻を残しましょう。",
+      "vi": "Ý hay. Trước hết thử với năm việc và ghi giờ đã liên hệ để tránh báo trùng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8276e166-ec49-57ef-9b2e-e6c92cc61bf0",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。暫定対応です。技術の調査は続け、窓口には「復旧済み」とは言わないでください。",
+      "vi": "Đúng. Đây là ứng phó tạm. Kỹ thuật vẫn kiểm; bộ phận tiếp nhận đừng nói “đã khôi phục”.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8276e166-ec49-57ef-9b2e-e6c92cc61bf0",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その懸念はもっともです。個別の連絡案はいったん止めましょう。",
+      "vi": "Lo ngại đó có lý. Ta tạm dừng cách báo riêng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb6f8d41-aae0-5ef1-9d4e-595f7791b34a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "それなら、受付済みかを確認して答えます。自動通知の再送はしません。",
+      "vi": "Vậy ta kiểm lịch đã nhận hay chưa rồi trả lời. Không gửi lại thông báo tự động.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb6f8d41-aae0-5ef1-9d4e-595f7791b34a",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。再開を決める前に、技術の担当と停止条件をそろえます。",
+      "vi": "Tôi hiểu. Trước khi quyết bật lại, tôi sẽ thống nhất người kỹ thuật và điều kiện dừng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d3e894c1-0c2b-53c5-9aed-89275911cb57",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その判断をする人を技術責任者と確認します。私たちだけで本番設定を変えません。",
+      "vi": "Tôi sẽ hỏi quản lý kỹ thuật ai có quyền dừng. Nhóm mình không tự đổi cấu hình đang chạy.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d3e894c1-0c2b-53c5-9aed-89275911cb57",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "現時点で、予約確認の通知遅延を五件確認しました。予約自体は画面上で受付済みです。",
+      "vi": "Hiện chúng tôi đã xác nhận năm lịch có thông báo chậm. Trên màn hình, các lịch đó đã được nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8805e1b4-ab10-5e45-9ac8-4a2a128ef05f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十一時半に範囲の更新を報告します。原因と復旧時刻はまだ未確認です。",
+      "vi": "11 giờ 30 tôi sẽ cập nhật phạm vi. Nguyên nhân và giờ khôi phục vẫn chưa rõ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8805e1b4-ab10-5e45-9ac8-4a2a128ef05f",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ。「十三時に再開試験の予定」と伝えてください。結果は十四時に報告します。",
+      "vi": "Không. Hãy nói “dự kiến thử bật lại lúc một giờ”. Kết quả tôi sẽ báo lúc hai giờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ffd317ce-be8d-5c7a-8a56-21396ac647f9",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "技術から、外部支援二十万円と、予約画面を二時間止める案が出ています。私の権限では決められません。",
+      "vi": "Kỹ thuật đề xuất nhờ hỗ trợ ngoài 200 nghìn yên và dừng màn hình đặt lịch hai giờ. Tôi không có quyền tự quyết.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f12d445-4090-5350-bcc0-e429338c88b1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "通知部分だけ三十分止め、五万円以内で診断する案もあります。こちらも影響を確認中です。",
+      "vi": "Có phương án chỉ dừng phần thông báo ba mươi phút và chẩn đoán với chi phí tối đa 50 nghìn yên. Tác động của cách này cũng đang kiểm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f12d445-4090-5350-bcc0-e429338c88b1",
+        "turn": 5
+      },
+      "source_vi": "Có phương án chỉ dừng phần thông báo ba mươi phút và chẩn đoán trong 50 nghìn yên. Tác động của cách này cũng đang kiểm.",
+      "vi_note": "Dùng “chi phí tối đa 50 nghìn yên” để làm rõ 五万円以内 là trần chi cho phương án chẩn đoán."
+    },
+    {
+      "ja": "承知しました。戻せない恐れがあれば、実施前に再相談します。",
+      "vi": "Tôi hiểu. Nếu có nguy cơ không bật lại kịp, tôi sẽ hỏi lại trước khi thực hiện.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c2074d53-d3bb-5513-ac3e-35fddca17f58",
+        "turn": 8
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。通知の調査は、稼働中にできる範囲だけ続けます。",
+      "vi": "Tôi hiểu. Ta chỉ tiếp tục kiểm thông báo trong phạm vi làm được khi hệ thống vẫn chạy.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f0998f92-cbd2-56c0-8d02-72ad93f59096",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "影響件数が広がるか、受付自体に問題が出たら、すぐに改めて報告します。",
+      "vi": "Nếu số việc bị ảnh hưởng tăng hoặc bản thân việc nhận lịch có vấn đề, tôi sẽ báo lại ngay.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f0998f92-cbd2-56c0-8d02-72ad93f59096",
+        "turn": 6
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いま通知が届くことを確認できたのは、どの予約ですか。",
+      "vi": "Hiện ta đã xác nhận thông báo đến cho những lịch nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "84608bc6-ae7c-5416-9d5d-0a86d93b4939",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まだです。確かめたのは新しい試験予約の通知だけです。",
+      "vi": "Chưa. Ta mới kiểm thông báo của các lịch thử mới.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "94419eaa-64d1-52f0-b306-b1042186282c",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まだです。「新しい予約で一部確認できた」と伝えてください。朝の分は未確認です。",
+      "vi": "Chưa. Hãy nói “đã kiểm được một phần trên lịch mới”; phần buổi sáng chưa rõ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86205a0c-8b73-5f6e-af45-ff0c33d13260",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "十六時に監視結果を私からお渡しします。必要なら先方へ更新してください。",
+      "vi": "Bốn giờ tôi sẽ báo kết quả theo dõi cho anh. Nếu cần, hãy cập nhật khách.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86205a0c-8b73-5f6e-af45-ff0c33d13260",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "まずは十六時までの監視を終えましょう。落ち着いた後で、原因と連絡手順を振り返りたいです。",
+      "vi": "Trước hết ta theo dõi đến bốn giờ. Khi ổn định rồi tôi muốn nhìn lại nguyên nhân và cách báo tin.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "92d0ddca-fa73-5ddd-837b-dfdd4da8610e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "現在の状況はその都度伝えます。振り返りは、未確認の原因を後から検証する場です。",
+      "vi": "Tình hình hiện tại ta vẫn báo từng mốc. Buổi nhìn lại là để kiểm nguyên nhân còn chưa rõ sau đó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "92d0ddca-fa73-5ddd-837b-dfdd4da8610e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜範囲で・〜範囲では (nêu phạm vi đã kiểm)",
+      "jlpt_hint": "Cụm giới hạn phạm vi xác minh",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜だけです・〜だけで (nói rõ mình mới biết đến đâu)",
+      "jlpt_hint": "N5 (だけ, vận dụng khi đính chính phạm vi)",
+      "bunpou_ref": "N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜てほしいです・〜てもらいます (chia người xác minh)",
+      "jlpt_hint": "N3 (〜てほしい) và N4 (〜てもらう)",
+      "bunpou_ref": "N3_てほしい_v01.md"
+    },
+    {
+      "heading": "〜なければ (hẹn việc sẽ làm nếu chưa có kết quả)",
+      "jlpt_hint": "Thể điều kiện ば ở dạng phủ định",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ようにしたいです (nói mục tiêu trước mắt)",
+      "jlpt_hint": "N4 (dạng mong muốn của 〜ようにする)",
+      "bunpou_ref": "N4_ようにする・ようにしている_v01.md"
+    },
+    {
+      "heading": "〜見込みです (nói một mốc còn là dự kiến)",
+      "jlpt_hint": "Cụm nêu dự kiến trong báo cáo",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てからでなければ (nói bước phải xong trước)",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3_てからでないと・てからでなければ_v01.md"
+    },
+    {
+      "heading": "〜まで・〜以内 (nhắc lại giới hạn được duyệt)",
+      "jlpt_hint": "Cụm nêu trần chi, thời gian và phạm vi",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜とは言えません (chưa đủ căn cứ để kết luận)",
+      "jlpt_hint": "Cụm giới hạn kết luận trong báo cáo",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [],
+  "notes": [
+    "Lời mở đầu và lời bình xưng mình ở phần tổng quan là giọng nhân vật.",
+    "Đối chiếu V10: V5P-111 là H-031; H-18 là H-036 về báo sự cố lên cấp trực tiếp, H-19 là H-033 về báo cáo cấp cao, V5P-112 là H-032 về họp nhìn lại. Chủ đề này theo vai trưởng nhóm xuyên suốt từ lúc nhận tin đến hẹn nhìn lại.",
+    "Đọc RESEARCH.md của V11, B03 Unit 18 dòng 23–39 và lesson.md của sj-thuong-09 để đối chiếu cách hỏi, báo tình hình và hẹn mốc. Mọi câu minh họa của bài giữ nguyên tiếng Nhật từ V11.",
+    "Không đặt mục lưu ý thực tế vì cổng đặt lịch, phạm vi ảnh hưởng, số liệu, phương án kỹ thuật và giới hạn duyệt là thiết lập giả định. Tập trung vào chức năng giao tiếp của trưởng nhóm.",
+    "Tự rà đủ 24 cảnh với V11. Tách hai lịch của khách ở cảnh 3 khỏi mẫu thử, năm lịch đã xác nhận ở cảnh 8 khỏi toàn bộ, mốc 11:30 cập nhật cùng các mốc 13:00 thử và 14:00 báo kết quả. Ở cảnh 21–24, ba lịch thử mới chỉ xác nhận được một phần, tiếp tục theo dõi thông báo cũ đến 16:00. Chiều hôm sau là đề xuất họp, còn cập nhật khách vẫn tiếp tục theo mốc.",
+    "Đối chiếu cách nối 〜てもらう ở N4_Phânbiệtてあげる・てくれる・てもらう_v01.md và 〜てほしい ở bunpou_ref của phần giao người xác minh.",
+    "Đã sửa R01–R03 của bản rà độc lập. Cảnh 12 giữ đúng vai: người vận hành hỏi về việc dừng thử ngay khi báo trùng và trưởng nhóm sẽ xác nhận ai có quyền dừng. Giải thích 以内 theo số tiền hoặc khoảng thời gian, phân biệt giờ chót theo đồng hồ. Cảnh 18 làm rõ yêu cầu kiểm khả năng bật lại trong 30 phút trước khi làm và bước hỏi lại cấp trên nếu có nguy cơ không kịp."
+  ]
+}

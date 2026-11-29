@@ -43,6 +43,8 @@
 | S-039 | đạt | 0 | 1 | 1 |  |
 | S-040 | đạt | 0 | 1 | 0 |  |
 | S-041 | đạt | 0 | 0 | 0 |  |
+| S-042 | đạt | 0 | 0 | 1 |  |
+| S-043 | đạt | 0 | 0 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -81,7 +83,9 @@
 | T-035 | đạt | 0 | 1 | 0 |  |
 | T-036 | đạt | 0 | 3 | 0 |  |
 | T-037 | đạt | 0 | 0 | 0 |  |
+| T-038 | đạt | 0 | 3 | 0 |  |
 | T-039 | đạt | 0 | 2 | 0 |  |
+| T-041 | đạt | 0 | 3 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -112,6 +116,8 @@
 | H-028 | đạt | 0 | 2 | 0 |  |
 | H-029 | đạt | 0 | 3 | 0 |  |
 | H-030 | đạt | 0 | 2 | 0 |  |
+| H-031 | đạt | 0 | 1 | 0 |  |
+| H-032 | đạt | 0 | 1 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
 ## S-001
@@ -370,6 +376,18 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 - Không có phát hiện.
 
+## S-042
+
+Rà ngày 2026-11-29 · codex-ra-139 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Ghi chú · Tình huống (dòng 198):** Mô tả tình huống 3 và 16 bám đúng V11 hiện hành. Hai hồ sơ tình huống V11 vẫn ở drafted vì bối cảnh bấm nhầm số và lời nhắc lại giờ tới được sửa sau lần xác nhận trước.
+
+## S-043
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -622,12 +640,28 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - Không có phát hiện.
 
+## T-038
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 21):** Câu hiện tại có thể được đọc là hỏi người nghe phải làm gì. Hai ví dụ đang dạy người nói hỏi mình nên liên hệ hoặc trình bày thế nào. Gợi ý: Viết ‘Hỏi để biết mình nên làm gì hoặc làm theo cách nào trong tình huống đang bàn.’
+- **Nên xem · Lưu ý thực tế (dòng 129):** Hai thông tin này đúng với bảng của Shinjuku. Bảng còn yêu cầu cùng giấy phải có 記号・番号, nên câu hiện tại dễ khiến người đọc hiểu chỉ cần hai thông tin đã nêu. Lưu ý đã giới hạn đây là ví dụ Shinjuku và khuyên hỏi quầy nơi ở. Gợi ý: Thêm ‘ký hiệu và số bảo hiểm’ vào danh sách hoặc ghi rõ đây là hai mục trong số các thông tin cần ghi trên giấy.
+- **Nên xem · Tình huống (dòng 261):** Lượt 2 của V11 nêu cụ thể 使えるマイナ保険証 hoặc 資格確認書. Lời kể bao quát hơn nên làm mờ đúng hai giấy/thẻ mà quầy hỏi trong cảnh, dù lưu ý trước đó đã phân biệt đúng. Gợi ý: Nêu ‘có マイナ保険証 dùng được hoặc 資格確認書 để xuất trình hay không’.
+
 ## T-039
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 63):** Bản Việt giữ mục đích nhờ tra nhưng làm mờ lối hỏi lịch sự của 調べていただけますか, mẫu đang được minh họa. Câu Nhật này xuất hiện ba lần trong bài. Gợi ý: Có thể dùng ‘Anh/chị kiểm tra giúp tôi nguyên nhân được không ạ?’ và giữ một bản dịch thống nhất ở cả ba chỗ.
 - **Nên xem · Mẫu ngữ pháp (dòng 143):** Cách đặt ‘Đến khi rõ nguyên nhân’ ở đầu câu có thể khiến người đọc hiểu đó là lúc bắt đầu không chuyển. まで trong ví dụ đặt đó làm điểm kết thúc khoảng chờ trong đó người nói chưa lặp lệnh. Gợi ý: Có thể viết ‘Tôi hiểu. Tôi sẽ chưa thực hiện lại lệnh chuyển đó cho đến khi biết nguyên nhân.’
+
+## T-041
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 74):** Trong cảnh 6, bên phát hành đã thấy dòng thứ hai trên màn hình và xác nhận còn đang xử lý. “Đã biến mất” đưa trọng tâm về trạng thái đã xảy ra, trong khi lượt lời đang bác kết luận về việc dòng đó sẽ biến mất sau xử lý. Gợi ý: Có thể dùng “Vậy cũng chưa biết dòng đó có biến mất hay không, đúng không ạ?” và đồng bộ các lần trích câu này.
+- **Nên xem · Tình huống (dòng 182):** Ở đây 相談番号 là mã để tra lại cuộc tư vấn. Đặt “số tư vấn” sau “liên hệ theo” dễ gợi số điện thoại, trong khi cảnh 15 phân biệt đầu mối liên hệ và mã tra. Gợi ý: Có thể nói “Nếu trạng thái chưa đổi thì liên hệ lại và đọc mã tư vấn.”
+- **Nên xem · Tình huống (dòng 234):** Tên cảnh có thể gợi rằng bên phát hành đã duyệt hoàn và chỉ còn chờ hiển thị. Mô tả, ví dụ và lượt V11 xác định mới nhận yêu cầu điều chỉnh và chưa kiểm được việc hoàn. Gợi ý: Có thể đặt tên “Hỏi khi nào kiểm lại sau khi bên thẻ nhận yêu cầu điều chỉnh” để giữ mức chắc chắn của cả cảnh.
 
 ## H-001
 
@@ -823,6 +857,18 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 27):** ‘Còn chờ kiểm’ có thể được hiểu là chưa tiến hành, làm mờ nghĩa đang kiểm của 確認中. Mô tả cảnh 1 ở dòng 155 có cách diễn đạt tương tự. Gợi ý: Có thể viết ‘Với chi tiết theo nhóm, tôi vẫn đang kiểm ghi nhận của bên kỹ thuật’ và dùng nhất quán ở cảnh 1.
 - **Nên xem · Tình huống (dòng 259):** Mô tả khớp lời Mai nhưng có thể làm mờ bước phê duyệt. Bối cảnh V11 của cảnh 17 xác định Mai gửi sau khi được Kato duyệt, còn cảnh 12 đã tách việc kiểm nội dung khỏi quyết định gửi. Gợi ý: Có thể nêu trong mô tả rằng Mai đã kiểm bản sửa và được cấp trên cho phép rồi mới gửi. Giữ câu Nhật theo đúng lượt của V11.
+
+## H-031
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 59):** Bản Việt cho biết ai kiểm nhưng làm mờ 〜てもらいます, mẫu cho biết Nam nhờ Aki kiểm. Câu này còn lặp trong tình huống 5 và tổng kết. Gợi ý: Có thể dịch Còn Aki, tôi sẽ nhờ em ấy kiểm cấu hình vừa được thay đổi gần nhất, và dùng cùng bản dịch ở các chỗ lặp.
+
+## H-032
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 107):** Bản dịch giữ điều kiện なら nhưng ‘có thể làm được’ dễ được đọc thành nói về năng lực sẵn có. できそうです là đánh giá còn dè dặt. Phần giải thích ngay trên cũng nêu cần nghe mức chắc chắn sau điều kiện. Gợi ý: Dùng ‘Nếu chỉ là cập nhật gấp thì phía tiếp nhận có vẻ xử lý được.’
 
 ## H-034
 

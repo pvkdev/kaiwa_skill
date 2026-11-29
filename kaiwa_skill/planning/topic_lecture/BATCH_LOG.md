@@ -609,3 +609,35 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 10 `af0f4e91`.
+
+## Mốc lấp slot 11 · 2026-11-29 20:08 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-031 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan bám vai trưởng nhóm và tách đúng phạm vi các chủ đề báo cấp trên, họp nhìn lại. Sáu mô tả giữ đúng mốc, quyền truy cập, giới hạn duyệt và việc còn theo dõi theo V11. Không có lưu ý thực tế vì là quy trình công ty giả định.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc lại tổng quan và sáu cảnh trở lên, cảnh 12 trả đúng câu hỏi về việc dừng ngay cho Mai, Nam xác nhận quyền dừng với kỹ thuật. Cảnh 18 nêu bước phải kiểm khả năng bật lại trong 30 phút. Bản sửa chờ rà độc lập.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-032 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan tách buổi nhìn lại với điều phối sự cố, bàn giao và giao lưu. Sáu cảnh khớp mục đích cuộc họp, hai mốc khác nhau, giới hạn phép thử và phần chưa được duyệt mở rộng. Không có lưu ý thực tế vì dữ kiện thuộc công ty giả định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-042 · codex-ra-139 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan đủ gọi bạn, thầy cô, đặt bàn và báo thay đổi, tách đặt hàng nhiều bước. Năm mô tả giữ định danh, 7 giờ, khoảng 7:10, và giờ mới 7:30 cho hai người. Lưu ý giữ bàn nêu nhà hàng, mốc từng nơi và điều kiện chưa liên lạc.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan và lưu ý về mốc riêng từng quán vẫn đúng. Năm cảnh mẫu khớp V11, kiểm thêm cảnh 12 tách nói tên lần đầu với nhắc giờ/số người và cảnh 19 giữ đúng khi xác nhận tên đặt chỗ. Sửa dịch なら để cho thấy giờ là phương án.
+  - Rà độc lập, 0 lech, 0 nen_xem, 1 ghi_chu.
+- S-043 · codex-ra-100 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan đủ nhận/chuyển, chờ và nhầm/ngắt máy, giữ phạm vi Sơ. Năm cảnh bám người gọi, người nghe, điều kiện một phút và thứ tự gọi lại. Cảnh 9 giữ đúng khách hỏi kế toán còn người nghe nói tổng vụ theo V11 hiện hành. Hai lưu ý nêu biến thể theo công ty, dùng nguồn văn hóa và đào tạo công lập.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-038 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. drafted, 20/20 cảnh, 14 mối nối, 8 mẫu, 36 cặp, 0 câu Nhật mới, 0 cảnh báo, 5 vi_note. Hai lưu ý có ba trang đã mở. Runtime trả not_found cho tác nhân viết đã kết thúc, status là drafted và SHA khớp bản trên đĩa khi root tiếp nhận để giao rà độc lập. Đọc tổng quan, hai lưu ý và các cảnh 1, 6, 11, 15, 20. Cảnh 11 giữ chi phí còn chờ điều kiện xác minh. Cảnh 20 phân việc hỏi cơ sở khám và kết quả đã có từ bên bảo hiểm. Lượt rà kiểm đúng loại giấy và phạm vi áp dụng.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-041 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 16 cảnh, 10 nhánh, 8 mẫu, 34 cặp, 23 câu Nhật riêng biệt từ V11. 0 lỗi, 0 cảnh báo, 0 câu Nhật mới. Ba lưu ý đối chiếu Visa Nhật Bản, SMBC Card, MyJCB và JCB. Đọc tổng quan, ba lưu ý và năm cảnh 1, 5, 9, 12, 16. Khác biệt giữa thông báo và sao kê nêu có điều kiện. Hai dòng 2.000 yên giữ trạng thái riêng. Cảnh 12 giữ dặn chưa dùng thẻ, cảnh 16 giữ việc hoàn tiền chưa kết luận và mốc thứ Ba.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

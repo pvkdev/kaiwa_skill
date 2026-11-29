@@ -1,0 +1,45 @@
+{
+  "code": "T-041",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "b6df2523980ad96f101054be654d23fed1cc75156b41f347c7ee2134b51a86fe",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so tổng quan với mục tiêu, bốn trọng tâm, bốn nhóm sự kiện và phạm vi V10. Bài bám việc tóm tắt giao dịch, hỏi trạng thái và theo dõi tra soát.",
+    "q2": "Đã rà tám mục mẫu, cách nối và các ví dụ V11. 二重請求かも là dạng rút gọn かも đã dạy trong mục かもしれません. Có thể làm rõ hơn ý chưa biết kết cục của dòng còn đang xử lý ở ví dụ わけでもありません.",
+    "q3": "Đã mở cả năm trang và đối chiếu từng supports_vi. Visa Nhật Bản xác nhận liên hệ bên phát hành khi giao dịch bị từ chối hoặc khi mất thẻ. SMBC phân biệt thông báo với khoản tính tiền cuối cùng và MyJCB có sao kê chưa chốt, đã chốt. JCB xác nhận riêng thẻ tìm lại sau khi đăng ký báo mất hoặc trộm theo thủ tục của hãng không còn dùng được.",
+    "q4": "Đã đối chiếu đủ 16 cảnh V11 và 10 mối nối V10, kiểm người nói, thời điểm, điều kiện và mức chắc chắn. Đã kiểm riêng trạng thái hai dòng, trạng thái dừng thẻ khi tìm lại ví và các bước từ nhận yêu cầu điều chỉnh đến theo dõi tra soát.",
+    "q5": "Đã so từng ý và các câu lặp ở tổng kết với phần giảng. Đã đối chiếu ngày 9 tháng 10, ba số tiền, mốc ba ngày và thứ Ba tuần tới, vai trò bên phát hành và số tham chiếu theo từng nhánh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 74,
+      "excerpt": "Vậy cũng chưa thể nói dòng đó đã biến mất",
+      "issue_vi": "Trong cảnh 6, bên phát hành đã thấy dòng thứ hai trên màn hình và xác nhận còn đang xử lý. “Đã biến mất” đưa trọng tâm về trạng thái đã xảy ra, trong khi lượt lời đang bác kết luận về việc dòng đó sẽ biến mất sau xử lý.",
+      "suggest_vi": "Có thể dùng “Vậy cũng chưa biết dòng đó có biến mất hay không, đúng không ạ?” và đồng bộ các lần trích câu này."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 182,
+      "excerpt": "liên hệ theo số tư vấn",
+      "issue_vi": "Ở đây 相談番号 là mã để tra lại cuộc tư vấn. Đặt “số tư vấn” sau “liên hệ theo” dễ gợi số điện thoại, trong khi cảnh 15 phân biệt đầu mối liên hệ và mã tra.",
+      "suggest_vi": "Có thể nói “Nếu trạng thái chưa đổi thì liên hệ lại và đọc mã tư vấn.”"
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 234,
+      "excerpt": "Hỏi khi nào kiểm lại khoản hoàn chưa hiện.",
+      "issue_vi": "Tên cảnh có thể gợi rằng bên phát hành đã duyệt hoàn và chỉ còn chờ hiển thị. Mô tả, ví dụ và lượt V11 xác định mới nhận yêu cầu điều chỉnh và chưa kiểm được việc hoàn.",
+      "suggest_vi": "Có thể đặt tên “Hỏi khi nào kiểm lại sau khi bên thẻ nhận yêu cầu điều chỉnh” để giữ mức chắc chắn của cả cảnh."
+    }
+  ]
+}

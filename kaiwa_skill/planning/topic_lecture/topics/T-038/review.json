@@ -1,0 +1,45 @@
+{
+  "code": "T-038",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "94a19c7e39cd39415ebe12549457003ed433c012746761068a084800302a95ec",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, năm nhóm sự kiện và phạm vi V10. Bài tập trung hỏi đầu mối và đọc mốc, giấy, thông báo theo hồ sơ cụ thể.",
+    "q2": "Đã so tám mục ngữ pháp, cách nối và ví dụ với lượt V11. Các mẫu minh họa đúng tác dụng. Có thể làm rõ chủ thể trong phần giải thích 〜ばいいですか.",
+    "q3": "Đã mở đủ ba trang official và so supports_vi. Hướng dẫn Shinjuku nêu giấy mất tư cách để vào quốc bảo và giấy chứng minh tư cách mới để rời quốc bảo. Bộ Y tế Nhật xác nhận cách hiểu マイナ保険証 và hướng liên hệ bên bảo hiểm về 資格確認書. Kyōkai Kenpo xác nhận 資格情報のお知らせ đứng riêng chưa đủ khi khám và nêu cách dùng kèm マイナ保険証 khi không tra tư cách trực tuyến được.",
+    "q4": "Đã so 20 tình huống và 14 mối nối với V10/V11. Các mốc 30 tháng 9 và 1 tháng 10, ngày vào làm 1 tháng 4 và ngày 3 trên giấy, thời điểm gửi và kiểm lại đều đúng theo cảnh. Cảnh 20 có thể gọi tên rõ hai giấy/thẻ được hỏi tại cơ sở khám.",
+    "q5": "Đã so năm ý tổng kết và các câu nhắc lại với phần đã giảng. Các cặp Nhật–Việt lặp lại nhất quán và các ý nhắc về hạn, cơ sở khám, ngày tham gia đều đã có trong bài."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 21,
+      "excerpt": "Hỏi người nghe nên làm gì hay làm theo cách nào trong tình huống đang bàn.",
+      "issue_vi": "Câu hiện tại có thể được đọc là hỏi người nghe phải làm gì. Hai ví dụ đang dạy người nói hỏi mình nên liên hệ hoặc trình bày thế nào.",
+      "suggest_vi": "Viết ‘Hỏi để biết mình nên làm gì hoặc làm theo cách nào trong tình huống đang bàn.’"
+    },
+    {
+      "id": "R02",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 129,
+      "excerpt": "quận hỏi giấy có tên bên bảo hiểm mới và ngày có tư cách",
+      "issue_vi": "Hai thông tin này đúng với bảng của Shinjuku. Bảng còn yêu cầu cùng giấy phải có 記号・番号, nên câu hiện tại dễ khiến người đọc hiểu chỉ cần hai thông tin đã nêu. Lưu ý đã giới hạn đây là ví dụ Shinjuku và khuyên hỏi quầy nơi ở.",
+      "suggest_vi": "Thêm ‘ký hiệu và số bảo hiểm’ vào danh sách hoặc ghi rõ đây là hai mục trong số các thông tin cần ghi trên giấy."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 261,
+      "excerpt": "thẻ hay giấy mình có thể xuất trình",
+      "issue_vi": "Lượt 2 của V11 nêu cụ thể 使えるマイナ保険証 hoặc 資格確認書. Lời kể bao quát hơn nên làm mờ đúng hai giấy/thẻ mà quầy hỏi trong cảnh, dù lưu ý trước đó đã phân biệt đúng.",
+      "suggest_vi": "Nêu ‘có マイナ保険証 dùng được hoặc 資格確認書 để xuất trình hay không’."
+    }
+  ]
+}
