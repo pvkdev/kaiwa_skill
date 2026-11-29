@@ -1,0 +1,54 @@
+{
+  "code": "S-006",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "fadf560ffd29057dce71799ce4cc13efec7fe4177b8f1013770cc3f94f0bd939",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn sự kiện và giới hạn sinh hoạt gia đình ở cấp Sơ.",
+    "q2": "Đã so chín mục ngữ pháp với lượt lời V11 và kiểm cấu trúc, phạm vi dùng, cấp độ và ví dụ. 呼んでいいですか là biến thể lược も đã được giải thích trong bài.",
+    "q3": "Đã mở ba URL của hai lưu ý và đối chiếu supports_vi. HIF xác nhận cách tắm khi dùng chung nước và giới hạn của chương trình; hai URL HIF còn mở. URL Kwansei F26 trả 404 trực tiếp nhưng bản lập chỉ mục đúng URL xác nhận các đoạn trang 4 và 11. Bản 2024 của cùng trường còn mở và xác nhận các ý tương ứng. Căn cứ organization phù hợp phạm vi nội dung đang dẫn.",
+    "q4": "Đã so bối cảnh, người nói, thời điểm, điều kiện và câu trích của cả 16 tình huống với V11. Chín chỉ dẫn nối tiếp khớp V10.",
+    "q5": "Đã so các ý tổng kết với phần giảng và các câu lặp; tên, vai, cách xưng hô và mốc giờ trong từng cảnh nhất quán."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 38,
+      "excerpt": "Hỏi chủ nhà có thể gọi họ bằng những tên bạn vừa nhắc không.",
+      "issue_vi": "Câu hướng dẫn lược chủ ngữ của ‘có thể gọi’, dễ đọc thành chủ nhà là người gọi. Trong ví dụ, dấu phẩy sau 田中さん còn có thể được đọc là dấu ngăn lời gọi bác Tanaka, lúc đó câu chỉ hỏi cách gọi cô Yumi.",
+      "suggest_vi": "Viết rõ người muốn gọi là người học. Nếu vẫn dùng nguyên câu V11, nói rõ bài hiểu cả hai tên theo bối cảnh của cảnh 1, hoặc bổ sung ví dụ chỉ xin phép dùng một tên để minh họa mẫu."
+    },
+    {
+      "id": "R02",
+      "question": 3,
+      "severity": "lech",
+      "line": 160,
+      "excerpt": "hỏi báo bằng cách nào và trước mấy giờ nếu về muộn hay vắng một tối",
+      "issue_vi": "URL sổ tay Kwansei F26 trả HTTP 404 khi mở trực tiếp. Link này được dùng cho cả lưu ý phòng tắm và lưu ý giờ về. Bản được lập chỉ mục xác nhận câu trong bài, nhưng URL đang lưu hỏng và là nguồn nêu cụ thể việc hỏi cách và hạn báo về muộn hoặc vắng.",
+      "suggest_vi": "Thay cả hai tham chiếu Kwansei bằng https://global.kwansei.ac.jp/cms/campuslife/pdf/homestay-handbook_e_2024.pdf và cập nhật tên ấn bản trong sources.json. URL này trả HTTP 200; trang in số 4 nêu cách và hạn báo khi về muộn hoặc vắng, giờ và thời lượng dùng phòng tắm hoặc vòi sen; trang in số 11 nêu mỗi nhà có nếp và quy ước riêng."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 266,
+      "excerpt": "nhắn bác Tanaka rằng không cần chuẩn bị bữa tối",
+      "issue_vi": "‘Nhắn’ có thể làm người học hiểu là có thêm một tin nhắn. Trong cảnh V11, việc ngủ lại và việc không cần chuẩn bị bữa tối được nói cùng một lượt, không xác định phương tiện liên lạc.",
+      "suggest_vi": "Gộp thành ‘Bạn báo với bác Tanaka rằng tối mai mình ngủ lại nhà bạn và bác không cần chuẩn bị phần ăn tối cho mình.’"
+    },
+    {
+      "id": "R04",
+      "question": 5,
+      "severity": "nen_xem",
+      "line": 287,
+      "excerpt": "rồi báo kết quả nếu việc đã xong",
+      "issue_vi": "Từ ‘rồi’ gợi thứ tự cảm ơn trước, báo kết quả sau. Phần giảng và ví dụ của cảnh 16 cho người học nghe kết quả trước rồi mới cảm ơn.",
+      "suggest_vi": "Có thể viết ‘Nếu việc đã xong, báo kết quả và dùng 〜てくださって、ありがとうございます để cảm ơn người đã chỉ.’"
+    }
+  ]
+}

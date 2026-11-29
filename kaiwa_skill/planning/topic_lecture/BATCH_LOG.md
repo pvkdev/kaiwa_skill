@@ -81,3 +81,41 @@ Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ m�
 - Hai root phụ bàn giao đầy đủ. Vòng có 17 drafted, gồm 16 bài mới và H-001 sau sửa. Tổng cộng 8 approved và 0 blocked.
 - Metrics trong ngưỡng. Sơ 0, Trung 0, Thượng 1 lệch qua 3 lượt rà mỗi cấp. Vòng này chưa có lượt rà mới.
 - Preview có 9 bài Sơ, 9 bài Trung và 7 bài Thượng. Báo cáo đánh dấu lượt rà H-001 là bản cũ sau lần sửa.
+- Commit vòng 3 `70cb54fb`.
+
+## Vòng 4 · 2026-11-29 17:38 +0900
+
+- **Sơ** · ra S-002/S-006, ra S-003/S-007, ra S-004/S-005.
+  - S-002 · codex-ra-28 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-006 · codex-ra-28 · needs_fix. 1 lech, 3 nen_xem, 0 ghi_chu.
+    - Dòng 160. URL sổ tay Kwansei F26 trả HTTP 404 khi mở trực tiếp. Link này được dùng cho cả lưu ý phòng tắm và lưu ý giờ về. Bản được lập chỉ mục xác nhận câu trong bài, nhưng URL đang lưu hỏng và là nguồn nêu cụ thể việc hỏi cách và hạn báo về muộn hoặc vắng.
+  - S-003 · codex-ra-31 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - S-007 · codex-ra-31 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-004 · codex-ra-34 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-005 · codex-ra-34 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+- **Trung** · ra T-003/T-007, ra T-004/T-008, ra T-005/T-006.
+  - T-003 · codex-ra-29 · approved. 0 lech, 3 nen_xem, 0 ghi_chu.
+  - T-007 · codex-ra-29 · needs_fix. 1 lech, 4 nen_xem, 0 ghi_chu.
+    - Dòng 115. Hướng dẫn đang giải thích cách dự đoán khả năng thực hiện nhưng bỏ bước dùng dạng khả năng. Làm theo từ 話します sẽ ra 話しそう, nghĩa là có vẻ sẽ nói, còn 話せそう mới là có vẻ nói được.
+  - T-004 · codex-ra-32 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 234. Tình huống 19 lượt 4 dùng これからも勝手には言わないよ, hứa sẽ không tự ý kể chuyện mình biết. ‘Sẽ tiếp tục giữ kín’ bỏ điều kiện 勝手には và biến lời đáp thành cam kết giữ kín tuyệt đối, trước cả khi hai người chốt phạm vi ở tình huống 20.
+  - T-008 · codex-ra-32 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - T-005 · codex-ra-35 · needs_fix. 3 lech, 2 nen_xem, 0 ghi_chu.
+    - Dòng 119. Phần hướng dẫn đặt lời này vào cuộc bàn trực tiếp với công ty quản lý. Trong V11 tình huống 20, người học đang nói với anh Sato, hàng xóm kiêm đầu mối. Anh Sato sẽ liên hệ công ty quản lý và báo lại.
+    - Dòng 193. Tình huống 8 mới nêu việc sẽ hỏi hãng và còn phương án khác nếu đổi không được. Mô tả tình huống 10 nhảy tới khâu lấy kiện, bỏ kết quả xác nhận điều kiện nhận hộ và đổi lịch sang thứ Tư đã ghi trong bối cảnh V11.
+    - Dòng 287. Tình huống 23 kết thúc với điều kiện còn phải hỏi công ty quản lý. Mô tả tình huống 24 chuyển thẳng sang chốt lượt, bỏ thông tin V11 rằng công ty quản lý đã xác nhận được đổi khi cả hai cùng đồng ý.
+  - T-006 · codex-ra-35 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 209. «Việc đó» quy chiếu vào việc liên lạc với nơi tổ chức ở ngay câu trước. S012 lượt 2–4 cho biết Sato phụ trách liên lạc, còn Yuta hiểu Linh và Sato cùng lo phần chuẩn bị nói chung. Phân công này cũng đã được nói rõ ở tình huống 5.
+- **Thượng** · ra H-001/H-004, ra H-002/H-005, ra H-003.
+  - H-001 · codex-ra-30 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - H-004 · codex-ra-30 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - H-002 · codex-ra-33 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - H-005 · codex-ra-33 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 131. Giải thích 2 của 文化庁 và supports_vi nói nhiều người được khảo sát ủng hộ cách nói 田中先生 khi nói về giáo viên đồng nghiệp với phụ huynh. Nguồn nêu sự ủng hộ, không đo tỷ lệ thực tế dùng cách xưng gọi ấy. Lý do xét vai trò đối với học sinh cũng được nguồn trình bày như một cách lý giải.
+  - H-003 · codex-ra-36 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 54. Đây là ví dụ phủ định duy nhất trong mục nhưng thuộc cấu trúc danh từ ＋ をいただけませんか để xin một cơ hội. Động từ ご説明する bổ nghĩa cho 機会, nên ví dụ chưa dạy được cấu trúc động từ thể て ＋ いただけませんか được nêu trong tiêu đề và phần cấu trúc.
+
+- Root Trung đối chiếu 17 trạng thái, hash và review độc lập. Hai root phụ xác nhận bàn giao xong cả 6 nhóm đúng vòng.
+- Vòng này duyệt 10 bài và trả 7 bài để sửa, không có blocked. Tổng cộng 18 approved.
+- Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 1 lệch ở Sơ, 6 ở Trung và 2 ở Thượng. Trung có 3 bài với lỗi mô tả tình huống.
+- Đã dựng lại ba preview và báo cáo rà cho 25 bài.
