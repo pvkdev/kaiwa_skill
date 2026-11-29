@@ -25,6 +25,7 @@
 | S-021 | đạt | 0 | 1 | 0 |  |
 | S-022 | đạt | 0 | 0 | 0 |  |
 | S-023 | đạt | 0 | 1 | 0 |  |
+| S-024 | đạt | 0 | 1 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -42,6 +43,9 @@
 | T-014 | đạt | 0 | 2 | 1 |  |
 | T-015 | đạt | 0 | 0 | 0 |  |
 | T-016 | đạt | 0 | 1 | 0 |  |
+| T-017 | đạt | 0 | 0 | 0 |  |
+| T-018 | đạt | 0 | 1 | 0 |  |
+| T-019 | đạt | 0 | 0 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -54,6 +58,8 @@
 | H-009 | đạt | 0 | 2 | 0 |  |
 | H-010 | đạt | 0 | 0 | 0 |  |
 | H-011 | đạt | 0 | 0 | 0 |  |
+| H-014 | đạt | 0 | 2 | 0 |  |
+| H-015 | đạt | 0 | 2 | 0 |  |
 | H-020 | đạt | 0 | 1 | 1 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
@@ -199,6 +205,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 55):** Câu minh họa được cách đáp khi nhận lời hâm cơm. Người học còn thiếu ví dụ ngay dưới mục này để thấy cách dùng お願いします sau số lượng như cấu trúc đã nêu. Gợi ý: Có thể thêm câu それを一つお願いします。 ở lượt 5 của tình huống 5 và giữ câu đáp ngắn để minh họa cả hai cách dùng.
 
+## S-024
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 19):** Quy tắc đúng với ví dụ 白い và các tính từ biến đổi đều. Cách diễn đạt bao quát cũng có thể khiến người học áp dụng máy móc cho いい, từ thông dụng ở cấp Sơ. Gợi ý: Có thể thêm một nhắc ngắn rằng いい có dạng nối よくて hoặc khoanh quy tắc vào nhóm tính từ biến đổi đều. Cùng phạm vi này cũng áp dụng ở dòng 279.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -310,6 +322,24 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 - **Nên xem · Lưu ý thực tế (dòng 141):** FAQ xác nhận có thể dùng nước đến ngày ngừng đã chọn ở độ chính xác theo ngày. Cụm “đến hết ngày” trong bài và supports_vi dễ được hiểu là cam kết tới 24 giờ, trong khi FAQ không nêu giờ cụ thể. Gợi ý: Nói còn dùng được nước trong ngày đã đăng ký ngừng, và hỏi Cục Nước sạch về giờ nếu cần dùng tới một khung giờ cụ thể. Dùng cùng mức độ chính xác trong supports_vi.
 
+## T-017
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-018
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 233):** Lời dịch đặt sở hữu vào mã trên tem, còn 私のです xác nhận chiếc ghế là của người nói sau khi xem mã. Phần mô tả tình huống đã giải thích đúng diễn biến. Gợi ý: Có thể dịch ‘Ban đầu tôi tưởng là ghế của người khác, nhưng xem mã trên tem thì đúng là ghế của tôi. Xin lỗi.’
+
+## T-019
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -384,6 +414,20 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## H-014
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 217):** Cụm 取り出しにくくならない ở lượt 2 của tình huống 15 đặt tiêu chí hộp mới không được khó lấy ra hơn khi xếp chồng. Cách viết hiện tại gợi một mức dễ lấy tuyệt đối. Gợi ý: Nêu tiêu chí so với hộp đang dùng, chẳng hạn khi xếp chồng vẫn lấy ra thuận tiện như trước.
+- **Nên xem · Tình huống (dòng 249):** Ở lượt 2 của tình huống 20, そのまま適用はできません nói mức 950 yên theo điều kiện 800 hộp không thể áp nguyên sang lượng mới. Cụm chưa thể lấy ngay dễ làm người học hiểu đó chỉ là chậm xác nhận. Gợi ý: Nói rõ lượng mới cần báo giá lại vì điều kiện 800 hộp không còn giữ nguyên.
+
+## H-015
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 75):** Mở đầu nêu đây là hai phương án, nhưng bản dịch vế sau làm mờ sắc thái đề xuất của 〜する案です. Người học có thể hiểu mốc kiểm đã được chọn. Gợi ý: Có thể dùng “phương án là dời buổi kiểm sang nửa sau tuần kế tiếp” và đồng bộ các lần lặp ở dòng 195 và 311.
+- **Nên xem · Mẫu ngữ pháp (dòng 115):** Vế “chúng tôi chưa đổi thiết lập” dễ được hiểu là báo tình trạng hiện tại. Câu Nhật còn cam kết sẽ đợi bên khách xác nhận rồi mới bắt đầu phần thay đổi, đúng điểm đang dạy ở 〜までは. Gợi ý: Có thể dịch “Chúng tôi sẽ đợi bên chị xác nhận cho bắt đầu rồi mới triển khai phần thay đổi” và đồng bộ câu lặp ở dòng 319.
 
 ## H-020
 

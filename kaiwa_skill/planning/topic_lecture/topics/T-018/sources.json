@@ -1,0 +1,459 @@
+{
+  "code": "T-018",
+  "stage_uid": "0b403022-3067-532d-98cc-38ab40e33c37",
+  "title": "Phân loại, đăng ký và giao rác cồng kềnh",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-018/dialogues.json",
+    "v11_sha256": "b0b60e0dd81c42747e5d6c39fdec03b92ec1bad7f5019917fda70e06374a4a40",
+    "v13": "kaiwa_skill/planning/v13/stages/T-018/shadowing.json",
+    "v13_sha256": "1e8c62c2b696dbf00ac7ff129e16626ec7b86f48cde5ae18079d44b95891b600",
+    "bai_giang_sha256": "0840554cbf3b45077b12caf80ee35414f57699bcd2909343639c74ae12a8c243"
+  },
+  "examples": [
+    {
+      "ja": "火曜日は埋まっています。木曜日なら受け付けられます。",
+      "vi": "Thứ Ba đã kín. Thứ Năm thì nhận được.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6ae22c1e-6893-5101-9007-2849f20c9aa9",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "木曜日なら準備できます。椅子と棚の二点で申し込みます。",
+      "vi": "Thứ Năm tôi chuẩn bị được. Xin đăng ký hai món ghế và kệ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6ae22c1e-6893-5101-9007-2849f20c9aa9",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その日なら運ぶ人を頼めそうです。確認してから折り返します。",
+      "vi": "Hôm đó có lẽ tôi nhờ được người mang giúp. Tôi kiểm rồi gọi lại.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "51e72452-564a-5e24-80fa-75680eae11dc",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、幅と奥行きも測ってから申し込みます。",
+      "vi": "Vậy tôi sẽ đo cả ngang và sâu trước khi đăng ký.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a521591-1e1e-5f92-bd3f-45cacb7d8fff",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前の券をそのまま使えるかも、確認してから準備したいです。",
+      "vi": "Tôi cũng muốn kiểm tem cũ có dùng được không rồi mới chuẩn bị.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "051105d8-671e-59af-80db-20b28990a4e1",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。椅子と棚の予約はそのままで、机だけ別の日に申し込めますか。",
+      "vi": "Tôi hiểu. Giữ lịch ghế và kệ, chỉ đăng ký bàn vào ngày khác được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "40a9eab0-5648-5700-8f1e-afd252e94820",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "変更できました。椅子は今週木曜日のままです。",
+      "vi": "Đã đổi được. Ghế vẫn là thứ Năm tuần này.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f8ac343-9c21-5b05-91bc-d7ad0be7b9d7",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。いつまでに結果を聞けますか。椅子を外に置いたままでよいかも知りたいです。",
+      "vi": "Tôi hiểu. Chậm nhất khi nào tôi biết kết quả? Tôi cũng muốn biết có thể để nguyên ghế ở ngoài đó không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "56782614-62f4-53d9-8111-4dbc47fbb386",
+        "turn": 2
+      },
+      "source_vi": "Tôi hiểu. Đến lúc nào tôi biết kết quả? Tôi cũng muốn biết có nên để ghế ngoài đó không.",
+      "vi_note": "Dùng “chậm nhất khi nào” cho いつまでに và “có thể để nguyên ghế ở ngoài đó không” để làm rõ trạng thái giữ nguyên trong 置いたままでよいか."
+    },
+    {
+      "ja": "大きさと受付番号を伺って、変更できるか確認します。",
+      "vi": "Xin kích thước và mã tiếp nhận, tôi sẽ kiểm có thể đổi không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "79821b61-a9c1-5575-8841-82b10985c802",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私が置いた場所を写真で送ります。再申し込みが必要か確認していただけますか。",
+      "vi": "Tôi gửi ảnh chỗ đã đặt. Anh kiểm giúp có cần đăng ký lại không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d25a0371-460f-54db-be9d-c6262b4a916d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません。測り直したら幅は六十五センチでした。私の測り間違いです。",
+      "vi": "Xin lỗi. Tôi đo lại thấy ngang 65 cm. Tôi đã đo sai.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d0acc54e-fd41-53d7-a3c5-3953ed668b35",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "古い木の椅子を一脚捨てたいです。高さは八十センチくらいです。粗大ごみになりますか。",
+      "vi": "Tôi muốn bỏ một chiếc ghế gỗ cũ. Ghế cao khoảng 80 cm. Ghế này có thuộc diện rác cồng kềnh không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a521591-1e1e-5f92-bd3f-45cacb7d8fff",
+        "turn": 1
+      },
+      "source_vi": "Tôi muốn bỏ một ghế gỗ cũ, cao khoảng 80 cm. Nó là rác cồng kềnh phải không?",
+      "vi_note": "Giữ câu hỏi mở về việc phân loại của なりますか, xác định chủ thể ở từng câu và giữ lượng từ 一脚."
+    },
+    {
+      "ja": "椅子と一緒に冷蔵庫も出せますか。",
+      "vi": "Tôi bỏ tủ lạnh cùng ghế được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d65f87c4-d942-578d-bed8-c4d694c0e2b6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いえ、脚が折れていて使えません。処分したいんです。",
+      "vi": "Không ạ, chân ghế đã gãy, không dùng được. Tôi muốn bỏ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "040d6336-e14b-5a8f-bed9-0477a08892d3",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "冷蔵庫は粗大ごみと別なんですね。連絡先の名前をもう一度教えてください。",
+      "vi": "Tủ lạnh đi theo cách khác rác cồng kềnh nhỉ. Xin nhắc lại tên nơi tôi cần liên hệ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aa4a4245-2325-55c9-935e-573ee167cbf6",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認します。木の椅子は大きさを測って粗大ごみ受付へ、冷蔵庫は購入店か家電リサイクル受付センターですね。",
+      "vi": "Tôi xin nhắc lại. Ghế gỗ thì đo kích thước rồi liên hệ bên tiếp nhận rác cồng kềnh, còn tủ lạnh thì hỏi cửa hàng đã mua hoặc trung tâm tiếp nhận tái chế thiết bị gia dụng, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b54c247c-a6e4-5f59-906d-4d807077c92f",
+        "turn": 1
+      },
+      "source_vi": "Tôi xin nhắc lại: ghế gỗ thì đo kích thước rồi đăng ký rác cồng kềnh; tủ lạnh thì hỏi cửa hàng hoặc trung tâm tái chế đồ gia dụng.",
+      "vi_note": "Giữ ý người nói đang xin xác nhận ở ですね; 受付へ là liên hệ với phía tiếp nhận, còn 購入店 là cửa hàng đã mua."
+    },
+    {
+      "ja": "椅子一脚と小さな棚一台を申し込みたいです。椅子は八十、四十、四十センチ、棚は九十、六十、三十センチです。",
+      "vi": "Tôi muốn đăng ký một ghế và một kệ nhỏ. Ghế 80 x 40 x 40 cm, kệ 90 x 60 x 30 cm.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "57821fbc-0021-5c81-858f-49a0d3f06c0c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "一番早い収集日はいつですか。置く場所も教えてください。",
+      "vi": "Ngày thu sớm nhất là khi nào? Xin cho biết chỗ đặt đồ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e2465c13-e7c5-5b98-9840-1bba16d61170",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週木曜の朝八時までに出す椅子と棚の置き場所を確認したいです。角の普段のごみ集積所ですか。",
+      "vi": "Tôi muốn xác nhận chỗ đặt ghế và kệ cần mang ra chậm nhất lúc tám giờ sáng thứ Năm tuần sau. Có phải là điểm tập kết rác thường ở góc phố không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1690838d-0612-58c9-875f-601e7a96fa65",
+        "turn": 1
+      },
+      "source_vi": "Tôi muốn xác nhận chỗ đặt ghế và kệ trước tám giờ sáng thứ Năm tuần sau. Có phải điểm tập kết rác thường ở góc phố không?",
+      "vi_note": "Diễn đạt までに là hạn chót bao gồm mốc tám giờ; giữ địa điểm mà người gọi hỏi là điểm tập kết rác thường ở góc phố."
+    },
+    {
+      "ja": "確認します。椅子一脚と棚一台、来週木曜日の朝八時までに、さくらハイツの前ですね。",
+      "vi": "Tôi xin xác nhận. Một ghế và một kệ đặt trước tòa Sakura Heights chậm nhất lúc tám giờ sáng thứ Năm tuần sau, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fd0473a7-3b13-56ce-a50a-49ba84ef76d2",
+        "turn": 1
+      },
+      "source_vi": "Tôi xin xác nhận: một ghế, một kệ, trước tám giờ sáng thứ Năm tuần sau, trước tòa Sakura Heights.",
+      "vi_note": "Diễn đạt までに là hạn chót và giữ dấu hỏi xác nhận của ですね."
+    },
+    {
+      "ja": "木曜日の予約に、小さい机を一台追加できますか。",
+      "vi": "Tôi thêm một bàn nhỏ vào lịch thứ Năm được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "79821b61-a9c1-5575-8841-82b10985c802",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "木曜日に棚を下へ運べなくなりました。予約を変更したいんです。",
+      "vi": "Thứ Năm tôi không mang kệ xuống được nữa. Tôi muốn đổi lịch.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4ba719e6-2585-55ea-a532-f25edf17b380",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほど棚の日を相談しました。運ぶ人が見つかったので、棚は来週月曜日に変更したいです。",
+      "vi": "Lúc nãy tôi có hỏi về ngày gom kệ. Tôi đã tìm được người giúp mang nên muốn đổi lịch của kệ sang thứ Hai tuần sau.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8f8ac343-9c21-5b05-91bc-d7ad0be7b9d7",
+        "turn": 1
+      },
+      "source_vi": "Tôi vừa hỏi đổi ngày cho kệ. Đã tìm được người giúp mang, xin đổi kệ sang thứ Hai tuần sau.",
+      "vi_note": "変更したいです diễn tả yêu cầu đổi, 先ほど là cuộc trao đổi lúc nãy; đổi cách nói để thứ tự tìm được người rồi mới gọi xin đổi dễ nghe."
+    },
+    {
+      "ja": "すみません。収集日は木曜日です。いつ出すのがよいか、受付で確認します。",
+      "vi": "Xin lỗi. Lịch gom là thứ Năm. Tôi sẽ hỏi trung tâm khi nào nên mang ra.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c414e140-151d-510a-9165-feee3bbf17eb",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "最初は別の方のだと思いましたが、処理券の番号を見ると私のです。すみません。",
+      "vi": "Ban đầu tôi tưởng của người khác, nhưng mã trên tem là của tôi. Xin lỗi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5170f635-fba4-5459-aa6d-90ec05476b83",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "椅子を部屋へ戻しました。通路をふさいでしまい、すみませんでした。",
+      "vi": "Tôi đã mang ghế về phòng. Xin lỗi vì chắn lối đi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "474c0361-fd17-5e11-a9f6-5f8945f076d7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "一人では重くて動かせません。申し訳ありません。手伝ってくれる人に今連絡して、時間をお知らせします。",
+      "vi": "Một mình tôi không chuyển nổi, xin lỗi. Tôi sẽ gọi người giúp ngay và báo giờ cụ thể.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "23c285dc-cf9a-53b7-8e34-7afa12466325",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "手伝ってもらって、棚を部屋に戻しました。もう通路には何も置いていません。",
+      "vi": "Tôi đã nhờ người giúp đưa kệ về phòng. Giờ tôi không để thứ gì ngoài lối đi nữa.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "57ada062-d623-50c7-abb5-e33a074b3613",
+        "turn": 1
+      },
+      "source_vi": "Tôi đã nhờ người giúp mang kệ về phòng. Giờ lối đi không còn đồ của tôi.",
+      "vi_note": "Giữ hành động nhờ hỗ trợ đã xong và diễn đạt 何も置いていません ở phạm vi những gì người học để ở lối đi."
+    },
+    {
+      "ja": "今日の収集に申し込んだ椅子が、まだ建物の前にあります。受付番号四五六七です。",
+      "vi": "Ghế tôi đăng ký gom hôm nay vẫn ở trước tòa. Mã tiếp nhận là 4567.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "44a7e338-c9e2-5c81-91ad-570a3514d69f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "幅六十五センチの椅子として、改めて申し込むにはどうすればいいですか。",
+      "vi": "Để đăng ký lại ghế ngang 65 cm, tôi cần làm thế nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "051105d8-671e-59af-80db-20b28990a4e1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "受付番号四五六七の椅子で、三時までに折り返しをいただく予定でした。現在の確認結果を教えてください。",
+      "vi": "Về chiếc ghế mã tiếp nhận 4567, bên anh hẹn gọi lại chậm nhất lúc ba giờ. Xin cho tôi biết kết quả kiểm tra hiện giờ ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d25a0371-460f-54db-be9d-c6262b4a916d",
+        "turn": 1
+      },
+      "source_vi": "Về chiếc ghế mã 4567, bên anh hẹn gọi trước ba giờ. Xin cho tôi biết kết quả kiểm hiện giờ.",
+      "vi_note": "Giữ 受付番号 là mã tiếp nhận, 折り返し là gọi lại và までに là hạn chót."
+    },
+    {
+      "ja": "確認が遅れて申し訳ありません。車両は来ましたが、置き場所を確認できなかったとの記録です。",
+      "vi": "Xin lỗi vì kiểm tra chậm. Theo biên bản, xe đã tới nhưng bên thu gom không xác định được chỗ đặt đồ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d25a0371-460f-54db-be9d-c6262b4a916d",
+        "turn": 2
+      },
+      "source_vi": "Xin lỗi đã trễ. Biên bản ghi xe đã đến nhưng không thấy đồ ở vị trí được chỉ.",
+      "vi_note": "Giữ との記録 là thông tin theo biên bản; 確認できなかった nói không xác định được chỗ đặt, chưa xác nhận đồ vắng mặt."
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜なら (nếu là ngày đó)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てから (làm xong rồi mới làm tiếp)",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "bunpou_skill/source/N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜まま (giữ nguyên)",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜か (hỏi xem có hay không)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜たら (khi làm thì thấy ra)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか (nhờ làm giúp)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "bunpou_skill/source/N4/N4_ていただけませんか_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Kích thước của đồ gia dụng",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.city.suginami.tokyo.jp/s105/727.html",
+          "title": "粗大ごみの出し方・申し込み方法｜杉並区公式ホームページ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 粗大ごみとして収集するもの nêu đồ nội thất, đồ dùng gia đình có cạnh dài nhất vượt khoảng 30 cm và không quá 220 cm. Mục 申し込みまで hướng dẫn đo chiều cao, chiều ngang và chiều sâu trước khi đăng ký."
+        }
+      ]
+    },
+    {
+      "point": "Tủ lạnh ở Suginami",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.city.suginami.tokyo.jp/s104/738.html",
+          "title": "家電リサイクル品目の処分｜杉並区公式ホームページ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trang xếp tủ lạnh vào nhóm đồ điện gia dụng phải tái chế mà quận không gom cùng rác cồng kềnh. Mục 引き取りを依頼する場合 nêu nơi nhờ thu hồi là cửa hàng đã mua, cửa hàng mua đồ thay thế hoặc 家電リサイクル受付センター."
+        }
+      ]
+    },
+    {
+      "point": "Đăng ký và chỗ đặt ở Suginami",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.city.suginami.tokyo.jp/s105/727.html",
+          "title": "粗大ごみの出し方・申し込み方法｜杉並区公式ホームページ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 申し込みから収集まで yêu cầu đăng ký trước. Mục 出し方 quy định đưa đồ ra chậm nhất lúc 8 giờ sáng ngày gom. Nhà riêng dùng nơi giáp đường như trước cửa nhà hoặc lối vào khu đất. Chung cư dùng chỗ riêng cho rác cồng kềnh nếu có, nếu không thì đặt ở nơi dễ thấy như khoảng sân trước cửa chung tầng trệt. Khi trả bằng tem, ghi ngày gom và bốn số cuối của mã tiếp nhận lên tem và dán từng món. Khi thanh toán điện tử, giấy ghi hai thông tin đó là một cách ghi nhãn được hướng dẫn."
+        },
+        {
+          "url": "https://ecolife.e-tumo.jp/kankyo-suginami-tokyo-u/offer/offerList_initDisplay",
+          "title": "杉並区 粗大ごみ受付センター 手続き一覧",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Thông báo ngày 01-10-2025 xác nhận có thanh toán điện tử khi đăng ký qua cổng và hướng dẫn viết ngày gom cùng bốn số cuối của mã tiếp nhận lên giấy, dán chắc lên từng món khi mang ra."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình xưng mình dùng giọng nhân vật Việt ở Nhật.",
+    "Xử lý R01–R03. Thay PDF cũ bằng hai trang quận Suginami đã mở lại và đối chiếu, cùng cổng đăng ký cho thanh toán điện tử. Cập nhật thứ tự chọn chỗ đặt ở chung cư, bổ sung giới hạn 220 cm và làm rõ bản dịch 置いたままで ở cả hai lần xuất hiện.",
+    "Mã, lịch cụ thể, mức phí chưa xác nhận và quá trình đối chiếu ảnh chỉ thuộc từng hội thoại. Giữ tình trạng chờ kiểm ở cảnh 11, 21, 23, 24, 25."
+  ]
+}

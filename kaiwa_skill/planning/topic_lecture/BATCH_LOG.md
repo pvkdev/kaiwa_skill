@@ -306,13 +306,42 @@ Chuyển vòng 11 sang rolling-v1 với cùng run_id. Các nhóm cũ giữ mã, 
   - codex-viet-so-97 · Đọc kiểm. Tổng quan đủ bốn sự kiện và tách quy trình bưu kiện sâu. Năm mô tả khớp V11, gồm kệ lạnh, ai mời hâm, chỉ hâm cơm, nhân viên chỉ quầy và xác nhận đủ hàng. Lưu ý giới hạn FamilyMart và cách mã vạch, nội dung chính thức xác nhận mốc 30 phút và lựa chọn máy.
   - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
 - T-015 · codex-ra-101 · approved.
-  - codex-ra-101 đọc kiểm. drafted, xử lý R01–R04, 25/25 cảnh, 7 mẫu, 44 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai nguồn Oakhouse đã đối chiếu. Đọc tổng quan, lưu ý và các cảnh 1, 7, 13, 19, 25. Đọc thêm cảnh 5 đã đặt tiêu đề theo yêu cầu vào ngày mùng năm. Mô tả giữ việc quản lý chủ động báo mình sẽ hướng dẫn khu chung.
+  - Worker codex-viet-trung-92. Đọc kiểm của root Trung. Drafted, xử lý R01–R04, 25/25 cảnh, 7 mẫu, 44 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai nguồn Oakhouse đã đối chiếu. Đọc tổng quan, lưu ý và các cảnh 1, 7, 13, 19, 25. Đọc thêm cảnh 5 đã đặt tiêu đề theo yêu cầu vào ngày mùng năm. Mô tả giữ việc quản lý chủ động báo mình sẽ hướng dẫn khu chung.
   - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
 - T-020 · codex-viet-trung-98 · drafted.
-  - codex-viet-trung-98 đọc kiểm. drafted, 25/25 cảnh, 7 mẫu, 46 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý có căn cứ MLIT, Tokyu Community và Mitsui. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 19 giữ mức chưa chắc về tiếng thi công. Hai lưu ý giới hạn theo đơn vị và hạng mục, chờ lượt rà xác nhận nguồn.
+  - Worker codex-viet-trung-98. Đọc kiểm của root Trung. Drafted, 25/25 cảnh, 7 mẫu, 46 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý có căn cứ MLIT, Tokyu Community và Mitsui. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 19 giữ mức chưa chắc về tiếng thi công. Hai lưu ý giới hạn theo đơn vị và hạng mục, chờ lượt rà xác nhận nguồn.
 
 - Chốt 8 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
 - Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Trung: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 4/6
+- Thượng: 6 lượt rà gần nhất · 5 lệch · trung bình 0.8/bài · đạt 4/6
+- Kết luận: trong ngưỡng
+- Commit mốc lấp slot 1 `19bbec33`.
+
+## Mốc lấp slot 2 · 2026-11-29 18:54 +0900
+
+- H-014 · codex-ra-108 · approved.
+  - Worker codex-viet-thuong-99. Đọc kiểm của root thuong. Tổng quan tập trung đơn giá, điều kiện và giao nhận của một mặt hàng. Đã mở NTA No.6303, xác nhận 10% là mức tiêu chuẩn gồm thuế địa phương. Bảy mô tả giữ đúng trạng thái báo giá và số lượng/mức trước và sau thuế. Cảnh 22 theo lời V11, cảnh 24 tách cước và việc còn chờ kiểm khi nhận. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- H-015 · codex-ra-117 · approved.
+  - Worker codex-viet-thuong-93. Đọc kiểm của root thuong. Tổng quan đúng sáu sự kiện và giữ phạm vi sau cam kết. Không có lưu ý thực tế. Bảy mô tả giữ đúng vai khách/kỹ thuật, mốc chưa chốt và quyền chỉ xem. Cảnh 5 dựa lời Nhật V11 và cảnh 24 giữ việc chờ trưởng bộ phận xác nhận cuối. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-024 · codex-ra-121 · approved.
+  - Worker codex-viet-so-97. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện, giữ chính sách đổi trả tùy cửa hàng. Năm mô tả giữ lựa chọn loại thường, đề nghị chia thịt, nhãn sẽ được kiểm và phương án còn chờ phụ trách. Hai lưu ý có phạm vi nhãn thực phẩm chế biến đóng gói và bảo quản sau mở. Worker đã mở nguồn CAA mới khi PDF cũ trả 403.
+  - Worker codex-viet-so-118. Đọc kiểm của root so. Tổng quan giữ phạm vi mua một bữa ăn. Hai lưu ý nêu đúng nội dung nhãn và bảo quản, bổ sung hai cách viết của trứng theo nguồn CAA. Các mô tả tiếp tục khớp V11, cảnh 15 viết rõ ai nói sẽ đi xem và ai sẽ đợi.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-017 · codex-ra-119 · approved.
+  - Worker codex-viet-trung-110. Đọc kiểm của root Trung. drafted, 30/30 cảnh, 7 mẫu, 49 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý đối chiếu mẫu hợp đồng MLIT. Bản sửa sau rà đã cập nhật ba mốc までに và sắc thái hỏi ước tính, check 0 cảnh báo. Đọc tổng quan, hai lưu ý và các cảnh 1, 8, 15, 23, 30. Cảnh 15 giữ lịch mới và hạng mục, cảnh 30 giới hạn chi phí vào báo giá lần này. Lượt rà đối chiếu phạm vi của mẫu hợp đồng và ghi chú vai kỹ thuật viên ở cảnh 14. Đọc lại sau sửa, kiểm hạn chậm nhất ở các mốc đã nêu.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-018 · codex-ra-134 · approved.
+  - Worker codex-viet-trung-122. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 6 mẫu, 43 cặp, 0 câu Nhật mới và 0 cảnh báo. Ba lưu ý dùng nguồn chính thức Suginami thay URL PDF cũ trả 404. Bản sửa xử lý R01–R03, thay URL cũ bằng ba nguồn Suginami còn hoạt động, 0 cảnh báo. Đọc tổng quan, ba lưu ý và các cảnh 1, 7, 13, 19, 25. Giữ điều kiện chỉ dán tem khi trả phí bằng tem và nêu rõ phạm vi Suginami. Cảnh 25 giữ việc đối chiếu lại ảnh trước khi báo bước tiếp. Đọc lại sau sửa. Lưu ý đã phân điều kiện có điểm đặt riêng của chung cư, trường hợp nhà riêng và thanh toán bằng tem hoặc điện tử.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-019 · codex-ra-128 · approved.
+  - Worker codex-viet-trung-116. Đọc kiểm của root Trung. drafted, 30/30 cảnh, 7 mẫu, 48 cặp, 0 câu Nhật mới. Giữ 3 cảnh báo cho cụm chỉ chìa khóa nhà mới. Hai lưu ý dùng điều khoản chuẩn MLIT. Bản sửa xử lý R01–R03, còn 3 cảnh báo cùng từ chỉ vật thật. Đọc tổng quan, hai lưu ý và các cảnh 1, 8, 15, 23, 30. Các cảnh giữ khung tạm và việc chờ xác nhận, cùng điều kiện phát sinh khi tháo cánh kệ. Đọc lại sau sửa. Kiểm thêm thứ tự nhận chìa khóa rồi đón xe và mốc chậm nhất lúc sáu giờ.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 5 lệch · trung bình 0.8/bài · đạt 4/6
 - Kết luận: trong ngưỡng
