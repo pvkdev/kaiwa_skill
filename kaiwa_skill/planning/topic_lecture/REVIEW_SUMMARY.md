@@ -69,6 +69,8 @@
 | S-064 | đạt | 0 | 0 | 0 |  |
 | S-065 | đạt | 0 | 1 | 0 |  |
 | S-066 | đạt | 0 | 1 | 0 |  |
+| S-067 | đạt | 0 | 0 | 0 |  |
+| S-068 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -132,7 +134,9 @@
 | T-061 | đạt | 0 | 0 | 0 |  |
 | T-062 | đạt | 0 | 1 | 0 |  |
 | T-063 | đạt | 0 | 1 | 0 |  |
+| T-064 | đạt | 0 | 1 | 0 |  |
 | T-065 | đạt | 0 | 0 | 0 |  |
+| T-066 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -183,6 +187,8 @@
 | H-048 | đạt | 0 | 2 | 0 |  |
 | H-049 | đạt | 0 | 1 | 0 |  |
 | H-050 | đạt | 0 | 2 | 0 |  |
+| H-051 | đạt | 0 | 1 | 0 |  |
+| H-052 | đạt | 0 | 2 | 0 |  |
 
 ## S-001
 
@@ -599,6 +605,18 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 - **Nên xem · Mẫu ngữ pháp (dòng 26):** 一番好きだった nêu ý ‘đã thích nhất’. Ý hỏi cảnh nào đến từ どの場面が ở đầu câu. Chỉ nêu mẩu cuối có thể khiến người học chưa thấy cách hỏi mở về cảnh yêu thích. Gợi ý: Nêu đủ どの場面が一番好きだった？ như cảnh 12 khi nhắc cách hỏi bạn thích đoạn nào nhất.
 
+## S-067
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-068
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 218):** Cảnh 9 dùng một giờ chiều để báo lúc mình rảnh và vẫn chờ người phụ trách báo lại. V11 đặt cảnh 10 và 12 sau khi người phụ trách đã nhờ tới ca chiều. Cảnh 11 là ghé trước ca sáng chỉ để bàn giao. Mô tả rút gọn có thể khiến nhiều nhánh đọc như một lần tới theo giờ tự đề xuất. Gợi ý: Có thể nhắc người phụ trách đã nhắn gọi bạn tới ca chiều ở cảnh 10 và 12. Ở cảnh 11, nêu bạn chỉ ghé trước ca sáng để giao bản đồ.
+
 ## T-001
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1012,11 +1030,24 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - **Nên xem · Tình huống (dòng 347):** Cách diễn đạt phù hợp với 条件の合う, nhưng bản Việt V11 nói hai tin có vẻ phù hợp và lượt kế tiếp vẫn cần kiểm giờ làm, đường đi. Bản dịch hiện tại dễ được hiểu là đã kiểm xong hai điều kiện này. Gợi ý: Cân nhắc giữ từ có vẻ khi giới thiệu hai tin ở bản dịch và câu mô tả ngay trước đó.
 
+## T-064
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 145):** Câu minh họa 形だそうです giữ đúng nội dung bàn giao, nhưng bản dịch làm mờ dấu hiệu Sato đang thuật lại thông tin nhận được, đúng điểm mẫu này đang giảng. Gợi ý: Giữ rõ nguồn lời trong bản dịch, chẳng hạn ‘Theo thông tin bên tuyển cho biết, sau đó khách sẽ được chuyển sang bộ phận hỗ trợ khác.’
+
 ## T-065
 
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## T-066
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 297):** Trạng ngữ ‘Sau một buổi gặp nữa’ dễ được hiểu là áp dụng cho cả việc nghe thông tin. Trong V11, Mai nghe thông tin ngay trong buổi gặp và sau đó mới gọi Kato. Gợi ý: Tách mốc nghe trong buổi gặp và mốc gọi Kato sau đó.
+- **Ghi chú · Bám chủ đề (dòng 1):** Check báo H1 khác chữ ‘chặng nghỉ nghề’ trong V10. H1 dùng ‘khoảng nghỉ nghề’ cùng nghĩa để phù hợp quy tắc về từ dùng trong nội dung người học đọc. Tên V10 nguyên văn có trong metadata và lý do đổi đã được ghi trong hồ sơ nguồn. Gợi ý: Giữ cách gọi hiện tại trong H1.
 
 ## H-001
 
@@ -1346,3 +1377,16 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tình huống (dòng 215):** 引き受ける余裕があるか nhấn việc Aki có thời gian và khả năng thu xếp hay không. Có muốn nhận thiên về mong muốn. Phần mô tả tình huống nêu đúng việc hỏi Aki có thời gian, rồi đợi bạn ấy đồng ý. Gợi ý: Dịch tớ hỏi xem bạn ấy có thu xếp nhận được không nhé? và giữ cùng cách dịch ở lượt lặp trong mục ngữ pháp.
 - **Nên xem · Mẫu ngữ pháp (dòng 247):** Câu Nhật hỏi Haru đã có thể quyết ngay việc có nhận ghi chú hay không. Bản Việt hỏi thẳng điều Haru muốn, làm mờ 今決められる, chi tiết giải thích vì sao Haru trả lời hôm nay chưa quyết. Gợi ý: Dùng Giờ cậu quyết được là có nhận ghi chú nội dung của tớ hay không chưa? rồi giữ cùng cách dịch ở lượt lặp trong mục ngữ pháp.
+
+## H-051
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 135):** Câu Việt vẫn minh họa lời nhờ hỏi. Tuy nhiên, 十二時までが難しいことを伝えて còn nhờ Haru chuyển cho người ca sau biết Mai khó trực đến 12 giờ. Bản dịch tách điểm đó thành thông tin Mai chỉ nói với Haru. Gợi ý: Có thể viết ‘Vậy cậu nói giúp là tớ khó trực đến 12 giờ, rồi hỏi xem có thể bàn giao lúc 11 giờ 30 không nhé?’ Nếu sửa, dùng cùng bản dịch ở tình huống 3.
+
+## H-052
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 31):** Câu trước đã xác định Mai là bạn của Yuna, nhưng bản dịch câu chứa 友人として không nói rõ Mai gửi lời chúc với tư cách đó. Đây là điểm đang được minh họa. Dòng 271 lặp bản dịch này. Gợi ý: Có thể viết ‘Với tư cách bạn của Yuna, tôi xin gửi vài lời chúc mừng hai bạn’ ở cả hai chỗ.
+- **Nên xem · Mẫu ngữ pháp (dòng 131):** Các bản dịch 一つだけ và 一文だけ ở dòng 131, 135 và bản lặp 175, 265 có số lượng nhưng làm nhẹ ý chủ động giới hạn phần nói. Đây là chức năng đang dạy trong mục だけ, khi người điều phối rút thời lượng. Gợi ý: Có thể dùng ‘tôi sẽ chỉ kể một kỷ niệm’ và ‘tôi sẽ chỉ nói một câu’ ở các bản dịch tương ứng.

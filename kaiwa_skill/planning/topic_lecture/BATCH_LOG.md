@@ -968,3 +968,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 21 `c1161de7`.
+
+## Mốc lấp slot 22 · 2026-11-29 21:38 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-051 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh. Bài theo bốn sắc thái, tách ca tạm và đã chốt, phân biệt giờ bắt đầu với điều kiện nhận ca, hẹn lại và chốt sau thông tin. Không có lưu ý thực tế vì bối cảnh giả định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-052 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan và bảy mô tả. Phân biệt vai người bạn với đại diện gia đình, hai phút dự kiến/tối đa và một phút điều chỉnh, hạn 18 giờ, dấu mốc 30 giây. Phần dâng hoa chỉ theo hướng dẫn trong tình huống, không có lưu ý tập tục chung.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-067 · codex-ra-103 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11: xem thử, hỏi lượt, xin về sớm, báo người thay và đề xuất sau buổi. Đã mở nguồn Kuki và hai trung tâm thể thao cho phí, cách hỏi và dụng cụ, quy định gắn từng nơi. Nhờ rà thứ tự bóng nảy ở cảnh 10 và tên nguồn đúng phạm vi.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-068 · codex-ra-106 · approved.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11, giữ giới hạn vai thành viên mới. Phân biệt người mới có thể tham gia với còn chỗ, chọn thứ tự khi thiếu thời gian, xác nhận giờ giữ nguyên khi đổi phòng, và mốc báo lại khác xác nhận đi. Lưu ý thực tế không tách riêng vì quy trình thuộc hội chợ giả định, bản Việt cảnh 12 làm rõ sắc thái xác nhận phù hợp lượt.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-064 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 4 cụm, 20 cảnh, 12 mối nối, 8 mẫu, 41 cặp, 30 lượt riêng V11, 0 câu mới/cảnh báo. Một lưu ý nguồn chính thức Cục Lao động Kumamoto. Đọc tổng quan, lưu ý và các cảnh 1, 6, 11, 15, 20. Tách thành tích riêng/trung bình nhóm, giữ giờ đề xuất, bảo mật và phần dữ liệu đồng ý gửi đúng công ty, 17 giờ thứ Sáu là báo tiến độ.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-066 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 4 cụm, 19 cảnh, 14 nhánh, 9 mẫu, 56 cặp, 36 lượt V11, 0 câu mới. 1 cảnh báo chính xác do H1 diễn đạt 'khoảng nghỉ nghề' thay chữ 'chặng' bị checker cấm trong nội dung học viên, tên V10 giữ ở metadata. Một nguồn MHLW, 2 vi_note. Đọc tổng quan, lưu ý và các cảnh 1, 5, 10, 15, 19. Phân kỹ năng chuyển đổi, phần mới tập, quyền giữ chi tiết riêng và tiêu chí chưa xác nhận. H1 giữ nghĩa tên V10.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
