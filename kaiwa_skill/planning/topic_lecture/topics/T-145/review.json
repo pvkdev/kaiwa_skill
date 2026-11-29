@@ -1,0 +1,36 @@
+{
+  "code": "T-145",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "codex-ra-140 / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "9e5ef180c7372901c5226c077c51d7b12c76ef098400442c6c83b7a710f0e2c1",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mục tiêu, ba trọng tâm, bốn sự kiện và coverage_note V10. Tổng quan đi đúng tuần của Morita, chuyển đúng giữa đồng nghiệp, khách và cửa hàng, tập trung nhắc lời hứa, xử lý hiểu nhầm và cập nhật lịch.",
+    "q2": "Đã đối chiếu chín mẫu với ví dụ Nhật và vai nói V11. Ba cảnh báo dò mẫu là biến thể hợp lệ. Đã kiểm hai cách dùng そう, sắc thái てから／次第 và bản Việt 15時半までに đã ghi chậm nhất 15 giờ 30.",
+    "q3": "Không có mục lưu ý thực tế hoặc nguồn cần mở. Lịch làm việc, điều kiện bàn giao, giờ nhà in và quy trình nhận máy được nêu trong các cuộc thoại giả định.",
+    "q4": "Đã so đủ 16 tình huống và tám mối nối với toàn bộ V11. Kiểm 10 giờ 30 ở nội bộ, Ishii gọi kho 14 giờ có điều kiện rồi báo chậm nhất 14 giờ 30, Morita gọi Naruse chậm nhất 15 giờ thứ Năm, hạn bàn giao 15 giờ 30 và 15 giờ 45 có điều kiện. Lịch máy cũ 16 giờ 30 đã hủy và chốt 11 giờ thứ Bảy. Lịch gửi file 10 giờ thứ Hai mới dự kiến, chốt 11 giờ với Sano và Morita kiểm nhận lúc 11 giờ 30 nếu chưa có báo.",
+    "q5": "Tổng kết và lời Nhật lặp lại khớp các mục đã giảng. Các mốc thông báo, quyết định, bàn giao, nhận máy và giao file giữ đúng người chịu trách nhiệm. Đối chiếu trace chỉ đọc khớp sidecar với 31 câu trích V11."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 91,
+      "excerpt": "Khi có thông tin, tôi sẽ liên hệ với anh.",
+      "issue_vi": "Câu Việt đúng thứ tự, nhưng sắc thái làm ngay trong 分かり次第 bị mờ ở chính mục phân biệt 次第 với てから.",
+      "suggest_vi": "Dịch là “Ngay khi có thông tin, tôi sẽ liên hệ với anh.”"
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 229,
+      "excerpt": "rồi báo kết quả cuộc gọi cho Ishii trước khi về",
+      "issue_vi": "Mô tả có bước báo nội dung cho Ishii, nhưng chưa nhắc Kato dặn Morita báo riêng cho anh khi hoàn tất bàn giao ở lượt 4. Hai người nhận thông tin khác nhau trong cảnh tập bàn giao.",
+      "suggest_vi": "Thêm rằng Kato dặn Morita báo cho anh một tiếng khi bàn giao xong."
+    }
+  ]
+}

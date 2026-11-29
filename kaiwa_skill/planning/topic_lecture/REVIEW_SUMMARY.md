@@ -223,6 +223,11 @@
 | T-137 | đạt | 0 | 1 | 0 |  |
 | T-138 | đạt | 0 | 3 | 0 |  |
 | T-139 | đạt | 0 | 2 | 0 |  |
+| T-140 | đạt | 0 | 1 | 0 |  |
+| T-147 | đạt | 0 | 1 | 0 |  |
+| T-148 | đạt | 0 | 2 | 0 |  |
+| T-143 | đạt | 0 | 2 | 0 |  |
+| T-145 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1688,6 +1693,39 @@ Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 143):** Bản dịch của ví dụ dùng cho というより chỉ giữ ý tưởng nhớ bà. Vế 決まった作法 là cách hiểu được đặt cạnh ý này, nên người học khó thấy mẫu vừa giảng vận hành ra sao. Gợi ý: Có thể dịch “Đúng rồi. Với nhà tôi, đây là dịp để nhớ tới bà hơn là một nghi thức có sẵn.” Dùng cùng bản dịch ở phần mô tả cảnh 15.
 - **Nên xem · Mẫu ngữ pháp (dòng 147):** Công thức đang viết ở mức chung. Người học áp dụng trực tiếp vào tính từ thông dụng いい sẽ không có đúng dạng よさそう. Gợi ý: Có thể ghi “Với tính từ đuôi い, thường bỏ い rồi thêm そう, riêng いい thành よさそう.”
+
+## T-140
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 97):** «Chưa cần đến» dễ gợi người nghe có thể sẽ được nhờ đến sau. Ở cảnh 8, câu chỉ bỏ việc sang chỗ chị và nhờ báo sau khi tới điểm an toàn. Bản dịch «không cần sang chỗ chị» đã thể hiện đúng. Gợi ý: Dùng «không cần đến» trong câu giải thích để thống nhất với ví dụ và vi_note.
+
+## T-147
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 115):** Bản Việt dễ đọc thành nơi đến có nhân viên. 「駅員さんと一緒に行ける所」 đặt điều kiện rằng nhân viên ga có thể đi cùng hành khách trên đường chuyển chỗ. Mô tả cảnh 7 đã thể hiện đúng. Gợi ý: Có thể ghi “Nếu cần đổi chỗ, nhờ anh chọn một nơi mà nhân viên ga có thể đi cùng tôi tới.”
+
+## T-148
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 127):** “Bỏ qua” dễ gợi ý đây là lựa chọn chủ động. Câu mẫu 携帯を持たずに chỉ kể người mẹ rời nhà mà không mang điện thoại, không hàm ý chị cân nhắc rồi chọn để máy lại. Gợi ý: Diễn giải 〜ずに là làm việc ở vế sau mà không làm việc ở vế trước.
+- **Nên xem · Tình huống (dòng 333):** Tóm tắt đúng kênh báo nghỉ, nhưng cảnh này tập cách báo kín. V11 lượt 2 nêu quầy vẫn chuyển thông tin cho người theo dõi chuyên cần và giáo viên chủ nhiệm trong phạm vi cần thiết. Thiếu chi tiết này có thể khiến người học hiểu lời báo chỉ dừng ở quầy. Gợi ý: Nêu ngắn phạm vi chuyển thông tin trong lần báo nghỉ này như lời giáo viên ở V11 lượt 2.
+
+## T-143
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 27):** 「勉強できそうです」 nói Mori ước mình thu xếp học được. Bản dịch dễ nghe thành khả năng đã chắc hoặc thói quen đang duy trì. Mô tả cảnh 1 đã giữ sắc thái “thấy có thể”. Gợi ý: Có thể ghi “Hiện em thấy ngày thường có thể thu xếp học đều 30 phút mỗi ngày” tại dòng 27 và dòng 143.
+- **Nên xem · Tình huống (dòng 227):** Câu xác định đúng người phụ trách, nhưng phần cuối V11 dặn Mori chủ động hỏi người đó xem đăng ký đã hoàn tất hay chưa. Nêu rõ người hỏi giúp người học phân biệt ghi nhận nguyện vọng với bước xác nhận đăng ký. Gợi ý: Có thể ghi “Bạn cũng cần hỏi Tanaka xem việc đăng ký đã hoàn tất chưa.”
+
+## T-145
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 91):** Câu Việt đúng thứ tự, nhưng sắc thái làm ngay trong 分かり次第 bị mờ ở chính mục phân biệt 次第 với てから. Gợi ý: Dịch là “Ngay khi có thông tin, tôi sẽ liên hệ với anh.”
+- **Nên xem · Tình huống (dòng 229):** Mô tả có bước báo nội dung cho Ishii, nhưng chưa nhắc Kato dặn Morita báo riêng cho anh khi hoàn tất bàn giao ở lượt 4. Hai người nhận thông tin khác nhau trong cảnh tập bàn giao. Gợi ý: Thêm rằng Kato dặn Morita báo cho anh một tiếng khi bàn giao xong.
 
 ## H-001
 

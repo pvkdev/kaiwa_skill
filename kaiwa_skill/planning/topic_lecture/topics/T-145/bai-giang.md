@@ -196,7 +196,7 @@ Có 16 tình huống trong tuần của Morita. Mỗi cảnh nối tiếp ghi r�
 
 ###### → Phần nội dung đã sửa xong ạ. File PDF gửi sáng nay là bản trước khi nhà in kiểm màu bìa. Ngày có thể đưa đi in cũng chưa chốt ạ.
 
-**6. Đính chính cách dùng bản PDF buổi sáng.** Nối tiếp tình huống 5, vẫn trong cuộc gọi chiều thứ Tư. Naruse định chuyển PDF cho bộ phận bán hàng với nhãn bản cuối. Bạn giải thích file chỉ dùng để xem nội dung và nhờ anh ấy đừng dùng để in. Anh ấy sẽ ghi lại đúng mục đích, còn bạn hẹn gửi riêng bản cuối sau khi kiểm xong bìa.
+**6. Đính chính cách dùng bản PDF buổi sáng.** Nối tiếp tình huống 5. Vẫn trong cuộc gọi chiều thứ Tư, Naruse định chuyển PDF cho bộ phận bán hàng với nhãn bản cuối. Bạn giải thích file chỉ dùng để xem nội dung và nhờ anh ấy đừng dùng để in. Anh ấy sẽ ghi lại đúng mục đích, còn bạn hẹn gửi riêng bản cuối sau khi kiểm xong bìa.
 
 ##### すみません、まだ最終版ではありません。表紙の色を確認する前の見本です。本文だけ見ていただくためなら構いませんが、印刷用には使わないでください。
 

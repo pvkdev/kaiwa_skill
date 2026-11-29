@@ -1497,3 +1497,29 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
 - Commit mốc lấp slot 38 `3b476560`.
+
+## Mốc lấp slot 39 · 2026-11-29 23:44 +0900
+
+Commit ngoài lượt điều phối `a588d2f9` có cả nội dung ngoài phạm vi và bản lưu trung gian của tám chủ đề còn lại. Giữ nguyên lịch sử Git. T-140 và T-147 đã được rà đạt trong commit đó, đã đối chiếu với bàn giao và được đưa vào preview/tổng hợp ở mốc này. Preview mốc chỉ nhận nội dung đã bàn giao.
+
+- T-140 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Tổng quan, ba lưu ý và năm cảnh khớp V10/V11: chỗ tập trung diễn tập khác nơi mở hiện hành, người nhà ở khu khác, xin hỗ trợ đi cùng, mốc cập nhật khác giờ được về. Poster xác nhận chỉ dẫn theo khu nguy hiểm. Nhờ rà đủ ba nguồn và lời dịch 来なくていい.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-143 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-150. Đọc kiểm của root thuong. Đã đọc tổng quan, lưu ý và bảy cảnh. Bản ghi chỉ ôn, 18h mới là giờ khả dĩ, cảnh 14 còn xác minh, cảnh 15 mới ghi nhận chọn khóa, bước đăng ký chờ Tanaka. Kiểm hai trang gốc JASSO về hướng học và điều kiện từng trường.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-145 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. 16/16 cảnh, 4 cụm, 8 mối nối, 9 mẫu, 44 cặp, 31 lượt V11 riêng, 0 câu Nhật mới, 1 vi_note về mốc までに 15:30. Không có lưu ý thực tế cần nguồn ngoài vì các lịch giả định. Check 0 cảnh báo. Rà độc lập đạt 0 lệch, 2 nên xem về 次第 và việc báo Kato sau bàn giao. Root đọc tổng quan và cảnh 1/5/9/12/16. Kiểm phân thứ tự trong tuần, việc còn chờ kho/nhà in, mốc hỏi/nhận máy, thay giờ trong đúng nhánh và lời cảm ơn bàn giao. Rà 16 cảnh, 8 nối, 31 câu V11, phân các giờ cửa hàng/nhà in và việc còn điều kiện, check & validate 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-147 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. 20/20 cảnh độc lập, 9 mẫu, 42 cặp, 29 lượt V11 khác nhau, 0 câu Nhật mới, 1 vi_note. Ba lưu ý dựa trên sáu nguồn NPA/Cảnh sát Tokyo/Tokyo Metro 2026. Check 0 cảnh báo. Root đọc tổng quan, 3 lưu ý và cảnh 1/6/11/15/20. Đúng điểm nhìn cần hỗ trợ và người chứng kiến, phân quan sát với suy đoán và 110 khẩn cấp với #9110 tư vấn; đầu mối đường sắt giới hạn Tokyo.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-148 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. 20/20 cảnh độc lập, 5 cụm, 8 mẫu, 65 cặp, 41 câu V11 riêng, 0 câu Nhật mới, 4 vi_note. Ba lưu ý dùng 6 nguồn chính thức về 110, #8008, chat DV bằng tiếng Việt và bảo vệ tạm thời có thể cùng con. Check 0 lỗi/0 cảnh báo. Rà độc lập đạt 0 lệch, 2 nên xem về sắc thái 〜ずに và phạm vi chuyển thông tin nghỉ ở cảnh 16. Root đọc tổng quan, 3 lưu ý và cảnh 1/6/11/15/20. Phân rõ con còn ở nhà/ở cùng mẹ, giờ/quy ước liên hệ từng nhánh, 110 khẩn cấp, giờ trung tâm nối #8008 và tiếng Việt chỉ nêu qua chat DV相談プラス. Worker rà đối chiếu 20 cảnh, 5 nhóm, 6 nguồn, 41 câu V11, check và validate 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 5 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 3 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 4 lệch · trung bình 0.7/bài · đạt 3/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
