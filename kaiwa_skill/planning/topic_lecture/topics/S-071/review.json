@@ -1,0 +1,36 @@
+{
+  "code": "S-071",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "190f3d7b93aefa3fb1281d43de4465dd3ff38e64b1470b2c17c9a72cc340f4fa",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, bốn sự kiện và phạm vi V10. Bài tập kể chuyện ngắn theo mốc, nghe để hỏi thêm và nối sang dự định.",
+    "q2": "Đã đối chiếu cấu trúc, cách dùng và ví dụ của chín mục với V11. Ví dụ đúng cấu trúc dẫn và ở mức phù hợp. Ghi một góp ý để người học nhận ra các câu まず và そのあと lấy từ những câu chuyện khác nhau.",
+    "q3": "Đã so nội dung và hồ sơ nguồn. Chi tiết về con vịt, chuyến đi, giờ nghỉ và lớp làm bánh chỉ dựng bối cảnh cho hội thoại. Bài không nêu dữ kiện ngoài đời cần lưu ý riêng.",
+    "q4": "Đã so đủ 20 tên, bốn mối nối, mô tả và câu neo với V10 và V11. Đã kiểm mốc sáng qua, thứ tự ra ga rồi quay về, lời hẹn và lúc kể tiếp vào giờ nghỉ trưa, em gái gọi còn người để quên đi lấy túi, và thầy giữ túi. Cảnh 19 chốt chiều thứ Bảy, cảnh 20 mới rủ và định tìm buổi học.",
+    "q5": "Đã so tổng kết, câu lặp, vai người kể và người nghe, các mốc và mức chắc chắn với phần giảng. Dự định đi bộ và lời rủ làm bánh giữ đúng mức chưa chốt."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 62,
+      "excerpt": "そのあと、家でカレーを作った。",
+      "issue_vi": "Câu đúng mẫu và thuộc cảnh 2. Nó đứng ngay sau câu bắt đầu bằng まず của cảnh 5 trong mục dạy kể theo thứ tự, nên có thể bị đọc như bước tiếp theo của chuyện đi ga quên ví.",
+      "suggest_vi": "Có thể thêm lời dẫn ngắn xác định hai câu thuộc hai chuyện khác nhau, hoặc đặt câu mua rau ở cảnh 2 ngay trước câu そのあと."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 240,
+      "excerpt": "Cậu phát hiện ra lúc mấy giờ?",
+      "issue_vi": "Bản dịch giữ câu hỏi về mốc giờ như V11, nhưng chưa thể hiện ごろ. Mô tả cảnh đã nêu đúng đây là hỏi khoảng mấy giờ.",
+      "suggest_vi": "Có thể dịch là Cậu phát hiện ra khoảng mấy giờ? để khớp mức chính xác của mốc trong lời hỏi."
+    }
+  ]
+}

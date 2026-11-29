@@ -1031,3 +1031,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 23 `8e049a09`.
+
+## Mốc lấp slot 24 · 2026-11-29 21:50 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-054 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh, đúng phạm vi sửa hiểu lầm, chia sẻ và phối hợp cư dân. Đã đọc đúng câu dòng 125/127, giữ nguyên sắc thái phủ định, không có lưu ý thực tế riêng vì tòa nhà giả định.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc lại tổng quan và tám cảnh, phân biệt S016 nghe Tanaka với S018 qua người thứ ba, S019 chưa chốt trung gian và S020 Linh hỏi Tanaka. Câu dòng 127 đã xác minh là phủ định đúng. Không có lưu ý thực tế.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-055 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh, đúng vai đại diện, quyền cuộc họp, việc người vắng, điều kiện an toàn và nguồn gốc phản hồi. Đối chiếu PPC Q4-13 và PDF trang 14/17, đúng mục đích sử dụng và đánh giá từng thông tin khi chia sẻ từ trường.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- H-056 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh. Giữ khác nhau giữa địa điểm dự kiến và thực tế, mốc trưng bày 2022, điều nhận ra sau sự việc, vai người không nêu tên và cách mời đối phương kể. Không có lưu ý thực tế riêng.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- S-071 · codex-ra-106 · approved.
+  - Worker codex-viet-so-91. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về mở chuyện, kể lại thứ tự, kể tiếp sau giờ hẹn, đáp cái kết và rủ thử chuyện liên quan. Giữ rõ đã về được ở lời nghe và lần tới còn hỏi lịch ở cảnh 20. Không cần lưu ý thực tế riêng vì lời kể, địa điểm và mốc chỉ thuộc tình huống.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-072 · codex-ra-100 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về gặp lại, thấy nhẹ lòng, chốt chỗ ngồi, đổi điểm hẹn nhưng giữ giờ, và chia sẻ cảm nhận sau buổi. Cảnh 15 giữ mưa là dự báo, cảnh 20 độc lập. Không cần lưu ý riêng vì các chi tiết thuộc hội thoại giả định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-071 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 4 nhánh, 9 mẫu, 34 cặp, 24 lượt V11, 0 câu mới/cảnh báo. Ba vi_note, không có lưu ý thực tế riêng. Đọc tổng quan, mục lưu ý trống và cảnh 1, 4, 7, 9, 12. Giữ ghi nhận cụ thể, phân nhánh dừng/tập lại, đọc từng cụm ba số, 12 đơn chưa xuất và mốc 16 giờ góp ý.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

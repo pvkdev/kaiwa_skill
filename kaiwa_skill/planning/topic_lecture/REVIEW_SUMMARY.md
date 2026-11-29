@@ -73,6 +73,8 @@
 | S-068 | đạt | 0 | 1 | 0 |  |
 | S-069 | đạt | 0 | 1 | 0 |  |
 | S-070 | đạt | 0 | 0 | 0 |  |
+| S-071 | đạt | 0 | 2 | 0 |  |
+| S-072 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -143,6 +145,7 @@
 | T-068 | đạt | 0 | 0 | 1 |  |
 | T-069 | đạt | 0 | 0 | 0 |  |
 | T-070 | đạt | 0 | 1 | 0 |  |
+| T-071 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -196,6 +199,9 @@
 | H-051 | đạt | 0 | 1 | 0 |  |
 | H-052 | đạt | 0 | 2 | 0 |  |
 | H-053 | đạt | 0 | 3 | 0 |  |
+| H-054 | đạt | 0 | 1 | 0 |  |
+| H-055 | đạt | 0 | 2 | 0 |  |
+| H-056 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
 
@@ -635,6 +641,19 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - Không có phát hiện.
+
+## S-071
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 62):** Câu đúng mẫu và thuộc cảnh 2. Nó đứng ngay sau câu bắt đầu bằng まず của cảnh 5 trong mục dạy kể theo thứ tự, nên có thể bị đọc như bước tiếp theo của chuyện đi ga quên ví. Gợi ý: Có thể thêm lời dẫn ngắn xác định hai câu thuộc hai chuyện khác nhau, hoặc đặt câu mua rau ở cảnh 2 ngay trước câu そのあと.
+- **Nên xem · Tình huống (dòng 240):** Bản dịch giữ câu hỏi về mốc giờ như V11, nhưng chưa thể hiện ごろ. Mô tả cảnh đã nêu đúng đây là hỏi khoảng mấy giờ. Gợi ý: Có thể dịch là Cậu phát hiện ra khoảng mấy giờ? để khớp mức chính xác của mốc trong lời hỏi.
+
+## S-072
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 90):** Bản dịch giữ nội dung hỏi về khả năng đi nhưng làm mờ nét nhận định chưa chắc của 行けそう. Ví dụ kế tiếp về 落ち着けそう cũng có thể đọc như hỏi cảm giác đã có ở hiện tại. Đây là điểm chính đang được giảng. Gợi ý: Có thể thêm ‘liệu’ ở câu đi hiệu sách và diễn đạt câu sau theo ý dự đoán có ngồi thoải mái được không. Nếu chỉnh câu lặp ở tình huống 3, dùng cùng bản dịch và ghi lý do trong sources.json.
 
 ## T-001
 
@@ -1092,6 +1111,12 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 47):** Câu Việt truyền được việc cần nhờ nhưng dễ nghe như yêu cầu trực tiếp. Mục này đang đối chiếu câu hỏi てもらえる với てくれると助かる, trong đó Kimura nói đặt tám bộ lên bàn sẽ giúp mình. Gợi ý: Có thể dịch “Ừ, cậu đặt tám bộ lên bàn là giúp được tớ rồi. Một bộ dự phòng thì tớ tự mang.”
 
+## T-071
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 83):** Một lần là số lượt đã thỏa thuận trong cảnh tập, còn bản thân 〜てみる chỉ nêu việc làm thử để xem kết quả. Câu định nghĩa hiện tại có thể làm người học tưởng mẫu ngữ pháp quy định số lần. Gợi ý: Đổi phần nghĩa thành thử làm để xem kết quả hoặc xem cách đó có phù hợp không, rồi nêu một lượt là chi tiết riêng của cảnh luyện.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1441,3 +1466,24 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Tình huống (dòng 393):** お名前を挙げてよいか hỏi liệu MC có được nêu tên Aki hay không. Bản dịch có thể khiến người đọc hiểu Aki là người sẽ nêu tên. Phần mô tả ngay trên giữ đúng ý xin phép. Gợi ý: Dịch “Anh đã xác nhận với chị ấy xem tôi có được nêu tên chị ấy không ạ?”.
 - **Nên xem · Tình huống (dòng 415):** 会場と進行を支えてくれた ghi nhận Haru hỗ trợ địa điểm và chương trình. Chữ “điều phối” đứng riêng có thể làm mờ vai giữ nhịp của Mai mà Haru cảm ơn ở lượt sau. Gợi ý: Viết “cảm ơn Haru đã lo địa điểm và hỗ trợ chương trình” để giữ rõ phần việc của hai người.
 - **Nên xem · Tình huống (dòng 425):** 入口のそば xác định chỗ hẹn cụ thể là gần cửa vào. “Ở đây” phụ thuộc người đọc biết hai người đang đứng đâu. Phần mô tả đã có địa điểm đúng. Gợi ý: Dịch “Trong lúc kiểm, chị đợi một chút ở gần cửa vào giúp tôi nhé?”.
+
+## H-054
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 119):** Cách nối danh từ bằng な dùng được trong văn nói. Cách diễn đạt hiện tại dễ khiến người học nghĩ đây là cách duy nhất và danh từ luôn nối giống tính từ đuôi な. Bài N3 về わけではない trong kho bunpou cũng nêu N＋の. Gợi ý: Có thể tách hai loại từ trong phần cấu trúc và ghi danh từ có thể nối bằng な trong lời nói. Giữ câu phủ định minh họa ở dòng 127.
+
+## H-055
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 171):** FAQ xác nhận hướng dẫn đối với danh sách chứa thông tin cá nhân. PDF trang 13–14 đặt những yêu cầu này trong phần dành cho PTA thuộc diện 個人情報取扱事業者. Câu hiện tại có thể được đọc rộng ra mọi loại danh sách. Gợi ý: Có thể ghi rõ ‘danh sách chứa thông tin cá nhân’ và nói quy tắc này áp dụng khi PTA thuộc diện xử lý thông tin cá nhân theo hướng dẫn PPC. Giữ việc hỏi đầu mối trường về các mục cần thiết.
+- **Nên xem · Tình huống (dòng 351):** V11 tình huống 28 lượt 4 là lời cô Fujita nhờ Linh chuyển thắc mắc tới đầu mối trường. ‘Có thể chuyển’ làm nhẹ lời nhờ thành một lựa chọn. Gợi ý: Có thể viết ‘Cô nhờ bạn chuyển các thắc mắc tới cả đầu mối của trường.’
+
+## H-056
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 67):** Câu Việt nhấn hành động chuyển thùng, trong khi ví dụ ở đây minh họa trạng thái thùng đã tới nơi khi Linh biết chuyện qua 届いていた. Gợi ý: Nêu rõ thùng đã tới thư viện, nơi dự kiến trưng bày ban đầu, để nối trực tiếp với giải thích ngay trên ví dụ.
+- **Nên xem · Mẫu ngữ pháp (dòng 115):** Cụm cứ tưởng có thể khiến người học nghĩ ký ức ấy đã được chứng minh sai. Ở S013, người nói chỉ thuật lại cảm giác lúc trước và giờ vẫn chưa rõ ai đề xuất. Gợi ý: Cân nhắc diễn đạt Lúc trước tớ có cảm giác là mình đã nói. Nhưng giờ không chắc nữa và đồng bộ bản dịch lặp ở S013.
+- **Nên xem · Tình huống (dòng 293):** Nơi gửi có thể được hiểu là nơi xuất phát của thùng. 宛先 trong S019 chỉ đích nhận, là địa chỉ Linh quên kiểm. Gợi ý: Dùng địa chỉ giao hàng hoặc địa chỉ nhận như trong phần tóm tắt tình huống để giữ cùng một nghĩa.
