@@ -1,0 +1,27 @@
+{
+  "code": "S-061",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "1d55ddee7414401c6a4e631b992d9e0b7680a283bb6e6e9443202b752999deb7",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, ba sự kiện và phạm vi V10. Bài bám vai nhân viên quầy, từ hỏi và xác nhận nhu cầu đến thanh toán, giao đồ và chuyển câu hỏi cho người phụ trách.",
+    "q2": "Đã so chín mục, cách nói và ví dụ với V11/V13, gồm vai của nhân viên khi dùng なさいますか và お〜いただく, cách xác nhận và trạng thái giao dịch. Bản dịch câu ですね minh họa nhắc lại cỡ và số lượng còn có thể làm rõ sắc thái xác nhận.",
+    "q3": "Đã mở đúng PDF Q&A của METI và đối chiếu supports_vi với Q3 và Q5. Q3 xác nhận doanh nghiệp tự đặt giá. Q5 giới hạn phạm vi túi nhựa có quai dùng mang hàng đã mua và có ngoại lệ. Lưu ý đưa về việc hỏi giá tại quầy, trong đúng phạm vi chủ đề.",
+    "q4": "Đã so đủ 12 mô tả, câu then chốt và bảy nối tiếp với V10, bối cảnh, từng lượt V11. Cảnh 6 đã kiểm là thanh toán chưa hoàn tất. Cảnh 8 xác nhận khoản 500 yên thành công sau khi máy hoạt động lại. Cảnh 11 nhận từ 15 giờ, cảnh 12 quầy tính tiền đóng 20 giờ và quầy hỗ trợ trả lời về đơn đặt trước đến 21 giờ.",
+    "q5": "Đã so tổng kết với mẫu và tình huống, kiểm bản dịch câu lặp, vai, mốc giờ, cỡ, số lượng và tổng tiền. Các bước chờ, gọi người phụ trách, xác nhận đã thanh toán và chỉ nơi hỗ trợ giữ đúng điều kiện theo cảnh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 49,
+      "excerpt": "Xin lỗi, tôi nghe nhầm. Hai ly cỡ L ạ.",
+      "issue_vi": "Bản dịch đúng cỡ và số lượng nhưng câu ‘Hai ly cỡ L ạ’ chưa thể hiện rõ sắc thái người bán nhắc lại để khách xác nhận, vốn là điểm đang được giảng ở mẫu ですね. Câu Nhật và bản dịch này cũng xuất hiện ở tình huống 2.",
+      "suggest_vi": "Có thể dịch ‘Hai ly cỡ L, đúng không ạ?’ ở cả hai chỗ và ghi lý do trong sources.json."
+    }
+  ]
+}

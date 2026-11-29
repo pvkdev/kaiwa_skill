@@ -865,3 +865,40 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 4/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 18 `915edaea`.
+
+## Mốc lấp slot 19 · 2026-11-29 21:18 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-046 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan và tám cảnh. Bài phân biệt khả năng nhận việc của Nam, lịch đổi lúc nghỉ trưa, Quang hỏi giáo viên trước quyết định và thử phụ thuộc Misaki. Chủ đề là thỏa thuận trong nhà giả định nên không có lưu ý thực tế riêng.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc lại tổng quan và tám cảnh. S011 đúng thứ tự Linh hỏi rồi Misaki trả lời, S008 thể hiện phạm vi Nam không nhận thêm phần đưa đón. Không có lưu ý thực tế riêng.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-047 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và tám cảnh. Mốc liên hệ, sự khác nhau giữa hai nhánh sau cảnh 8, và giới hạn kể về khám đều khớp. Lưu ý giữ điều kiện tài liệu MHLW trang PDF 11, đoạn khuyến nghị hỏi bác sĩ nếu chưa cải thiện đủ.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+- S-060 · codex-ra-103 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về nhờ đổi, hỏi thời lượng, hẹn điểm giao, ước lượng cho khách và xác nhận bố trí. Hello Work nêu hạn/thủ tục có thể thỏa thuận và hai bên đồng ý khi đổi lịch đã chốt, bài giới hạn loại ca chốt trên bảng định kỳ. Nhờ rà ảnh PDF MHLW trang 4–5, web tìm chữ không ổn định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-061 · codex-ra-100 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan và năm cảnh khớp V10/V11 về chào và chốt món, quầy nhận, giao dịch lỗi chưa hoàn tất, xin kiểm lại và nơi hỏi khi hai quầy đóng khác giờ. METI xác nhận phạm vi túi nhựa có quai và giá do cơ sở đặt. PDF trực tiếp 403 trên web, đọc được Q&A chính thức qua chỉ mục METI. Nhờ rà xác nhận vai, sắc thái lịch sự và bước sau lỗi máy.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-062 · codex-ra-106 · approved.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về đề nghị giờ, giờ khác còn chờ xác nhận, sửa tên với lễ tân, trao danh thiếp và hẹn liên hệ. Nguồn Japan Foundation hỗ trợ hướng thẻ, xưng tên và thao tác hai tay. Nhờ rà xác nhận mục 3 của Cục Văn hóa cho chức vụ ＋ の ＋ họ và cách dịch lượt sửa tên.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-056 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 3 cụm, 15 cảnh, 9 nhánh, 8 mẫu, 36 cặp, 22 lượt riêng V11 và 1 V13, 0 câu mới/cảnh báo, 1 vi_note. Một lưu ý đối chiếu CAA. Sửa mở đầu/cảnh 12/tổng kết và bản dịch lặp để phân nguồn lời. Xác nhận CAA hai ngưỡng trên hai tháng và trên 50.000 yên. Giữ 36 cặp, 0 câu mới/cảnh báo. Sửa R03 cách nối thể từ điển trước まで／までに khi sự việc làm mốc, 0 câu mới/cảnh báo. Đọc tổng quan, lưu ý và các cảnh 1, 5, 8, 11, 15. Phạm vi juku và ngoại khóa rõ, giữ thời hạn nghỉ hẳn riêng nghỉ tạm và giờ buổi đầu. Lưu ý giới hạn trong gói thuộc diện quy định. Đọc lại tổng quan, lưu ý, các cảnh mẫu và mở đầu/cặp lặp: lời Yui là pha màu vui, thời gian nửa sau là nhận định của mẹ. Hai ngưỡng nêu theo danh mục. Đọc lại bản sửa lần hai ở tổng quan, lưu ý và năm cảnh. Hai ngưỡng và hạn giữ nguyên, đối chiếu công thức ngữ pháp trong lượt rà.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-058 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 19 cảnh, 14 nhánh, 8 mẫu, 59 cặp, 41 lượt riêng V11, 0 câu Nhật mới, 0 lỗi. Một cảnh báo giữ vì phải đối chiếu nguyên tên katakana với tên Latin, 3 vi_note. Hai lưu ý có ba nguồn Shinjuku, ISA và Đại sứ quán. Đọc tổng quan, hai lưu ý, các cảnh 1, 5, 10, 15, 19. Phạm vi gia đình/hộ tịch rõ. Giữ vai hỏi gia đình, giả định thụ lý và mốc phản hồi dự kiến. Phần giấy tờ hỏi riêng từng cơ quan.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-059 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 20 cảnh, 4 cụm, 14 nhánh, 8 mẫu, 61 cặp, 43 lượt riêng V11, 0 câu mới, 0 lỗi/cảnh báo, 6 vi_note. Hai lưu ý có ba nguồn chính thức. Đọc tổng quan, hai lưu ý và các cảnh 1, 6, 11, 15, 20. Giữ dự toán theo số lượng và mốc chưa chốt, hạn khai theo phạm vi. Phân Minh/Linh ở cuối, ai báo từng nhà và mốc trước chiều tối thứ Bảy.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 8 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Kết luận: trong ngưỡng

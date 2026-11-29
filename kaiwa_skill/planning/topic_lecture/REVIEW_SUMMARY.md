@@ -62,6 +62,9 @@
 | S-057 | đạt | 0 | 0 | 0 |  |
 | S-058 | đạt | 0 | 1 | 0 |  |
 | S-059 | đạt | 0 | 1 | 0 |  |
+| S-060 | đạt | 0 | 1 | 0 |  |
+| S-061 | đạt | 0 | 1 | 0 |  |
+| S-062 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -117,7 +120,10 @@
 | T-053 | đạt | 0 | 2 | 0 |  |
 | T-054 | đạt | 0 | 2 | 0 |  |
 | T-055 | đạt | 0 | 0 | 0 |  |
+| T-056 | đạt | 0 | 0 | 0 |  |
 | T-057 | đạt | 0 | 1 | 0 |  |
+| T-058 | đạt | 0 | 0 | 0 |  |
+| T-059 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -162,6 +168,8 @@
 | H-042 | đạt | 0 | 0 | 0 |  |
 | H-043 | đạt | 0 | 0 | 1 |  |
 | H-044 | đạt | 0 | 3 | 0 |  |
+| H-046 | đạt | 0 | 1 | 0 |  |
+| H-047 | đạt | 0 | 1 | 1 |  |
 
 ## S-001
 
@@ -536,6 +544,24 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Tổng kết, nhất quán (dòng 258):** V11 cảnh 13 cho biết ứng viên cần tới gặp quản lý Tanaka. Cụm ai sẽ đón mình ở đây và ở tổng quan có thể gợi quán đã bố trí người ra đón. Gợi ý: Có thể dùng mình cần gặp ai ngày đầu ở cả tổng quan và tổng kết, theo mô tả và mẫu 誰に声をかければいいですか.
 
+## S-060
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 162):** Phạm vi đã đúng với hai nguồn. Vì bài có nhiều cảnh hai đồng nghiệp trao đổi trực tiếp, cụm ‘hai bên’ có thể được hiểu là hai người đổi ca, trong khi nguồn nói rõ người lao động và người sử dụng lao động. Gợi ý: Nêu rõ ‘người lao động và người sử dụng lao động’ ngay lần đầu nhắc hai bên trong lưu ý.
+
+## S-061
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 49):** Bản dịch đúng cỡ và số lượng nhưng câu ‘Hai ly cỡ L ạ’ chưa thể hiện rõ sắc thái người bán nhắc lại để khách xác nhận, vốn là điểm đang được giảng ở mẫu ですね. Câu Nhật và bản dịch này cũng xuất hiện ở tình huống 2. Gợi ý: Có thể dịch ‘Hai ly cỡ L, đúng không ạ?’ ở cả hai chỗ và ghi lý do trong sources.json.
+
+## S-062
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 173):** Bản dịch giữ đúng người và bộ phận ở V11. Sau câu hỏi có phải Kato không, chữ Dạ đứng riêng dễ được nghe như lời xác nhận, trong khi いえ là lời phủ định nhẹ trước khi đính chính. Gợi ý: Có thể dịch là Dạ không, tôi có hẹn với chị Sato ở phòng kinh doanh ạ.
+
 ## T-001
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -901,11 +927,29 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - Không có phát hiện.
 
+## T-056
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-057
 
 Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 93):** Cụm 'có thể' dễ gợi rằng だ tùy ý trong dạng khẳng định hiện tại thông thường của một mệnh đề đầy đủ có vị ngữ danh từ hoặc tính từ đuôi な. Câu minh họa ở cảnh 11 dùng các cụm rút gọn, nên không tự làm rõ cách nối của mệnh đề đầy đủ. Gợi ý: Nêu dạng thông thường là だ＋ということ với vị ngữ danh từ hoặc gốc tính từ đuôi な ở khẳng định hiện tại. Có thể nói riêng câu mẫu đang nhắc lại hai cụm chỉ mục đích.
+
+## T-058
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-059
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 93):** Bản dịch giữ ý hai người gửi cùng một nội dung, nhưng làm mờ thứ tự thống nhất nội dung rồi mới gửi mà そろえてから diễn đạt. Đây cũng là ý đang dạy ngay ở mục này. Gợi ý: Viết chẳng hạn ‘Vâng, mình thống nhất nội dung rồi em mới gửi cho họ hàng bên này nhé.’ Nếu đổi, giữ bản dịch nhất quán ở lần xuất hiện trong tình huống 10.
 
 ## H-001
 
@@ -1196,3 +1240,16 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Tình huống (dòng 291):** Lượt 2 nêu buổi khám thứ Sáu và việc dự kiến buổi tập đầu. Từ “cùng” có thể bị hiểu là buổi tập cũng đã có mốc thứ Sáu. Gợi ý: Viết “bác sĩ đề nghị giữ buổi khám thứ Sáu, dự kiến buổi tập đầu rồi theo dõi đau và vận động”.
 - **Nên xem · Tình huống (dòng 309):** Ở lượt 3, Linh sẽ tự báo vào hôm khám về việc anh có cùng nghe hay không. Cách viết “nếu muốn” làm mờ việc chính Linh sẽ xác nhận lựa chọn và phạm vi vào hôm đó. Gợi ý: Viết “Hôm đó bạn sẽ tự báo có để anh cùng nghe hay không”.
 - **Nên xem · Tình huống (dòng 329):** Lượt 4 tách cách thực hiện bằng đầu dò trên bụng khỏi lý do đề xuất siêu âm trong trường hợp còn đau. Mô tả gộp hai ý, dễ khiến người đọc nghĩ bác sĩ đã giải thích vì sao riêng cách đặt đầu dò trên bụng được chọn. Gợi ý: Tách thành “Bác sĩ mô tả cách dùng đầu dò trên bụng và giải thích siêu âm nhằm kiểm điều gì trong trường hợp của bạn”.
+
+## H-046
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tổng kết, nhất quán (dòng 191):** Lời Linh dùng 送迎 ngay sau lượt Nam cũng dùng từ đó. Bản dịch của Nam và phần mô tả đã dùng đưa đón; đưa đi ở lời Linh có thể khiến hai lượt được hiểu là nói hai phạm vi khác nhau. Bản dịch còn lặp ở dòng 59. Gợi ý: Dùng Mẹ muốn được đưa đón ở cả hai chỗ nếu muốn giữ cùng từ chỉ phần việc.
+
+## H-047
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 89):** Trong ngữ cảnh Aya đang sửa cách hiểu thành lời trách, つらかった nêu điều khiến cô buồn hay khổ tâm. “Cái khó chịu” dễ gợi sự bực mình với Yuta hơn sắc thái ở lượt V11. Gợi ý: Dùng “điều khiến mình buồn khi ở cạnh người kia mà hai người chẳng nói được với nhau”, khớp câu ví dụ ngay dưới.
+- **Ghi chú · Lưu ý thực tế:** RESEARCH.md của V11 diễn giải nguồn MHLW theo điều kiện khó ngủ tiếp diễn và ảnh hưởng ban ngày. Ở trang thứ 11 của PDF, điều kiện khuyến nghị là đã áp dụng các nội dung hướng dẫn mà tình trạng ngủ chưa cải thiện đủ. Bài giảng và supports_vi giữ điều kiện chính xác, còn cảnh 14 dẫn điều kiện kia như dự định riêng của Aya.
