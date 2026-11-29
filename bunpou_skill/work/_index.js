@@ -1,23 +1,23 @@
 // Sinh tự động bởi tools/build_data.py – KHÔNG sửa tay. Danh sách bài cho HuongDan.html.
 window.BUNPOU_INDEX = {
  "phien_ban": "7.2.0",
- "dung_luc": "2026-11-04 16:16:17",
- "moi_nhat": "N2_ては_v01_r01",
- "moi_nhat_luc": "2026-11-04 16:14:35",
+ "dung_luc": "2026-11-29 14:30:42",
+ "moi_nhat": "N5_とき_v01_r01",
+ "moi_nhat_luc": "2026-11-29 14:30:35",
  "chua_co_du_lieu": [],
  "nguon": {
   "N5": {
-   "tong": 0,
+   "tong": 94,
    "chua_chay": 0,
    "dang_chay": 0,
-   "da_co_output": 0,
+   "da_co_output": 94,
    "loi": 0
   },
   "N4": {
-   "tong": 0,
+   "tong": 80,
    "chua_chay": 0,
    "dang_chay": 0,
-   "da_co_output": 0,
+   "da_co_output": 80,
    "loi": 0
   },
   "N3": {
@@ -49,6 +49,4493 @@ window.BUNPOU_INDEX = {
  },
  "guide": "# GUIDE – QUY TẮC DỰNG VIDEO BÀI GIẢNG NGỮ PHÁP TIẾNG NHẬT\n\nTài liệu này quy định CÁCH GIẢNG và CÁCH TRÌNH BÀY MÀN HÌNH. Nội dung bài nằm trong Kịch bản đi kèm.\nKịch bản dùng các nhãn in đậm (Mẫu, Nghĩa, Trên màn hình, Lời giảng, Cấu trúc, Giải thích, Tình huống, Câu Việt, Câu Nhật, Tô màu, Cách ghép, Bẫy, Nhật, Việt…)\nđể đánh dấu cấu trúc – KHÔNG đọc tên nhãn thành tiếng, KHÔNG BAO GIỜ hiện tên nhãn trên màn hình (xem 3.1).\n\n## 1. Thời lượng và tốc độ\n\n- **Thời lượng không giới hạn.** Video dài bao nhiêu cũng được – KHÔNG tự rút gọn cho vừa một độ dài nào.\n  Kịch bản có phần ý nghĩa chi tiết và nhiều ví dụ để phủ hết mọi cách dùng, mọi dạng cấu trúc.\n- Trình bày **ĐỦ MỌI PHẦN** của Kịch bản theo đúng thứ tự: tình huống, giới thiệu & mô tả mẫu, từng chương cách dùng (ý nghĩa → cách chia → ví dụ), cách nói thường gặp, bẫy, tổng kết.\n- Trình bày **ĐỦ MỌI VÍ DỤ** trong Kịch bản, **đúng thứ tự, không bỏ, không gộp, không rút gọn** ví dụ nào. Muốn rút ngắn thì rút lời bình.\n- Mỗi ví dụ nói rõ nó dùng **dạng cấu trúc nào** (theo dòng \"Cách ghép\"), để người học nối ví dụ với thẻ công thức ở mục 4.\n- Phần dẫn và lời bình tiếng Việt giữ nhịp **gọn, liền mạch, dễ nghe**: câu ngắn, không lặp ý, không chào hỏi dài.\n  Tốc độ đọc theo từng ngôn ngữ ở mục 2.1; không đọc nhanh câu Nhật để chạy theo nhịp lời bình.\n\n## 2. Giọng giảng\n\n- Thân mật, hài hước, dí dỏm, có nhấn nhá. Xưng \"mình\", gọi người xem là \"các bạn\".\n- Vào thẳng tình huống mở màn. Không nói \"hôm nay chúng ta tìm hiểu tài liệu…\".\n- Mục 1 là lời kể tự nhiên dẫn vào câu muốn nói. Dựng hình từ sự việc trong lời kể; không tự thêm phần đọc giới thiệu tóc, quần áo,\n  ngoại hình hoặc người phụ không có vai trò trong sự việc.\n- Không nhắc đến \"nguồn\", \"tài liệu\", \"kịch bản\", \"guide\".\n- **ĐỌC TO TRỌN VẸN MỌI CÂU NHẬT – BẮT BUỘC:** mỗi câu tiếng Nhật hiện trên màn hình (câu mẫu, ví dụ, bẫy, câu người Nhật thường nói, câu kết) phải được đọc thành tiếng\n  bằng tiếng Nhật, **từ chữ đầu đến chữ cuối, đúng từng chữ**. Không bỏ vế nào, không chỉ đọc đoạn mẫu ngữ pháp, không thay câu Nhật\n  bằng lời tóm tắt hay bằng câu Việt. **Đọc xong trọn câu Nhật rồi mới giải thích.**\n  - SAI: hiện câu Nhật lên rồi nói ngay \"ở đây mình dùng 同じ…なら để…\" mà không đọc câu.\n  - ĐÚNG: hiện câu Nhật → đọc trọn câu \"同じ買うなら、少々高くても長持ちするものの方がいい\" → rồi mới giảng cách ghép.\n\n### 2.1 Giọng và nhịp đọc theo ngôn ngữ – bắt buộc xuyên suốt video\n\n- **Khi nói tiếng Việt:** dùng **giọng miền Nam Việt Nam tự nhiên**, nhẹ nhàng, thân mật, rõ lời, dễ nghe; giữ cùng giọng vùng miền\n  từ đầu đến cuối, kể cả lời kể, câu dịch và lời giải thích. Không cường điệu giọng hoặc tự thêm tiếng địa phương; giữ nguyên nội dung và chính tả câu Việt.\n- **Khi đọc tiếng Nhật:** chuyển sang **phát âm tiếng Nhật tự nhiên**, đọc **chậm hơn nhịp hội thoại thông thường một chút** để người học nghe rõ.\n  Ngắt nhẹ ở dấu câu và ranh giới cụm nghĩa; giữ liền từ và mẫu ngữ pháp. Giữ đúng âm dài, âm ngắt và ngữ điệu;\n  không kéo dài âm tùy tiện, không đọc rời từng chữ, không đọc tiếng Nhật theo âm tiếng Việt.\n- Áp dụng nhịp này cho **mọi phần tiếng Nhật**, gồm tên mẫu, từ/cụm trong lời giải thích, câu mẫu, ví dụ, bẫy, câu người Nhật thường nói và câu kết.\n  Đọc hết câu rồi nghỉ một nhịp ngắn trước khi giảng tiếp bằng tiếng Việt. Khi chuyển ngôn ngữ, đổi giọng phát âm và nhịp đọc tương ứng.\n- Chỉ dẫn \"kể nhanh\", \"tóm nhanh\", \"nhịp gọn\" ở các phần khác nói về lời dẫn và lời bình tiếng Việt;\n  **không được dùng để tăng tốc phần tiếng Nhật**. Đọc chậm hơn không phải lý do để bỏ câu, rút gọn nội dung hay thêm lượt đọc lặp.\n\n## 3. QUY TẮC CHỮ TRÊN MÀN HÌNH – BẮT BUỘC TUYỆT ĐỐI, ÁP DỤNG CHO MỌI KHUNG HÌNH\n\n### 3.0 Chỉ tiếng Nhật và tiếng Việt – CẤM tiếng Anh\n\n- Mọi chữ trên màn hình chỉ được là **tiếng Việt** hoặc **tiếng Nhật**. **Cấm tuyệt đối tiếng Anh** ở bất kỳ đâu:\n  tiêu đề, nhãn, phụ đề, chú thích, ghi chú nhỏ, băng rôn, tên phần, chữ trong hình minh họa.\n  - SAI: \"N2 Surprise Grammar\", \"*Use this when disparaging or mocking.\", \"Example\", \"Summary\", \"Tip\", \"Warning\".\n  - ĐÚNG: \"Ví dụ 1\", \"Cấu trúc\", \"Bẫy dễ nhầm\", \"Tổng kết\", \"Mẹo nhớ\", \"Lưu ý\".\n- Được giữ: tên cấp độ JLPT (N5–N1), tên nhân vật (Minh, Yuki, Tanaka…), từ mượn đã quen trong tiếng Việt có sẵn trong Kịch bản.\n- Lời giảng cũng không chen từ tiếng Anh.\n- Không tự thêm chú thích, ghi chú nhỏ hay dòng phụ không có trong Kịch bản.\n\n### 3.1 Câu Nhật luôn hiện đúng 2 dòng xếp dọc: câu Nhật – câu Việt, KHÔNG có nhãn\n\nMọi câu tiếng Nhật trên màn hình (ví dụ, bẫy, câu kết) hiện theo **đúng 2 dòng, xếp dọc, đúng thứ tự**:\n\n1. **Trên – câu Nhật:** chép **nguyên văn từng chữ** phần nội dung của dòng \"Câu Nhật\" / \"Nhật\". Chữ lớn. Không thêm, không bớt, không đổi chữ nào.\n2. **Dưới – câu Việt:** chép nguyên văn phần nội dung của dòng \"Câu Việt\" / \"Việt\". Chữ nhỏ hơn, màu khác.\n\n- **CẤM hiện tên nhãn.** Chữ \"Câu Nhật:\", \"Câu Việt:\", \"Nhật:\", \"Việt:\", \"Tô màu:\", \"Ý:\", \"Câu mẫu:\", \"Bản chất:\", \"Mô tả:\", \"Cụm:\", \"Giống cách dùng 1:\"… chỉ là nhãn đánh dấu trong Kịch bản – chỉ hiện phần câu đứng SAU dấu hai chấm.\n  - SAI: `Câu Nhật: 指揮者の物まねをしているところを妹に見られてしまった。` · `Câu Việt: Bị em gái nhìn thấy…`\n  - ĐÚNG: `指揮者の物まねをしているところを妹に見られてしまった。` (dòng trên) và `Mình bị em gái nhìn thấy lúc đang bắt chước nhạc trưởng mất rồi.` (dòng dưới)\n- **Mỗi ví dụ, câu mẫu, câu kết BẮT BUỘC có khung chữ này**, đủ cả câu Nhật (trên) và câu Việt (dưới); không có khung chỉ có câu Việt.\n- **CẤM đặt câu Nhật và câu Việt cạnh nhau** thành 2 cột hay 2 ô trái – phải. Luôn xếp dọc: Nhật trên, Việt dưới, trong cùng một khung chữ.\n- **Không có cách đọc:** không dòng hiragana, không furigana, không ghi cách đọc trong ngoặc cạnh kanji.\n- Không bao giờ hiện các ký hiệu 《 》 ｜ （ ） 【 】.\n\n### 3.2 Không gạch đầu dòng, tô màu đúng chỗ\n\n- **Không** đặt dấu chấm tròn (•), gạch đầu dòng, số thứ tự, nhãn hay ký hiệu nào trước câu Nhật hoặc câu Việt.\n- Dòng \"Tô màu\" trong Kịch bản cho biết **đoạn mẫu ngữ pháp cần tô màu nổi bật** (nền vàng hoặc chữ màu cam) **trong câu Nhật**.\n  Dòng \"Tô màu Việt\" (nếu có) cho biết **cụm nghĩa tương ứng cần tô trong câu Việt** – tô **cùng màu** với đoạn trong câu Nhật.\n  Không hiện 2 dòng này thành chữ. Không tô màu chữ nào khác.\n- Không thêm dấu ngoặc kép / ngoặc 「」 lẻ loi (mở mà không đóng) trước câu.\n- Tiêu đề khung (vd \"Ví dụ 1\") nhỏ, ở góc trên; không lấn át câu ví dụ.\n\n### 3.3 Ngắt dòng đúng chỗ\n\n- Câu Nhật chỉ được xuống dòng **sau dấu 、** hoặc giữa hai cụm nghĩa trọn vẹn.\n- **Cấm** ngắt giữa một từ hay giữa chữ kanji và okurigana của nó. SAI: だっ / た · 思わ / なかった · うら / やましい.\n- **Không bao giờ ngắt dòng giữa tên mẫu ngữ pháp** (sai: 〜なんて / ／とは). Tên mẫu luôn nằm trọn trên một dòng.\n- Câu Nhật, câu Việt: mỗi phần tối đa 2 dòng. Câu dài thì **giảm cỡ chữ** hoặc nới rộng khung chữ, không cắt bớt, không ngắt sai.\n- Hiện câu **đầy đủ, nguyên văn**: không rút gọn, không thay bằng \"…\".\n\n### 3.4 Nền và hình minh họa KHÔNG ĐƯỢC che chữ\n\n- Mọi chữ nằm trên **một khung nền trơn, một màu, đục hoàn toàn** (vd khung trắng/kem bo góc), tương phản cao: chữ tối trên nền sáng.\n- Hình minh họa, nhân vật, pháo giấy, ngôi sao, đồ vật, họa tiết **đặt bên cạnh hoặc bên dưới khung chữ**, không chồng lên,\n  không chạm vào chữ. Giữa hình và chữ luôn có khoảng trống ít nhất bằng chiều cao một dòng chữ.\n- Không đặt chữ trực tiếp lên ảnh nền, giấy báo, vé số, lưới kẻ đậm hay bất kỳ nền có hoa văn nào.\n- Không dùng bóng thoại hình đám mây, viền răng cưa làm khung cho câu ví dụ; chỉ dùng khung chữ nhật bo góc.\n- Toàn bộ chữ nằm trong vùng an toàn, cách mép khung hình ít nhất 5% chiều rộng.\n\n### 3.5 Chữ gọn, hình lớn\n\n- Hình minh họa lớn, sống động, đúng tình huống; chữ chỉ là câu ví dụ hoặc các ý ngắn.\n- Không đặt đoạn văn dài lên màn hình. Không hiện tên nhãn của Kịch bản (Tình huống, Câu Nhật, Câu Việt, Tô màu, Cách ghép, Nhật, Việt…).\n\n### 3.6 Tự kiểm MỖI khung hình trước khi xuất\n\n1. Chỉ có tiếng Việt và tiếng Nhật, không một chữ tiếng Anh nào?\n2. Mỗi câu Nhật hiện đúng 2 dòng xếp dọc: câu Nhật trên, câu Việt dưới? KHÔNG có chữ \"Câu Nhật:\", \"Câu Việt:\"? Câu Nhật chép đúng từng chữ?\n3. Không có dấu chấm tròn / gạch đầu dòng trước câu Nhật, câu Việt?\n4. Không ngắt dòng giữa một từ?\n5. Không hình, họa tiết hay nền nào chồng lên chữ? Chữ nằm trên khung nền trơn, đọc rõ?\n6. Không hiện ký hiệu 《 》 ｜ （ ） 【 】 và tên nhãn? Tên mẫu ngữ pháp không bị ngắt dòng?\n7. Khung tiêu đề chỉ có tên mẫu, không có chữ \"Ngữ pháp\", không có cấp độ?\nSai bất kỳ điểm nào → dựng lại khung hình đó.\n\n## 4. Trình bày từng phần\n\n**Lộ trình video (bắt buộc đúng thứ tự):** intro (khung tiêu đề) → tình huống mở màn → **giới thiệu & mô tả mẫu ngữ pháp** →\ntừng chương cách dùng (Ý nghĩa và cách dùng → Cách chia → toàn bộ ví dụ) → cách nói thường gặp (nếu có) → bẫy dễ nhầm → tổng kết.\n\n- **CẤM khung mục lục / tổng quan** liệt kê các phần của bài (vd các ô \"1 Tổng quan, 2 Cách dùng 1, 3 Cách dùng 2…\"). Đi thẳng từ phần này sang phần kế.\n- Ngay sau tình huống phải là khung **giới thiệu mẫu**: tên mẫu thật to, nghĩa ngay dưới, các ý \"Mô tả\" – người học phải biết hôm nay học mẫu gì.\n- **Mỗi cách dùng là một chương trọn vẹn**; không gom ý nghĩa hay cấu trúc của mọi cách dùng lên đầu, không bỏ phần Cách chia.\n- Khung mở chương chỉ ghi **\"Cách dùng 1\"** + tên cách dùng. **Số luôn viết bằng chữ số** (1, 2, 3…), không viết \"Cách dùng một/hai\";\n  không thêm số thứ tự chương riêng (không có số \"2\" to đứng cạnh \"Cách dùng 1\").\n  **Bài chỉ có một cách dùng** (tiêu đề Kịch bản là \"Cách dùng: …\", không có số) → khung chỉ ghi **\"Cách dùng\"** + tên, KHÔNG đánh số.\n\n| Phần | Màn hình | Lời giảng |\n| --- | --- | --- |\n| Khung tiêu đề video | **Chỉ có tên mẫu ngữ pháp** (dòng \"Mẫu\", vd \"〜なんて／とは\"), thật to, nằm trọn trên **một dòng**. KHÔNG thêm \"Ngữ pháp\", cấp độ, nghĩa hay chữ nào khác. | Không đọc tiêu đề, vào thẳng mở màn |\n| 1. Mở màn | Hình minh họa lớn đúng cảnh mở màn | Kể nhanh tình huống, kết bằng câu hỏi \"tiếng Nhật nói thế nào?\" |\n| 2. Giới thiệu & mô tả mẫu | **Dòng \"Mẫu\" thật to, rõ ở giữa màn hình** + dòng \"Nghĩa\" bên dưới, rồi các ý \"Mô tả\" hiện dần (không hiện chữ \"Mẫu:\", \"Nghĩa:\", \"Mô tả:\"). Không phải khung mục lục | Dẫn từ tình huống sang mẫu, gọi tên mẫu bằng tiếng Nhật, nói nghĩa, giảng các ý mô tả theo \"Lời giảng\"; chốt bằng \"Chìa khóa\" (nếu có) |\n| 3.x Cách dùng – Ý nghĩa và cách dùng | Các ý \"Trên màn hình\" hiện dần; **câu mẫu** hiện theo 2 dòng Nhật trên / Việt dưới, tô màu theo dòng \"Tô màu\". Có thể thêm hình minh họa cho hình ảnh so sánh trong \"Bản chất\" | **Phần quan trọng nhất – giảng chậm, kỹ, ĐỦ mọi dòng**: Bản chất → So với tiếng Việt → đọc trọn câu mẫu → Khi nào dùng → Không dùng khi → Sắc thái → Dấu hiệu nhận biết |\n| 3.x Cách dùng – Cách chia | **Không dùng bảng.** Mỗi \"Cấu trúc n\" là **một thẻ công thức nổi bật**: dòng cấu trúc chép nguyên văn, chữ rất to, các thành phần tách thành ô màu, phần mẫu ngữ pháp màu nổi nhất; ngay dưới là nội dung \"Giải thích\" chữ nhỏ hơn. Dòng \"Giống cách dùng n\" là một thẻ nhắc lại nhỏ gọn. Mỗi thẻ một khung hình (tối đa 2 thẻ xếp dọc) | Đọc từng thẻ, giảng theo \"Giải thích\". **Không được bỏ phần này** |\n| 3.x Cách dùng – Ví dụ | Theo trình tự 4 bước ở mục 5 dưới đây, **đủ mọi ví dụ** | |\n| 3.x Cách nói thường gặp | Dòng \"Cụm\" thật to + \"Nghĩa\" bên dưới, rồi các ví dụ | Giảng theo \"Giải thích\", rồi đi từng ví dụ |\n| 4. Bẫy dễ nhầm | Tên bẫy ngắn; **luôn hiện câu của bẫy theo 2 dòng** Nhật trên / Việt dưới (quy tắc 3.1) – không gạch đầu dòng, không thay câu Nhật bằng lời tóm tắt, không tô màu | Đọc trọn câu Nhật của bẫy, rồi nói ngắn cách phân biệt |\n| 5. Tổng kết | Các ý \"Tóm lại\", \"Mẹo nhớ\", \"Lưu ý\" (ý ngắn, được dùng danh sách). Nếu có: \"Tình huống thực tế\" (danh sách ngắn: công việc, cuộc sống, giao tiếp) và \"Người Nhật thường nói\" (mỗi câu 2 dòng Nhật trên / Việt dưới, dòng \"Ý\" chữ nhỏ). Câu kết theo 2 dòng, tô màu theo dòng \"Tô màu\" | Tóm nhanh; đọc trọn từng câu người Nhật thường nói rồi giải thích theo dòng \"Ý\"; kết bằng tình huống mở màn, đọc trọn câu kết |\n\n**Không** thêm phần hỏi đáp, câu đố, quiz hay \"kiểm tra nhanh\" vào video.\n\n## 5. Trình tự mỗi ví dụ (bắt buộc đúng thứ tự)\n\n1. **Tình huống:** kể tình huống (lấy từ dòng \"Tình huống\"). Màn hình: hình minh họa lớn, sống động, đúng chi tiết của tình huống (nhân vật, nơi chốn, hành động).\n2. **Câu Việt:** đọc câu tiếng Việt (dòng \"Câu Việt\") thành tiếng; màn hình vẫn giữ hình minh họa của tình huống.\n3. **Câu Nhật:** hỏi \"câu này tiếng Nhật nói thế nào?\", rồi hiện **đúng 2 dòng xếp dọc, không nhãn** (quy tắc 3.1): câu Nhật ở trên\n   (tô màu đoạn ở dòng \"Tô màu\"), câu Việt ở dưới (tô cùng màu đoạn ở dòng \"Tô màu Việt\"). **ĐỌC TO TRỌN VẸN câu Nhật** theo nhịp ở mục 2.1, từ chữ đầu đến chữ cuối\n   (không bỏ vế, không chỉ đọc đoạn mẫu), rồi đọc câu Việt.\n4. **Cách ghép:** chỉ bắt đầu SAU KHI đã đọc trọn câu Nhật ở bước 3. Dòng \"Cách ghép\" mở đầu bằng chính câu Nhật trong 「 」 – đọc trọn câu đó\n   rồi giảng cách tạo ra câu Nhật theo phần còn lại (từ nào + chia thế nào + mẫu ngữ pháp → câu hoàn chỉnh, lưu ý nếu có).\n   Màn hình giữ nguyên 2 dòng, có thể hiện thêm sơ đồ ghép ngắn (cũng không che chữ).\n\n## 6. Hình minh họa\n\n- Minh họa **chính xác** theo tình huống trong Kịch bản: đúng nhân vật, đúng hành động, đúng cảm xúc (bất ngờ, xấu hổ, vui…).\n- Sống động, biểu cảm rõ, bối cảnh có chi tiết; tránh hình chung chung không liên quan.\n- Hình lớn nhưng nằm **ngoài** khung chữ (mục 3.4).\n",
  "bai": [
+  {
+   "id": "N5_[Địađiểm]へ・にVます(bỏます)に行きます・来ます_v01_r01",
+   "mau": "[Địa điểm] へ／に Vます(bỏ ます) に行きます／来ます",
+   "mau_doc": "[Địa điểm] へ／に Vます(bỏ ます) に行きます／来ます",
+   "nghia": "Đi hoặc đến để làm gì",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói việc mình đi hoặc đến để làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:47"
+   },
+   "thu_muc": "work/N5/N5_[Địađiểm]へ・にVます(bỏます)に行きます・来ます_v01_r01",
+   "kichban": "KichBan_N5_[Địađiểm]へ・にVます(bỏます)に行きます・来ます_v01_r01.md"
+  },
+  {
+   "id": "N5_Chỉthịtừここ・そこ・あそこ・どこ_v01_r01",
+   "mau": "Chỉ thị từ ここ／そこ／あそこ／どこ",
+   "mau_doc": "Chỉ thị từ ここ／そこ／あそこ／どこ",
+   "nghia": "Ở đây, ở đó, đằng kia, ở đâu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Gọi tên địa điểm vừa chỉ",
+    "Cho biết một nơi, vật hoặc người nằm ở đâu",
+    "Hỏi vị trí bằng どこ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:43"
+   },
+   "thu_muc": "work/N5/N5_Chỉthịtừここ・そこ・あそこ・どこ_v01_r01",
+   "kichban": "KichBan_N5_Chỉthịtừここ・そこ・あそこ・どこ_v01_r01.md"
+  },
+  {
+   "id": "N5_Chỉthịtừこれ・それ・あれ・どれ_v01_r01",
+   "mau": "Chỉ thị từ これ／それ／あれ／どれ",
+   "mau_doc": "Chỉ thị từ これ／それ／あれ／どれ",
+   "nghia": "Cái này, cái đó, cái kia, cái nào",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chỉ đúng món theo chỗ mình và người nghe đứng",
+    "Hỏi chọn cái nào trong các món đang thấy"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 12:49",
+    "kichban_sua_luc": "2026-11-29 12:49:34"
+   },
+   "thu_muc": "work/N5/N5_Chỉthịtừこれ・それ・あれ・どれ_v01_r01",
+   "kichban": "KichBan_N5_Chỉthịtừこれ・それ・あれ・どれ_v01_r01.md"
+  },
+  {
+   "id": "N5_CáchchiaThểtừđiển(Thểる)_v01_r01",
+   "mau": "Cách chia Thể từ điển (Thể る)",
+   "mau_doc": "Cách chia Thể từ điển (Thể る)",
+   "nghia": "Dạng gốc của động từ",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đổi động từ nhóm 1 về thể từ điển",
+    "Đổi động từ nhóm 2 về thể từ điển",
+    "Nhớ dạng gốc của nhóm 3"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 9,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:34",
+    "kichban_sua_luc": "2026-11-29 13:34:26"
+   },
+   "thu_muc": "work/N5/N5_CáchchiaThểtừđiển(Thểる)_v01_r01",
+   "kichban": "KichBan_N5_CáchchiaThểtừđiển(Thểる)_v01_r01.md"
+  },
+  {
+   "id": "N5_Cáchchiathểた_v01_r01",
+   "mau": "Cách chia thể た",
+   "mau_doc": "Cách chia thể た",
+   "nghia": "Kể việc đã làm hoặc đã không làm",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chia dạng khẳng định quá khứ",
+    "Chia dạng phủ định quá khứ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 9,
+   "so_vi_du_moi": 9,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:48",
+    "kichban_sua_luc": "2026-11-29 13:48:18"
+   },
+   "thu_muc": "work/N5/N5_Cáchchiathểた_v01_r01",
+   "kichban": "KichBan_N5_Cáchchiathểた_v01_r01.md"
+  },
+  {
+   "id": "N5_CáchChiaThểてTrongTiếngNhật_v01_r01",
+   "mau": "Cách Chia Thể て Trong Tiếng Nhật",
+   "mau_doc": "Cách Chia Thể て Trong Tiếng Nhật",
+   "nghia": "Đổi động từ sang て hoặc で",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chia thể て cho động từ nhóm 1",
+    "Chia thể て cho động từ nhóm 2",
+    "Chia thể て cho nhóm 3"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 14,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:48"
+   },
+   "thu_muc": "work/N5/N5_CáchChiaThểてTrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N5_CáchChiaThểてTrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N5_CáchChiaThểない_v01_r01",
+   "mau": "Cách Chia Thể ない",
+   "mau_doc": "Cách Chia Thể ない",
+   "nghia": "Đổi động từ sang dạng không làm",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chia thể ない cho nhóm 1",
+    "Chia thể ない cho nhóm 2",
+    "Chia thể ない cho nhóm 3"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 12,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:49"
+   },
+   "thu_muc": "work/N5/N5_CáchChiaThểない_v01_r01",
+   "kichban": "KichBan_N5_CáchChiaThểない_v01_r01.md"
+  },
+  {
+   "id": "N5_CáchsửdụngtoànbộvĩtốtrongTiếngNhật_v01_r01",
+   "mau": "Cách sử dụng toàn bộ vĩ tố trong Tiếng Nhật",
+   "mau_doc": "Cách sử dụng toàn bộ vĩ tố trong Tiếng Nhật",
+   "nghia": "Nghe thái độ trong trợ từ cuối câu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Báo điều người nghe cần chú ý hoặc nói một cách mạnh",
+    "Mời chia sẻ cảm nhận hoặc xác nhận điều vừa nghe",
+    "Bộc lộ cảm xúc hoặc nhận xét theo giọng của mình",
+    "Hỏi trực tiếp và xác nhận bằng lời thân mật",
+    "Tự hỏi, nhận ra hoặc cố nhớ lại một chi tiết",
+    "Giải thích, than nhẹ hoặc nhấn ý của mình",
+    "Bác bỏ mạnh bằng ものか hoặc もんか",
+    "Dùng Vるな để cấm trực tiếp",
+    "Gợi cách làm hoặc nhắc điều đã rõ bằng じゃん"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 47,
+   "so_vi_du_moi": 6,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:46"
+   },
+   "thu_muc": "work/N5/N5_CáchsửdụngtoànbộvĩtốtrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N5_CáchsửdụngtoànbộvĩtốtrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N5_Cáchsửdụngvĩtốの・だい・かい_v01_r01",
+   "mau": "Cách sử dụng vĩ tố の／だい／かい",
+   "mau_doc": "Cách sử dụng vĩ tố の／だい／かい",
+   "nghia": "Hỏi thân mật ở cuối câu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "の – Hỏi thêm hoặc xác nhận với người thân quen",
+    "だい／んだい – Hỏi thông tin cụ thể",
+    "かい／のかい – Hỏi xác nhận có hay không"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:02",
+    "kichban_sua_luc": "2026-11-29 14:02:57"
+   },
+   "thu_muc": "work/N5/N5_Cáchsửdụngvĩtốの・だい・かい_v01_r01",
+   "kichban": "KichBan_N5_Cáchsửdụngvĩtốの・だい・かい_v01_r01.md"
+  },
+  {
+   "id": "N5_Cáchsửdụng｢お｣｢ご｣_v01_r01",
+   "mau": "Cách sử dụng ｢お｣ ｢ご｣",
+   "mau_doc": "Cách sử dụng ｢お｣ ｢ご｣",
+   "nghia": "Thêm tiền tố theo từ và tình huống",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói lịch sự về người khác bằng danh từ",
+    "Dùng tiền tố với một số tính từ quen",
+    "Nói nhún mình về hành động hướng đến người khác",
+    "Dùng cách gọi lịch sự thông dụng hoặc cụm đã thành từ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 17,
+   "so_vi_du_moi": 5,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:42"
+   },
+   "thu_muc": "work/N5/N5_Cáchsửdụng｢お｣｢ご｣_v01_r01",
+   "kichban": "KichBan_N5_Cáchsửdụng｢お｣｢ご｣_v01_r01.md"
+  },
+  {
+   "id": "N5_Mệnhđềbổnghĩadanhtừ_v01_r01",
+   "mau": "Mệnh đề bổ nghĩa danh từ",
+   "mau_doc": "Mệnh đề bổ nghĩa danh từ",
+   "nghia": "Đặt phần mô tả trước danh từ",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đặt phần mô tả trước danh từ",
+    "Nêu chủ thể bên trong bằng が",
+    "Đặt trợ từ sau cả cụm danh từ",
+    "Nhận diện người bằng hành động hoặc trang phục",
+    "Nêu thời gian, cuộc hẹn và việc cần làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 24,
+   "so_vi_du_moi": 5,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 14:26",
+    "kichban_sua_luc": "2026-11-29 14:26:30"
+   },
+   "thu_muc": "work/N5/N5_Mệnhđềbổnghĩadanhtừ_v01_r01",
+   "kichban": "KichBan_N5_Mệnhđềbổnghĩadanhtừ_v01_r01.md"
+  },
+  {
+   "id": "N5_Nでも（gợiý）_v01_r01",
+   "mau": "Nでも（gợi ý）",
+   "mau_doc": "Nでも（gợi ý）",
+   "nghia": "Nào đó chẳng hạn",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Gợi ý bằng một lựa chọn ví dụ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:15",
+    "kichban_sua_luc": "2026-11-29 14:15:53"
+   },
+   "thu_muc": "work/N5/N5_Nでも（gợiý）_v01_r01",
+   "kichban": "KichBan_N5_Nでも（gợiý）_v01_r01.md"
+  },
+  {
+   "id": "N5_Phânbiệtこ、そ、あ、ど_v01_r01",
+   "mau": "Phân biệt こ、そ、あ、ど",
+   "mau_doc": "Phân biệt こ、そ、あ、ど",
+   "nghia": "Chọn từ chỉ đồ, nơi hoặc hướng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng từ đứng riêng để chỉ vật",
+    "Đặt từ chỉ ngay trước danh từ",
+    "Dùng từ chỉ nơi chốn",
+    "Chỉ hướng hoặc hỏi lịch sự bằng bộ こちら",
+    "Chỉ điều đã nhắc hoặc điều cùng nhớ trong cuộc nói chuyện"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 21,
+   "so_vi_du_moi": 13,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:41"
+   },
+   "thu_muc": "work/N5/N5_Phânbiệtこ、そ、あ、ど_v01_r01",
+   "kichban": "KichBan_N5_Phânbiệtこ、そ、あ、ど_v01_r01.md"
+  },
+  {
+   "id": "N5_Phânbiệtにvàで_v01_r01",
+   "mau": "Phân biệt に và で",
+   "mau_doc": "Phân biệt に và で",
+   "nghia": "Phân biệt chỗ diễn ra hành động, chỗ hiện diện và đích đến",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng で cho chỗ hoạt động diễn ra",
+    "Dùng に cho chỗ hiện diện và điểm đến",
+    "Nghe sắc thái khi hai cách đều gặp",
+    "Nhận ra các vai ngoài địa điểm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 18,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:14",
+    "kichban_sua_luc": "2026-11-29 14:14:07"
+   },
+   "thu_muc": "work/N5/N5_Phânbiệtにvàで_v01_r01",
+   "kichban": "KichBan_N5_Phânbiệtにvàで_v01_r01.md"
+  },
+  {
+   "id": "N5_PhânBiệtはvàが_v01_r01",
+   "mau": "Phân Biệt は và が",
+   "mau_doc": "Phân Biệt は và が",
+   "nghia": "Chủ đề và thành phần được xác định",
+   "cap_do": "N5",
+   "cach_dung": [
+    "は – Nêu đề tài hoặc phạm vi đối chiếu",
+    "が – Xác định ai hoặc điều gì",
+    "が – Nêu chủ thể trong cụm bổ nghĩa",
+    "が – Chỉ phần đang được tả hoặc khả năng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 21,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:14",
+    "kichban_sua_luc": "2026-11-29 13:14:37"
+   },
+   "thu_muc": "work/N5/N5_PhânBiệtはvàが_v01_r01",
+   "kichban": "KichBan_N5_PhânBiệtはvàが_v01_r01.md"
+  },
+  {
+   "id": "N5_Thểngắn・Thểthôngthường_v01_r01",
+   "mau": "Thể ngắn／Thể thông thường",
+   "mau_doc": "Thể ngắn／Thể thông thường",
+   "nghia": "Đổi cách kết thúc lời nói",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Động từ ở dạng thông thường",
+    "Tính từ い ở dạng thông thường",
+    "Tính từ な và danh từ ở dạng thông thường",
+    "Đổi phần kết của mẫu đã học",
+    "Hỏi đáp thân mật và nói gọn"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 20,
+   "so_vi_du_moi": 6,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:59",
+    "kichban_sua_luc": "2026-11-29 13:59:27"
+   },
+   "thu_muc": "work/N5/N5_Thểngắn・Thểthôngthường_v01_r01",
+   "kichban": "KichBan_N5_Thểngắn・Thểthôngthường_v01_r01.md"
+  },
+  {
+   "id": "N5_Thểphủđịnhcủatínhtừ_v01_r01",
+   "mau": "Thể phủ định của tính từ",
+   "mau_doc": "Thể phủ định của tính từ",
+   "nghia": "Không mang một tính chất",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói một đặc điểm hiện không có",
+    "Nói một đặc điểm đã không có ở mốc trước"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:33"
+   },
+   "thu_muc": "work/N5/N5_Thểphủđịnhcủatínhtừ_v01_r01",
+   "kichban": "KichBan_N5_Thểphủđịnhcủatínhtừ_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừか_v01_r01",
+   "mau": "Trợ từ か",
+   "mau_doc": "Trợ từ か",
+   "nghia": "Hỏi, chọn hoặc chỉ điều chưa rõ",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi hoặc xác nhận với người nghe",
+    "Đưa ra một trong hai lựa chọn",
+    "Nói tới thứ hoặc nơi chưa xác định",
+    "Nêu lý do mình còn đoán",
+    "Tự nhủ khi nhận ra điều gì"
+   ],
+   "cach_noi": [
+    "そうですか"
+   ],
+   "so_vi_du": 22,
+   "so_vi_du_moi": 7,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:38"
+   },
+   "thu_muc": "work/N5/N5_Trợtừか_v01_r01",
+   "kichban": "KichBan_N5_Trợtừか_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừから_v01_r01",
+   "mau": "Trợ từ から",
+   "mau_doc": "Trợ từ から",
+   "nghia": "Nêu lý do, điểm bắt đầu hoặc phía gửi",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đặt lý do trước から rồi nói kết quả hoặc đề nghị",
+    "Nêu giờ hoặc ngày từ đó sự việc bắt đầu",
+    "Nêu nơi mà tuyến đi bắt đầu",
+    "Nêu người hoặc nơi mà món nhận được gửi tới từ đó"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 20,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:00",
+    "kichban_sua_luc": "2026-11-29 14:00:01"
+   },
+   "thu_muc": "work/N5/N5_Trợtừから_v01_r01",
+   "kichban": "KichBan_N5_Trợtừから_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừが_v01_r01",
+   "mau": "Trợ từ が",
+   "mau_doc": "Trợ từ が",
+   "nghia": "Nêu chủ thể, đối tượng trạng thái hoặc nối vế",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Xác định chủ thể hoặc phần thông tin chưa biết",
+    "Nêu thứ được thích, hiểu hoặc liên quan khả năng",
+    "Nối hai vế có hướng khác nhau",
+    "Mở lời trước khi hỏi hoặc nhờ"
+   ],
+   "cach_noi": [
+    "負けるが勝ち"
+   ],
+   "so_vi_du": 23,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:49",
+    "kichban_sua_luc": "2026-11-29 13:49:45"
+   },
+   "thu_muc": "work/N5/N5_Trợtừが_v01_r01",
+   "kichban": "KichBan_N5_Trợtừが_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừで_v01_r01",
+   "mau": "Trợ từ で",
+   "mau_doc": "Trợ từ で",
+   "nghia": "Nêu nơi, cách làm và bối cảnh",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nêu nơi hoặc dịp diễn ra hành động",
+    "Nêu dụng cụ, phương tiện hoặc ngôn ngữ",
+    "Cho biết một người hay cả nhóm thực hiện việc",
+    "Nêu một biến cố làm nguyên nhân",
+    "Nêu giá hoặc quãng để đạt một kết quả",
+    "Giới hạn phạm vi hoặc nêu điều kiện đang xét",
+    "Nhận ra dạng nối của danh từ và tính từ な",
+    "Đọc cả tổ hợp でも hoặc では"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 35,
+   "so_vi_du_moi": 8,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:22",
+    "kichban_sua_luc": "2026-11-29 13:22:25"
+   },
+   "thu_muc": "work/N5/N5_Trợtừで_v01_r01",
+   "kichban": "KichBan_N5_Trợtừで_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừと_v01_r01",
+   "mau": "Trợ từ と",
+   "mau_doc": "Trợ từ と",
+   "nghia": "Nối danh từ, cùng làm, dẫn lời và nối vế",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Liệt kê rõ các danh từ được kể trong câu",
+    "Nói người đi cùng hoặc thứ đi kèm một hành động",
+    "Dẫn lời nói, tên hoặc điều đang nghĩ",
+    "Nói lấy ai hay thứ gì làm chuẩn so sánh",
+    "Nối một điều với kết quả theo sau"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 21,
+   "so_vi_du_moi": 10,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:45"
+   },
+   "thu_muc": "work/N5/N5_Trợtừと_v01_r01",
+   "kichban": "KichBan_N5_Trợtừと_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừに_v01_r01",
+   "mau": "Trợ từ に",
+   "mau_doc": "Trợ từ に",
+   "nghia": "Đặt mốc, đích và đối tượng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chỉ chỗ người hoặc vật đang có mặt",
+    "Gắn việc vào một mốc thời gian",
+    "Nêu đích hoặc người ở đầu quan hệ của động từ",
+    "Nói mục đích của việc đi, tới hoặc quay lại",
+    "Chỉ chỗ đặt vật, viết chữ hoặc đỗ xe",
+    "Nói món được chọn để làm quà cho một dịp"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 29,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:36",
+    "kichban_sua_luc": "2026-11-29 13:35:59"
+   },
+   "thu_muc": "work/N5/N5_Trợtừに_v01_r01",
+   "kichban": "KichBan_N5_Trợtừに_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừの_v01_r01",
+   "mau": "Trợ từ の",
+   "mau_doc": "Trợ từ の",
+   "nghia": "Nối danh từ, nói sở hữu và hơn nữa",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nối hai danh từ để nói loại hoặc quan hệ",
+    "Nói vật của ai và bỏ tên vật khi đã rõ",
+    "Nói の giữa các cụm trong số và địa chỉ",
+    "Đặt の ở cuối câu hỏi thân mật"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 6,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:40"
+   },
+   "thu_muc": "work/N5/N5_Trợtừの_v01_r01",
+   "kichban": "KichBan_N5_Trợtừの_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừは_v01_r01",
+   "mau": "Trợ từ は",
+   "mau_doc": "Trợ từ は",
+   "nghia": "Nêu chủ đề hoặc đối chiếu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nêu chủ đề đang nói tới",
+    "Đặt hai phía cạnh nhau để đối chiếu"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:37"
+   },
+   "thu_muc": "work/N5/N5_Trợtừは_v01_r01",
+   "kichban": "KichBan_N5_Trợtừは_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừへ_v01_r01",
+   "mau": "Trợ từ へ",
+   "mau_doc": "Trợ từ へ",
+   "nghia": "Chỉ hướng đi hoặc hướng gửi",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chỉ hướng hoặc nơi đi tới",
+    "Nêu người nhận thư hoặc lời nhắn",
+    "Nối hướng hoặc đối tượng với danh từ bằng への"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:46"
+   },
+   "thu_muc": "work/N5/N5_Trợtừへ_v01_r01",
+   "kichban": "KichBan_N5_Trợtừへ_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừまで_v01_r01",
+   "mau": "Trợ từ まで",
+   "mau_doc": "Trợ từ まで",
+   "nghia": "Đến mốc hoặc chậm nhất lúc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "まで – Nêu mốc cuối của một khoảng thời gian",
+    "まで – Nêu điểm cuối trong không gian",
+    "までに – Nêu hạn hoàn thành"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:49"
+   },
+   "thu_muc": "work/N5/N5_Trợtừまで_v01_r01",
+   "kichban": "KichBan_N5_Trợtừまで_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừも_v01_r01",
+   "mau": "Trợ từ も",
+   "mau_doc": "Trợ từ も",
+   "nghia": "Cũng, đến tận, tất cả hay chẳng ai",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Thêm người, vật hoặc nơi có cùng kết quả",
+    "Nhấn số lượng nhiều so với mong đợi",
+    "Mở rộng ý sang mọi trường hợp hoặc phủ định toàn bộ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:39"
+   },
+   "thu_muc": "work/N5/N5_Trợtừも_v01_r01",
+   "kichban": "KichBan_N5_Trợtừも_v01_r01.md"
+  },
+  {
+   "id": "N5_Trợtừを_v01_r01",
+   "mau": "Trợ từ を",
+   "mau_doc": "Trợ từ を",
+   "nghia": "Chỉ đối tượng, chỗ rời hoặc đường đi qua",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đánh dấu thứ dùng, làm hoặc tác động tới",
+    "Nói chỗ mình rời khỏi hoặc xe mình xuống",
+    "Nêu đường đi, chỗ đi dạo hoặc điểm rẽ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:28",
+    "kichban_sua_luc": "2026-11-29 13:28:20"
+   },
+   "thu_muc": "work/N5/N5_Trợtừを_v01_r01",
+   "kichban": "KichBan_N5_Trợtừを_v01_r01.md"
+  },
+  {
+   "id": "N5_TấttầntậtvềcáchĐếmtrongTiếngNhật_v01_r01",
+   "mau": "Tất tần tật về cách Đếm trong Tiếng Nhật",
+   "mau_doc": "Tất tần tật về cách Đếm trong Tiếng Nhật",
+   "nghia": "Dùng số và đơn vị để đếm",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Ghép số và nói giá tiền",
+    "Đếm người và nói tuổi",
+    "Đếm vật dài, cốc đồ uống và con vật nhỏ",
+    "Chọn lượng từ theo hình dáng và cách xếp đồ",
+    "Đếm nhà, tầng, số lần và thứ tự",
+    "Đọc mốc ngày, tháng, giờ trên lịch",
+    "Đo số ngày, giờ, phút, tuần, tháng hay năm",
+    "Đặt cụm số đúng chỗ và diễn đạt gần đúng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 36,
+   "so_vi_du_moi": 28,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:39"
+   },
+   "thu_muc": "work/N5/N5_TấttầntậtvềcáchĐếmtrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N5_TấttầntậtvềcáchĐếmtrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N5_Vたことがあります_v01_r01",
+   "mau": "V たことがあります",
+   "mau_doc": "V たことがあります",
+   "nghia": "Đã từng hoặc chưa từng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói hoặc hỏi điều đã từng làm",
+    "Nói điều chưa từng làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:50",
+    "kichban_sua_luc": "2026-11-29 13:50:34"
+   },
+   "thu_muc": "work/N5/N5_Vたことがあります_v01_r01",
+   "kichban": "KichBan_N5_Vたことがあります_v01_r01.md"
+  },
+  {
+   "id": "N5_Vてはいけません_v01_r01",
+   "mau": "Vてはいけません",
+   "mau_doc": "Vてはいけません",
+   "nghia": "Không được phép làm gì",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nêu việc bị cấm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:07",
+    "kichban_sua_luc": "2026-11-29 13:07:26"
+   },
+   "thu_muc": "work/N5/N5_Vてはいけません_v01_r01",
+   "kichban": "KichBan_N5_Vてはいけません_v01_r01.md"
+  },
+  {
+   "id": "N5_Vてもいいです（か）_v01_r01",
+   "mau": "Vてもいいです（か）",
+   "mau_doc": "Vてもいいです（か）",
+   "nghia": "Cho phép hoặc xin phép làm gì",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Xác nhận việc được phép làm",
+    "Xin phép trước khi làm một việc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:05",
+    "kichban_sua_luc": "2026-11-29 13:05:33"
+   },
+   "thu_muc": "work/N5/N5_Vてもいいです（か）_v01_r01",
+   "kichban": "KichBan_N5_Vてもいいです（か）_v01_r01.md"
+  },
+  {
+   "id": "N5_Vないでください_v01_r01",
+   "mau": "V ないでください",
+   "mau_doc": "V ないでください",
+   "nghia": "Xin đừng làm một việc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Yêu cầu người nghe đừng làm một việc",
+    "Trấn an hoặc thể hiện sự quan tâm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:22",
+    "kichban_sua_luc": "2026-11-29 13:22:52"
+   },
+   "thu_muc": "work/N5/N5_Vないでください_v01_r01",
+   "kichban": "KichBan_N5_Vないでください_v01_r01.md"
+  },
+  {
+   "id": "N5_Vます・Vません_v01_r01",
+   "mau": "V ます／V ません",
+   "mau_doc": "V ます／V ません",
+   "nghia": "Nói việc làm hoặc không làm một cách lịch sự",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói thói quen hoặc việc mình không thường làm",
+    "Nói trạng thái hiện tại bằng あります và います",
+    "Nói việc sẽ xảy ra hoặc dự định sắp tới",
+    "Kể việc đã qua bằng đuôi quá khứ lịch sự"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 17,
+   "so_vi_du_moi": 7,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:02",
+    "kichban_sua_luc": "2026-11-29 13:02:47"
+   },
+   "thu_muc": "work/N5/N5_Vます・Vません_v01_r01",
+   "kichban": "KichBan_N5_Vます・Vません_v01_r01.md"
+  },
+  {
+   "id": "N5_「Thểない」といけない・だめだ_v01_r01",
+   "mau": "「Thể ない」といけない／だめだ",
+   "mau_doc": "「Thể ない」といけない／だめだ",
+   "nghia": "Phải làm hoặc phải đáp ứng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói một việc phải làm",
+    "Nói một điều kiện phải đáp ứng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:19",
+    "kichban_sua_luc": "2026-11-29 14:19:54"
+   },
+   "thu_muc": "work/N5/N5_「Thểない」といけない・だめだ_v01_r01",
+   "kichban": "KichBan_N5_「Thểない」といけない・だめだ_v01_r01.md"
+  },
+  {
+   "id": "N5_「Thờigian」にVます_v01_r01",
+   "mau": "「Thời gian」にVます",
+   "mau_doc": "「Thời gian」にVます",
+   "nghia": "Nói việc xảy ra vào một mốc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đặt に sau mốc giờ hoặc một dịp",
+    "Để từ chỉ thời gian đứng riêng khi không cần に"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:44"
+   },
+   "thu_muc": "work/N5/N5_「Thờigian」にVます_v01_r01",
+   "kichban": "KichBan_N5_「Thờigian」にVます_v01_r01.md"
+  },
+  {
+   "id": "N5_いかがですか・いかがでしょうか_v01_r01",
+   "mau": "いかがですか／いかがでしょうか",
+   "mau_doc": "いかがですか／いかがでしょうか",
+   "nghia": "Hỏi ý hoặc mời một cách lịch sự",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi cảm nhận, ý kiến hoặc cách xử lý",
+    "Mời dùng món hoặc gợi một hoạt động"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:45",
+    "kichban_sua_luc": "2026-11-29 13:45:00"
+   },
+   "thu_muc": "work/N5/N5_いかがですか・いかがでしょうか_v01_r01",
+   "kichban": "KichBan_N5_いかがですか・いかがでしょうか_v01_r01.md"
+  },
+  {
+   "id": "N5_いつ・いつですか_v01_r01",
+   "mau": "いつ／いつですか",
+   "mau_doc": "いつ／いつですか",
+   "nghia": "Hỏi khi nào hoặc mở thời điểm",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi thời điểm trực tiếp",
+    "Hỏi lúc bắt đầu, điểm kết thúc hoặc hạn",
+    "Giữ thời điểm chưa biết trong lời tự hỏi hoặc câu gián tiếp",
+    "Nêu thời điểm bất kỳ hoặc kết quả thường gặp mỗi lần"
+   ],
+   "cach_noi": [
+    "いつか",
+    "いつも",
+    "いつからともなく",
+    "いつの間にか"
+   ],
+   "so_vi_du": 28,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:26",
+    "kichban_sua_luc": "2026-11-29 13:26:36"
+   },
+   "thu_muc": "work/N5/N5_いつ・いつですか_v01_r01",
+   "kichban": "KichBan_N5_いつ・いつですか_v01_r01.md"
+  },
+  {
+   "id": "N5_い形容詞の過去形_v01_r01",
+   "mau": "い形容詞の過去形",
+   "mau_doc": "い形容詞の過去形",
+   "nghia": "Tính từ い ở quá khứ",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Khẳng định một đặc điểm ở quá khứ",
+    "Phủ định một đặc điểm ở quá khứ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:43"
+   },
+   "thu_muc": "work/N5/N5_い形容詞の過去形_v01_r01",
+   "kichban": "KichBan_N5_い形容詞の過去形_v01_r01.md"
+  },
+  {
+   "id": "N5_い形容詞・な形容詞の文_v01_r01",
+   "mau": "い形容詞・な形容詞の文",
+   "mau_doc": "い形容詞・な形容詞の文",
+   "nghia": "Dùng hai loại tính từ trong câu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Miêu tả bằng tính từ い",
+    "Miêu tả bằng tính từ な",
+    "Hỏi và trả lời bằng tính từ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 15,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:47"
+   },
+   "thu_muc": "work/N5/N5_い形容詞・な形容詞の文_v01_r01",
+   "kichban": "KichBan_N5_い形容詞・な形容詞の文_v01_r01.md"
+  },
+  {
+   "id": "N5_か〜か_v01_r01",
+   "mau": "か〜か",
+   "mau_doc": "か〜か",
+   "nghia": "Đặt các phương án để chọn",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nối phương án rồi dùng cả nhóm trong câu",
+    "Đánh dấu cả hai phương án để nói điều đang phân vân"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:41"
+   },
+   "thu_muc": "work/N5/N5_か〜か_v01_r01",
+   "kichban": "KichBan_N5_か〜か_v01_r01.md"
+  },
+  {
+   "id": "N5_から〜まで_v01_r01",
+   "mau": "〜から〜まで",
+   "mau_doc": "〜から〜まで",
+   "nghia": "Nói quãng từ mốc đầu đến mốc cuối",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nêu khoảng thời gian một việc diễn ra",
+    "Nói quãng đường từ nơi này tới nơi khác",
+    "Nói một mốc khi không cần nêu đầu còn lại"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:45"
+   },
+   "thu_muc": "work/N5/N5_から〜まで_v01_r01",
+   "kichban": "KichBan_N5_から〜まで_v01_r01.md"
+  },
+  {
+   "id": "N5_があります_v01_r01",
+   "mau": "〜があります",
+   "mau_doc": "〜があります",
+   "nghia": "Nói vật, thời gian hoặc sự việc có hay không",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói có hay không có đồ vật ở một chỗ",
+    "Hỏi đồ ở đâu hoặc báo vừa tìm thấy",
+    "Nói có thời gian hoặc có sự kiện"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:55",
+    "kichban_sua_luc": "2026-11-29 13:55:09"
+   },
+   "thu_muc": "work/N5/N5_があります_v01_r01",
+   "kichban": "KichBan_N5_があります_v01_r01.md"
+  },
+  {
+   "id": "N5_がいます_v01_r01",
+   "mau": "〜がいます",
+   "mau_doc": "〜がいます",
+   "nghia": "Nói có người hoặc con vật ở đâu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Giới thiệu có ai hoặc con gì ở một nơi",
+    "Xác định vị trí của người hoặc con vật đã biết"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:01",
+    "kichban_sua_luc": "2026-11-29 14:01:18"
+   },
+   "thu_muc": "work/N5/N5_がいます_v01_r01",
+   "kichban": "KichBan_N5_がいます_v01_r01.md"
+  },
+  {
+   "id": "N5_がじょうず・へた_v01_r01",
+   "mau": "〜がじょうず／へた",
+   "mau_doc": "〜がじょうず／へた",
+   "nghia": "Nói làm việc gì giỏi hoặc còn kém",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng tên kỹ năng với 上手 hoặc 下手",
+    "Đánh giá một hoạt động bằng cách thêm の",
+    "Dùng cụm đánh giá để bổ nghĩa cho người"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:53",
+    "kichban_sua_luc": "2026-11-29 13:53:29"
+   },
+   "thu_muc": "work/N5/N5_がじょうず・へた_v01_r01",
+   "kichban": "KichBan_N5_がじょうず・へた_v01_r01.md"
+  },
+  {
+   "id": "N5_がすきです_v01_r01",
+   "mau": "〜がすきです",
+   "mau_doc": "〜がすきです",
+   "nghia": "Nói thích một người, vật hoặc hoạt động",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói và hỏi mình thích một người hay một món",
+    "Nói thích thực hiện một hoạt động",
+    "Nói không thích với mức độ phù hợp"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 18,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:51",
+    "kichban_sua_luc": "2026-11-29 13:51:43"
+   },
+   "thu_muc": "work/N5/N5_がすきです_v01_r01",
+   "kichban": "KichBan_N5_がすきです_v01_r01.md"
+  },
+  {
+   "id": "N5_がほしいです_v01_r01",
+   "mau": "〜がほしいです",
+   "mau_doc": "〜がほしいです",
+   "nghia": "Muốn có gì đó",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Bày tỏ hoặc hỏi điều muốn có"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:45"
+   },
+   "thu_muc": "work/N5/N5_がほしいです_v01_r01",
+   "kichban": "KichBan_N5_がほしいです_v01_r01.md"
+  },
+  {
+   "id": "N5_くします・にします_v01_r01",
+   "mau": "〜くします／〜にします",
+   "mau_doc": "〜くします／〜にします",
+   "nghia": "Làm cho thay đổi, chọn hoặc quyết định",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng くします với tính từ い",
+    "Dùng にします với tính từ な",
+    "Dùng danh từ để nêu trạng thái hoặc mức kết quả",
+    "Chốt lựa chọn hoặc quyết định"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 17,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:15",
+    "kichban_sua_luc": "2026-11-29 14:15:52"
+   },
+   "thu_muc": "work/N5/N5_くします・にします_v01_r01",
+   "kichban": "KichBan_N5_くします・にします_v01_r01.md"
+  },
+  {
+   "id": "N5_くれます・くれる_v01_r01",
+   "mau": "〜くれます／くれる",
+   "mau_doc": "〜くれます／くれる",
+   "nghia": "Ai đó cho mình hoặc người phía mình",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Kể ai tặng gì cho phía mình",
+    "Trả lời ai cho và lược vai đã biết",
+    "Nói kính trọng về người tặng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 13,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:11",
+    "kichban_sua_luc": "2026-11-29 14:11:01"
+   },
+   "thu_muc": "work/N5/N5_くれます・くれる_v01_r01",
+   "kichban": "KichBan_N5_くれます・くれる_v01_r01.md"
+  },
+  {
+   "id": "N5_けど_v01_r01",
+   "mau": "〜けど",
+   "mau_doc": "〜けど",
+   "nghia": "Đối chiếu hai ý hoặc mở lời",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nối hai ý có điểm đối chiếu",
+    "Nêu tình huống để dẫn vào lời hỏi, lời rủ hoặc nhờ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:05",
+    "kichban_sua_luc": "2026-11-29 14:05:33"
+   },
+   "thu_muc": "work/N5/N5_けど_v01_r01",
+   "kichban": "KichBan_N5_けど_v01_r01.md"
+  },
+  {
+   "id": "N5_こちら・そちら・あちら・どちら_v01_r01",
+   "mau": "こちら／そちら／あちら／どちら",
+   "mau_doc": "こちら／そちら／あちら／どちら",
+   "nghia": "Chỉ hướng, hỏi nơi hoặc giới thiệu",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Chỉ một phía hoặc chỗ một cách lịch sự",
+    "Hỏi ở đâu và hỏi phía nào",
+    "Hỏi trường, công ty hoặc nước của một người",
+    "Hỏi và nói xuất xứ của đồ vật",
+    "Giới thiệu người hoặc tổ chức bằng こちら"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 20,
+   "so_vi_du_moi": 7,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:43"
+   },
+   "thu_muc": "work/N5/N5_こちら・そちら・あちら・どちら_v01_r01",
+   "kichban": "KichBan_N5_こちら・そちら・あちら・どちら_v01_r01.md"
+  },
+  {
+   "id": "N5_ことができます_v01_r01",
+   "mau": "〜ことができます",
+   "mau_doc": "〜ことができます",
+   "nghia": "Có thể thực hiện một việc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói năng lực thực hiện một việc",
+    "Nói việc có điều kiện để thực hiện"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:36",
+    "kichban_sua_luc": "2026-11-29 13:36:37"
+   },
+   "thu_muc": "work/N5/N5_ことができます_v01_r01",
+   "kichban": "KichBan_N5_ことができます_v01_r01.md"
+  },
+  {
+   "id": "N5_している_v01_r01",
+   "mau": "〜している",
+   "mau_doc": "〜している",
+   "nghia": "Việc hoặc trạng thái ở một mốc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hành động đang diễn ra",
+    "Quá trình kéo dài từ trước đến mốc đang xét",
+    "Trạng thái hiện có hoặc kết quả còn giữ",
+    "Việc xảy ra lặp lại",
+    "Nói nghề hoặc công việc hiện tại",
+    "Thuật việc đã làm còn liên quan đến hiện tại",
+    "Nói việc đã hoàn tất ở một mốc khác"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 33,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:48"
+   },
+   "thu_muc": "work/N5/N5_している_v01_r01",
+   "kichban": "KichBan_N5_している_v01_r01.md"
+  },
+  {
+   "id": "N5_ぜひ_v01_r01",
+   "mau": "ぜひ",
+   "mau_doc": "ぜひ",
+   "nghia": "Rất muốn hoặc tha thiết mời",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói điều mình rất muốn làm",
+    "Mời hoặc khuyến khích người nghe"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:45",
+    "kichban_sua_luc": "2026-11-29 13:45:25"
+   },
+   "thu_muc": "work/N5/N5_ぜひ_v01_r01",
+   "kichban": "KichBan_N5_ぜひ_v01_r01.md"
+  },
+  {
+   "id": "N5_そして_v01_r01",
+   "mau": "そして",
+   "mau_doc": "そして",
+   "nghia": "Nối thêm một ý cùng chiều",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Thêm nhận xét thứ hai vào điều vừa nói"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:47",
+    "kichban_sua_luc": "2026-11-29 13:47:07"
+   },
+   "thu_muc": "work/N5/N5_そして_v01_r01",
+   "kichban": "KichBan_N5_そして_v01_r01.md"
+  },
+  {
+   "id": "N5_たい・たいです_v01_r01",
+   "mau": "たい／たいです",
+   "mau_doc": "たい／たいです",
+   "nghia": "Muốn làm một việc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói điều mình muốn làm hoặc hỏi người nghe",
+    "Nói tới mong muốn của người khác"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:46"
+   },
+   "thu_muc": "work/N5/N5_たい・たいです_v01_r01",
+   "kichban": "KichBan_N5_たい・たいです_v01_r01.md"
+  },
+  {
+   "id": "N5_たり〜たりする_v01_r01",
+   "mau": "〜たり〜たりする",
+   "mau_doc": "〜たり〜たりする",
+   "nghia": "Nào là hoặc lúc thì",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Liệt kê vài hoạt động tiêu biểu",
+    "Tả trạng thái hoặc hành động đổi qua lại"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:53",
+    "kichban_sua_luc": "2026-11-29 13:53:29"
+   },
+   "thu_muc": "work/N5/N5_たり〜たりする_v01_r01",
+   "kichban": "KichBan_N5_たり〜たりする_v01_r01.md"
+  },
+  {
+   "id": "N5_だけ_v01_r01",
+   "mau": "〜だけ",
+   "mau_doc": "〜だけ",
+   "nghia": "Chỉ, chỉ có, chỉ cần",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Giới hạn một đối tượng, lượng hoặc nơi",
+    "Giới hạn việc xảy ra hoặc việc phải làm",
+    "Nói một việc đã đủ hoặc đã gây ra kết quả",
+    "Chọn だけ hay しか〜ない"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 18,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:09",
+    "kichban_sua_luc": "2026-11-29 14:09:40"
+   },
+   "thu_muc": "work/N5/N5_だけ_v01_r01",
+   "kichban": "KichBan_N5_だけ_v01_r01.md"
+  },
+  {
+   "id": "N5_だれ・どなたですか_v01_r01",
+   "mau": "だれ／どなたですか",
+   "mau_doc": "だれ／どなたですか",
+   "nghia": "Hỏi một người là ai",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi tên hoặc vai trò của một người chưa rõ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:38"
+   },
+   "thu_muc": "work/N5/N5_だれ・どなたですか_v01_r01",
+   "kichban": "KichBan_N5_だれ・どなたですか_v01_r01.md"
+  },
+  {
+   "id": "N5_てから〜_v01_r01",
+   "mau": "〜てから〜",
+   "mau_doc": "〜てから〜",
+   "nghia": "Sau khi hoặc từ khi",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Sau khi việc trước xong, việc sau mới xảy ra",
+    "Từ khi có mốc đó đến nay"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:10",
+    "kichban_sua_luc": "2026-11-29 13:10:11"
+   },
+   "thu_muc": "work/N5/N5_てから〜_v01_r01",
+   "kichban": "KichBan_N5_てから〜_v01_r01.md"
+  },
+  {
+   "id": "N5_てください_v01_r01",
+   "mau": "〜てください",
+   "mau_doc": "〜てください",
+   "nghia": "Hãy làm việc này",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nhờ người nghe làm một việc",
+    "Hướng dẫn hoặc chỉ định nhóm thực hiện",
+    "Mời, động viên hoặc thể hiện sự quan tâm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 13,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 12:54",
+    "kichban_sua_luc": "2026-11-29 12:54:16"
+   },
+   "thu_muc": "work/N5/N5_てください_v01_r01",
+   "kichban": "KichBan_N5_てください_v01_r01.md"
+  },
+  {
+   "id": "N5_ても・〜でも（dù…vẫn…）_v01_r01",
+   "mau": "〜ても／〜でも",
+   "mau_doc": "〜ても／〜でも",
+   "nghia": "Dù… vẫn… hoặc dù… cũng không…",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng sau động từ",
+    "Dùng sau tính từ và danh từ",
+    "Phân biệt điều kiện, nhượng bộ và lời gợi ý"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 13,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:12",
+    "kichban_sua_luc": "2026-11-29 14:12:28"
+   },
+   "thu_muc": "work/N5/N5_ても・〜でも（dù…vẫn…）_v01_r01",
+   "kichban": "KichBan_N5_ても・〜でも（dù…vẫn…）_v01_r01.md"
+  },
+  {
+   "id": "N5_である_v01_r01",
+   "mau": "〜である",
+   "mau_doc": "〜である",
+   "nghia": "Khẳng định, trình bày theo giọng văn viết",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Khẳng định trong văn viết",
+    "Dùng のである để trình bày lời giải thích",
+    "Phủ định đặc điểm hoặc nhận định",
+    "Xác định sự việc ở một mốc quá khứ",
+    "Bổ sung thêm một thân phận hoặc đặc điểm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 21,
+   "so_vi_du_moi": 6,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:38"
+   },
+   "thu_muc": "work/N5/N5_である_v01_r01",
+   "kichban": "KichBan_N5_である_v01_r01.md"
+  },
+  {
+   "id": "N5_でしょう_v01_r01",
+   "mau": "〜でしょう",
+   "mau_doc": "〜でしょう",
+   "nghia": "Đúng không hoặc phải không",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi xác nhận điều mình cho là đúng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:14",
+    "kichban_sua_luc": "2026-11-29 14:14:03"
+   },
+   "thu_muc": "work/N5/N5_でしょう_v01_r01",
+   "kichban": "KichBan_N5_でしょう_v01_r01.md"
+  },
+  {
+   "id": "N5_といいます_v01_r01",
+   "mau": "〜といいます",
+   "mau_doc": "〜といいます",
+   "nghia": "Nói rằng hoặc gọi là",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dẫn nguyên lời người khác nói",
+    "Thuật lại nội dung bằng dạng thường",
+    "Giới thiệu hoặc hỏi tên gọi",
+    "という – Kể một điều nghe truyền lại"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 20,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:12",
+    "kichban_sua_luc": "2026-11-29 14:12:25"
+   },
+   "thu_muc": "work/N5/N5_といいます_v01_r01",
+   "kichban": "KichBan_N5_といいます_v01_r01.md"
+  },
+  {
+   "id": "N5_とおもいます_v01_r01",
+   "mau": "〜とおもいます",
+   "mau_doc": "〜とおもいます",
+   "nghia": "Mình nghĩ rằng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nêu hoặc hỏi một nhận định"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:07",
+    "kichban_sua_luc": "2026-11-29 14:07:53"
+   },
+   "thu_muc": "work/N5/N5_とおもいます_v01_r01",
+   "kichban": "KichBan_N5_とおもいます_v01_r01.md"
+  },
+  {
+   "id": "N5_とき_v01_r01",
+   "mau": "～とき",
+   "mau_doc": "～とき",
+   "nghia": "Lúc, khi",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đặt mốc bằng một hành động",
+    "Xác định mốc trước hoặc khi đã hoàn tất",
+    "Đặt mốc bằng một trạng thái hoặc giai đoạn",
+    "Nhìn lại một trạng thái từng có"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 19,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:30",
+    "kichban_sua_luc": "2026-11-29 14:30:35"
+   },
+   "thu_muc": "work/N5/N5_とき_v01_r01",
+   "kichban": "KichBan_N5_とき_v01_r01.md"
+  },
+  {
+   "id": "N5_とても・あまり_v01_r01",
+   "mau": "とても／あまり",
+   "mau_doc": "とても／あまり",
+   "nghia": "Rất và không… lắm",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói mức độ cao bằng とても",
+    "Nói không đến mức ấy bằng あまり và phủ định"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:43",
+    "kichban_sua_luc": "2026-11-29 13:43:40"
+   },
+   "thu_muc": "work/N5/N5_とても・あまり_v01_r01",
+   "kichban": "KichBan_N5_とても・あまり_v01_r01.md"
+  },
+  {
+   "id": "N5_どうやって_v01_r01",
+   "mau": "どうやって",
+   "mau_doc": "どうやって",
+   "nghia": "Làm bằng cách nào",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi cách làm một việc hoặc cách đến một nơi"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:16",
+    "kichban_sua_luc": "2026-11-29 13:16:03"
+   },
+   "thu_muc": "work/N5/N5_どうやって_v01_r01",
+   "kichban": "KichBan_N5_どうやって_v01_r01.md"
+  },
+  {
+   "id": "N5_どんな＋名詞_v01_r01",
+   "mau": "どんな＋名詞",
+   "mau_doc": "どんな＋名詞",
+   "nghia": "Hỏi đặc điểm hoặc loại cụ thể",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Hỏi đặc điểm của một người, vật hoặc nơi đã biết",
+    "Hỏi người kia thích hoặc không thích loại nào"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:46",
+    "kichban_sua_luc": "2026-11-29 13:46:09"
+   },
+   "thu_muc": "work/N5/N5_どんな＋名詞_v01_r01",
+   "kichban": "KichBan_N5_どんな＋名詞_v01_r01.md"
+  },
+  {
+   "id": "N5_なかなか〜ない_v01_r01",
+   "mau": "なかなか〜ない",
+   "mau_doc": "なかなか〜ない",
+   "nghia": "Mãi không đạt điều chờ đợi",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói việc mong đợi khó thành hoặc mãi chưa xảy ra"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:43",
+    "kichban_sua_luc": "2026-11-29 13:43:09"
+   },
+   "thu_muc": "work/N5/N5_なかなか〜ない_v01_r01",
+   "kichban": "KichBan_N5_なかなか〜ない_v01_r01.md"
+  },
+  {
+   "id": "N5_なくてもいいです_v01_r01",
+   "mau": "〜なくてもいいです",
+   "mau_doc": "〜なくてもいいです",
+   "nghia": "Không cần làm hoặc không cần có",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Một việc làm hay bỏ đều được",
+    "Một đặc điểm hay thời điểm không bắt buộc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:28",
+    "kichban_sua_luc": "2026-11-29 13:28:54"
+   },
+   "thu_muc": "work/N5/N5_なくてもいいです_v01_r01",
+   "kichban": "KichBan_N5_なくてもいいです_v01_r01.md"
+  },
+  {
+   "id": "N5_なければなりません_v01_r01",
+   "mau": "〜なければなりません",
+   "mau_doc": "〜なければなりません",
+   "nghia": "Phải làm hoặc phải đáp ứng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói hoặc hỏi việc phải làm",
+    "Nêu trạng thái hoặc tiêu chuẩn phải có"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:26",
+    "kichban_sua_luc": "2026-11-29 13:26:10"
+   },
+   "thu_muc": "work/N5/N5_なければなりません_v01_r01",
+   "kichban": "KichBan_N5_なければなりません_v01_r01.md"
+  },
+  {
+   "id": "N5_なります_v01_r01",
+   "mau": "〜なります",
+   "mau_doc": "〜なります",
+   "nghia": "Trở nên hoặc trở thành",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói trạng thái hoặc vai trò thay đổi"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:55",
+    "kichban_sua_luc": "2026-11-29 13:55:37"
+   },
+   "thu_muc": "work/N5/N5_なります_v01_r01",
+   "kichban": "KichBan_N5_なります_v01_r01.md"
+  },
+  {
+   "id": "N5_に〜回_v01_r01",
+   "mau": "に〜回",
+   "mau_doc": "に〜回",
+   "nghia": "Nói số lần trong một khoảng",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nêu hoặc hỏi tần suất trong một khoảng",
+    "Đặt cụm tần suất trước danh từ bằng の",
+    "Nói mỗi kỳ bằng 毎 mà không thêm に"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:48"
+   },
+   "thu_muc": "work/N5/N5_に〜回_v01_r01",
+   "kichban": "KichBan_N5_に〜回_v01_r01.md"
+  },
+  {
+   "id": "N5_に・へ+V_v01_r01",
+   "mau": "〜に／へ ＋ V",
+   "mau_doc": "〜に／へ ＋ V",
+   "nghia": "Lúc nào, về đâu, với ai, để làm gì",
+   "cap_do": "N5",
+   "cach_dung": [
+    "に sau mốc thời gian",
+    "へ chỉ hướng hoặc đích di chuyển",
+    "に chỉ người nhận hoặc đối tượng của hành động",
+    "に chỉ mục đích di chuyển"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 18,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:47"
+   },
+   "thu_muc": "work/N5/N5_に・へ+V_v01_r01",
+   "kichban": "KichBan_N5_に・へ+V_v01_r01.md"
+  },
+  {
+   "id": "N5_のなかでいちばん_v01_r01",
+   "mau": "〜のなかでいちばん",
+   "mau_doc": "〜のなかでいちばん",
+   "nghia": "Trong nhóm, … nhất",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Xếp một người hoặc vật đứng đầu trong nhóm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:44"
+   },
+   "thu_muc": "work/N5/N5_のなかでいちばん_v01_r01",
+   "kichban": "KichBan_N5_のなかでいちばん_v01_r01.md"
+  },
+  {
+   "id": "N5_のほうが〜より〜_v01_r01",
+   "mau": "のほうが〜より〜",
+   "mau_doc": "のほうが〜より〜",
+   "nghia": "So sánh hơn",
+   "cap_do": "N5",
+   "cach_dung": [
+    "So sánh hai người, vật hoặc việc",
+    "So sánh hai lựa chọn bằng đặc điểm",
+    "So sánh hai việc có thể làm",
+    "どちら – hỏi và đáp giữa hai lựa chọn"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:43"
+   },
+   "thu_muc": "work/N5/N5_のほうが〜より〜_v01_r01",
+   "kichban": "KichBan_N5_のほうが〜より〜_v01_r01.md"
+  },
+  {
+   "id": "N5_まえに_v01_r01",
+   "mau": "〜まえに",
+   "mau_doc": "〜まえに",
+   "nghia": "Trước khi, trước một chỗ, cách đây",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Trước một hành động hoặc sự kiện",
+    "Nêu vị trí ở phía trước một địa điểm",
+    "Đếm lùi một khoảng thời gian"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:41",
+    "kichban_sua_luc": "2026-11-29 13:41:21"
+   },
+   "thu_muc": "work/N5/N5_まえに_v01_r01",
+   "kichban": "KichBan_N5_まえに_v01_r01.md"
+  },
+  {
+   "id": "N5_ました｜ませんでした_v01_r01",
+   "mau": "ました／ませんでした",
+   "mau_doc": "ました／ませんでした",
+   "nghia": "Kể lại hành động và trạng thái đã qua",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói hành động đã làm hoặc đã không làm",
+    "Nói người, vật hoặc đặc điểm đã như thế nào",
+    "Nhận ra hai dạng quá khứ thân mật"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:44"
+   },
+   "thu_muc": "work/N5/N5_ました｜ませんでした_v01_r01",
+   "kichban": "KichBan_N5_ました｜ませんでした_v01_r01.md"
+  },
+  {
+   "id": "N5_ましょう_v01_r01",
+   "mau": "〜ましょう",
+   "mau_doc": "〜ましょう",
+   "nghia": "Đề nghị cùng làm hoặc nhận làm",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đề nghị cùng làm hoặc hưởng ứng lời mời",
+    "Dùng làm lời nhắc hoặc hướng dẫn",
+    "Nhận làm một việc giúp người nghe"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 5,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:33",
+    "kichban_sua_luc": "2026-11-29 13:32:56"
+   },
+   "thu_muc": "work/N5/N5_ましょう_v01_r01",
+   "kichban": "KichBan_N5_ましょう_v01_r01.md"
+  },
+  {
+   "id": "N5_ましょうか？_v01_r01",
+   "mau": "〜ましょうか？",
+   "mau_doc": "〜ましょうか？",
+   "nghia": "Cùng bàn cách làm hoặc đề nghị giúp",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Cùng bàn và chọn cách thực hiện",
+    "Ngỏ ý tự mình làm giúp"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 9,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:03",
+    "kichban_sua_luc": "2026-11-29 13:02:45"
+   },
+   "thu_muc": "work/N5/N5_ましょうか？_v01_r01",
+   "kichban": "KichBan_N5_ましょうか？_v01_r01.md"
+  },
+  {
+   "id": "N5_もらいます・もらう_v01_r01",
+   "mau": "〜もらいます／もらう",
+   "mau_doc": "〜もらいます／もらう",
+   "nghia": "Nói mình hay ai đó nhận một vật",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Kể theo người nhận và chỉ món tới từ ai",
+    "Nói nhận một cách nhún mình bằng いただく"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:47"
+   },
+   "thu_muc": "work/N5/N5_もらいます・もらう_v01_r01",
+   "kichban": "KichBan_N5_もらいます・もらう_v01_r01.md"
+  },
+  {
+   "id": "N5_や〜など_v01_r01",
+   "mau": "〜や〜など",
+   "mau_doc": "〜や〜など",
+   "nghia": "Nêu vài ví dụ trong một nhóm lớn hơn",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Kể vài món tiêu biểu, còn những món khác",
+    "Đưa một ví dụ duy nhất bằng など"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:04",
+    "kichban_sua_luc": "2026-11-29 14:04:34"
+   },
+   "thu_muc": "work/N5/N5_や〜など_v01_r01",
+   "kichban": "KichBan_N5_や〜など_v01_r01.md"
+  },
+  {
+   "id": "N5_一緒に…ませんか？_v01_r01",
+   "mau": "一緒に…ませんか？",
+   "mau_doc": "一緒に…ませんか？",
+   "nghia": "Rủ ai đó cùng làm một việc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Mời hoặc đề nghị bằng Vませんか"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:31",
+    "kichban_sua_luc": "2026-11-29 13:31:12"
+   },
+   "thu_muc": "work/N5/N5_一緒に…ませんか？_v01_r01",
+   "kichban": "KichBan_N5_一緒に…ませんか？_v01_r01.md"
+  },
+  {
+   "id": "N5_会話で助詞を省く_v01_r01",
+   "mau": "会話で助詞を省く",
+   "mau_doc": "会話で助詞を省く",
+   "nghia": "Nhận ra は hoặc を bị lược khi nói",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nhận ra は được lược khi chủ đề đã rõ",
+    "Nhận ra を được lược khi vật và động từ đã rõ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 5,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:39",
+    "kichban_sua_luc": "2026-11-29 13:38:57"
+   },
+   "thu_muc": "work/N5/N5_会話で助詞を省く_v01_r01",
+   "kichban": "KichBan_N5_会話で助詞を省く_v01_r01.md"
+  },
+  {
+   "id": "N5_位置の表し方_v01_r01",
+   "mau": "位置の表し方",
+   "mau_doc": "位置の表し方",
+   "nghia": "Nói vị trí dựa vào một hoặc hai mốc",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng một mốc và một từ chỉ vị trí",
+    "Dùng hai mốc để nói ở giữa"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:02:56"
+   },
+   "thu_muc": "work/N5/N5_位置の表し方_v01_r01",
+   "kichban": "KichBan_N5_位置の表し方_v01_r01.md"
+  },
+  {
+   "id": "N5_何の読み分け（なん・なに）_v01_r01",
+   "mau": "何の読み分け（なん／なに）",
+   "mau_doc": "何の読み分け（なん／なに）",
+   "nghia": "Đọc 何 theo phần đứng sau",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Đọc なん trong 何ですか và 何の danh từ",
+    "Đọc なん trước những đơn vị đếm trong bài",
+    "Đọc なに trước を để hỏi đối tượng",
+    "Phân biệt hỏi phương tiện và hỏi lý do bằng 何で"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 10,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:30",
+    "kichban_sua_luc": "2026-11-29 13:30:07"
+   },
+   "thu_muc": "work/N5/N5_何の読み分け（なん・なに）_v01_r01",
+   "kichban": "KichBan_N5_何の読み分け（なん・なに）_v01_r01.md"
+  },
+  {
+   "id": "N5_名前＋さん_v01_r01",
+   "mau": "名前＋さん",
+   "mau_doc": "名前＋さん",
+   "nghia": "Gọi người khác lịch sự bằng tên",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Gọi hoặc nhắc đến một người bằng tên kèm さん"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:17",
+    "kichban_sua_luc": "2026-11-29 14:17:40"
+   },
+   "thu_muc": "work/N5/N5_名前＋さん_v01_r01",
+   "kichban": "KichBan_N5_名前＋さん_v01_r01.md"
+  },
+  {
+   "id": "N5_形容詞＋の（名詞の代わり）_v01_r01",
+   "mau": "形容詞＋の（名詞の代わり）",
+   "mau_doc": "形容詞＋の（名詞の代わり）",
+   "nghia": "Tính từ cộng の thay danh từ",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Dùng tính từ để gọi thứ đã được nhắc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:27",
+    "kichban_sua_luc": "2026-11-29 14:27:44"
+   },
+   "thu_muc": "work/N5/N5_形容詞＋の（名詞の代わり）_v01_r01",
+   "kichban": "KichBan_N5_形容詞＋の（名詞の代わり）_v01_r01.md"
+  },
+  {
+   "id": "N5_形容詞＋名詞_v01_r01",
+   "mau": "形容詞＋名詞",
+   "mau_doc": "形容詞＋名詞",
+   "nghia": "Đặt tính từ ngay trước danh từ",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Giữ い khi tính từ đứng trước danh từ",
+    "Thêm な khi tính từ nhóm な đứng trước danh từ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:42",
+    "kichban_sua_luc": "2026-11-29 13:42:14"
+   },
+   "thu_muc": "work/N5/N5_形容詞＋名詞_v01_r01",
+   "kichban": "KichBan_N5_形容詞＋名詞_v01_r01.md"
+  },
+  {
+   "id": "N5_程度・数量の副詞_v01_r01",
+   "mau": "程度・数量の副詞",
+   "mau_doc": "程度・数量の副詞",
+   "nghia": "Nói mức độ hiểu và lượng nhiều ít",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói mức hiểu bằng よく, だいたい hoặc 少し",
+    "Nói có nhiều hoặc có một ít",
+    "Nói không nhiều hoặc không chút nào",
+    "Đặt phó từ mức độ trước tính từ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 9,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – GPT-6",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:14"
+   },
+   "thu_muc": "work/N5/N5_程度・数量の副詞_v01_r01",
+   "kichban": "KichBan_N5_程度・数量の副詞_v01_r01.md"
+  },
+  {
+   "id": "N5_趣味は〜ことです_v01_r01",
+   "mau": "趣味は〜ことです",
+   "mau_doc": "趣味は〜ことです",
+   "nghia": "Giới thiệu sở thích",
+   "cap_do": "N5",
+   "cach_dung": [
+    "Nói hoặc hỏi về sở thích"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:38",
+    "kichban_sua_luc": "2026-11-29 13:38:04"
+   },
+   "thu_muc": "work/N5/N5_趣味は〜ことです_v01_r01",
+   "kichban": "KichBan_N5_趣味は〜ことです_v01_r01.md"
+  },
+  {
+   "id": "N4_Cáchchia-CáchdùngThểSaiKhiếntrongTiếngNhật_v01_r01",
+   "mau": "使役形／使役受身",
+   "mau_doc": "使役形／使役受身",
+   "nghia": "Bắt, cho phép hoặc khiến",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Yêu cầu hoặc bắt ai làm việc – B に khi có tân ngữ を",
+    "Cho phép làm – cùng khung B に",
+    "B を – yêu cầu hoặc cho làm với tự động từ",
+    "させてください – xin phép tự làm",
+    "させてもらう／いただく – được đồng ý cho tự làm",
+    "Khiến ai có một cảm xúc",
+    "Sai khiến bị động – bị bắt làm một việc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 30,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:41",
+    "kichban_sua_luc": "2026-11-29 13:41:06"
+   },
+   "thu_muc": "work/N4/N4_Cáchchia-CáchdùngThểSaiKhiếntrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N4_Cáchchia-CáchdùngThểSaiKhiếntrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N4_CáchchiathểBịĐộngtrongtiếngnhật_v01_r01",
+   "mau": "受身形",
+   "mau_doc": "受身形",
+   "nghia": "Cách chia thể bị động",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Tạo động từ bị động"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_CáchchiathểBịĐộngtrongtiếngnhật_v01_r01",
+   "kichban": "KichBan_N4_CáchchiathểBịĐộngtrongtiếngnhật_v01_r01.md"
+  },
+  {
+   "id": "N4_CáchchiathểKhảNăng_v01_r01",
+   "mau": "Cách chia thể Khả Năng",
+   "mau_doc": "Cách chia thể Khả Năng",
+   "nghia": "Có thể làm được",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Đổi động từ để nói có thể làm một việc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:16"
+   },
+   "thu_muc": "work/N4/N4_CáchchiathểKhảNăng_v01_r01",
+   "kichban": "KichBan_N4_CáchchiathểKhảNăng_v01_r01.md"
+  },
+  {
+   "id": "N4_Cáchchiathểđiềukiện〜ば_v01_r01",
+   "mau": "Cách chia thể điều kiện 〜ば",
+   "mau_doc": "Cách chia thể điều kiện 〜ば",
+   "nghia": "Nếu, nêu chủ đề, hỏi phương án",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu điều kiện để có kết quả hoặc lựa chọn",
+    "Nhận đề tài vừa được nêu bằng Nなら",
+    "Hỏi nên làm thế nào bằng Vばいいですか"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 22,
+   "so_vi_du_moi": 16,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:38",
+    "kichban_sua_luc": "2026-11-29 13:38:20"
+   },
+   "thu_muc": "work/N4/N4_Cáchchiathểđiềukiện〜ば_v01_r01",
+   "kichban": "KichBan_N4_Cáchchiathểđiềukiện〜ば_v01_r01.md"
+  },
+  {
+   "id": "N4_Cáchchiađộngtừthểýchí・ýhướng_v01_r01",
+   "mau": "Cách chia động từ thể ý chí／ý hướng",
+   "mau_doc": "Cách chia động từ thể ý chí／ý hướng",
+   "nghia": "Rủ nhau, tự quyết hoặc đề nghị",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Rủ người quen cùng làm một việc",
+    "Tự nhủ làm một việc mình đã quyết",
+    "Thêm か để đề nghị hoặc hỏi ý người nghe"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 6,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:07",
+    "kichban_sua_luc": "2026-11-29 13:06:59"
+   },
+   "thu_muc": "work/N4/N4_Cáchchiađộngtừthểýchí・ýhướng_v01_r01",
+   "kichban": "KichBan_N4_Cáchchiađộngtừthểýchí・ýhướng_v01_r01.md"
+  },
+  {
+   "id": "N4_CáchdùngThểbịđộngtrongtiếngnhật_v01_r01",
+   "mau": "受身形の使い方",
+   "mau_doc": "受身形の使い方",
+   "nghia": "Kể từ phía chịu tác động",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Bị động trực tiếp – người được hoặc bị làm gì",
+    "Bị động với người nhận – vẫn còn việc đi với を",
+    "Bị động với tài sản hoặc phần thuộc về mình",
+    "Bị động của vật hoặc sự việc – lược người làm",
+    "によって – nêu người tạo tác phẩm hay sản phẩm",
+    "Bị động của tự động từ – người kể chịu ảnh hưởng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 24,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_CáchdùngThểbịđộngtrongtiếngnhật_v01_r01",
+   "kichban": "KichBan_N4_CáchdùngThểbịđộngtrongtiếngnhật_v01_r01.md"
+  },
+  {
+   "id": "N4_CáchsửdụngKhiêmNhườngNgữtrongTiếngNhật_v01_r01",
+   "mau": "謙譲語",
+   "mau_doc": "謙譲語",
+   "nghia": "Nói khiêm nhường về phía mình",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Động từ khiêm nhường có dạng riêng",
+    "お／ご＋する／いたす – nói về việc phía mình làm cho người khác",
+    "させていただく – báo việc mình được phép làm",
+    "Nói về người phía mình khi trao đổi với bên ngoài"
+   ],
+   "cach_noi": [
+    "お電話差し上げる",
+    "申し訳ございませんが",
+    "お手数をおかけしますが",
+    "恐れ入りますが",
+    "お差し支えなかったら",
+    "少々お伺いしますが",
+    "ご存知かと思いますが",
+    "よろしかったら",
+    "おかげさまで",
+    "お忙しいところ申し訳ございませんが",
+    "よろしくお願いします／お願いいたします／お願い申し上げます"
+   ],
+   "so_vi_du": 31,
+   "so_vi_du_moi": 14,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:53",
+    "kichban_sua_luc": "2026-11-29 13:53:50"
+   },
+   "thu_muc": "work/N4/N4_CáchsửdụngKhiêmNhườngNgữtrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N4_CáchsửdụngKhiêmNhườngNgữtrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N4_CáchsửdụngTônKínhNgữtrongTiếngNhật_v01_r01",
+   "mau": "尊敬語",
+   "mau_doc": "尊敬語",
+   "nghia": "Nói kính trọng về người khác",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Động từ có cách nói kính trọng riêng",
+    "お／ご＋になる – tạo động từ tôn kính",
+    "れる／られる – dạng giống bị động mang nghĩa tôn kính",
+    "Lời mời và đề nghị kính trọng",
+    "Danh xưng, tiền tố và cách tả trạng thái"
+   ],
+   "cach_noi": [
+    "申し訳ございませんが",
+    "お手数をおかけしますが",
+    "恐れ入りますが",
+    "お差し支えなかったら",
+    "少々お伺いしますが",
+    "ご存知かと思いますが",
+    "よろしかったら",
+    "おかげさまで",
+    "お忙しいところ申し訳ございませんが"
+   ],
+   "so_vi_du": 36,
+   "so_vi_du_moi": 9,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 1,
+    "luc": "2026-11-29 13:47",
+    "kichban_sua_luc": "2026-11-29 13:47:50"
+   },
+   "thu_muc": "work/N4/N4_CáchsửdụngTônKínhNgữtrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N4_CáchsửdụngTônKínhNgữtrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N4_Cáchsửdụngて・で_v01_r01",
+   "mau": "Cách sử dụng て／で",
+   "mau_doc": "Cách sử dụng て／で",
+   "nghia": "Nối sự việc, nguyên nhân và đặc điểm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nối các hành động theo trình tự",
+    "Nêu nguyên nhân của cảm xúc hoặc kết quả",
+    "Liệt kê đặc điểm hoặc thông tin",
+    "Làm một việc mà bỏ qua việc khác"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 20,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:04"
+   },
+   "thu_muc": "work/N4/N4_Cáchsửdụngて・で_v01_r01",
+   "kichban": "KichBan_N4_Cáchsửdụngて・で_v01_r01.md"
+  },
+  {
+   "id": "N4_Câuhỏicótừđểhỏi「〜か」_v01_r01",
+   "mau": "Từ để hỏi ＋ 〜か",
+   "mau_doc": "Từ để hỏi ＋ 〜か",
+   "nghia": "Lồng câu hỏi vào câu lớn",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Đưa điều muốn hỏi vào trong câu"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_Câuhỏicótừđểhỏi「〜か」_v01_r01",
+   "kichban": "KichBan_N4_Câuhỏicótừđểhỏi「〜か」_v01_r01.md"
+  },
+  {
+   "id": "N4_Câuhỏilựachọncó–không「〜かどうか」_v01_r01",
+   "mau": "〜かどうか",
+   "mau_doc": "〜かどうか",
+   "nghia": "Có… hay không",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Lồng câu hỏi có–không vào câu lớn"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:58",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01_r01",
+   "kichban": "KichBan_N4_Câuhỏilựachọncó–không「〜かどうか」_v01_r01.md"
+  },
+  {
+   "id": "N4_Câuđiềukiện〜たら_v01_r01",
+   "mau": "Câu điều kiện 〜たら",
+   "mau_doc": "Câu điều kiện 〜たら",
+   "nghia": "Nếu… thì…, sau khi… thì…",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu điều kiện nếu A thì B",
+    "Sau khi A xảy ra thì B"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:09"
+   },
+   "thu_muc": "work/N4/N4_Câuđiềukiện〜たら_v01_r01",
+   "kichban": "KichBan_N4_Câuđiềukiện〜たら_v01_r01.md"
+  },
+  {
+   "id": "N4_DanhtừhóatínhtừtrongTiếngnhật_v01_r01",
+   "mau": "形容詞＋さ",
+   "mau_doc": "形容詞＋さ",
+   "nghia": "Gọi tên mức độ hoặc tính chất",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Biến tính từ thành danh từ với さ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:58",
+    "kichban_sua_luc": "2026-11-29 13:58:52"
+   },
+   "thu_muc": "work/N4/N4_DanhtừhóatínhtừtrongTiếngnhật_v01_r01",
+   "kichban": "KichBan_N4_DanhtừhóatínhtừtrongTiếngnhật_v01_r01.md"
+  },
+  {
+   "id": "N4_Làmchủcáchnói“Cho”và“Nhận”trongtiếngNhật_v01_r01",
+   "mau": "あげる／もらう／くれる",
+   "mau_doc": "あげる／もらう／くれる",
+   "nghia": "Chọn góc nhìn cho và nhận",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Cho và nhận đồ – あげる／もらう／くれる",
+    "Làm giúp – てあげる／てもらう／てくれる",
+    "くださる／いただく – kính trọng người cho hoặc làm giúp"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 13,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:58",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_Làmchủcáchnói“Cho”và“Nhận”trongtiếngNhật_v01_r01",
+   "kichban": "KichBan_N4_Làmchủcáchnói“Cho”và“Nhận”trongtiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N4_Nができます（hìnhthành・hoànthành）_v01_r01",
+   "mau": "Nができます（hình thành・hoàn thành）",
+   "mau_doc": "Nができます（hình thành・hoàn thành）",
+   "nghia": "Một thứ hình thành hoặc đã làm xong",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Một công trình hoặc địa điểm mới hình thành",
+    "Một sản phẩm hay công việc làm xong"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 9,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:19"
+   },
+   "thu_muc": "work/N4/N4_Nができます（hìnhthành・hoànthành）_v01_r01",
+   "kichban": "KichBan_N4_Nができます（hìnhthành・hoànthành）_v01_r01.md"
+  },
+  {
+   "id": "N4_Phânbiệtcáchdanhtừhóađộngtừvới「の」và「こと」_v01_r01",
+   "mau": "〜の／〜こと",
+   "mau_doc": "〜の／〜こと",
+   "nghia": "Danh từ hóa và chọn cách nói",
+   "cap_do": "N4",
+   "cach_dung": [
+    "の／こと – gọi tên hành động hay sự việc",
+    "のは／なのは – điền chính xác chi tiết đang thiếu",
+    "のに – nêu công dụng hoặc việc mà thứ gì đó có ích"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 15,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_Phânbiệtcáchdanhtừhóađộngtừvới「の」và「こと」_v01_r01",
+   "kichban": "KichBan_N4_Phânbiệtcáchdanhtừhóađộngtừvới「の」và「こと」_v01_r01.md"
+  },
+  {
+   "id": "N4_Phânbiệt「もう」và「まだ」_v01_r01",
+   "mau": "Phân biệt「もう」 và「まだ」",
+   "mau_doc": "Phân biệt「もう」 và「まだ」",
+   "nghia": "Đã rồi, vẫn còn, vẫn chưa",
+   "cap_do": "N4",
+   "cach_dung": [
+    "もう – Việc đã xong hoặc tình trạng đã đổi",
+    "まだ với khẳng định – Việc vẫn còn tiếp tục",
+    "まだ với phủ định – Việc vẫn chưa xảy ra"
+   ],
+   "cach_noi": [
+    "まだです"
+   ],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 6,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:03"
+   },
+   "thu_muc": "work/N4/N4_Phânbiệt「もう」và「まだ」_v01_r01",
+   "kichban": "KichBan_N4_Phânbiệt「もう」và「まだ」_v01_r01.md"
+  },
+  {
+   "id": "N4_Phânbiệtあげる｜さしあげる｜やる_v01_r01",
+   "mau": "あげる／さしあげる／やる",
+   "mau_doc": "あげる／さしあげる／やる",
+   "nghia": "Nói cho hoặc tặng đúng người",
+   "cap_do": "N4",
+   "cach_dung": [
+    "あげる – tặng hoặc cho người khác",
+    "さしあげる – nói khiêm nhường về món trao tặng",
+    "やる – cho ăn, tưới cây hoặc cho trong quan hệ rất thân"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 12:54",
+    "kichban_sua_luc": "2026-11-29 12:54:24"
+   },
+   "thu_muc": "work/N4/N4_Phânbiệtあげる｜さしあげる｜やる_v01_r01",
+   "kichban": "KichBan_N4_Phânbiệtあげる｜さしあげる｜やる_v01_r01.md"
+  },
+  {
+   "id": "N4_Phânbiệtてあげる・てくれる・てもらう_v01_r01",
+   "mau": "〜てあげる／てくれる／てもらう",
+   "mau_doc": "〜てあげる／てくれる／てもらう",
+   "nghia": "Nhìn từ phía làm hoặc được giúp",
+   "cap_do": "N4",
+   "cach_dung": [
+    "てあげる – người làm giúp đứng làm chủ ngữ",
+    "てくれる – việc giúp hướng về phía mình",
+    "てもらう – kể từ người được hỗ trợ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 17,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 12:57",
+    "kichban_sua_luc": "2026-11-29 12:57:11"
+   },
+   "thu_muc": "work/N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01_r01",
+   "kichban": "KichBan_N4_Phânbiệtてあげる・てくれる・てもらう_v01_r01.md"
+  },
+  {
+   "id": "N4_SửdụngthểKhảNăngtrongtiếngnhật_v01_r01",
+   "mau": "Sử dụng thể Khả Năng trong tiếng nhật",
+   "mau_doc": "Sử dụng thể Khả Năng trong tiếng nhật",
+   "nghia": "Nói năng lực và điều kiện cho phép",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nói năng lực hoặc khả năng của một người",
+    "Nói việc làm được nhờ tình huống cho phép"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:17"
+   },
+   "thu_muc": "work/N4/N4_SửdụngthểKhảNăngtrongtiếngnhật_v01_r01",
+   "kichban": "KichBan_N4_SửdụngthểKhảNăngtrongtiếngnhật_v01_r01.md"
+  },
+  {
+   "id": "N4_ThểCấmĐoán,CấmChỉtrongTiếngNhật_v01_r01",
+   "mau": "Thể Cấm Đoán, Cấm Chỉ trong Tiếng Nhật",
+   "mau_doc": "Thể Cấm Đoán, Cấm Chỉ trong Tiếng Nhật",
+   "nghia": "Cấm hoặc nhắc đừng làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Ngăn trực tiếp một hành động"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:33"
+   },
+   "thu_muc": "work/N4/N4_ThểCấmĐoán,CấmChỉtrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N4_ThểCấmĐoán,CấmChỉtrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N4_ThểMệnhLệnhTrongTiếngNhật_v01_r01",
+   "mau": "Thể Mệnh Lệnh Trong Tiếng Nhật",
+   "mau_doc": "Thể Mệnh Lệnh Trong Tiếng Nhật",
+   "nghia": "Ra lệnh trực tiếp hoặc nhắc bằng なさい",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Ra lệnh trực tiếp hoặc hô ngắn",
+    "Dùng なさい khi người trên nhắc hoặc yêu cầu"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:21",
+    "kichban_sua_luc": "2026-11-29 13:21:46"
+   },
+   "thu_muc": "work/N4/N4_ThểMệnhLệnhTrongTiếngNhật_v01_r01",
+   "kichban": "KichBan_N4_ThểMệnhLệnhTrongTiếngNhật_v01_r01.md"
+  },
+  {
+   "id": "N4_Tổnghợpcáchdùng〜てあげます・てくれます・もらいます_v01_r01",
+   "mau": "Tổng hợp cách dùng 〜てあげます／てくれます／もらいます",
+   "mau_doc": "Tổng hợp cách dùng 〜てあげます／てくれます／もらいます",
+   "nghia": "Làm giúp và được giúp",
+   "cap_do": "N4",
+   "cach_dung": [
+    "てあげます – Ai đó làm giúp người khác",
+    "てもらいます – Nhận sự giúp đỡ từ ai",
+    "てくれます – Ai đó làm giúp mình hoặc người phía mình"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 17,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:07"
+   },
+   "thu_muc": "work/N4/N4_Tổnghợpcáchdùng〜てあげます・てくれます・もらいます_v01_r01",
+   "kichban": "KichBan_N4_Tổnghợpcáchdùng〜てあげます・てくれます・もらいます_v01_r01.md"
+  },
+  {
+   "id": "N4_Độngtừthểýchí+とおもいます・おもっています_v01_r01",
+   "mau": "Động từ thể ý chí ＋ とおもいます／おもっています",
+   "mau_doc": "Động từ thể ý chí ＋ とおもいます／おもっています",
+   "nghia": "Nêu ý định lúc nói hoặc đang giữ",
+   "cap_do": "N4",
+   "cach_dung": [
+    "と思います – Nêu ý định ở lúc nói",
+    "と思っています – Nêu ý định đã có và đang giữ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:08",
+    "kichban_sua_luc": "2026-11-29 13:08:39"
+   },
+   "thu_muc": "work/N4/N4_Độngtừthểýchí+とおもいます・おもっています_v01_r01",
+   "kichban": "KichBan_N4_Độngtừthểýchí+とおもいます・おもっています_v01_r01.md"
+  },
+  {
+   "id": "N4_あとで・あとに_v01_r01",
+   "mau": "〜あとで／あとに",
+   "mau_doc": "〜あとで／あとに",
+   "nghia": "Sau khi, sau đó hoặc lát nữa",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Lấy một việc xong trước làm mốc cho việc sau",
+    "Nói lát nữa hoặc lúc khác kể từ bây giờ",
+    "Nêu tình trạng hoặc khoảng thời gian sau một mốc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:34",
+    "kichban_sua_luc": "2026-11-29 13:34:47"
+   },
+   "thu_muc": "work/N4/N4_あとで・あとに_v01_r01",
+   "kichban": "KichBan_N4_あとで・あとに_v01_r01.md"
+  },
+  {
+   "id": "N4_かもしれません_v01_r01",
+   "mau": "〜かもしれません",
+   "mau_doc": "〜かもしれません",
+   "nghia": "Có thể, không chừng",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu một khả năng chưa chắc chắn",
+    "Đưa một lời nhận xét hoặc góp ý mềm hơn"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:30"
+   },
+   "thu_muc": "work/N4/N4_かもしれません_v01_r01",
+   "kichban": "KichBan_N4_かもしれません_v01_r01.md"
+  },
+  {
+   "id": "N4_がする・がします_v01_r01",
+   "mau": "〜がする／がします",
+   "mau_doc": "〜がする／がします",
+   "nghia": "Có tiếng, mùi hay cảm giác",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Diễn tả âm thanh, mùi, vị hoặc cảm giác"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:36",
+    "kichban_sua_luc": "2026-11-29 13:36:09"
+   },
+   "thu_muc": "work/N4/N4_がする・がします_v01_r01",
+   "kichban": "KichBan_N4_がする・がします_v01_r01.md"
+  },
+  {
+   "id": "N4_させていただけませんか_v01_r01",
+   "mau": "〜させていただけませんか",
+   "mau_doc": "〜させていただけませんか",
+   "nghia": "Xin phép mình làm việc gì",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Xin người nghe cho phép mình tự làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:58",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_させていただけませんか_v01_r01",
+   "kichban": "KichBan_N4_させていただけませんか_v01_r01.md"
+  },
+  {
+   "id": "N4_し、〜し_v01_r01",
+   "mau": "〜し、〜し",
+   "mau_doc": "〜し、〜し",
+   "nghia": "Nêu các đặc điểm hoặc lý do",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Liệt kê đặc điểm cùng hướng",
+    "Đưa nhiều lý do cho kết luận hoặc lựa chọn"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 11,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:23"
+   },
+   "thu_muc": "work/N4/N4_し、〜し_v01_r01",
+   "kichban": "KichBan_N4_し、〜し_v01_r01.md"
+  },
+  {
+   "id": "N4_しか〜ない_v01_r01",
+   "mau": "しか〜ない",
+   "mau_doc": "しか〜ない",
+   "nghia": "Chỉ có, chỉ còn, chỉ làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nói chỉ có hoặc chỉ làm trong một phạm vi"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:20"
+   },
+   "thu_muc": "work/N4/N4_しか〜ない_v01_r01",
+   "kichban": "KichBan_N4_しか〜ない_v01_r01.md"
+  },
+  {
+   "id": "N4_すぎる・すぎます_v01_r01",
+   "mau": "〜すぎる／すぎます",
+   "mau_doc": "〜すぎる／すぎます",
+   "nghia": "Quá mức phù hợp",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nói vượt quá lượng hoặc mức độ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:11",
+    "kichban_sua_luc": "2026-11-29 13:11:44"
+   },
+   "thu_muc": "work/N4/N4_すぎる・すぎます_v01_r01",
+   "kichban": "KichBan_N4_すぎる・すぎます_v01_r01.md"
+  },
+  {
+   "id": "N4_そうです_v01_r01",
+   "mau": "〜そうです",
+   "mau_doc": "〜そうです",
+   "nghia": "Nghe nói, theo thông tin",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Thuật lại thông tin đã nghe hoặc đọc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:33",
+    "kichban_sua_luc": "2026-11-29 13:33:34"
+   },
+   "thu_muc": "work/N4/N4_そうです_v01_r01",
+   "kichban": "KichBan_N4_そうです_v01_r01.md"
+  },
+  {
+   "id": "N4_そうに・そうな・そうです_v01_r01",
+   "mau": "〜そうに／そうな／そうです",
+   "mau_doc": "〜そうに／そうな／そうです",
+   "nghia": "Trông có vẻ hoặc có dấu hiệu",
+   "cap_do": "N4",
+   "cach_dung": [
+    "そうです – nói một nhận định từ dấu hiệu",
+    "そうに – tả dáng vẻ lúc thực hiện hành động",
+    "そうな – mô tả người hoặc vật ngay trước tên"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:08",
+    "kichban_sua_luc": "2026-11-29 13:08:53"
+   },
+   "thu_muc": "work/N4/N4_そうに・そうな・そうです_v01_r01",
+   "kichban": "KichBan_N4_そうに・そうな・そうです_v01_r01.md"
+  },
+  {
+   "id": "N4_それ・その・そうの使い分け_v01_r01",
+   "mau": "それ・その・そうの使い分け",
+   "mau_doc": "それ・その・そうの使い分け",
+   "nghia": "Nhắc lại chuyện, vật hoặc cách vừa nói",
+   "cap_do": "N4",
+   "cach_dung": [
+    "それ – Thay cho một vật hay cả chuyện đã nghe",
+    "その – Đứng trước danh từ chỉ điều đã nhắc",
+    "そう – Nhắc lại cách làm hoặc ý vừa nêu"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 9,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:26"
+   },
+   "thu_muc": "work/N4/N4_それ・その・そうの使い分け_v01_r01",
+   "kichban": "KichBan_N4_それ・その・そうの使い分け_v01_r01.md"
+  },
+  {
+   "id": "N4_たばかりです_v01_r01",
+   "mau": "〜たばかりです",
+   "mau_doc": "〜たばかりです",
+   "nghia": "Vừa mới, mới đây",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Báo một sự việc còn mới theo cảm nhận"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:28",
+    "kichban_sua_luc": "2026-11-29 13:28:47"
+   },
+   "thu_muc": "work/N4/N4_たばかりです_v01_r01",
+   "kichban": "KichBan_N4_たばかりです_v01_r01.md"
+  },
+  {
+   "id": "N4_ために_v01_r01",
+   "mau": "〜ために",
+   "mau_doc": "〜ために",
+   "nghia": "Để đạt mục tiêu, vì ai",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Đặt mục tiêu cho việc mình làm",
+    "Nのために – làm vì lợi ích của người hay nhóm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:00",
+    "kichban_sua_luc": "2026-11-29 13:00:52"
+   },
+   "thu_muc": "work/N4/N4_ために_v01_r01",
+   "kichban": "KichBan_N4_ために_v01_r01.md"
+  },
+  {
+   "id": "N4_たらいいですか_v01_r01",
+   "mau": "〜たらいいですか",
+   "mau_doc": "〜たらいいですか",
+   "nghia": "Nên làm gì?",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Hỏi xem mình nên làm gì",
+    "Đáp lại bằng một cách làm phù hợp"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:14"
+   },
+   "thu_muc": "work/N4/N4_たらいいですか_v01_r01",
+   "kichban": "KichBan_N4_たらいいですか_v01_r01.md"
+  },
+  {
+   "id": "N4_つもりです_v01_r01",
+   "mau": "〜つもりです",
+   "mau_doc": "〜つもりです",
+   "nghia": "Dự định hoặc tưởng đã làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu dự định làm hoặc không làm",
+    "Vた ＋ つもり – Coi như hoặc tưởng mình đã làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:10",
+    "kichban_sua_luc": "2026-11-29 13:10:37"
+   },
+   "thu_muc": "work/N4/N4_つもりです_v01_r01",
+   "kichban": "KichBan_N4_つもりです_v01_r01.md"
+  },
+  {
+   "id": "N4_てある・てあります_v01_r01",
+   "mau": "〜てある／てあります",
+   "mau_doc": "〜てある／てあります",
+   "nghia": "Đã làm sẵn và còn kết quả",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Tả trạng thái do có người làm trước",
+    "Báo việc đã thu xếp và còn sẵn để dùng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:28"
+   },
+   "thu_muc": "work/N4/N4_てある・てあります_v01_r01",
+   "kichban": "KichBan_N4_てある・てあります_v01_r01.md"
+  },
+  {
+   "id": "N4_ていただけませんか_v01_r01",
+   "mau": "〜ていただけませんか",
+   "mau_doc": "〜ていただけませんか",
+   "nghia": "Anh/chị làm giúp mình được không?",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nhờ người nghe làm giúp",
+    "Xin người nghe cho phép mình làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 12:43",
+    "kichban_sua_luc": "2026-11-29 12:43:39"
+   },
+   "thu_muc": "work/N4/N4_ていただけませんか_v01_r01",
+   "kichban": "KichBan_N4_ていただけませんか_v01_r01.md"
+  },
+  {
+   "id": "N4_ておきます_v01_r01",
+   "mau": "〜ておきます",
+   "mau_doc": "〜ておきます",
+   "nghia": "Làm sẵn, thu dọn, giữ nguyên",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Làm sẵn trước một việc sẽ tới",
+    "Cứ để vật hoặc việc ở tình trạng hiện tại",
+    "Thu xếp sau khi dùng để sẵn cho lần sau"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:03",
+    "kichban_sua_luc": "2026-11-29 13:03:08"
+   },
+   "thu_muc": "work/N4/N4_ておきます_v01_r01",
+   "kichban": "KichBan_N4_ておきます_v01_r01.md"
+  },
+  {
+   "id": "N4_てきます_v01_r01",
+   "mau": "〜てきます",
+   "mau_doc": "〜てきます",
+   "nghia": "Làm rồi đi về phía đây",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Hành động gắn với hướng về điểm mốc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:10",
+    "kichban_sua_luc": "2026-11-29 13:10:11"
+   },
+   "thu_muc": "work/N4/N4_てきます_v01_r01",
+   "kichban": "KichBan_N4_てきます_v01_r01.md"
+  },
+  {
+   "id": "N4_てしまいました_v01_r01",
+   "mau": "〜てしまいました",
+   "mau_doc": "〜てしまいました",
+   "nghia": "Lỡ làm mất rồi hoặc làm xong",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Lỡ xảy ra việc ngoài ý muốn",
+    "Làm đến xong hoặc làm hết việc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:25"
+   },
+   "thu_muc": "work/N4/N4_てしまいました_v01_r01",
+   "kichban": "KichBan_N4_てしまいました_v01_r01.md"
+  },
+  {
+   "id": "N4_てみる・てみます_v01_r01",
+   "mau": "〜てみる／てみます",
+   "mau_doc": "〜てみる／てみます",
+   "nghia": "Thử làm xem sao",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Làm thử để biết kết quả hoặc trải nghiệm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 12:48",
+    "kichban_sua_luc": "2026-11-29 12:48:08"
+   },
+   "thu_muc": "work/N4/N4_てみる・てみます_v01_r01",
+   "kichban": "KichBan_N4_てみる・てみます_v01_r01.md"
+  },
+  {
+   "id": "N4_てやります・てやる_v01_r01",
+   "mau": "〜てやります／てやる",
+   "mau_doc": "〜てやります／てやる",
+   "nghia": "Làm cho ai hoặc quyết làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Làm một việc cho người thân, vật nuôi hoặc cây",
+    "Bộc lộ quyết tâm hay cảm xúc mạnh"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:58",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_てやります・てやる_v01_r01",
+   "kichban": "KichBan_N4_てやります・てやる_v01_r01.md"
+  },
+  {
+   "id": "N4_でしょう・だろう_v01_r01",
+   "mau": "〜でしょう／だろう",
+   "mau_doc": "〜でしょう／だろう",
+   "nghia": "Có lẽ, hỏi nhẹ, xác nhận",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu suy đoán hoặc dự báo",
+    "Hỏi nhẹ về một điều hoặc xin nhận xét",
+    "Gợi xác nhận hoặc nhắc lại điều đã rõ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 14,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:29"
+   },
+   "thu_muc": "work/N4/N4_でしょう・だろう_v01_r01",
+   "kichban": "KichBan_N4_でしょう・だろう_v01_r01.md"
+  },
+  {
+   "id": "N4_という意味です_v01_r01",
+   "mau": "〜という意味です",
+   "mau_doc": "〜という意味です",
+   "nghia": "Có nghĩa là, có nghĩa gì",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Giải nghĩa từ, ký hiệu hoặc lời nói",
+    "Hỏi từ, ký hiệu hoặc câu nói có nghĩa gì"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:34"
+   },
+   "thu_muc": "work/N4/N4_という意味です_v01_r01",
+   "kichban": "KichBan_N4_という意味です_v01_r01.md"
+  },
+  {
+   "id": "N4_とおり・どおり_v01_r01",
+   "mau": "〜とおり／どおり",
+   "mau_doc": "〜とおり／どおり",
+   "nghia": "Làm đúng theo hoặc giống hệt như",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Làm theo đúng hướng dẫn hoặc hình mẫu",
+    "Kết quả diễn ra đúng như dự tính hoặc lời nói"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:32",
+    "kichban_sua_luc": "2026-11-29 13:32:35"
+   },
+   "thu_muc": "work/N4/N4_とおり・どおり_v01_r01",
+   "kichban": "KichBan_N4_とおり・どおり_v01_r01.md"
+  },
+  {
+   "id": "N4_とか〜とか_v01_r01",
+   "mau": "〜とか 〜とか",
+   "mau_doc": "〜とか 〜とか",
+   "nghia": "Ví dụ như, khi thì, lúc lại",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Liệt kê vài ví dụ trong một nhóm",
+    "Thuật lại những lời khác nhau đã nghe"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:05",
+    "kichban_sua_luc": "2026-11-29 13:04:58"
+   },
+   "thu_muc": "work/N4/N4_とか〜とか_v01_r01",
+   "kichban": "KichBan_N4_とか〜とか_v01_r01.md"
+  },
+  {
+   "id": "N4_ところだ・ところです_v01_r01",
+   "mau": "〜ところだ／ところです",
+   "mau_doc": "〜ところだ／ところです",
+   "nghia": "Sắp, đang, vừa làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Vるところ – sắp bắt đầu",
+    "Vているところ – đúng lúc đang làm",
+    "Vたところ – ở ngay sau khi vừa xong",
+    "Vるところだった – suýt xảy ra"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:27",
+    "kichban_sua_luc": "2026-11-29 13:27:06"
+   },
+   "thu_muc": "work/N4/N4_ところだ・ところです_v01_r01",
+   "kichban": "KichBan_N4_ところだ・ところです_v01_r01.md"
+  },
+  {
+   "id": "N4_と伝えていただけませんか_v01_r01",
+   "mau": "〜と伝えていただけませんか",
+   "mau_doc": "〜と伝えていただけませんか",
+   "nghia": "Nhờ ai chuyển lời giúp",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nhờ chuyển một lời nhắn một cách lịch sự"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:30",
+    "kichban_sua_luc": "2026-11-29 13:30:27"
+   },
+   "thu_muc": "work/N4/N4_と伝えていただけませんか_v01_r01",
+   "kichban": "KichBan_N4_と伝えていただけませんか_v01_r01.md"
+  },
+  {
+   "id": "N4_と言いました・と言っていました_v01_r01",
+   "mau": "〜と言いました／と言っていました",
+   "mau_doc": "〜と言いました／と言っていました",
+   "nghia": "Đã nói rằng, có nói là",
+   "cap_do": "N4",
+   "cach_dung": [
+    "と言いました – Thuật lại một phát ngôn",
+    "と言っていました – Nhắc lại điều mình đã nghe"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:29",
+    "kichban_sua_luc": "2026-11-29 13:29:18"
+   },
+   "thu_muc": "work/N4/N4_と言いました・と言っていました_v01_r01",
+   "kichban": "KichBan_N4_と言いました・と言っていました_v01_r01.md"
+  },
+  {
+   "id": "N4_と読みます・と書いてあります_v01_r01",
+   "mau": "と読みます／と書いてあります",
+   "mau_doc": "と読みます／と書いてあります",
+   "nghia": "Đọc là hoặc có ghi là",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Hỏi hoặc nói một chữ được đọc thế nào",
+    "Hỏi hoặc nói trên biển, giấy ghi gì"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:24",
+    "kichban_sua_luc": "2026-11-29 13:24:54"
+   },
+   "thu_muc": "work/N4/N4_と読みます・と書いてあります_v01_r01",
+   "kichban": "KichBan_N4_と読みます・と書いてあります_v01_r01.md"
+  },
+  {
+   "id": "N4_ながら_v01_r01",
+   "mau": "〜ながら",
+   "mau_doc": "〜ながら",
+   "nghia": "Vừa làm việc này vừa làm việc kia",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Cùng một chủ thể làm hai việc song song"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:22"
+   },
+   "thu_muc": "work/N4/N4_ながら_v01_r01",
+   "kichban": "KichBan_N4_ながら_v01_r01.md"
+  },
+  {
+   "id": "N4_にくい_v01_r01",
+   "mau": "〜にくい",
+   "mau_doc": "〜にくい",
+   "nghia": "Khó làm hoặc khó xảy ra",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Khó thực hiện một hành động",
+    "Một kết quả khó xảy ra"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:15",
+    "kichban_sua_luc": "2026-11-29 13:15:11"
+   },
+   "thu_muc": "work/N4/N4_にくい_v01_r01",
+   "kichban": "KichBan_N4_にくい_v01_r01.md"
+  },
+  {
+   "id": "N4_にする_v01_r01",
+   "mau": "〜にする",
+   "mau_doc": "〜にする",
+   "nghia": "Chọn hoặc làm cho trở nên",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nにする – chốt một lựa chọn",
+    "Aくする／Aにする – tạo trạng thái hoặc điều chỉnh cách làm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:17",
+    "kichban_sua_luc": "2026-11-29 13:16:57"
+   },
+   "thu_muc": "work/N4/N4_にする_v01_r01",
+   "kichban": "KichBan_N4_にする_v01_r01.md"
+  },
+  {
+   "id": "N4_によって_v01_r01",
+   "mau": "〜によって",
+   "mau_doc": "〜によって",
+   "nghia": "Do ai thực hiện",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu người hoặc tổ chức thực hiện"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:06",
+    "kichban_sua_luc": "2026-11-29 13:06:04"
+   },
+   "thu_muc": "work/N4/N4_によって_v01_r01",
+   "kichban": "KichBan_N4_によって_v01_r01.md"
+  },
+  {
+   "id": "N4_ので〜_v01_r01",
+   "mau": "〜ので〜",
+   "mau_doc": "〜ので〜",
+   "nghia": "Vì… nên…",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu lý do cho một sự việc hoặc đề nghị"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_ので〜_v01_r01",
+   "kichban": "KichBan_N4_ので〜_v01_r01.md"
+  },
+  {
+   "id": "N4_のに・が・てもを使い分ける_v01_r01",
+   "mau": "のに・が・てもを使い分ける",
+   "mau_doc": "のに・が・てもを使い分ける",
+   "nghia": "Chọn từ nối đúng ý",
+   "cap_do": "N4",
+   "cach_dung": [
+    "のに – sự thật đưa tới kết quả trái mong đợi",
+    "が – nêu hai thông tin đối lập",
+    "ても／でも – kết quả giữ nguyên dù điều kiện nào"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 12,
+   "so_vi_du_moi": 7,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:24",
+    "kichban_sua_luc": "2026-11-29 13:23:57"
+   },
+   "thu_muc": "work/N4/N4_のに・が・てもを使い分ける_v01_r01",
+   "kichban": "KichBan_N4_のに・が・てもを使い分ける_v01_r01.md"
+  },
+  {
+   "id": "N4_のに（用途・目的）_v01_r01",
+   "mau": "〜のに",
+   "mau_doc": "〜のに",
+   "nghia": "Dùng vào việc gì, cần bao nhiêu",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu công dụng hoặc sự thuận tiện",
+    "Nói thời gian hoặc chi phí cần để làm việc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 9,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:02",
+    "kichban_sua_luc": "2026-11-29 13:02:37"
+   },
+   "thu_muc": "work/N4/N4_のに（用途・目的）_v01_r01",
+   "kichban": "KichBan_N4_のに（用途・目的）_v01_r01.md"
+  },
+  {
+   "id": "N4_のに（逆接）_v01_r01",
+   "mau": "〜のに",
+   "mau_doc": "〜のに",
+   "nghia": "Thế mà, lẽ ra",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Kết quả trái với mong đợi",
+    "Điều kiện ＋ のに – tiếc nuối hoặc mong thay đổi",
+    "のに ở cuối – để người nghe tự hiểu phần còn lại"
+   ],
+   "cach_noi": [
+    "せっかく〜のに"
+   ],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:21",
+    "kichban_sua_luc": "2026-11-29 13:21:40"
+   },
+   "thu_muc": "work/N4/N4_のに（逆接）_v01_r01",
+   "kichban": "KichBan_N4_のに（逆接）_v01_r01.md"
+  },
+  {
+   "id": "N4_のは・のが・のを_v01_r01",
+   "mau": "のは／のが／のを",
+   "mau_doc": "のは／のが／のを",
+   "nghia": "Biến một việc thành danh từ",
+   "cap_do": "N4",
+   "cach_dung": [
+    "のは – đưa việc làm ra để nhận xét",
+    "のが – nói thích, giỏi hoặc có cảm giác về một việc",
+    "のを – nói việc bị quên hoặc sự việc đã biết",
+    "のは／なのは – xác định chi tiết đang cần nói"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 18,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_のは・のが・のを_v01_r01",
+   "kichban": "KichBan_N4_のは・のが・のを_v01_r01.md"
+  },
+  {
+   "id": "N4_はずです_v01_r01",
+   "mau": "〜はずです",
+   "mau_doc": "〜はずです",
+   "nghia": "Chắc hẳn theo điều mình biết",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Suy ra điều có khả năng đúng",
+    "Hiểu ra lý do – thảo nào",
+    "Dự đoán gặp thực tế trái ngược",
+    "はずがない – bác khả năng hoặc dự đoán sẽ không"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 18,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:32",
+    "kichban_sua_luc": "2026-11-29 13:32:25"
+   },
+   "thu_muc": "work/N4/N4_はずです_v01_r01",
+   "kichban": "KichBan_N4_はずです_v01_r01.md"
+  },
+  {
+   "id": "N4_ほうがいいです_v01_r01",
+   "mau": "〜ほうがいいです",
+   "mau_doc": "〜ほうがいいです",
+   "nghia": "Nên làm hoặc không nên làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Khuyên chọn một cách làm hoặc tránh một việc"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:15",
+    "kichban_sua_luc": "2026-11-29 13:15:17"
+   },
+   "thu_muc": "work/N4/N4_ほうがいいです_v01_r01",
+   "kichban": "KichBan_N4_ほうがいいです_v01_r01.md"
+  },
+  {
+   "id": "N4_まして_v01_r01",
+   "mau": "〜まして",
+   "mau_doc": "〜まして",
+   "nghia": "Nối hai vế bằng giọng lịch sự",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nối tiếp sự việc hoặc nêu hoàn cảnh bằng まして"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:49",
+    "kichban_sua_luc": "2026-11-29 13:49:07"
+   },
+   "thu_muc": "work/N4/N4_まして_v01_r01",
+   "kichban": "KichBan_N4_まして_v01_r01.md"
+  },
+  {
+   "id": "N4_まだ〜ていません_v01_r01",
+   "mau": "まだ〜ていません",
+   "mau_doc": "まだ〜ていません",
+   "nghia": "Vẫn chưa xảy ra hoặc chưa xong",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Báo một việc vẫn chưa xảy ra hoặc chưa hoàn tất"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:12",
+    "kichban_sua_luc": "2026-11-29 13:12:50"
+   },
+   "thu_muc": "work/N4/N4_まだ〜ていません_v01_r01",
+   "kichban": "KichBan_N4_まだ〜ていません_v01_r01.md"
+  },
+  {
+   "id": "N4_やすい_v01_r01",
+   "mau": "〜やすい",
+   "mau_doc": "〜やすい",
+   "nghia": "Dễ làm hoặc dễ xảy ra",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Dễ thực hiện hoặc thuận tiện khi dùng",
+    "Một sự việc dễ xảy ra"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 10,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:13",
+    "kichban_sua_luc": "2026-11-29 13:13:22"
+   },
+   "thu_muc": "work/N4/N4_やすい_v01_r01",
+   "kichban": "KichBan_N4_やすい_v01_r01.md"
+  },
+  {
+   "id": "N4_ようです_v01_r01",
+   "mau": "〜ようです",
+   "mau_doc": "〜ようです",
+   "nghia": "Hình như, có vẻ",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Đưa ra phán đoán từ dấu hiệu"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:35",
+    "kichban_sua_luc": "2026-11-29 13:34:58"
+   },
+   "thu_muc": "work/N4/N4_ようです_v01_r01",
+   "kichban": "KichBan_N4_ようです_v01_r01.md"
+  },
+  {
+   "id": "N4_ようにする・ようにしている_v01_r01",
+   "mau": "〜ようにする／ようにしている",
+   "mau_doc": "〜ようにする／ようにしている",
+   "nghia": "Cố làm, duy trì hoặc sắp xếp",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Quyết định chủ động làm hoặc tránh",
+    "Đang duy trì thói quen có chủ ý",
+    "Sắp xếp để việc làm được hoặc dễ hơn",
+    "Nhắc người nghe chú ý làm hoặc tránh"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 20,
+   "so_vi_du_moi": 2,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:46",
+    "kichban_sua_luc": "2026-11-29 13:46:50"
+   },
+   "thu_muc": "work/N4/N4_ようにする・ようにしている_v01_r01",
+   "kichban": "KichBan_N4_ようにする・ようにしている_v01_r01.md"
+  },
+  {
+   "id": "N4_ようになる・〜なくなる_v01_r01",
+   "mau": "〜ようになる／〜なくなる",
+   "mau_doc": "〜ようになる／〜なくなる",
+   "nghia": "Dần làm được hoặc không còn làm",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Bắt đầu có thể làm hoặc hiểu được",
+    "Một thói quen hoặc thực tế mới bắt đầu",
+    "Không còn làm hoặc không còn làm được"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 3,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:44",
+    "kichban_sua_luc": "2026-11-29 13:44:14"
+   },
+   "thu_muc": "work/N4/N4_ようになる・〜なくなる_v01_r01",
+   "kichban": "KichBan_N4_ようになる・〜なくなる_v01_r01.md"
+  },
+  {
+   "id": "N4_ように・ないように_v01_r01",
+   "mau": "〜ように／ないように",
+   "mau_doc": "〜ように／ないように",
+   "nghia": "Để đạt, dặn, mong hoặc có vẻ",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Mục tiêu muốn đạt hoặc tránh",
+    "Dặn làm hoặc tránh",
+    "Thuật lời dặn hoặc nhờ",
+    "Mong ước và chúc",
+    "Cảm thấy hoặc thấy có vẻ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 26,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:56",
+    "kichban_sua_luc": "2026-11-29 13:56:01"
+   },
+   "thu_muc": "work/N4/N4_ように・ないように_v01_r01",
+   "kichban": "KichBan_N4_ように・ないように_v01_r01.md"
+  },
+  {
+   "id": "N4_んです_v01_r01",
+   "mau": "〜んです",
+   "mau_doc": "〜んです",
+   "nghia": "Hỏi thêm hoặc đưa lời giải thích",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Hỏi thêm hoặc hỏi lý do",
+    "Giải thích tình huống hoặc lý do",
+    "Mở lời trước khi nhờ hoặc hỏi"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 16,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:12"
+   },
+   "thu_muc": "work/N4/N4_んです_v01_r01",
+   "kichban": "KichBan_N4_んです_v01_r01.md"
+  },
+  {
+   "id": "N4_予定です_v01_r01",
+   "mau": "〜予定です",
+   "mau_doc": "〜予定です",
+   "nghia": "Dự kiến, theo kế hoạch",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Thông báo hoặc hỏi về lịch, kế hoạch dự kiến"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:11",
+    "kichban_sua_luc": "2026-11-29 13:11:39"
+   },
+   "thu_muc": "work/N4/N4_予定です_v01_r01",
+   "kichban": "KichBan_N4_予定です_v01_r01.md"
+  },
+  {
+   "id": "N4_何か〜こと・どこか〜ところ_v01_r01",
+   "mau": "何か〜こと・どこか〜ところ",
+   "mau_doc": "何か〜こと・どこか〜ところ",
+   "nghia": "Điều gì đó hoặc chỗ nào đó",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu một thứ chưa rõ tên nhưng có đặc điểm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 4,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 14:03",
+    "kichban_sua_luc": "2026-11-29 14:03:32"
+   },
+   "thu_muc": "work/N4/N4_何か〜こと・どこか〜ところ_v01_r01",
+   "kichban": "KichBan_N4_何か〜こと・どこか〜ところ_v01_r01.md"
+  },
+  {
+   "id": "N4_場合は_v01_r01",
+   "mau": "〜場合は",
+   "mau_doc": "〜場合は",
+   "nghia": "Trong trường hợp…",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nêu trường hợp và cách xử lý tương ứng"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:18",
+    "kichban_sua_luc": "2026-11-29 13:18:43"
+   },
+   "thu_muc": "work/N4/N4_場合は_v01_r01",
+   "kichban": "KichBan_N4_場合は_v01_r01.md"
+  },
+  {
+   "id": "N4_帰り・休みなどの名詞_v01_r01",
+   "mau": "帰り・休みなどの名詞",
+   "mau_doc": "帰り・休みなどの名詞",
+   "nghia": "Các danh từ như lúc về và ngày nghỉ",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Dùng 帰り và 休み như danh từ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 1,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol high",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:14",
+    "kichban_sua_luc": "2026-11-29 13:14:08"
+   },
+   "thu_muc": "work/N4/N4_帰り・休みなどの名詞_v01_r01",
+   "kichban": "KichBan_N4_帰り・休みなどの名詞_v01_r01.md"
+  },
+  {
+   "id": "N4_形容詞の副詞形（〜く・〜に）_v01_r01",
+   "mau": "形容詞の副詞形（〜く／〜に）",
+   "mau_doc": "形容詞の副詞形（〜く／〜に）",
+   "nghia": "Nói cách làm hoặc mức độ",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Bổ nghĩa cho cách làm hoặc mức độ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 5,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_形容詞の副詞形（〜く・〜に）_v01_r01",
+   "kichban": "KichBan_N4_形容詞の副詞形（〜く・〜に）_v01_r01.md"
+  },
+  {
+   "id": "N4_数量＋は・も_v01_r01",
+   "mau": "数量＋は／も",
+   "mau_doc": "数量＋は／も",
+   "nghia": "Ít nhất hoặc nhiều tới mức ấy",
+   "cap_do": "N4",
+   "cach_dung": [
+    "数量＋は – ước lượng mức tối thiểu",
+    "数量＋も – nhấn một lượng nhiều hoặc bất ngờ"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:58",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_数量＋は・も_v01_r01",
+   "kichban": "KichBan_N4_数量＋は・も_v01_r01.md"
+  },
+  {
+   "id": "N4_材料を表す「から・で」_v01_r01",
+   "mau": "材料を表す「から／で」",
+   "mau_doc": "材料を表す「から／で」",
+   "nghia": "Làm từ, làm bằng",
+   "cap_do": "N4",
+   "cach_dung": [
+    "から – nêu nguyên liệu ban đầu",
+    "で – nêu vật liệu dùng để tạo sản phẩm"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 8,
+   "so_vi_du_moi": 4,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_材料を表す「から・で」_v01_r01",
+   "kichban": "KichBan_N4_材料を表す「から・で」_v01_r01.md"
+  },
+  {
+   "id": "N4_途中で_v01_r01",
+   "mau": "〜途中で",
+   "mau_doc": "〜途中で",
+   "nghia": "Giữa chừng, trên đường",
+   "cap_do": "N4",
+   "cach_dung": [
+    "Nói một việc xảy ra ở giữa quá trình"
+   ],
+   "cach_noi": [],
+   "so_vi_du": 6,
+   "so_vi_du_moi": 0,
+   "phien_ban_quy_tac": "7.2.0",
+   "ngay_tao": "2026-11-29",
+   "cong_cu_ai": "Codex – gpt-6-sol (high)",
+   "kiem_tra": {
+    "loi": 0,
+    "canh_bao": 0,
+    "luc": "2026-11-29 13:57",
+    "kichban_sua_luc": "2026-11-29 13:57:18"
+   },
+   "thu_muc": "work/N4/N4_途中で_v01_r01",
+   "kichban": "KichBan_N4_途中で_v01_r01.md"
+  },
   {
    "id": "N3_うちに_v01_r01",
    "mau": "〜うちに",
