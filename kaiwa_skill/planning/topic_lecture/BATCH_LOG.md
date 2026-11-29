@@ -1310,3 +1310,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 32 `29e82f5e`.
+
+## Mốc lấp slot 33 · 2026-11-29 22:57 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- T-102 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 19 cảnh, 5 cụm, 12 nhánh, 9 mẫu, 60 cặp, 42 lượt V11, 0 câu mới/cảnh báo, 1 vi_note. Một lưu ý IPA. Sửa R01 tách việc nhận phản hồi với nội dung đồng ý, R02 tách người quyết với người đề xuất sửa và cùng kiểm. Bản dịch 60 cặp giữ nguyên. Đọc tổng quan, lưu ý, cảnh 1/5/10/15/19. Giữ người dùng kiểm, người quyết, đổi hạn và tình trạng cảnh báo trước/sau Lưu, chờ Fujita cho dùng. Đọc lại tổng quan, lưu ý, năm cảnh, phần mẫu và ba lần lặp. Các vai và điều kiện rõ.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-106 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về chưa có ngày, hẹn gặp, tách phương án với lịch trực chưa chốt, báo bàn giao và chỉ đồng ý khi rõ nơi/giờ. Đã mở hai nguồn MHLW, xác nhận mục 変更の範囲 mỗi lần gia hạn và giới hạn trong kỳ hiện hành.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-107 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 19 cảnh, 4 cụm, 14 nhánh, 9 mẫu, 65 cặp, 46 lượt V11, 0 câu mới/cảnh báo, 6 vi_note. Hai lưu ý đối chiếu bốn nguồn chính thức. Đọc tổng quan, hai lưu ý và cảnh 1/5/10/15/19. Phân giờ làm/rời, phần chờ đối chiếu và lương, 18:39/18:40, 16 giờ thứ Năm và mục lương chưa xong.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-109 · codex-ra-144 · approved.
+  - Worker codex-viet-trung-153. Đọc kiểm của root thuong. Đọc tổng quan, ba lưu ý và bảy mô tả. Giữ đúng phạm vi quầy, việc chưa yêu cầu gọi công ty, hỏi lựa chọn trước khi quyết. Đối chiếu nguồn về tư vấn miễn phí không hẹn, số tiếng Việt/ghi âm và tự nguyện với あっせん.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-110 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-151. Đọc kiểm của root so. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về nói riêng, hỏi hỗ trợ ngôn ngữ, đề nghị người khác đứng ra, hỏi đầu mối ngoài và cập nhật theo mã. MHLW xác nhận quấy rối quyền lực thuộc đầu mối tư vấn liệt kê. Nhờ reviewer xác minh mục riêng tư/đầu mối của Saitama, bài không bảo đảm giữ kín tuyệt đối hay pháp lý.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-112 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-156. Đọc kiểm của root thuong. Đọc tổng quan, hai lưu ý và tám cảnh. S007/S010 đúng người kiểm/gửi theo từng nhánh, S015/S016 đúng khi bắt đầu thử. MHLW khớp phạm vi thông tin cần thiết và quy trình xin ý kiến qua người lao động khi trở lại.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

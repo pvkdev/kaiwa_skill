@@ -1,0 +1,621 @@
+{
+  "code": "T-107",
+  "stage_uid": "270ee36b-e3d5-5829-9c90-b8e1723f6c87",
+  "title": "Hỏi bảng lương, chấm công và khoản làm thêm",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-107/dialogues.json",
+    "v11_sha256": "bbf4d751e7e6e9b982fe957f3333ad63f8f82f211e806f5dc6244a699c49385d",
+    "v13": "kaiwa_skill/planning/v13/stages/T-107/shadowing.json",
+    "v13_sha256": "7a66e30df4a4ff456b4c93c34a3edf7d000e92521f3864e719c43eab85d9944d",
+    "bai_giang_sha256": "cc743d1971708ada581170f40e2a5bc2b2698e903486bbecaddfdf6e6c9aaf15"
+  },
+  "examples": [
+    {
+      "ja": "残業時間の合計は分かりました。７月２２日の１７時半から１８時１５分までの分も、その合計に入っていますか。",
+      "vi": "Tôi hiểu con số tổng giờ làm thêm rồi. Phần từ 5 giờ rưỡi đến 6 giờ 15 chiều ngày 22 tháng 7 có nằm trong tổng đó không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b75167b1-8761-5ecc-8aca-27b081a09645",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "火曜の１５時以降に、勤怠画面で結果を確認できる見込みです。",
+      "vi": "Dự kiến từ 3 giờ chiều thứ Ba trở đi anh có thể xem kết quả trên màn hình chấm công.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aad88b60-a030-5b3e-8057-ed932e2408b2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "Ｃの２４の件で、木曜の午前に加藤さんと確認する時間が取れました。その日の１６時までに私からご連絡します。",
+      "vi": "Về hồ sơ C-24, tôi hẹn được anh Katō sáng thứ Năm để kiểm. Tôi sẽ liên lạc chậm nhất 4 giờ chiều hôm đó.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f7e139b4-80a6-5739-a1f4-a18e5afdf80e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "７月１１日の勤怠が１８時までになっています。私のメモでは１８時４０分まで受注処理をしていたので、記録が合わないんです。",
+      "vi": "Chấm công ngày 11 tháng 7 ghi đến 6 giờ chiều. Theo ghi chú của tôi, tôi xử lý đơn tới 6 giờ 40, nên hai bên đang lệch nhau ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "084559b6-ecb3-599a-bd3d-d43ded202e17",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "元の記録では、１８時から１８時１５分までが休憩として入っています。",
+      "vi": "Trong dữ liệu ban đầu, 6 giờ đến 6 giờ 15 được ghi là nghỉ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aad500e1-ff64-5f8f-a31f-c6b2455cc4f2",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。木曜までに確認できたところを知らせていただけますか。全部そろっていなくても大丈夫です。",
+      "vi": "Tôi hiểu rồi. Chậm nhất thứ Năm, chị báo tôi phần đã xác nhận được nhé. Chưa đủ hết cũng được ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "710040e5-c194-5860-a1b5-6f76c8b8a8b2",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "その間も、加藤さんから頼まれた出荷一覧を直していました。休憩になった根拠と、作業の記録を照らし合わせていただけますか。",
+      "vi": "Trong thời gian đó tôi vẫn sửa danh sách xuất hàng do anh Katō nhờ. Chị đối chiếu giúp căn cứ ghi là nghỉ với nhật ký tôi làm việc được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aad500e1-ff64-5f8f-a31f-c6b2455cc4f2",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "承知しました。確認が終わったら、どの期間のどの欄に入るのか、金額の内訳と一緒に教えていただけますか。",
+      "vi": "Tôi hiểu rồi. Khi kiểm xong, chị báo giúp thuộc kỳ nào, nằm ở mục nào và chi tiết số tiền được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49ae9c0c-1b98-505d-b622-04934f59a148",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "６月の分なんですね。１８日と２５日に客先に行ったので、その二件かどうか見ていただけますか。",
+      "vi": "Ra là phần tháng 6. Tôi tới chỗ khách ngày 18 và 25, chị xem giúp có đúng hai chuyến đó không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de49edad-22ad-5e85-8449-42a54668b0b1",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "武田さんには、勤怠は本社で確認してほしいと言われました。両方に聞いて板ばさみになっているので、最後に誰が時間を確定するのか教えていただけますか。",
+      "vi": "Anh Takeda bảo tôi hỏi trụ sở về chấm công. Tôi hỏi cả hai rồi vẫn bị kẹt giữa hai bên. Anh cho tôi biết cuối cùng ai xác nhận giờ được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "42887bd8-b8bb-526f-b3c6-18fbf86dd5be",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "伊藤さん、日付を訂正させてください。メモを見直したら、１８時４０分まで働いたのは１１日ではなく、１２日でした。",
+      "vi": "Chị Itō, cho tôi đính chính ngày với ạ. Xem lại ghi chú thì hôm tôi làm tới 6 giờ 40 là ngày 12, không phải ngày 11.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "605a9d3d-b337-53f3-9a23-4728f1921e75",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "交通費とは別に、７月１８日の残業を確認したいです。その日は１８時から１９時まで、出荷データを直していました。どの明細に出る分でしょうか。",
+      "vi": "Ngoài khoản đi lại, tôi muốn kiểm phần làm thêm ngày 18 tháng 7. Hôm đó từ 6 đến 7 giờ tối tôi sửa dữ liệu xuất hàng. Phần này sẽ hiện trên phiếu nào ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e897bc3b-795c-5bff-b6fc-7939b60ec9f7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "火曜に見るのは、給与明細ではなく、その日の勤怠ですね。まだ変わっていなかったら、同じ番号で聞いてもいいですか。",
+      "vi": "Thứ Ba tôi xem chấm công ngày đó, không phải phiếu lương, đúng không ạ? Nếu chưa đổi, tôi hỏi lại bằng mã cũ được chứ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aad88b60-a030-5b3e-8057-ed932e2408b2",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そこは私からです。加藤さんが確認した記録を受け取ったら、給与担当と一緒に明細への反映状況を確認します。",
+      "vi": "Phần đó tôi sẽ trả lời. Khi nhận dữ liệu anh Katō đã kiểm, tôi sẽ cùng người tính lương xem phiếu lương đã cập nhật chưa.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "916ea11a-58b0-5599-8c34-d47754ef3f9a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。金曜までに加藤さんから連絡がなければ、私から状況をお知らせします。",
+      "vi": "Vâng. Nếu đến hạn thứ Sáu vẫn chưa có tin từ anh Katō, tôi sẽ báo anh tình hình.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "916ea11a-58b0-5599-8c34-d47754ef3f9a",
+        "turn": 5
+      },
+      "source_vi": "Vâng. Nếu chậm nhất thứ Sáu vẫn chưa có tin từ anh Katō, tôi sẽ báo anh tình hình.",
+      "vi_note": "Đặt までに trong phạm vi điều kiện Katō chưa liên hệ; lời thoại không đặt hạn riêng cho việc Itō báo tình hình."
+    },
+    {
+      "ja": "先ほど加藤さんから注文の記録は届きました。退勤時刻の修正は、まだ確認中です。",
+      "vi": "Tôi vừa nhận dữ liệu đơn từ anh Katō. Việc sửa giờ tan ca vẫn đang được kiểm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "297c4da5-18b3-5be5-bc51-a107e5819aa5",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。勤怠は修正済みで、給与の説明は木曜の確認後ですね。",
+      "vi": "Cảm ơn chị. Chấm công đã sửa, còn phần lương sẽ được giải thích sau khi kiểm thứ Năm ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49ae9c0c-1b98-505d-b622-04934f59a148",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。時間を確認した上で、内訳と反映の状況を調べます。",
+      "vi": "Vâng. Sau khi xác nhận thời gian, tôi sẽ kiểm chi tiết và xem đã được cập nhật chưa.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "62772f62-2a20-5903-86bc-95612a72e2dc",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "勤怠の確認状況は来月５日にお知らせできます。給与への反映時期は、確認した時間を給与担当に伝えてからお答えします。",
+      "vi": "Tình trạng kiểm chấm công tôi có thể báo ngày 5 tháng sau. Còn thời điểm cập nhật vào lương, tôi sẽ trả lời sau khi chuyển số giờ đã xác nhận cho bộ phận lương.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "43734edc-822f-5a89-bfb0-be5f72581ee3",
+        "turn": 3
+      },
+      "source_vi": "Tình trạng kiểm chấm công tôi có thể báo ngày 5 tháng sau. Còn khi nào khoản đó được tính vào lương thì tôi sẽ trả lời sau khi chuyển số giờ đã xác nhận cho bộ phận lương.",
+      "vi_note": "給与への反映時期 nói thời điểm cập nhật vào lương. Lời này chưa xác nhận một khoản tiền cụ thể."
+    },
+    {
+      "ja": "作業の記録は見つかって、１７時半以降の４５分を勤怠に入れるかはまだ確認中ですね。明細の金額も、まだ分からないということですか。",
+      "vi": "Vậy đã tìm được dữ liệu công việc, còn việc ghi 45 phút sau 5 giờ rưỡi vào chấm công vẫn đang kiểm. Số tiền trên phiếu lương cũng chưa biết đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "62772f62-2a20-5903-86bc-95612a72e2dc",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。５日は時間の確認がどこまで進んだか伺って、明細の時期は別に教えていただく、ということですね。",
+      "vi": "Tôi hiểu. Ngày 5 tôi hỏi phần kiểm giờ đã đến đâu, còn thời điểm xuất hiện trên phiếu lương chị sẽ báo riêng, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "43734edc-822f-5a89-bfb0-be5f72581ee3",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "１８時４０分は、退館した時刻ですか。それとも、作業を終えた時刻ですか。",
+      "vi": "6 giờ 40 là lúc anh rời tòa nhà hay lúc làm xong?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "084559b6-ecb3-599a-bd3d-d43ded202e17",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "加藤さんです。１７時半ごろ、出荷前の確認を１０件お願いされました。終わったのは１８時１０分です。",
+      "vi": "Anh Katō ạ. Khoảng 5 giờ rưỡi chiều, anh ấy nhờ tôi kiểm mười đơn trước khi xuất hàng. Tôi làm xong lúc 6 giờ 10.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5bd8b2f2-d62d-5608-9f26-a8fb9e1837e9",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "西村さんはシフトを作った方です。あの日の作業を頼んだのは加藤さんで、終わったときも加藤さんに報告しました。",
+      "vi": "Chị Nishimura là người lên ca. Hôm đó anh Katō nhờ tôi làm, lúc xong tôi cũng báo anh ấy ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5bd8b2f2-d62d-5608-9f26-a8fb9e1837e9",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "１８時４０分まで処理していた注文番号なら分かります。番号をお伝えすれば、確認の手がかりになりますか。",
+      "vi": "Tôi biết mã đơn tôi xử lý tới 6 giờ 40. Tôi báo mã đơn thì có giúp chị kiểm được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "710040e5-c194-5860-a1b5-6f76c8b8a8b2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、７月１２日です。１１日は１８時で合っています。１２日の分だけ、確認をお願いできますか。",
+      "vi": "Vâng, ngày 12 tháng 7 ạ. Ngày 11 ghi 6 giờ là đúng. Chị kiểm giúp tôi riêng ngày 12 nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "605a9d3d-b337-53f3-9a23-4728f1921e75",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "１１日の件で、加藤さんから、最後の注文の処理が１８時３９分に記録されていると聞きました。伊藤さんにも連絡してくださるそうです。",
+      "vi": "Về ngày 11, anh Katō bảo thao tác xử lý đơn cuối được ghi lúc 6 giờ 39. Anh ấy nói sẽ báo cả chị.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "297c4da5-18b3-5be5-bc51-a107e5819aa5",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "７月支給の明細に「外出交通費」とあります。これは７月に客先へ行った分でしょうか。",
+      "vi": "Phiếu trả lương tháng 7 có mục “chi phí đi lại khi ra ngoài làm việc”. Đây là tiền những chuyến đến chỗ khách trong tháng 7 phải không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de49edad-22ad-5e85-8449-42a54668b0b1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この欄の２，４００円は、６月に申請された交通費です。申請は二件で、それぞれ１，２００円です。",
+      "vi": "2.400 yên ở mục này là tiền đi lại đã khai trong tháng 6. Có hai khoản đã khai, mỗi khoản 1.200 yên.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de49edad-22ad-5e85-8449-42a54668b0b1",
+        "turn": 2
+      },
+      "source_vi": "2.400 yên ở mục này là tiền đi lại đã khai trong tháng 6. Có hai chuyến, mỗi chuyến 1.200 yên.",
+      "vi_note": "申請は二件 chỉ hai khoản đã khai trong lượt này; ngày tháng và hai chuyến thực địa được đối chiếu ở các lượt sau."
+    },
+    {
+      "ja": "その時間は、加藤さんに頼まれて未出荷の注文を確認していました。通常の勤務とは別に、その４５分を見ていただけますか。",
+      "vi": "Lúc đó anh Katō nhờ tôi kiểm các đơn chưa gửi. Chị kiểm giúp riêng 45 phút đó ngoài giờ làm thường được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b75167b1-8761-5ecc-8aca-27b081a09645",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "加藤さんに頼まれた作業で、１９時に修正が終わったと伝えました。その日の勤怠は１８時のままかもしれません。",
+      "vi": "Anh Katō nhờ tôi làm và tôi đã báo anh ấy sửa xong lúc 7 giờ. Có thể chấm công hôm đó vẫn ghi 6 giờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e897bc3b-795c-5bff-b6fc-7939b60ec9f7",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。加藤さんには作業内容と時間を伝えます。明細への反映については、最後にどなたから回答をいただけますか。",
+      "vi": "Tôi hiểu. Tôi sẽ báo anh Katō nội dung và giờ làm. Việc cập nhật lên phiếu lương thì cuối cùng ai trả lời tôi ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "916ea11a-58b0-5599-8c34-d47754ef3f9a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。時間の結果が先に出たら、金額を待たずに教えていただけると助かります。",
+      "vi": "Tôi hiểu. Nếu phần giờ có kết quả trước thì chị báo tôi luôn, không cần chờ ra số tiền ạ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "62772f62-2a20-5903-86bc-95612a72e2dc",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "７月２４日の勤怠の件で、受付番号はＣの２４です。修正されたら、いつごろ勤怠画面で確認できますか。",
+      "vi": "Tôi hỏi về chấm công ngày 24 tháng 7, mã tiếp nhận là C-24. Sau khi sửa, khoảng khi nào tôi thấy được trên màn hình ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aad88b60-a030-5b3e-8057-ed932e2408b2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "Ｃの２４の件です。今日１６時に７月２４日の欄を見たんですが、前の時刻のままでした。今、どこまで進んでいますか。",
+      "vi": "Tôi hỏi hồ sơ C-24 ạ. 4 giờ chiều nay tôi xem dòng ngày 24 tháng 7, giờ vẫn như cũ. Hồ sơ hiện đến bước nào rồi ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "36bce782-091d-5a98-a01b-f546d0fc61aa",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認しますね。加藤さんに照会は出ていますが、返事がまだ登録されていません。",
+      "vi": "Để tôi kiểm. Bên tôi đã gửi yêu cầu hỏi anh Katō, nhưng chưa ghi nhận câu trả lời.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "36bce782-091d-5a98-a01b-f546d0fc61aa",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私は１８時から１９時まで続けて作業したと申告しました。４５分になったのは、どの時間を外したからでしょうか。",
+      "vi": "Tôi khai làm liên tục từ 6 đến 7 giờ tối. Họ bỏ khoảng nào nên chỉ còn 45 phút ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "aad500e1-ff64-5f8f-a31f-c6b2455cc4f2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "２４日の１５分がどうして休憩になったのか、まだ分からないので、会社の外でも相談したいです。こういう勤怠や賃金のことは、どこに聞けばいいでしょうか。",
+      "vi": "Tôi vẫn chưa hiểu vì sao 15 phút ngày 24 bị ghi là nghỉ, nên muốn hỏi tư vấn ngoài công ty. Chuyện chấm công và lương thế này tôi có thể hỏi ở đâu ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "abccc589-e906-5724-aa01-9e41d8503a21",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "相談するときに説明できるように、申告した時間と、現時点の記録が分かるものを出していただけますか。",
+      "vi": "Để trình bày được khi đi tư vấn, chị cung cấp giúp tôi tài liệu thể hiện giờ tôi đã khai và dữ liệu hiện đang ghi được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "abccc589-e906-5724-aa01-9e41d8503a21",
+        "turn": 3
+      },
+      "source_vi": "Để trình bày được khi đi tư vấn, chị cho tôi xem tài liệu thể hiện giờ tôi đã khai và dữ liệu đang ghi được không ạ?",
+      "vi_note": "出していただけますか là nhờ cung cấp tài liệu để trình bày, không chỉ nhờ được nhìn tài liệu tại chỗ."
+    },
+    {
+      "ja": "ありがとうございます。その時点で画面がまだ変わっていなければ、反映の見込みも教えていただけますか。",
+      "vi": "Cảm ơn chị. Nếu lúc đó màn hình vẫn chưa đổi, chị cho tôi biết thêm dự kiến khi nào cập nhật nhé?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f7e139b4-80a6-5739-a1f4-a18e5afdf80e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別件で、８月２１日の午後が勤怠に載っていません。午前は本社でしたが、１４時から１８時までは客先の南倉庫にいました。",
+      "vi": "Tôi có việc khác. Chiều ngày 21 tháng 8 chưa có trên chấm công. Sáng tôi ở trụ sở, còn từ 2 đến 6 giờ chiều tôi ở kho phía Nam của khách.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a731aac3-2944-5da3-a96f-9527f7f4fc7d",
+        "turn": 1
+      },
+      "source_vi": "Tôi có việc khác. Chiều ngày 21 tháng 8 chưa có trên chấm công. Sáng tôi ở trụ sở, còn từ 2 đến 6 giờ chiều tôi làm ở kho phía Nam của khách.",
+      "vi_note": "Giữ いました là có mặt ở địa điểm đó. Lượt S016.3 mới nói cụ thể công việc đã làm tại kho."
+    },
+    {
+      "ja": "現地の武田さんから依頼を受けて、納品数を照合していました。本社では加藤さんが外出の予定を把握しています。",
+      "vi": "Anh Takeda tại kho nhờ tôi đối chiếu số lượng hàng giao. Ở trụ sở thì anh Katō biết kế hoạch ra ngoài làm việc của tôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a731aac3-2944-5da3-a96f-9527f7f4fc7d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "武田さんにお願いするのは、現地で作業した時間の確認です。勤怠に登録する時間は、伊藤さんが両方の記録を見て確認します。",
+      "vi": "Anh Takeda chỉ cần xác nhận giờ làm ở kho. Còn giờ đưa vào chấm công thì chị Itō sẽ xem cả hai nguồn rồi xác nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "42887bd8-b8bb-526f-b3c6-18fbf86dd5be",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "２１日の午後は、次はどの時点で確認できますか。次の明細まで待つ必要がありますか。",
+      "vi": "Phần chiều ngày 21 thì lần tới tôi kiểm vào mốc nào ạ? Có cần chờ đến phiếu lương sau không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "43734edc-822f-5a89-bfb0-be5f72581ee3",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "８月２１日の欄に、１４時から１８時までが入ったのを確認しました。この時間を使って、給与のほうも確認済みでしょうか。",
+      "vi": "Tôi đã thấy mục ngày 21 tháng 8 được bổ sung từ 2 đến 6 giờ chiều. Phần lương đã được kiểm theo giờ mới này chưa ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49ae9c0c-1b98-505d-b622-04934f59a148",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "給与担当には修正後の記録が届いています。金額にどう反映されるかの確認は、まだ終わっていません。",
+      "vi": "Bộ phận lương đã nhận dữ liệu sau sửa. Việc kiểm giờ đó được phản ánh thế nào vào số tiền vẫn chưa xong.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "49ae9c0c-1b98-505d-b622-04934f59a148",
+        "turn": 2
+      },
+      "source_vi": "Bộ phận lương đã nhận dữ liệu sau sửa. Việc kiểm số tiền sẽ thay đổi thế nào vẫn chưa xong.",
+      "vi_note": "Giữ 金額にどう反映されるか là điều đang được kiểm; chưa khẳng định số tiền thay đổi."
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜から〜まで・〜までに・〜以降",
+      "jlpt_hint": "N5–N3",
+      "bunpou_ref": "N5/N5_から〜まで_v01.md ; N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜では・〜になっています",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ていただけますか",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜か・〜かどうか trong câu hỏi gián tiếp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜ではなく・〜とは別に",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜たら・〜なければ",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md ; N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜見込みです・〜確認中です・〜済みです",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜た上で・〜てから",
+      "jlpt_hint": "N5–N2",
+      "bunpou_ref": "N2/N2_上で_v01.md ; N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜ということですか・〜ということですね",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_ということだ_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Tách giờ làm thực tế và dữ liệu ra vào.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://jsite.mhlw.go.jp/osaka-roudoukyoku/hourei_seido_tetsuzuki/roudoukijun_keiyaku/hourei_seido/jikan2/kokuji/kokuji2.html",
+          "title": "労働時間の適正な把握のために使用者が講ずべき措置に関するガイドライン｜大阪労働局",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 3 định nghĩa giờ làm theo thời gian làm dưới sự chỉ đạo. Mục 4(2) nêu xác nhận trực tiếp hoặc theo dữ liệu khách quan như thẻ chấm công, thẻ IC, thời gian dùng máy tính. Mục 4(3) ウ nêu cần điều tra thực tế và điều chỉnh nếu cần trong trường hợp có chênh lệch lớn giữa giờ tự khai và dữ liệu có mặt tại nơi làm việc như bản ghi ra vào."
+        }
+      ]
+    },
+    {
+      "point": "Đầu mối hỏi bên ngoài công ty.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.mhlw.go.jp/general/seido/chihou/kaiketu/soudan.html",
+          "title": "総合労働相談コーナーのご案内｜厚生労働省",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Phần 総合労働相談コーナーでは tiếp nhận vấn đề lao động, kể cả trường hợp liên quan đến tiền lương. Khi có nghi vấn vi phạm pháp luật, quầy chuyển tới bộ phận có thẩm quyền."
+        },
+        {
+          "url": "https://jsite.mhlw.go.jp/kyoto-roudoukyoku/hourei_seido_tetsuzuki/kobetsu_roudou_funsou.html",
+          "title": "個別労働紛争解決制度｜京都労働局",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Phần 総合労働相談コーナーでは nói quầy nghe nội dung, cung cấp thông tin và giới thiệu cơ quan phù hợp để giải quyết, tùy việc."
+        },
+        {
+          "url": "https://jsite.mhlw.go.jp/kanagawa-roudoukyoku/madoguchi_annai/soudanmadoguchi/socorner.html",
+          "title": "総合労働相談コーナーのご案内｜神奈川労働局",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Phần giới thiệu ghi rõ quầy tiếp nhận vấn đề tiền lương và các vấn đề phát sinh ở nơi làm việc."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu dùng giọng nhân vật biên tập. Bài có bốn cụm V10, 19 cảnh V11 và 14 mối nối. S003/S005 giữ ngày 11, còn S004 là nhánh sửa ngày 11 sang 12. Dấu vết 18:39 của thao tác cuối khác mốc 18:40 làm xong của Nam.",
+    "S007/S010 là ngày 22 tháng 7 và 45 phút đang chờ đối chiếu. S008/S009 là ngày 18 tháng 7, Katō xác nhận thời gian và Itō phụ trách trả lời phần phiếu lương. Trong S009, hạn thứ Sáu thuộc điều kiện vẫn chưa nhận tin của Katō.",
+    "S011–S015 vẫn dùng mã tiếp nhận C-24, nhưng S012/S015 theo nhánh chưa thấy cập nhật, S013/S014 theo nhánh hỏi căn cứ 15 phút nghỉ. Từ 15 giờ thứ Ba là dự kiến xem cập nhật, 16 giờ thứ Năm là hạn Itō hẹn báo. S013 bên lương báo cách xử lý 45 phút và Itō còn nhận đối chiếu căn cứ ghi nghỉ.",
+    "S016 mở hồ sơ mới cho chiều 21 tháng 8. Takeda xác nhận giờ ở kho, Katō gửi lịch ra ngoài, Itō đối chiếu hai nguồn và phản hồi. S018 ngày 5 tháng sau chỉ có thể báo tiến độ chấm công. S019 chấm công đã sửa và bộ phận lương đã nhận dữ liệu, còn mốc và nội dung phản ánh lên phiếu phải qua bước kiểm kế tiếp.",
+    "Nguồn bunpou ていただけませんか dùng đối chiếu cách nối động từ thể て. Các ví dụ của bài hỏi trực tiếp với いただけますか. S015.1 dùng までに theo hạn bao gồm mốc, còn S011.2 dùng 以降 theo mốc bắt đầu bao gồm 15 giờ."
+  ]
+}

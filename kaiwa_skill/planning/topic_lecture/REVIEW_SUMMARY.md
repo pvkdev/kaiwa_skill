@@ -184,9 +184,15 @@
 | T-099 | đạt | 0 | 0 | 0 |  |
 | T-100 | đạt | 0 | 3 | 0 |  |
 | T-101 | đạt | 0 | 1 | 0 |  |
+| T-102 | đạt | 0 | 0 | 0 |  |
 | T-103 | đạt | 0 | 1 | 0 |  |
 | T-104 | đạt | 0 | 1 | 0 |  |
 | T-105 | đạt | 0 | 3 | 0 |  |
+| T-106 | đạt | 0 | 2 | 0 |  |
+| T-107 | đạt | 0 | 0 | 0 |  |
+| T-109 | đạt | 0 | 1 | 0 |  |
+| T-110 | đạt | 0 | 1 | 0 |  |
+| T-112 | đạt | 0 | 0 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -1404,6 +1410,12 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 - **Nên xem · Tình huống (dòng 185):** Bản Việt theo V11 đã nêu đúng phòng mẫu, nhưng lược 作業場には入らず. Đây là chi tiết cho thấy khách tự điều chỉnh cách kiểm để tôn trọng giới hạn vào khu làm việc vừa được nhắc ở tình huống trước. Gợi ý: Có thể dịch ‘Vậy tôi sẽ không vào khu làm việc. Anh cho tôi xem hàng đã đóng gói ở phòng mẫu được không ạ?’ rồi giữ phần hỏi mã trên thùng. Đồng bộ ở mục ngữ pháp.
 
+## T-102
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-103
 
 Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
@@ -1423,6 +1435,37 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân 
 - **Nên xem · Tình huống (dòng 93):** Vị trí của “đúng 4 giờ chiều thứ Sáu” có thể khiến người đọc hiểu là giờ nhận lời mời. Lý do phải hỏi ưu tiên là giờ của buổi hướng dẫn trùng với giờ bàn giao. Gợi ý: Có thể viết “Nơi mới mời tôi dự buổi hướng dẫn trực tuyến lúc 4 giờ chiều thứ Sáu, trùng với giờ bàn giao” ở các dòng 93, 267 và 340. Trong mô tả dòng 263, gọi rõ hai lịch hẹn trùng giờ.
 - **Nên xem · Mẫu ngữ pháp (dòng 109):** “Muốn tôi đến” giữ nội dung của てほしい nhưng làm mờ phần thuật lại lời đã nghe trong と言われました. Việc quy lời đề nghị cho đúng đầu mối là chức năng đang giảng. Gợi ý: Có thể viết “Chị Andō nói muốn tôi đến lúc 8 giờ rưỡi để chuẩn bị hàng” ở cả dòng 109 và 217.
 - **Nên xem · Tình huống (dòng 297):** Ở S017 lượt 2, 9 giờ thứ Hai là mốc bắt đầu ở nơi mới với nhiệm vụ đối chiếu tồn kho. Cô được chỉ màn hình ngày đầu và đang chờ quyền làm việc. “Bắt đầu đối chiếu” có thể khiến người đọc hiểu cô đã thao tác trên bảng thật. Gợi ý: Có thể viết “từ 9 giờ thứ Hai cô sang chỗ Mori, được giao đối chiếu tồn kho và vẫn đang đợi quyền vào bảng thật”.
+
+## T-106
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 92):** Khi chốt có thể chỉ nêu điều kiện hoặc thời điểm chung. Mục này dạy 〜次第 và lời Nhật nhờ báo ngay khi chốt. Gợi ý: Dùng ngay khi chốt trong bản Việt để người học nhận ra sắc thái của 決まり次第.
+- **Nên xem · Mẫu ngữ pháp (dòng 134):** Lời giảng đã giới thiệu chức năng từ chối riêng, nhưng cặp này đứng ngay sau ví dụ 〜という条件で nên dễ được đọc như ví dụ thứ hai của cùng mẫu. Gợi ý: Thêm một lời dẫn ngắn ngay trước cặp để xác định đây là cách trả lời khi không gia hạn.
+
+## T-107
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-109
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp:** Câu Nhật là １９時ごろ. Bản dịch rút thành 7 giờ khiến ví dụ đọc riêng có thể hiểu là buổi sáng. Mô tả của S009 vẫn giữ đúng 19 giờ. Gợi ý: Dùng Khoảng 7 giờ tối ạ hoặc Khoảng 19 giờ ạ.
+
+## T-110
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 109):** Lời giảng có thể khiến người học hiểu mẫu ở đây hẹp hơn câu V11. Lời hỏi ở cảnh 15 áp dụng nếu vẫn gặp sau khi đã bố trí lệch ca. Cảnh 16 minh họa lúc ra về khoảng 11:55, ngay trước lúc hết ca của Anh. Gợi ý: Có thể đổi thành nếu vẫn chạm mặt người liên quan dù đã đổi ca, hoặc thêm ví dụ như ở lối ra về.
+
+## T-112
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
 
 ## H-001
 
