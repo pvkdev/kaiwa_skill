@@ -29,7 +29,7 @@ Câu nhờ giúp ngay có thể chỉ vài từ. Khi đã có người nghe, nó
 
 ##### すみません、助けてください。外で同じ人がずっと後ろにいて、怖くて入りました。人のいるここにいてもいいですか。
 
-###### → Xin anh giúp tôi. Ở ngoài, có một người đi phía sau tôi suốt. Tôi sợ nên vào đây. Tôi đứng lại đây, chỗ có người, được không ạ?
+###### → Xin anh giúp tôi. Ở ngoài, có một người đi phía sau tôi suốt. Tôi sợ nên vào đây. Tôi ở lại đây, chỗ có người, được không ạ?
 
 ### 〜てもらえますか và 〜ていただけますか khi nhờ làm việc cụ thể
 
@@ -142,7 +142,7 @@ Câu nhờ giúp ngay có thể chỉ vài từ. Khi đã có người nghe, nó
 
 ## Lưu ý thực tế
 
-**Khi cần cảnh sát ngay.** Ở Nhật, gọi 110 khi nguy hiểm đang xảy ra hoặc cần cảnh sát tới ngay. Nếu khó tự nói, bạn có thể nhờ người ở gần gọi giúp. Hãy nói ngắn chuyện gì đang xảy ra, bạn đang ở đâu và có ai bị thương hay không nếu biết. Nếu chưa biết địa chỉ, dùng mốc dễ nhận ra như tên cửa hàng, tòa nhà hoặc lối vào.
+**Khi cần cảnh sát ngay.** Ở Nhật, gọi 110 khi nguy hiểm đang xảy ra hoặc cần cảnh sát tới ngay. Hướng dẫn sinh hoạt của thành phố Kanazawa khuyên nhờ người ở gần hỗ trợ gọi khi bạn không thể tự gọi. Khi báo, hãy nói ngắn chuyện gì đang xảy ra, bạn đang ở đâu và có ai bị thương hay không nếu biết. Nếu chưa biết địa chỉ, dùng mốc dễ nhận ra như tên cửa hàng, tên tòa nhà hoặc tầng bạn đang đứng.
 
 **Khi đã ở nơi an toàn và cần tư vấn.** Với việc chưa cần ứng phó khẩn cấp, bạn có thể hỏi đồn cảnh sát gần nhất hoặc gọi đường dây tư vấn #9110. Khi trao đổi về việc bị theo dõi, người tiếp nhận có thể hỏi chuyện gì đã xảy ra và bạn biết gì về người kia. Bạn có thể nói thêm điều đang lo ngay lúc này và phần nào mình còn chưa xác định được.
 
@@ -158,7 +158,7 @@ Có 19 tình huống, từ lúc cần nhờ người ở gần tới khi nói ri
 
 ##### すみません、助けてください。外で同じ人がずっと後ろにいて、怖くて入りました。人のいるここにいてもいいですか。
 
-###### → Xin anh giúp tôi. Ở ngoài, có một người đi phía sau tôi suốt. Tôi sợ nên vào đây. Tôi đứng lại đây, chỗ có người, được không ạ?
+###### → Xin anh giúp tôi. Ở ngoài, có một người đi phía sau tôi suốt. Tôi sợ nên vào đây. Tôi ở lại đây, chỗ có người, được không ạ?
 
 **2. Nhờ quản lý gọi cảnh sát.** Nối tiếp tình huống 1. Quản lý tới sau khi nghe nhân viên quầy báo. Bạn nhìn thấy người lúc nãy ở ngoài lối vào. Giọng bạn đang run, khó nói, nên bạn nhờ quản lý gọi cảnh sát. Quản lý nhận gọi ngay và nói sẽ báo vị trí cửa hàng cùng việc người kia đang ở ngoài cửa. Bạn ở lại chỗ có khách khác.
 
@@ -226,7 +226,7 @@ Có 19 tình huống, từ lúc cần nhờ người ở gần tới khi nói ri
 
 ###### → Trước hết tôi muốn tư vấn. Hiện tôi ở chỗ an toàn. Muốn bàn việc tiếp thì tôi hỏi bộ phận nào ở đồn cảnh sát ạ?
 
-**12. Tạm lấy thông tin khi chưa quyết nhờ kết nối.** Nối tiếp tình huống 11. Bạn đã biết có thể tư vấn ở đồn, nhưng chưa quyết có nhờ nhân viên liên hệ ngay. Bạn hỏi lúc tư vấn họ có thể hỏi những gì rồi chọn chỉ lấy đầu mối hôm nay và tự gọi lại từ chỗ an toàn. Nhân viên đồng ý dừng ở bước chỉ nơi liên hệ.
+**12. Tạm lấy thông tin khi chưa quyết nhờ kết nối.** Nối tiếp tình huống 11. Bạn đã biết có thể tư vấn ở đồn, nhưng chưa quyết có nhờ nhân viên liên hệ ngay. Bạn hỏi lúc tư vấn họ có thể hỏi những gì rồi chọn chỉ lấy đầu mối hôm nay và tự gọi lại từ chỗ an toàn. Nhân viên đồng ý dừng ở bước chỉ nơi liên hệ và dặn gọi báo cảnh sát ngay nếu tình huống đột ngột nguy hiểm.
 
 ##### 警察署で相談できることは分かりました。今すぐ連絡してもらうかは、まだ決められません。まず相談すると何を聞かれるか教えてもらえますか。
 

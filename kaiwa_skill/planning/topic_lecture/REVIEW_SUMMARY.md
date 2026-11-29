@@ -224,9 +224,12 @@
 | T-138 | đạt | 0 | 3 | 0 |  |
 | T-139 | đạt | 0 | 2 | 0 |  |
 | T-140 | đạt | 0 | 1 | 0 |  |
+| T-141 | đạt | 0 | 0 | 0 |  |
 | T-147 | đạt | 0 | 1 | 0 |  |
 | T-148 | đạt | 0 | 2 | 0 |  |
+| T-142 | đạt | 0 | 0 | 0 |  |
 | T-143 | đạt | 0 | 2 | 0 |  |
+| T-144 | đạt | 0 | 0 | 0 |  |
 | T-145 | đạt | 0 | 2 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -1700,6 +1703,12 @@ Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân v
 
 - **Nên xem · Mẫu ngữ pháp (dòng 97):** «Chưa cần đến» dễ gợi người nghe có thể sẽ được nhờ đến sau. Ở cảnh 8, câu chỉ bỏ việc sang chỗ chị và nhờ báo sau khi tới điểm an toàn. Bản dịch «không cần sang chỗ chị» đã thể hiện đúng. Gợi ý: Dùng «không cần đến» trong câu giải thích để thống nhất với ví dụ và vi_note.
 
+## T-141
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-147
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1713,12 +1722,24 @@ Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân v�
 - **Nên xem · Mẫu ngữ pháp (dòng 127):** “Bỏ qua” dễ gợi ý đây là lựa chọn chủ động. Câu mẫu 携帯を持たずに chỉ kể người mẹ rời nhà mà không mang điện thoại, không hàm ý chị cân nhắc rồi chọn để máy lại. Gợi ý: Diễn giải 〜ずに là làm việc ở vế sau mà không làm việc ở vế trước.
 - **Nên xem · Tình huống (dòng 333):** Tóm tắt đúng kênh báo nghỉ, nhưng cảnh này tập cách báo kín. V11 lượt 2 nêu quầy vẫn chuyển thông tin cho người theo dõi chuyên cần và giáo viên chủ nhiệm trong phạm vi cần thiết. Thiếu chi tiết này có thể khiến người học hiểu lời báo chỉ dừng ở quầy. Gợi ý: Nêu ngắn phạm vi chuyển thông tin trong lần báo nghỉ này như lời giáo viên ở V11 lượt 2.
 
+## T-142
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## T-143
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 27):** 「勉強できそうです」 nói Mori ước mình thu xếp học được. Bản dịch dễ nghe thành khả năng đã chắc hoặc thói quen đang duy trì. Mô tả cảnh 1 đã giữ sắc thái “thấy có thể”. Gợi ý: Có thể ghi “Hiện em thấy ngày thường có thể thu xếp học đều 30 phút mỗi ngày” tại dòng 27 và dòng 143.
 - **Nên xem · Tình huống (dòng 227):** Câu xác định đúng người phụ trách, nhưng phần cuối V11 dặn Mori chủ động hỏi người đó xem đăng ký đã hoàn tất hay chưa. Nêu rõ người hỏi giúp người học phân biệt ghi nhận nguyện vọng với bước xác nhận đăng ký. Gợi ý: Có thể ghi “Bạn cũng cần hỏi Tanaka xem việc đăng ký đã hoàn tất chưa.”
+
+## T-144
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
 
 ## T-145
 

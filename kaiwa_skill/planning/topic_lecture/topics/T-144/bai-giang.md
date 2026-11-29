@@ -85,13 +85,13 @@ Từ lúc hỏi khóa tới lúc thử ở nơi làm, bạn sẽ cần nói cả
 
 ##### 来週の水曜だけ、18時半から講座があります。18時で上がらせていただけませんか。入荷の記録は17時45分までにまとめて、遅い便は引き継ぎます。
 
-###### → Riêng thứ Tư tuần sau em có lớp từ 18 giờ 30. Anh cho em về lúc 18 giờ được không ạ? Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45 và bàn giao các chuyến đến sau.
+###### → Riêng thứ Tư tuần sau em có lớp từ 18 giờ 30. Anh cho em về lúc 18 giờ được không ạ? Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45. Các chuyến đến muộn em sẽ bàn giao.
 
 ##### 一品目の１週間分を、今のやり方と新しい集計で比べたいです。まず練習用のコピーで試して、数字がそろうかだけ確認させてください。
 
 ###### → Em muốn lấy một tuần của một mặt hàng, so cách hiện tại với cách tổng hợp mới. Trước hết cho em thử trên bản sao để tập, chỉ kiểm số có khớp không.
 
-### 〜までに và 〜までは để nêu mốc bàn giao
+### 〜までに và 〜までは để nêu hạn chốt ghi chép và mốc giữ ca
 
 **Cấu trúc:** Mốc giờ ＋ までに ＋ việc cần xong. Mốc giờ hoặc động từ thể từ điển ＋ までは ＋ việc còn tiếp tục hay giữ nguyên tới lúc đó, như 人が決まるまでは.
 
@@ -101,7 +101,7 @@ Từ lúc hỏi khóa tới lúc thử ở nơi làm, bạn sẽ cần nói cả
 
 ##### 入荷の記録は17時45分までにまとめて、遅い便は引き継ぎます。
 
-###### → Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45 và bàn giao các chuyến đến sau.
+###### → Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45. Các chuyến đến muộn em sẽ bàn giao.
 
 ##### では、先に受け取った便と、残りの便を分けておきます。遅い便を受けられる人が決まるまでは、私はシフトを変えません。
 
@@ -129,11 +129,11 @@ Từ lúc hỏi khóa tới lúc thử ở nơi làm, bạn sẽ cần nói cả
 
 ##### 数量の列を確認するところだけ見えませんでした。小さい表で、どこを見ているか言いながら、もう一度見せていただけますか。
 
-###### → Em không thấy bước kiểm tra cột số lượng. Thầy làm lại trên một bảng nhỏ và nói rõ thầy đang xem chỗ nào được không ạ?
+###### → Em không thấy bước kiểm tra cột số lượng. Thầy vừa làm mẫu lại trên một bảng nhỏ vừa nói rõ thầy đang xem chỗ nào được không ạ?
 
 ##### はい。どの欄を見たか、一つずつ言いながらやってみましょう。
 
-###### → Được. Em cứ thử và nói lần lượt em xem ô nào nhé.
+###### → Được. Em vừa làm thử vừa nói lần lượt mình đã xem ô nào nhé.
 
 ### 〜てから và 〜てもいいですか khi nhắc lại rồi tự thử
 
@@ -195,13 +195,13 @@ Có 15 tình huống, từ tìm chương trình, bàn giờ với nơi làm đ�
 
 ###### → Hiện cuối tuần bên em cộng tay số hàng nhập theo từng mặt hàng. Nếu học được cách tổng hợp, em nghĩ mình sẽ dễ kiểm tổng tuần hơn và đỡ chép cùng một số nhiều lần.
 
-**7. Xin rời ca sớm một hôm và nói cách bàn giao.** Lớp bắt đầu 18 giờ 30 thứ Tư tuần sau, bạn xin rời ca lúc 18 giờ. Bạn đề xuất tổng hợp ghi chép chậm nhất 17 giờ 45 và bàn giao các chuyến đến sau. Bạn nói sẽ giữ ca cũ trong lúc quản lý tìm người kiểm số tại chỗ. Quản lý hẹn báo trong ngày xem có điều chỉnh được không.
+**7. Xin rời ca sớm một hôm và nói cách bàn giao.** Lớp bắt đầu 18 giờ 30 thứ Tư tuần sau, bạn xin rời ca lúc 18 giờ. Bạn đề xuất chốt ghi chép hàng nhập chậm nhất 17 giờ 45 để bàn giao. Quản lý giải thích các chuyến từ 18 giờ trở đi cần người kiểm số tại chỗ. Bạn nói mình sẽ giữ ca cũ cho tới khi có người nhận bàn giao, quản lý hẹn báo trong ngày.
 
 ##### 来週の水曜だけ、18時半から講座があります。18時で上がらせていただけませんか。入荷の記録は17時45分までにまとめて、遅い便は引き継ぎます。
 
-###### → Riêng thứ Tư tuần sau em có lớp từ 18 giờ 30. Anh cho em về lúc 18 giờ được không ạ? Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45 và bàn giao các chuyến đến sau.
+###### → Riêng thứ Tư tuần sau em có lớp từ 18 giờ 30. Anh cho em về lúc 18 giờ được không ạ? Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45. Các chuyến đến muộn em sẽ bàn giao.
 
-**8. Giữ ca nếu chưa có người thay, hỏi đợt học khác.** Nối tiếp tình huống 7. Quản lý không tìm được người nhận các chuyến sau 18 giờ nên lần này ca thứ Tư giữ nguyên. Bạn sẽ làm hết ca và hỏi bên lớp về ngày khác trong tháng sau. Quản lý nhờ bạn báo ngày dự kiến trước khi đăng ký để đối chiếu lịch.
+**8. Giữ ca nếu chưa có người thay, hỏi đợt học khác.** Nối tiếp tình huống 7. Quản lý không tìm được người kiểm số cho các chuyến từ 18 giờ thứ Tư trở đi nên lần này ca giữ nguyên. Bạn sẽ làm hết ca và hỏi bên lớp về ngày khác trong tháng sau. Quản lý nhờ bạn báo ngày dự kiến trước khi đăng ký để đối chiếu lịch.
 
 ##### 分かりました。水曜は予定どおり最後まで勤務します。講座の方に、来月の別の日程があるか私から聞いてもいいですか。
 
@@ -227,11 +227,11 @@ Có 15 tình huống, từ tìm chương trình, bàn giờ với nơi làm đ�
 
 ###### → Em làm được tới bước mở bảng tổng hợp. Nhưng ở chỗ chọn vùng dữ liệu, hình như em đã bỏ sót ba dòng cuối.
 
-**12. Xin thầy làm mẫu lại trên bảng nhỏ.** Bạn bỏ lỡ bước thầy kiểm cột số lượng nên xin thầy làm lại và nói đang nhìn chỗ nào. Thầy xem tiêu đề cột rồi kiểm cả ba dòng có giá trị chưa. Bạn nhắc lại thứ tự và xin tự thử trên cùng bảng. Thầy đồng ý và nhờ bạn nói từng ô mình xem trong lúc làm.
+**12. Xin thầy làm mẫu lại trên bảng nhỏ.** Bạn bỏ lỡ bước thầy kiểm cột số lượng nên xin thầy vừa làm mẫu lại trên bảng nhỏ vừa nói đang xem chỗ nào. Thầy xem tiêu đề cột rồi kiểm cả ba dòng có giá trị chưa. Bạn nhắc lại thứ tự và xin tự thử trên cùng bảng. Thầy đồng ý và nhờ bạn nói từng ô mình xem trong lúc làm.
 
 ##### 数量の列を確認するところだけ見えませんでした。小さい表で、どこを見ているか言いながら、もう一度見せていただけますか。
 
-###### → Em không thấy bước kiểm tra cột số lượng. Thầy làm lại trên một bảng nhỏ và nói rõ thầy đang xem chỗ nào được không ạ?
+###### → Em không thấy bước kiểm tra cột số lượng. Thầy vừa làm mẫu lại trên một bảng nhỏ vừa nói rõ thầy đang xem chỗ nào được không ạ?
 
 **13. Xin một buổi hỏi ngắn khi buổi tới trùng việc.** Nối tiếp tình huống 11. Vì buổi thực hành tới trùng ca và bạn vẫn chưa chắc cách chọn vùng qua dòng trống, bạn xin hỏi thêm sau. Thầy hẹn 15 phút trực tuyến lúc 18 giờ thứ Sáu. Bạn sẽ thử trên bảng tập rồi mang một ví dụ có tổng không khớp. Cách tính buổi vắng cần hỏi bộ phận phụ trách lớp.
 
@@ -257,7 +257,7 @@ Nói việc đang làm, chỗ còn vướng và bước mình muốn thử tiế
 
 - Kể kinh nghiệm còn thiếu bằng 〜たことがありません. Nêu điều muốn làm được bằng 〜ようになりたいです.
 - Nghe 〜ことが前提です thì hỏi khóa cần bạn biết tới mức nào. Dùng 〜だけでも để hỏi thao tác mình từng làm có được tính không.
-- Khi xin điều chỉnh ca, dùng 〜させていただけませんか và đọc rõ giờ. Nêu hạn bàn giao bằng 〜までに, rồi nói ca hiện tại giữ tới khi nào bằng 〜までは.
+- Khi xin điều chỉnh ca, dùng 〜させていただけませんか và đọc rõ giờ. Nêu hạn chốt ghi chép để bàn giao bằng 〜までに, rồi nói ca hiện tại giữ tới khi nào bằng 〜までは.
 - Nếu vướng trong lớp, nói bước làm được bằng 〜ところまでは. Khi xin thầy làm mẫu, dùng 〜ながら nếu muốn thầy vừa làm vừa giải thích.
 - Nhắc lại thứ tự thao tác bằng 〜てから, rồi dùng 〜てもいいですか để xin tự thử. Khi về kho, có thể dùng 〜させてください để xin thử một phần trên bản sao.
 
@@ -269,7 +269,7 @@ Mấy câu nên nói được thật trôi
 
 ##### 来週の水曜だけ、18時半から講座があります。18時で上がらせていただけませんか。入荷の記録は17時45分までにまとめて、遅い便は引き継ぎます。
 
-###### → Riêng thứ Tư tuần sau em có lớp từ 18 giờ 30. Anh cho em về lúc 18 giờ được không ạ? Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45 và bàn giao các chuyến đến sau.
+###### → Riêng thứ Tư tuần sau em có lớp từ 18 giờ 30. Anh cho em về lúc 18 giờ được không ạ? Em sẽ chốt ghi chép hàng nhập chậm nhất 17 giờ 45. Các chuyến đến muộn em sẽ bàn giao.
 
 ##### 集計表を開くところまではできました。でも、データの範囲を選ぶところで、下の３行が入っていなかったみたいです。
 

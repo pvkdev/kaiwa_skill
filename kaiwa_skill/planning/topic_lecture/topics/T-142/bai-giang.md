@@ -32,7 +32,7 @@ Những câu này giúp bạn nói đến đâu chắc đến đó. Có lúc b�
 
 ### 〜か（どうか） để hỏi hoặc nói phần chưa xác nhận
 
-**Cấu trúc:** Mệnh đề thể thường ＋ か hoặc かどうか, rồi đến vế như 分かりません hay 教えてください. Danh từ và tính từ đuôi な ở dạng khẳng định hiện tại thường bỏ だ. Nếu có từ để hỏi như どこまで, dùng か ở cuối mệnh đề.
+**Cấu trúc:** Mệnh đề thể thường ＋ か hoặc かどうか, rồi đến vế như 分かりません hay 教えてください. Danh từ và tính từ đuôi な ở dạng khẳng định hiện tại bỏ だ khi đứng ngay trước か hoặc かどうか. Khi dùng dạng 〜のか như 入っていいのか, nối bằng な sau danh từ và tính từ đuôi な ở dạng khẳng định hiện tại. Nếu có từ để hỏi như どこまで, dùng か ở cuối mệnh đề.
 
 **Ý nghĩa:** Đưa câu hỏi còn mở vào lời báo hoặc lời nhờ kiểm. Người nghe biết cụ thể điều gì đang chờ câu trả lời.
 
@@ -76,7 +76,7 @@ Những câu này giúp bạn nói đến đâu chắc đến đó. Có lúc b�
 
 ### 〜予定です・〜よう調整しています để báo việc còn đang thu xếp
 
-**Cấu trúc:** Động từ thể từ điển hoặc thể ない ＋ 予定です, hay danh từ ＋ の予定です. Dùng mệnh đề động từ thể từ điển ＋ よう調整しています để nói đang thu xếp sao cho việc ấy có thể diễn ra.
+**Cấu trúc:** Động từ thể từ điển hoặc thể ない ＋ 予定です, hay danh từ ＋ の予定です. Khi nói mục tiêu đang thu xếp, dùng động từ thể từ điển hoặc thể ない ＋ よう調整しています. Trong câu dưới, 点検できる là dạng khả năng ở thể từ điển, chỉ việc đang thu xếp để có thể thực hiện.
 
 **Ý nghĩa:** 予定です nói việc đang được dự kiến. Với よう調整しています, bạn nghe được người nói còn đang thu xếp để đạt thời gian hoặc phương án đó.
 
@@ -92,7 +92,7 @@ Những câu này giúp bạn nói đến đâu chắc đến đó. Có lúc b�
 
 ### 〜場合の目安 và 〜そうです để nói giờ dự kiến có điều kiện
 
-**Cấu trúc:** Động từ hay tính từ đuôi い ở thể thường ＋ 場合, danh từ ＋ の場合, tính từ đuôi な ở dạng khẳng định hiện tại ＋ な場合. Sau đó có thể nối bằng の目安. Với động từ, dạng thể ます bỏ ます ＋ そうです nói điều có vẻ sẽ xảy ra theo tình hình hiện tại.
+**Cấu trúc:** Động từ hay tính từ đuôi い ở thể thường ＋ 場合, danh từ ＋ の場合, tính từ đuôi な ở dạng khẳng định hiện tại ＋ な場合. Sau đó có thể nối bằng の目安. Với 〜そうです chỉ dấu hiệu, dùng thân động từ thể ます (bỏ ます) ＋ そうです. Tính từ đuôi い bỏ い rồi thêm そうです, riêng いい thành よさそうです. Tính từ đuôi な nối từ phần gốc, bỏ な hoặc だ nếu có, rồi thêm そうです.
 
 **Ý nghĩa:** 場合の目安 cho biết mốc dùng để ước lượng trong trường hợp đã nói. 〜そうです ở đây đưa ra dự đoán từ tình hình mình đang biết.
 
@@ -108,9 +108,9 @@ Những câu này giúp bạn nói đến đâu chắc đến đó. Có lúc b�
 
 ### 〜までに để hẹn hạn cập nhật
 
-**Cấu trúc:** Mốc thời gian ＋ までに ＋ động từ chỉ việc cần thực hiện vào hoặc trước mốc đó.
+**Cấu trúc:** Mốc thời gian ＋ までに. Khi lấy lúc một việc xảy ra làm mốc, dùng động từ thể từ điển ＋ までに. Phần sau nói việc cần xảy ra hoặc hoàn tất trước hay đúng mốc đó.
 
-**Ý nghĩa:** Nêu hạn chậm nhất để gọi, nhắn hoặc báo tiến độ. Nếu ghép với 〜ても〜なくても, bạn có thể nói việc cập nhật vẫn sẽ làm dù có kết quả hay chưa.
+**Ý nghĩa:** までに nêu hạn chậm nhất để gọi, nhắn hoặc báo tiến độ. まで nêu mốc kết thúc của một việc kéo dài, như khoảng thời gian chờ. Nếu ghép với 〜ても〜なくても, bạn có thể nói việc cập nhật vẫn sẽ làm dù có kết quả hay chưa.
 
 **Dùng khi nào:** Khi chờ chuyến xe, bạn nói 決まっても決まらなくても để hẹn chậm nhất 8 giờ 30 vẫn báo. Khi chờ lịch kiểm, người quản lý có thể dùng 17時までに決まらなければ để nói nếu tới 17 giờ vẫn chưa chốt thì họ sẽ báo mình biết còn đang chờ.
 

@@ -1523,3 +1523,25 @@ Commit ngoài lượt điều phối `a588d2f9` có cả nội dung ngoài phạ
 - Trung: 6 lượt rà gần nhất · 4 lệch · trung bình 0.7/bài · đạt 3/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 39 `172d1361`.
+
+## Mốc lấp slot 40 · 2026-11-29 23:50 +0900
+
+- T-141 · codex-ra-100 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Rà độc lập can_sua, 1 lệch và 2 nên xem. L145 nguồn cũ đề cập nhờ người hỗ trợ khi 110 không kết nối, chưa đỡ đúng ý khó tự nói. R02 nhắc báo ngay ở cảnh nguy hiểm, R03 bản dịch いてもいいですか. Bản sửa bổ sung nguồn Kanazawa 2026 trang PDF 27; nhắc gọi ngay ở cảnh 12 và sửa bản dịch いてもいいですか ở cả mẫu và cảnh 1. Mở lại 5 URL, check 0 cảnh báo, giữ Nhật của cả 38 cặp. Rà 19 cảnh, 13 mối nối, 4 nguồn đang dùng, xác minh thêm tài liệu đời sống Kanazawa đoạn nhờ người gần khi không thể tự gọi. Check 38 cặp, 8 mẫu và validate đều 0 cảnh báo, 23 cặp đúng V11. Root đọc tổng quan, lưu ý và cảnh 1/5/10/15/19. Kiểm dòng 32/145/161/229, tách đúng phạm vi nguồn, mốc liên hệ từng cảnh và cách xin ở lại.
+  - Worker codex-viet-trung-153. Đọc kiểm của root thuong. Đã đọc tổng quan, cả ba lưu ý và sáu cảnh V11. Phân biệt quan sát trực tiếp với điều chưa biết, quyền riêng tư, hai mốc hẹn và cuộc gọi chủ động. Kiểm nguồn trực tiếp về 110, #9110 và hỗ trợ tiếng Việt phụ thuộc quầy và trung tâm phiên dịch.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-142 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Đã kiểm các dòng bổ sung nối そう, までに và 〜のか／よう. Tổng quan, hai lưu ý và năm cảnh khớp V10/V11 về phần thấy/chưa kiểm, địa chỉ, chờ hướng dẫn điện, tuyến thay và thư đã đổi nơi trong khi hỗ trợ chưa quyết.
+  - Worker codex-viet-trung-156. Đọc kiểm của root thuong. Đã đọc tổng quan, hai lưu ý nguồn chính thức và các cảnh. Đối chiếu tách báo thiệt hại, xin giấy, quyết định hỗ trợ, đổi địa chỉ và kiểm điện. 8h30 là hạn báo ca làm, 10h30 là dự kiến có điều kiện, cuộc kiểm thứ Năm chưa xác nhận được vào căn.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-144 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về nhu cầu học, điều kiện, giữ ca, phần thực hành thiếu và chỉ thử bản sao một mặt hàng. JEED mục đối tượng xác nhận phải được người sử dụng lao động cử. Cảnh 8 có 'sau 18 giờ' theo V11, trong khi 18時以降 gồm đúng 18 giờ, nhờ reviewer đánh giá và ghi có cần sửa như T-108 không.
+  - Worker codex-viet-trung-157. Đọc kiểm của root so. Tổng quan, nguồn JEED và năm mô tả khớp. R01 cảnh 7–8 gồm mốc 18 giờ, R02 còn phân biệt hai hành động đồng thời, R03 hạn 17:45 chỉ chốt ghi chép và tách bàn giao chuyến muộn.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 3 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 0 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng
