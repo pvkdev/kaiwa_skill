@@ -1,0 +1,36 @@
+{
+  "code": "T-028",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "b675fe4176dc4aa73ec022757c025277ef0299a5b832bc97f7ba831c44cee383",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, sáu sự kiện và phạm vi V10. Mạch bài theo máy giặt từ lúc so mẫu đến khi chạy thử sau sửa.",
+    "q2": "Đã so bảy mục ngữ pháp với các lượt V11. Cấu trúc và câu minh họa phục vụ việc so máy, xác nhận, hẹn hạn, nhờ và từ chối. Có thể dùng cách giải thích trung tính hơn cho ずに.",
+    "q3": "Đã mở bốn trang official và so hai lưu ý với supports_vi. Hai trang Yodobashi xác nhận việc kiểm lối vào, khay, vòi, vị trí thoát nước và khả năng cần bộ nối riêng. Q6 và Q20–21 của Bộ Môi trường xác nhận hai loại phí và việc hỏi nhà bán lẻ.",
+    "q4": "Đã đối chiếu tên, vai, tiến độ và điều kiện ở 31 tình huống V10/V11, gồm bảy nhánh 4→5, 8→10, 14→15, 18→20, 24→25, 28→29 và 30→31. Một câu tóm tắt có thể giữ rõ hơn cách đội giao vừa kiểm vừa gọi.",
+    "q5": "Đã so tổng kết và năm cặp câu nhắc lại với bài. Các khoản trong hai dự toán, số đo máy và cửa, phòng 302, mốc gọi lại của Suzuki và mã 512 khớp theo từng nhánh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 117,
+      "excerpt": "Nói bạn làm việc sau mà bỏ qua hành động đứng trước ずに.",
+      "issue_vi": "Hai ví dụ ở mục này có yếu tố lựa chọn, nhưng ‘bỏ qua’ dễ gợi hành động trước luôn được chủ động lược bỏ. Trong lượt 1 của tình huống 31, 止まらずに chỉ việc máy chạy hết lần thử mà không dừng.",
+      "suggest_vi": "Dùng lời giải thích trung tính như ‘Việc sau diễn ra mà hành động đứng trước ずに không xảy ra.’"
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 287,
+      "excerpt": "Họ sẽ đối chiếu mục phụ kiện trên phiếu với đồ thật rồi gọi.",
+      "issue_vi": "Lượt 2 dùng 確認しながら, tức đối chiếu trong lúc gọi cửa hàng. ‘Rồi gọi’ chuyển sắc thái đồng thời thành tuần tự. Việc liên hệ ngay vẫn được nêu rõ ở câu trước và trong câu Nhật đã chọn.",
+      "suggest_vi": "Có thể nói ‘Họ sẽ gọi ngay cho cửa hàng và đối chiếu mục phụ kiện trên phiếu với đồ thật trong lúc gọi.’"
+    }
+  ]
+}

@@ -452,3 +452,34 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 5 `c203b3b1`.
+
+## Mốc lấp slot 6 · 2026-11-29 19:31 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-022 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Tổng quan giữ đúng vai chủ trì, đối chiếu mã nội bộ H-45 là chính H-022 và T-53/H-06 là bài vai người dự. Không có lưu ý thực tế. Sáu mô tả đúng thứ tự, điều kiện và người quyết, cảnh 12 chưa cam kết giờ phản hồi, cảnh 23 giao kết quả cho người quyết ngày bắt đầu. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-029 · codex-ra-145 · approved.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện và giới hạn giao tiếp tại cửa hàng. Năm mô tả khớp V11 về mục đích nhìn gần, độ vừa, tổng 9.000, hẹn mang kính và phạm vi chỉ kiểm gọng. Đọc ba lưu ý. Với lưu ý khám mắt, PDF MLIT 000350453 trả HTTP 404 khi root mở trực tiếp, bản chỉ mục còn xuất hiện và nguồn phòng khám có căn cứ đi khám khi nhìn đột nhiên kém. Cần rà độc lập URL và căn cứ chính thức đúng mức khẩn đã viết.
+  - Worker codex-viet-so-148. Đọc kiểm của root so. Đọc lại tổng quan, cả ba lưu ý và năm mô tả đối chiếu, kiểm thêm 16/17. Cảnh 16 bảo toàn lời V11 và nói rõ mức khẩn ngoài ví dụ. Lưu ý mới nêu đúng phạm vi bảng ô lưới ở Oyama và thông tin ngày kính JINS. Metadata thay URL 404 bằng cẩm nang trung ương, giới hạn phạm vi tài xế và bổ sung bản hỏi đáp Hội Nhãn khoa đăng MHLW.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-032 · codex-ra-124 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện, giữ trọng tâm quầy. Năm mô tả khớp loại đồ uống, số nhận, tại chỗ, độ chờ khoảng năm phút và hàng/hóa đơn. Lưu ý dị ứng nêu cách hỏi quán và ví dụ dùng chung vòi, có căn cứ CAA trang 5 do worker đọc. Cụm «Cảnh báo bạn đi cùng» có thể làm rõ là tình huống báo bạn biết món còn mất mấy phút.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-028 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. drafted, 31/31 cảnh, 7 nhánh, 7 mẫu, 50 cặp, 0 câu Nhật mới, 0 cảnh báo, 8 vi_note. Thay URL METI trả 403 bằng hai trang Bộ Môi trường đã mở. Đọc tổng quan, hai lưu ý và các cảnh 1, 9, 16, 23, 31. Cảnh 16 giữ điều kiện chỉ đổi nếu chưa xuất đi, cảnh 23 phân đặt máy với hoàn tất lắp. Lượt rà đối chiếu phạm vi của các hướng dẫn Yodobashi và Bộ Môi trường.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-029 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 5 nhánh, 8 mẫu, 48 cặp, 0 câu Nhật mới và 0 cảnh báo. Ba lưu ý đã mở nguồn. Đọc tổng quan, ba lưu ý và các cảnh 1, 7, 13, 19, 25. Bài giữ điều kiện áp dụng theo kỳ. Cảnh 19 phân lời từ chối món thay với việc còn chờ kiểm tiền. Cảnh 25 nêu phí của hợp đồng trong hội thoại.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-030 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 9 mẫu, 46 cặp, 0 câu Nhật mới, 0 cảnh báo và 7 vi_note. Một lưu ý có nguồn Bộ Y tế Nhật. Đọc tổng quan, lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 13 giữ phạm vi lần hẹn hiện tại, chưa đổi cách làm. Cảnh 25 giữ việc chỉ chỉnh một móng. Lượt rà đối chiếu đúng khuyến cáo trong nguồn Bộ Y tế.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 3 lệch · trung bình 0.5/bài · đạt 4/6
+- Kết luận: trong ngưỡng

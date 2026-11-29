@@ -1,0 +1,464 @@
+{
+  "code": "T-029",
+  "stage_uid": "3a502b8c-56fe-5ab4-9e0f-6fcb1f58e316",
+  "title": "Dùng dịch vụ giao thực phẩm định kỳ",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-029/dialogues.json",
+    "v11_sha256": "d6ddbe240fda9f8cbdb34323bfbaaccddf2b37f9badebd9e409d1b3be4f08c17",
+    "v13": "kaiwa_skill/planning/v13/stages/T-029/shadowing.json",
+    "v13_sha256": "8c964ad518a7663d49cf5aa6574323087ab26b2e8cf0c5c5ecf0ec78c5985823",
+    "bai_giang_sha256": "3cc4aa26ef82f4cdeb4cf9dbc20bb6806dc7515f37f5c068650e403edd3dde76"
+  },
+  "examples": [
+    {
+      "ja": "火曜の午後は家族が受け取れます。二人分、三食分を毎週一箱ですね。",
+      "vi": "Chiều thứ Ba người nhà tôi nhận được. Mỗi tuần một hộp đủ ba bữa cho hai người đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e638a85f-460a-5919-80d8-3c8669956608",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来月から家族が一人増えます。二人分から三人分に変えられますか。",
+      "vi": "Từ tháng sau nhà tôi thêm một người. Có thể đổi lượng từ phần cho hai người sang phần cho ba người không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9cc707e3-0839-5650-92ea-7512f60197e3",
+        "turn": 1
+      },
+      "source_vi": "Từ tháng sau nhà tôi thêm một người. Có thể đổi từ hai phần sang ba phần không?",
+      "vi_note": "Gắn 人分 vào số người ăn; không biến hai hoặc ba người thành số bữa trong hộp."
+    },
+    {
+      "ja": "それを聞いてから申し込むか決めます。",
+      "vi": "Tôi sẽ nghe rồi mới quyết định đăng ký.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86967b76-508c-5e41-a00c-6091e3b76899",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。家族が在宅できるかも聞いてから返事します。",
+      "vi": "Tôi hiểu. Tôi sẽ hỏi người nhà có thể ở nhà nhận không rồi trả lời.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e8bdd0cb-541d-5d1b-961e-205e145daf62",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の卵は使わないので、今は受け取りません。次回の調整額を聞いてから決めます。",
+      "vi": "Tôi không dùng trứng giao ngày mai, nên hiện tôi không nhận. Tôi sẽ nghe số tiền điều chỉnh kỳ sau rồi quyết.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ba3b32dd-5c52-57e4-909c-c82b87b1c98d",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日は不在です。家族が受け取れない場合、どこへ連絡すればいいですか。",
+      "vi": "Hôm nay tôi vắng. Nếu người nhà không nhận được, tôi nên liên hệ đâu?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6606ebad-4f11-5e74-a372-8d33edfc24ee",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "もし外せないなら、箱全体を休む方法も教えてください。",
+      "vi": "Nếu không bỏ riêng được, xin báo cả cách tạm ngừng nguyên hộp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de4c20b5-1455-53cf-a82f-78b70ab24665",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "このコースでは、前の週の木曜までです。契約条件に記載してお渡しします。",
+      "vi": "Với gói này, hạn báo là chậm nhất vào thứ Năm của tuần trước. Tôi sẽ đưa anh/chị bản điều kiện hợp đồng có ghi hạn này.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e638a85f-460a-5919-80d8-3c8669956608",
+        "turn": 4
+      },
+      "source_vi": "Với gói này là trước thứ Năm của tuần trước. Tôi sẽ đưa điều kiện đã ghi.",
+      "vi_note": "Giữ 木曜まで bao gồm ngày thứ Năm. 契約条件に記載してお渡しします là đưa điều kiện hợp đồng có ghi hạn, không tự thêm giờ cụ thể."
+    },
+    {
+      "ja": "午後五時までに、補充できるかを含めて電話します。",
+      "vi": "Tôi sẽ gọi chậm nhất lúc 5 giờ chiều, báo cả việc có thể gửi bổ sung hay không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1b126c0f-2fb1-5244-bf46-5023f7e139d9",
+        "turn": 3
+      },
+      "source_vi": "Tôi sẽ gọi trước 5 giờ chiều, báo cả việc có thể bổ sung hay không.",
+      "vi_note": "午後五時までに bao gồm đúng mốc 5 giờ; báo khả năng gửi bổ sung, không hứa chắc sẽ gửi."
+    },
+    {
+      "ja": "二週間家を空けます。火曜の配達を二回休みたいのですが、いつまでに連絡すればいいですか。",
+      "vi": "Tôi sẽ đi vắng hai tuần. Tôi muốn tạm ngừng hai chuyến thứ Ba thì chậm nhất khi nào cần báo ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "354caf54-23d7-5d70-8aaa-e1dabbdb041c",
+        "turn": 1
+      },
+      "source_vi": "Tôi sẽ đi vắng hai tuần. Muốn tạm ngừng hai chuyến thứ Ba, tôi cần báo trước khi nào?",
+      "vi_note": "いつまでに hỏi mốc hạn chót bao gồm mốc, không hỏi phải báo vào lúc sớm hơn mốc đó."
+    },
+    {
+      "ja": "使わない食材があったら、一品だけ外せるかも確認したいです。",
+      "vi": "Nếu có nguyên liệu không dùng, tôi cũng muốn biết có thể bỏ riêng một món không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f958aa1d-608c-54b2-945a-4fd6726cdd46",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、今受け取りました。明日使うかどうかは、表示を確認してから決めます。",
+      "vi": "Tôi vừa nhận. Tôi sẽ xem nhãn rồi mới quyết có dùng ngày mai không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67969f9b-5f67-5cfe-9646-da2aa3e44278",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今週は二人分のままですね。もう一人の分だけ追加できる方法はありますか。",
+      "vi": "Tôi hiểu. Tuần này vẫn hai phần nhỉ. Có cách thêm riêng một phần không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eccece63-e72c-5240-ad86-5c0a6b6d0c84",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、来週だけ一食分でお願いします。その次は二人分・三食分に戻してください。",
+      "vi": "Vậy xin chỉ đổi tuần tới thành một bữa. Tuần sau nữa hãy trở lại ba bữa cho hai người.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "640de688-c270-53c6-8418-c2dd1c497855",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週の一覧にきのこがあります。家では使わないので、一品だけ外せますか。",
+      "vi": "Danh sách tuần tới có nấm, nhà tôi không dùng. Có thể bỏ riêng món đó không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "de4c20b5-1455-53cf-a82f-78b70ab24665",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いいえ、解約ではありません。来週と再来週の二回だけ配達を休み、三週目から再開したいです。",
+      "vi": "Không, tôi không hủy. Tôi chỉ nghỉ hai chuyến tuần sau và tuần kế, rồi giao lại từ tuần thứ ba.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2d02feba-a8d9-55c6-88fb-d4b905976f83",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。二人分の三食分で合っていますか。",
+      "vi": "Cảm ơn. Hộp đủ ba bữa cho hai người, đúng như đã đặt phải không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5e44e6ee-9b59-56c6-93e8-48c56cbe961f",
+        "turn": 2
+      },
+      "source_vi": "Cảm ơn. Hộp đủ ba bữa cho hai người đúng không?",
+      "vi_note": "Làm rõ で合っていますか đang hỏi khớp với lượng đã đặt, không nói khách đã kiểm đồ bên trong."
+    },
+    {
+      "ja": "休止した二回には配達されず、来週から元の量で再開ですね。",
+      "vi": "Hai chuyến tạm nghỉ không giao, và từ tuần tới trở lại lượng cũ đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "df6fbd12-5a5f-51be-bae2-3d0fa84ce6e7",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二人暮らしで、週に三日ほど家で夕食を作ります。どの量が合いそうですか。",
+      "vi": "Nhà tôi có hai người, nấu bữa tối ở nhà khoảng ba ngày mỗi tuần. Lượng nào phù hợp?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86967b76-508c-5e41-a00c-6091e3b76899",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "毎週同じ食材ですか。それとも献立に合わせて変わりますか。",
+      "vi": "Mỗi tuần nguyên liệu giống nhau, hay đổi theo thực đơn?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f958aa1d-608c-54b2-945a-4fd6726cdd46",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "火曜は仕事の日です。帰宅は六時ごろなので、受け取り方を確認したいです。",
+      "vi": "Thứ Ba tôi đi làm, khoảng 6 giờ mới về. Tôi muốn hỏi cách nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e8bdd0cb-541d-5d1b-961e-205e145daf62",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そのコースでは、前もって中身を見て選べますか。",
+      "vi": "Với gói đó, tôi có thể xem trước rồi chọn nội dung không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bb749cf7-bbf7-5e1e-8685-4754929e1fcb",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "毎週の合計は四千円ですね。休む週の連絡期限も教えてください。",
+      "vi": "Vậy mỗi tuần tổng 4.000 yên nhỉ. Xin báo cả hạn thông báo tuần muốn tạm ngừng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e638a85f-460a-5919-80d8-3c8669956608",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "受け取った後の保管は、箱のどこを見れば分かりますか。",
+      "vi": "Sau khi nhận, tôi xem chỉ dẫn bảo quản ở đâu trên hộp?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "57d7bae4-99a2-5ceb-9f1c-cda7993581ec",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の便が、家族もいない時間に来たようです。先週、受け取り時間を相談した記録がありますか。",
+      "vi": "Hình như chuyến hôm nay đến lúc cả nhà đều vắng. Tuần trước tôi đã trao đổi về giờ nhận. Bên anh/chị có lưu lại không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1c77e1e9-18c1-5ca6-9611-0bc4ac5941c2",
+        "turn": 1
+      },
+      "source_vi": "Hình như chuyến hôm nay đến lúc cả nhà vắng. Tuần trước tôi đã hỏi đổi giờ nhận; có ghi lại không?",
+      "vi_note": "受け取り時間を相談した là đã trao đổi về giờ nhận, chưa nói hai bên chốt một giờ hay người học xin đổi thành công. Giữ mức suy đoán 来たようです."
+    },
+    {
+      "ja": "いいえ、そこは連絡先として伝えた職場です。配達先は緑町三丁目の自宅です。",
+      "vi": "Không. Đó là nơi làm việc tôi đã cho làm đầu mối liên hệ. Nơi giao là nhà ở Midori-machi 3-chome.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1b9523d5-17b6-5f94-a460-6f672f6bc5a6",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週は出張で家にいる日が少ないです。三食分ではなく、一食分にできますか。",
+      "vi": "Tuần tới tôi đi công tác, ít ở nhà. Tôi có thể đổi hộp ba bữa thành một bữa không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "75a6842a-70f2-5406-a286-065687b7d132",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の箱を確認したら、一覧の三品のうち豆腐が入っていません。",
+      "vi": "Tôi vừa kiểm hộp hôm nay; trong ba món trên danh sách thì thiếu đậu phụ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7de65c30-8760-59c4-9d84-b3fae0aa498d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "午後四時までの予定でしたが、今は七時です。今日の夕食にはもう使えません。",
+      "vi": "Lịch dự kiến giao chậm nhất lúc 4 giờ chiều, mà giờ đã 7 giờ. Tôi không kịp dùng hộp cho bữa tối nay nữa.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67969f9b-5f67-5cfe-9646-da2aa3e44278",
+        "turn": 1
+      },
+      "source_vi": "Theo lịch là trước 4 giờ chiều, giờ đã 7 giờ. Tôi không kịp dùng cho bữa tối nay nữa.",
+      "vi_note": "Làm rõ 午後四時までの予定 là mốc muộn nhất theo dự kiến và lý do không dùng kịp thuộc bữa tối hôm nay."
+    },
+    {
+      "ja": "金額と、今回の品数をそれぞれ教えてください。",
+      "vi": "Xin báo riêng số tiền điều chỉnh và số món kỳ này.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7bae4f6c-9d17-567f-9dbb-300b52cfc136",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今週の箱は予定どおりですね。受け取る人を手配します。",
+      "vi": "Tôi hiểu. Hộp tuần này vẫn theo lịch nhỉ. Tôi sẽ sắp người nhận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "684e9562-f78f-5641-aa9c-a7970ae64cea",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二回休んだ後の配達について確認したいです。次に届く火曜はいつですか。",
+      "vi": "Tôi muốn xác nhận chuyến giao lại sau khi tạm nghỉ hai lần giao. Thứ Ba nào sẽ nhận hộp tiếp ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d9a50061-81a4-5fc4-9e40-73e4ea5bfedc",
+        "turn": 1
+      },
+      "source_vi": "Tôi muốn xác nhận chuyến giao lại sau hai tuần nghỉ. Thứ Ba nào sẽ nhận hộp tiếp?",
+      "vi_note": "Dịch 二回 theo số lần giao. Bối cảnh đi vắng hai tuần không thay phạm vi từ số chuyến sang thời lượng."
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜人分 và 〜食分 để nói lượng",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てから để kiểm xong rồi mới quyết",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜場合 và 〜なら khi tính cách xử lý theo điều kiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_場合は_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに để nghe đúng hạn",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜か và 〜かどうか để nói việc đang cần xác minh",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜のまま và 〜に戻す để nói kỳ nào giữ hay trở về như cũ",
+      "jlpt_hint": "N3–N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜だけ để giới hạn đúng phần muốn đổi",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_だけ_v01.md"
+    },
+    {
+      "heading": "〜で合っていますか và 〜ですね để đọc lại thông tin",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Có gói giao thực phẩm định kỳ đặt số lần mua hoặc tiếp tục đến khi hủy. Trước khi đăng ký nên kiểm lượng giao từng lần, ngày nhận, điều kiện đổi hoặc hủy và báo cho người cùng nhà nếu nhờ nhận.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.kokusen.go.jp/news/data/n-20241106_2.html",
+          "title": "インターネットで注文する食事宅配に関する消費者トラブル — 国民生活センター",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Ở mục về giao suất ăn theo gói định kỳ qua mạng, cơ quan nêu hai khả năng có số lượt mua quy định hoặc hợp đồng tiếp tục tới khi hủy. Phần khuyến nghị cho gói định kỳ nêu kiểm số món/phần mỗi lượt, số lần mua, điều kiện đổi và hủy, ngày giao và báo trước cho người sống cùng nhà để họ có thể nhận khi mình vắng."
+        }
+      ]
+    },
+    {
+      "point": "Hạn đổi đơn có thể khác với hạn báo nghỉ hoặc giao lại, và hạn đổi có thể phụ thuộc ngày giao.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://faq.coopdeli.jp/faq/show/4623?site_domain=default",
+          "title": "インターネット（コープデリeフレンズ）でデイリーコープを注文する時の締め切りを知りたい。 — コープデリ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ chính thức của dịch vụ Daily Co-op đặt một hạn báo nghỉ/giao lại và liệt kê hạn đổi đơn riêng tương ứng từng ngày giao. Bài chỉ nêu khả năng có các loại hạn khác nhau."
+        }
+      ]
+    },
+    {
+      "point": "Có dịch vụ hỗ trợ để hộp nơi đã chỉ định trước khi người nhận vắng. Hỏi nơi giao áp dụng và hạn thông báo.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://faq.coopdeli.jp/faq/show/4224?site_domain=default",
+          "title": "不在時の配達はどうなりますか？ — コープデリ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "FAQ của bên giao nói có thể để ở nơi như trước cửa nếu khách chỉ định trước. Phần yêu cầu áp dụng từ chuyến tiếp theo có mốc báo cụ thể; bài không lấy mốc của dịch vụ này áp sang nơi khác."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Câu mở đầu và lời bình dùng giọng nhân vật người Việt sống lâu năm tại Nhật.",
+    "Đã đối chiếu 25 tình huống, năm sự kiện và năm nối tiếp 5→3, 10→9, 15→14, 20→19 và 25→24 với hội thoại đã rà. Các giá, ngày, lựa chọn, quy định giao nhận và phí trong tình huống thuộc dịch vụ giả định.",
+    "Cảnh 8 giữ mức phỏng đoán và giữ việc đã trao đổi về giờ nhận ở mức cần kiểm, theo lời thoại. Cảnh 20 dựa vào dòng điều chỉnh và đối chiếu hộp mới, không dùng bản dịch V11 có thì quá khứ lệch với 確認します ở lượt 2.",
+    "Các mốc mang nghĩa hạn chót với まで hoặc までに được diễn đạt chậm nhất vào mốc tương ứng; phần xem nhãn ở cảnh 17 chỉ là việc người nói định làm trước khi quyết, không dự đoán hộp còn dùng được.",
+    "32 câu khác nhau lấy nguyên văn V11; không có câu Nhật mới. Tám bản dịch điều chỉnh nhỏ có lý do ở vi_note."
+  ]
+}

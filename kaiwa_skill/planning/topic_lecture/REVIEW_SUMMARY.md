@@ -30,8 +30,10 @@
 | S-026 | đạt | 0 | 0 | 1 |  |
 | S-027 | đạt | 0 | 0 | 1 |  |
 | S-028 | đạt | 0 | 1 | 0 |  |
+| S-029 | đạt | 0 | 0 | 0 |  |
 | S-030 | đạt | 0 | 1 | 0 |  |
 | S-031 | đạt | 0 | 1 | 1 |  |
+| S-032 | đạt | 0 | 1 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -60,6 +62,9 @@
 | T-025 | đạt | 0 | 1 | 0 |  |
 | T-026 | đạt | 0 | 1 | 0 |  |
 | T-027 | đạt | 0 | 1 | 0 |  |
+| T-028 | đạt | 0 | 2 | 0 |  |
+| T-029 | đạt | 0 | 3 | 0 |  |
+| T-030 | đạt | 0 | 2 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -82,6 +87,7 @@
 | H-019 | đạt | 0 | 2 | 0 |  |
 | H-020 | đạt | 0 | 1 | 1 |  |
 | H-021 | đạt | 0 | 1 | 0 |  |
+| H-022 | đạt | 0 | 2 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
 ## S-001
@@ -256,6 +262,12 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 - **Nên xem · Mẫu ngữ pháp (dòng 102):** Bản Việt dễ được hiểu là xin phép đặt ghế cho nhân viên xem, làm mờ ý nhờ người kia thực hiện hành động của 〜てもらえますか. Gợi ý: Có thể dùng ‘Chị xem giúp tôi ở đây được không ạ?’ để làm rõ người thực hiện việc xem. Nếu đổi, đồng bộ bản dịch trong tình huống 12 và hồ sơ nguồn.
 
+## S-029
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## S-030
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -268,6 +280,12 @@ Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tá
 
 - **Nên xem · Tổng kết, nhất quán (dòng 254):** S019 là lượt thanh toán riêng có hóa đơn 1.300 yên trong bối cảnh V11. Đặt ngay sau S018 vừa chốt hóa đơn 2.000 yên, câu mô tả thiếu giá trị hóa đơn dễ khiến người học nối hai cảnh và tưởng số tiền thừa bị tính sai. Gợi ý: Mở câu bằng «Ở một lượt thanh toán khác, hóa đơn là 1.300 yên» rồi kể số tiền đưa và tiền thừa.
 - **Ghi chú · Tình huống (dòng 152):** Metadata V11 của các cảnh 3, 5, 11 và 20 vẫn ghi drafted vì hash hiện hành khác reviewed_sha256. Đã kiểm mô tả và câu chọn ở bốn cảnh theo đúng V11 hiện hành.
+
+## S-032
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 131):** Cách nhận ra 800 yên đúng với lượt thoại của tình huống 16. Cách viết hiện tại dễ khiến người học lấy số được đọc cuối làm tổng ngay cả khi thu ngân chỉ báo giá riêng từng món. Gợi ý: Nói rõ trong tình huống 16 thu ngân đọc hai giá riêng rồi báo tổng 800 yên.
 
 ## S-049
 
@@ -448,6 +466,28 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - **Nên xem · Tình huống (dòng 377):** Trong tình huống 33, câu trả lời về gauge dẫn đến việc đan một miếng nhỏ để đo trước khi bắt đầu đan khăn. Mô tả nói bắt đầu bằng việc đếm mũi rồi mới nhắc sẽ thử ở nhà, nên người mới có thể chưa rõ số mũi được đếm trên miếng đan thử. Gợi ý: Có thể nêu gọn rằng nhân viên hướng dẫn đan một miếng thử rồi đếm số mũi trên bề ngang 10 cm.
 
+## T-028
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 117):** Hai ví dụ ở mục này có yếu tố lựa chọn, nhưng ‘bỏ qua’ dễ gợi hành động trước luôn được chủ động lược bỏ. Trong lượt 1 của tình huống 31, 止まらずに chỉ việc máy chạy hết lần thử mà không dừng. Gợi ý: Dùng lời giải thích trung tính như ‘Việc sau diễn ra mà hành động đứng trước ずに không xảy ra.’
+- **Nên xem · Tình huống (dòng 287):** Lượt 2 dùng 確認しながら, tức đối chiếu trong lúc gọi cửa hàng. ‘Rồi gọi’ chuyển sắc thái đồng thời thành tuần tự. Việc liên hệ ngay vẫn được nêu rõ ở câu trước và trong câu Nhật đã chọn. Gợi ý: Có thể nói ‘Họ sẽ gọi ngay cho cửa hàng và đối chiếu mục phụ kiện trên phiếu với đồ thật trong lúc gọi.’
+
+## T-029
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 47):** Bản dịch có thể được hiểu là người nói sẽ đăng ký sau khi nghe. 申し込むか決めます giữ mở quyết định có đăng ký hay không, như lời dẫn tình huống 1 đã nêu. Gợi ý: Thêm “có … hay không” để giữ đúng mức chắc chắn của câu, chẳng hạn “Tôi sẽ nghe phần đó rồi mới quyết định có đăng ký hay không.”
+- **Nên xem · Mẫu ngữ pháp (dòng 119):** “Hai phần” có thể được hiểu là cả hộp chỉ có hai suất ăn, trong khi 二人分 chỉ lượng theo số người và gói có ba bữa. Chính phần giảng đang tách hai đơn vị này. Bản dịch lặp ở tình huống 13. Gợi ý: Dùng “Tuần này vẫn là lượng cho hai người nhỉ. Có cách nào thêm riêng phần cho một người không?” ở cả hai chỗ.
+- **Nên xem · Tình huống (dòng 317):** Cụm đầu câu có thể bị đọc thành mốc của cuộc gọi hoặc lúc ghi hồ sơ. Trong V11, người học gọi trước khi về nhà để hỏi chuyến giao sau hai lượt nghỉ, và hồ sơ cho biết ngày dự kiến giao lại. Gợi ý: Nêu thời điểm gọi trước khi về, rồi gắn hai chuyến nghỉ với chuyến sẽ giao lại.
+
+## T-030
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 53):** Cách nối な sau danh từ dùng được. Câu trình bày có thể khiến người học hiểu đây là cách nối duy nhất, trong khi bài Harumii được dẫn có ghi thêm dạng N のわけではない và nêu N なわけではない trong văn nói. Gợi ý: Cho biết N ＋ な là một cách nối trong hội thoại và giữ cách ghép な của tính từ đuôi な.
+- **Nên xem · Mẫu ngữ pháp (dòng 61):** Bản dịch truyền đạt đúng kiểu mi nhưng phần đính chính suy đoán của kỹ thuật viên trong わけではありません dễ bị đọc thành lời nêu sở thích đơn thuần. Câu này còn lặp ở tình huống 9 và tổng kết. Gợi ý: Có thể thêm “ý tôi” trong lời đính chính để giữ rõ việc người học đang sửa một cách hiểu, rồi dùng cùng bản dịch ở cả ba chỗ.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -589,6 +629,13 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 103):** Bản dịch chuyển hai câu hỏi lồng 〜か thành hai cụm nêu kết quả mong muốn. Ý chung vẫn rõ nhưng người học khó nhận ra hai điều cần kiểm chính là chỗ đang được minh họa. Gợi ý: Có thể dịch câu đầu thành ‘Ta dùng hai tiêu chí, một là việc hiểu sai phần giải thích có giảm không, hai là có kịp buổi đào tạo không, được chứ?’. Nếu sửa, dùng cùng bản dịch ở tình huống 18 và tổng kết.
+
+## H-022
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 77):** Cách giải thích có thể khiến người học hiểu rằng cứ nghe 未承認 thì bên có thẩm quyền đang xem xét hoặc sẽ duyệt. Các từ này trước hết cho biết trạng thái chưa chốt hoặc chưa duyệt. Ở tình huống 16, việc xem xét sau đợt thử mới được nói thành một bước riêng. Gợi ý: Dùng ‘ngày chưa chốt’ và ‘khoản chưa được duyệt’ như bản dịch câu ví dụ. Nêu thời điểm xét tiếp khi có thông tin về bước đó.
+- **Nên xem · Tình huống (dòng 175):** Việc mời Aki nói nốt và báo lượt tiếp khớp V11. Thiếu chi tiết có người ngắt lời khiến cảnh dễ đọc như một lần mời phát biểu thông thường, trong khi bối cảnh V11 và tên V10 đặt trọng tâm ở việc giữ lượt nói. Gợi ý: Có thể thêm chi tiết Aki đang nói thì có người ngắt lời trước câu mô tả cách chủ trì xử lý.
 
 ## H-034
 

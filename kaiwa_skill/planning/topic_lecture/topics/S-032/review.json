@@ -1,0 +1,27 @@
+{
+  "code": "S-032",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "8eb08685b5252b0c5d2042bee4cc90a7c92938c78e98319ada4e50ba153f0a3c",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, bốn nhóm sự kiện và phạm vi V10. Bài bám việc mua và nhận món tại quầy.",
+    "q2": "Đã rà chín mẫu và ví dụ V11 theo ngữ cảnh quầy. Hai cảnh báo scan là dạng phủ định bổ nghĩa danh từ 入っていない và chỉ dẫn lịch sự お待ちください. Cả hai đều được giảng ngay trong mục tương ứng.",
+    "q3": "Đã mở và xem trang gốc của hai PDF CAA. Tài liệu 04 trang 2–3 xác nhận hỏi thành phần và báo dị ứng, trang 5 xác nhận kiểm dụng cụ dùng chung và minh họa đồ uống có sữa lẫn vào nước trái cây qua vòi. Tài liệu 02 trang 2 trích phần khuyên hỏi nhân viên am hiểu và có thể bỏ qua món khi còn lo ngại. Lưu ý và supports_vi khớp nguồn official.",
+    "q4": "Đã đối chiếu đủ 20 mô tả và câu chọn với tên, bối cảnh và lời thoại V11, gồm các nhánh 4→5, 9→10, 12→14, 18→19. Các lượt chờ xác nhận, đổi ly, cộng điểm và thanh toán được mô tả đúng tiến độ.",
+    "q5": "Đã đối chiếu các ý tổng kết, câu Nhật lặp và chi tiết cỡ, món, số nhận, thời gian và giá tiền với các phần trước."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 131,
+      "excerpt": "con số ở cuối câu là tổng họ vừa báo",
+      "issue_vi": "Cách nhận ra 800 yên đúng với lượt thoại của tình huống 16. Cách viết hiện tại dễ khiến người học lấy số được đọc cuối làm tổng ngay cả khi thu ngân chỉ báo giá riêng từng món.",
+      "suggest_vi": "Nói rõ trong tình huống 16 thu ngân đọc hai giá riêng rồi báo tổng 800 yên."
+    }
+  ]
+}
