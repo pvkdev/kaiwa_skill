@@ -1,0 +1,27 @@
+{
+  "code": "T-049",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "codex-ra-140 / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "2db006c3c705622b99ae6f1e54c909d38b7400ea038fb786ae086b3455b42e9c",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, bốn sự kiện và phạm vi V10. Các chỉ dẫn về liều và giờ dùng được đặt trong từng đơn cụ thể và do dược sĩ hoặc bác sĩ xác nhận.",
+    "q2": "Đã đối chiếu chín mục ngữ pháp với ví dụ V11, cấu trúc và cấp Trung. まで, までに và 以内に minh họa đúng mốc chờ, hạn chót và thời lượng. Ví dụ về cuộc gọi mười phút ghi rõ báo tiến độ.",
+    "q3": "Đã mở PMDA Q9, tài liệu MHLW trang 7 và 9, Điều 24 Luật Dược sĩ trên trang MHLW. Đã so ba lưu ý và từng supports_vi về báo thuốc đang dùng, sổ thuốc, xác minh điểm nghi vấn với người kê đơn và thông tin cần báo khi có triệu chứng.",
+    "q4": "Đã so 19 mô tả với từng lượt V11 và 15 mối nối V10. Tình huống 12 có thể nhắc lại việc đã có đơn mới. Tình huống 15 còn chờ bác sĩ gọi, tình huống 17 hẹn báo tiến độ, tình huống 18 phân biệt chờ xác minh và chờ hàng, tình huống 19 xác nhận lời dặn của đúng thuốc và vẫn chờ loại chưa có hàng.",
+    "q5": "Đã đối chiếu năm ý và năm cặp câu tổng kết với phần trên. Vai, mốc thời gian, bản dịch lặp và phạm vi của từng lời dặn nhất quán."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 260,
+      "excerpt": "Nối tiếp tình huống 11. Bạn hỏi bao giờ hàng về",
+      "issue_vi": "Tình huống 11 dừng ở bước người học định gọi phòng khám vì thuốc sắp hết. Đến tình huống 12, bối cảnh V11 ghi người học đã liên hệ phòng khám và đã có đơn mới. Nhắc bước này sẽ làm rõ nhà thuốc thiếu một loại trong đơn mới, còn số thuốc đang dùng sắp hết là vấn đề ở tình huống trước.",
+      "suggest_vi": "Sau câu ghi mối nối, thêm một câu cho biết người học đã liên hệ phòng khám và hiện có đơn mới."
+    }
+  ]
+}

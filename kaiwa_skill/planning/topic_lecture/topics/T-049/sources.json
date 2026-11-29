@@ -1,0 +1,445 @@
+{
+  "code": "T-049",
+  "stage_uid": "a4150987-8d50-5a62-a836-a8ad9f17704c",
+  "title": "Nhận thuốc theo đơn và dùng thuốc lâu dài",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-049/dialogues.json",
+    "v11_sha256": "7970f1d144360c62ca967d9eff058f4d6f792603fb60b9840dec94d63a0ec0d1",
+    "v13": "kaiwa_skill/planning/v13/stages/T-049/shadowing.json",
+    "v13_sha256": "dee20380df0755bd6e1149a8aabad4c61e5f11c3041f5b720081170f9cf3ec4a",
+    "bai_giang_sha256": "2db006c3c705622b99ae6f1e54c909d38b7400ea038fb786ae086b3455b42e9c"
+  },
+  "examples": [
+    {
+      "ja": "今日の処方箋です。前から飲んでいる薬もあるので、一緒に確認していただけますか。",
+      "vi": "Đây là đơn hôm nay. Tôi còn dùng thuốc từ trước, nhờ anh kiểm cùng được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fe6a80b3-24bd-5065-9e18-481460b3a318",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "足りない薬はいつ受け取れますか。入ったら電話していただけますか。",
+      "vi": "Loại còn thiếu khi nào tôi nhận được ạ? Khi có hàng, anh gọi báo tôi được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "819e020e-deb4-5d85-9174-bda7a9e34b71",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今おっしゃった名前が、前から飲んでいる薬の名前と似ていました。同じ薬かどうか、処方箋と手帳で確認していただけますか。",
+      "vi": "Tên anh vừa nói nghe giống tên thuốc tôi vẫn uống. Anh đối chiếu đơn với sổ giúp tôi xem có phải cùng một loại không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "90a60953-6c95-592d-b7ce-8716c4dc46de",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "前回は夕食後でしたが、新しい処方箋には朝食後とあります。変更されたのか確認していただけますか。",
+      "vi": "Lần trước tôi uống sau bữa tối, nhưng đơn mới ghi sau bữa sáng. Anh kiểm giúp có phải đã đổi không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "442e9a55-7361-5b48-ab62-b79f5706a0f9",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この薬は『朝食後、一日一回』とあります。朝ごはんを食べ終わってから一回、という意味ですか。",
+      "vi": "Thuốc này ghi 'sau bữa sáng, ngày một lần'. Nghĩa là uống một lần sau khi ăn sáng xong phải không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "281fbff4-697b-5905-b15d-13ddd403135a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認させてください。今日の薬は朝食の後に一錠、一日一回で合っていますか。",
+      "vi": "Tôi xin nhắc lại để kiểm tra ạ. Thuốc mới uống một viên sau bữa sáng, mỗi ngày một lần, đúng không anh?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "925d2e8e-4022-5e0c-a249-50f62159f77c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先生に確認していただいたお薬は、今回から夕食後ではなく、朝食後に飲むということですね。",
+      "vi": "Loại thuốc anh vừa hỏi bác sĩ, từ lần này tôi uống sau bữa sáng thay vì sau bữa tối, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "974b564c-02fb-5f3d-bedd-cf92d33c198e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先生からは夜と聞いた気がしますが、紙には朝とあります。飲む前に確認していただけますか。",
+      "vi": "Tôi nhớ hình như bác sĩ nói uống buổi tối, nhưng giấy lại ghi buổi sáng. Anh kiểm giúp trước khi tôi uống được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6842af6-2235-5353-a37b-308ae89ed09f",
+        "turn": 1
+      },
+      "source_vi": "Tôi nhớ bác sĩ nói uống buổi tối, nhưng giấy ghi buổi sáng. Anh kiểm trước khi tôi uống được không?",
+      "vi_note": "聞いた気がします là người nói nhớ mang máng, chưa khẳng định bác sĩ đã dặn uống tối."
+    },
+    {
+      "ja": "前から飲んでいる薬は「食前」で、今日の薬は「食後」ですよね。朝ごはんの前と後で、どう分けて飲めばいいですか。",
+      "vi": "Thuốc tôi dùng từ trước ghi «trước bữa ăn», còn thuốc mới ghi «sau bữa ăn». Vậy sáng tôi uống loại nào trước ăn, loại nào sau ăn ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f8288404-1f6a-53df-a40c-96d98da48687",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "閉店した後に分からないことが出たら、どこへ電話すればいいですか。",
+      "vi": "Nếu cửa hàng đã đóng mà tôi còn thắc mắc thì tôi gọi ở đâu ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6aa45f38-fd50-57b1-a679-04a9037972f3",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "再診が一週間延びました。今の薬はその前に終わります。医院と薬局のどちらに先に連絡すればいいですか。",
+      "vi": "Lịch tái khám lùi một tuần. Thuốc hiện tại sẽ hết trước đó. Tôi nên liên hệ phòng khám hay nhà thuốc trước?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7a5fc14d-d6fc-588d-bf9d-ec5e50f71a40",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日の午後に入る予定です。届いたら、薬局からお電話します。",
+      "vi": "Dự kiến chiều mai có hàng. Khi thuốc về, nhà thuốc sẽ gọi cho chị.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "819e020e-deb4-5d85-9174-bda7a9e34b71",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。電話を待って、受け取れる時間が分かったら戻ります。",
+      "vi": "Tôi hiểu rồi. Tôi sẽ đợi điện thoại, khi biết lúc nào nhận được thuốc thì tôi quay lại.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5e1d849-7fb2-5b54-aa6a-0d7172d48ba6",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。まだ受け取っていないもう一種類は、入荷したら別にご連絡いただけますか。",
+      "vi": "Tôi hiểu rồi. Còn loại tôi chưa nhận, khi có hàng anh gọi báo riêng giúp tôi nhé?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "974b564c-02fb-5f3d-bedd-cf92d33c198e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "明日まで待つ場合と、別の薬局へ行く場合で、私が何をすればいいか教えてください。",
+      "vi": "Nếu chờ đến mai hoặc đến nhà thuốc khác, tôi cần làm gì trong mỗi trường hợp?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b5f9e83b-e536-52b8-8ee5-003d125eda5d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。まだ医師の返事が来ていない場合も、いったんお電話します。",
+      "vi": "Vâng. Nếu lúc đó bác sĩ chưa trả lời, tôi vẫn gọi để báo chị.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5e1d849-7fb2-5b54-aa6a-0d7172d48ba6",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、確認が終わるまで受け取りを待ちます。",
+      "vi": "Vậy tôi sẽ đợi đến khi kiểm xong mới nhận thuốc.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "442e9a55-7361-5b48-ab62-b79f5706a0f9",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "次に飲む時間までに、どうしたらいいか確認していただけますか。",
+      "vi": "Chậm nhất vào giờ uống liều tiếp theo, anh xác nhận giúp xem tôi nên làm gì được không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "188696f0-5661-50c9-9519-b1694d53441a",
+        "turn": 5
+      },
+      "source_vi": "Anh hỏi giúp tôi trước giờ uống liều tiếp theo xem tôi nên làm gì được không ạ?",
+      "vi_note": "次に飲む時間までに là hạn chót bao gồm giờ được nêu; lời nhờ là xác nhận cách xử lý với chuyên viên."
+    },
+    {
+      "ja": "はい、外に出ていただいて大丈夫です。十分以内に、この番号に私から途中経過をお知らせします。",
+      "vi": "Vâng, chị có thể ra ngoài. Trong vòng 10 phút, chính tôi sẽ gọi vào số này để báo tiến độ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5e1d849-7fb2-5b54-aa6a-0d7172d48ba6",
+        "turn": 2
+      },
+      "source_vi": "Vâng, chị cứ ra ngoài một lát. Trong 10 phút tôi sẽ gọi vào số này để báo đã hỏi đến đâu.",
+      "vi_note": "Giữ 私から là dược sĩ chủ động gọi và 途中経過 chỉ tiến độ, chưa phải trả lời cuối. 十分以内 tính cả đúng mốc 10 phút."
+    },
+    {
+      "ja": "分かりました。医院に電話してから、薬局へ必要な連絡をします。",
+      "vi": "Tôi hiểu. Tôi sẽ gọi phòng khám rồi liên hệ nhà thuốc nếu cần.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7a5fc14d-d6fc-588d-bf9d-ec5e50f71a40",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ありがとうございます。確認結果をお伝えしてからお渡しします。",
+      "vi": "Cảm ơn chị. Tôi sẽ báo kết quả kiểm rồi mới giao thuốc.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "442e9a55-7361-5b48-ab62-b79f5706a0f9",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "発音に自信がないので、こちらの箱とお薬手帳を見てください。毎朝飲んでいます。",
+      "vi": "Tôi không chắc cách đọc tên, nên anh xem hộp và sổ thuốc này giúp. Tôi uống mỗi sáng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bda24443-6da1-5b18-b618-8f85d327994b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "手帳に載っていない薬も一つ飲んでいますが、名前を思い出せません。",
+      "vi": "Tôi còn uống một thuốc không có trong sổ, nhưng không nhớ tên.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5836fb01-a397-50f2-8885-7aa7313f3498",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "薬があと三日分ですが、次の診察は来週です。どう相談すればいいですか。",
+      "vi": "Tôi chỉ còn thuốc đủ dùng ba ngày, mà tuần sau mới tái khám. Tôi nên trao đổi việc này thế nào ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f148e37f-0bc1-5e39-8dc2-1f34c7d9d1ff",
+        "turn": 1
+      },
+      "source_vi": "Tôi chỉ còn thuốc đủ uống ba ngày, mà tuần sau mới tái khám. Tôi nên hỏi ai ạ?",
+      "vi_note": "Giữ どう相談すればいいですか hỏi cách trao đổi về tình huống còn thuốc ba ngày; dược sĩ ở lượt sau mới chỉ đầu mối."
+    },
+    {
+      "ja": "必要な薬が今日そろわないなら、いつ入りますか。別の薬局で受け取れるかも相談したいです。",
+      "vi": "Nếu hôm nay không đủ thuốc, khi nào hàng về? Tôi cũng muốn hỏi có thể nhận ở nhà thuốc khác không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b5f9e83b-e536-52b8-8ee5-003d125eda5d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日から腕に赤い発疹が出ました。薬との関係は分かりませんが、飲んでいる薬を見ていただけますか。",
+      "vi": "Từ hôm qua cánh tay tôi nổi ban đỏ. Tôi không biết có liên quan đến thuốc không. Anh xem giúp những thuốc tôi đang uống được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "188696f0-5661-50c9-9519-b1694d53441a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "医院に連絡しました。明日の午後、医師から折り返しがあるそうです。今は新しい処方はまだ出ていません。",
+      "vi": "Tôi đã liên hệ phòng khám. Họ nói bác sĩ sẽ gọi lại chiều mai. Hiện chưa có đơn mới.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e9e69b7d-6940-50b4-9420-20a740ef988a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "医師への確認がまだなら、私はいったん外に出てもいいですか。結果は誰から、いつごろ聞けますか。",
+      "vi": "Nếu việc xác nhận với bác sĩ vẫn chưa xong, tôi ra ngoài một lát được không ạ? Ai sẽ báo kết quả và khoảng khi nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5e1d849-7fb2-5b54-aa6a-0d7172d48ba6",
+        "turn": 1
+      },
+      "source_vi": "Nếu anh vẫn chưa hỏi được bác sĩ, tôi ra ngoài một lát được không? Ai sẽ báo kết quả và khoảng khi nào?",
+      "vi_note": "医師への確認がまだなら nói việc xác nhận chưa xong, không suy rằng dược sĩ chưa hề liên hệ được với bác sĩ."
+    },
+    {
+      "ja": "今日受け取れるのはどれですか。確認中の薬と、在庫がない薬を分けて教えてください。",
+      "vi": "Hôm nay tôi nhận được loại nào? Xin tách thuốc đang chờ bác sĩ xác nhận và thuốc thiếu hàng.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "404eb474-5845-57b3-a1d3-13b1c4cfbb47",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜ていただけますか để nhờ kiểm hoặc báo giúp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜か và 〜かどうか để nêu điều cần kiểm",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜という意味ですか, 〜で合っていますか và 〜ということですね để nhắc lại chỉ dẫn",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_という意味です_v01.md ; N3/N3_ということだ_v01.md"
+    },
+    {
+      "heading": "〜た気がします để nói điều mình nhớ chưa chắc",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ばいいですか để hỏi nên làm gì hoặc hỏi ở đâu",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Cáchchiathểđiềukiện〜ば_v01.md"
+    },
+    {
+      "heading": "〜たら để hẹn việc làm khi có tin",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜場合 để hỏi cách xử lý trong từng trường hợp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_場合は_v01.md"
+    },
+    {
+      "heading": "〜まで, 〜までに và 〜以内 để giữ đúng mốc chờ",
+      "jlpt_hint": "N5–N3",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜てから để nói việc làm sau khi đã kiểm",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Khi nhận thuốc từ nhiều cơ sở, báo mọi thuốc đang dùng, kể cả thuốc mua ngoài đơn. Có thể dùng sổ theo dõi thuốc để chuyên viên kiểm.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html",
+          "title": "Q9 医師から処方されたくすりを使用する場合、どんなことに注意したらよいですか？ — PMDA",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục về nhận thuốc từ nhiều cơ sở yêu cầu báo tất cả thuốc đang dùng, gồm thuốc mua không cần đơn, nhằm tránh tương tác hoặc trùng thành phần."
+        },
+        {
+          "url": "https://www.mhlw.go.jp/content/11120000/001297616.pdf",
+          "title": "知っておきたい薬の知識 — ④ お薬手帳を活用しましょう",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục sổ thuốc của tài liệu Bộ Y tế, Lao động và Phúc lợi Nhật Bản và Hiệp hội Dược sĩ Nhật Bản khuyên ghi thuốc đang dùng, cả thuốc tự mua, và trình sổ khi đến cơ sở y tế hoặc nhà thuốc."
+        }
+      ]
+    },
+    {
+      "point": "Nếu dược sĩ thấy có điểm nghi vấn trong đơn, họ hỏi người kê để làm rõ trước khi cấp thuốc theo đơn đó.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=81001000",
+          "title": "薬剤師法 第二十四条（処方せん中の疑義） — 厚生労働省",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Điều 24 Luật Dược sĩ quy định dược sĩ phải hỏi người kê đơn để xác minh điểm nghi vấn trước khi điều chế/cấp thuốc theo đơn. Bài dùng trường hợp nhận đơn ở nhà thuốc, không suy quy trình riêng của từng cơ sở."
+        }
+      ]
+    },
+    {
+      "point": "Nếu có triệu chứng bất thường trong khi dùng thuốc, liên hệ ngay bác sĩ hoặc dược sĩ và mô tả triệu chứng, tên thuốc, lượng và thời gian đã dùng.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html",
+          "title": "Q9 医師から処方されたくすりを使用する場合、どんなことに注意したらよいですか？ — PMDA",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục về triệu chứng đáng lo trong khi dùng thuốc hướng người dùng trao đổi với bác sĩ hoặc dược sĩ để kiểm nguyên nhân và nhận hướng dẫn."
+        },
+        {
+          "url": "https://www.mhlw.go.jp/content/11120000/001297616.pdf",
+          "title": "知っておきたい薬の知識 — 薬を使用して異常を感じたら",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Tài liệu khuyên trao đổi ngay với bác sĩ hoặc dược sĩ khi có biểu hiện bất thường, nói tên thuốc, lượng dùng, đã dùng bao lâu và triệu chứng gặp. Bài chỉ dạy cách báo, không hướng dẫn tự đổi liều hay dùng hoặc ngừng thuốc."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Câu mở đầu và lời bình dùng giọng nhân vật người Việt sống lâu năm tại Nhật.",
+    "Đã đọc đủ 19 tình huống, 4 sự kiện và 15 mối nối V10, đối chiếu với lời thoại V11 đã rà độc lập. Số viên, số lần, giờ dùng, lượng thuốc, tồn hàng và thời điểm gọi lại đều thuộc đơn hoặc tình huống giả định.",
+    "Cảnh 7 là ký ức chưa chắc về hướng dẫn ban đầu; cảnh 9 chỉ kiểm được thuốc có ghi trong sổ. Cảnh 13 mô tả ban đỏ, hỏi triệu chứng kèm và xin xác nhận chuyên môn, chưa kết luận nguyên nhân.",
+    "Cảnh 17 hẹn gọi trong vòng mười phút để báo tiến độ, gồm trường hợp bác sĩ chưa trả lời. Cảnh 18 một loại nhận được, một loại chờ kiểm, một loại chờ hàng. Cảnh 19 giữ chỉ dẫn mới cho đúng thuốc đã được xác minh và giữ loại còn lại ở trạng thái chờ hàng.",
+    "29 câu Nhật khác nhau đều lấy nguyên văn V11. Năm bản dịch điều chỉnh có lý do trong vi_note. Các tham chiếu bunpou dùng để kiểm cách nối của mẫu hoặc mẫu gần tương ứng, như dạng hỏi 〜ていただけますか và cách chia 〜ば."
+  ]
+}

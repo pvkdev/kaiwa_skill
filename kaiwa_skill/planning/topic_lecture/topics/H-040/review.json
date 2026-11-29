@@ -1,0 +1,45 @@
+{
+  "code": "H-040",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "1ffe7e5fccf59b31987197aaf28ae8cc5af430f9c8889bc3093daadc66f0aa0d",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mở đầu và tổng quan với mục tiêu, hai trọng tâm và bảy sự kiện V10. Đã tra H-15 là H-040, T-58 là T-026 và H-13 là H-039. Bài giữ phạm vi thương lượng hàng đặt riêng và gói dịch vụ, gồm giá, phạm vi chỉnh và điều kiện khi nhu cầu thay đổi.",
+    "q2": "Đã đối chiếu cách nối, chức năng và ví dụ của cả chín mục với V11. 読んでから ở dòng 41 minh họa đúng việc đọc xong rồi ký. までに ở cảnh 19 và 36 được dịch đúng là chậm nhất. Bản dịch ví dụ ở dòng 31 nên giữ cùng cách thể hiện mốc bao gồm 17 giờ.",
+    "q3": "Đã mở nguồn chính thức CAA và đọc Q2, Q16, so với dòng 151 và supports_vi. Q2 xác nhận phạm vi theo nội dung dịch vụ, thời hạn và tổng giá. Q16 trình bày các khoản quyết toán khi dịch vụ thuộc phạm vi đã bắt đầu. Bài hướng người học hỏi quy định và căn cứ tính của gói cụ thể. Đã mở thêm các đoạn tham khảo B05 và B18 về điều kiện cửa hàng, chất liệu, thử đồ và độ vừa.",
+    "q4": "Đã đối chiếu 36 mô tả và mối nối với V10 và từng hội thoại V11. Đã kiểm tổng 80.000 yên và các đợt 20.000/60.000, gói kèm 94.000, phí đo 3.000 và phí thêm túi 4.000, chênh 61/63 cm, phí chỉnh và đề xuất 5.000. Cảnh 19 giữ hạn 17 giờ và tạm giữ bản ba vải A. Cảnh 36 giữ hạn kiểm 16 giờ thứ Hai, số tiền còn là đề xuất và lịch chưa đặt. Có hai chi tiết ở cảnh 17 và 36 nên mô tả rõ hơn.",
+    "q5": "Đã so tổng kết với bài, kiểm mốc và phạm vi đã chọn, chi phí đã duyệt, các số đã thống nhất và bản dịch câu lặp. Tổng kết phù hợp với các mẫu đã giảng. Hash bài, V11 và V13 khớp hồ sơ truy vết."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 31,
+      "excerpt": "Xin quyết cuối trước 17 giờ.",
+      "issue_vi": "十七時までに đặt hạn chót bao gồm 17 giờ. “Trước 17 giờ” dễ được hiểu là phải sớm hơn 17 giờ và lệch cách giải thích đúng của bài ở dòng 75.",
+      "suggest_vi": "Dịch “Xin cho biết quyết định cuối chậm nhất lúc 17 giờ”, thống nhất với mô tả cảnh 13 ở dòng 255."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 289,
+      "excerpt": "họ nói vải cho tay áo chưa được cắt",
+      "issue_vi": "Lượt 3 nói riêng phần vải bổ sung dùng cho tay áo chưa cắt. Thiếu chữ “bổ sung” ở đây dễ làm người học hiểu toàn bộ phần vải tay chưa cắt, nhất là sau cảnh 16 báo đã cắt xong.",
+      "suggest_vi": "Viết “họ nói phần vải A bổ sung dành cho tay áo chưa được cắt”."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 465,
+      "excerpt": "nhưng khoản quyết toán mới là đề xuất",
+      "issue_vi": "Lượt 2 xác nhận ghi nhận thanh toán đã kiểm được, còn quy định áp dụng đang kiểm nên số quyết toán mới là đề xuất. Mô tả giữ đúng trạng thái số tiền, nhưng chưa nêu bước đã hoàn thành kể từ cảnh 35.",
+      "suggest_vi": "Nhắc thêm ghi nhận thanh toán đã được đối chiếu, rồi tách phần còn kiểm và số tiền chưa chốt."
+    }
+  ]
+}

@@ -734,3 +734,36 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 14 `0b8972a7`.
+
+## Mốc lấp slot 15 · 2026-11-29 20:39 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-037 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Tổng quan theo yêu cầu thực tế của khách và giới hạn khách sạn giả định. Bảy cảnh khớp nhu cầu riêng tư, dự kiến 5 phút, mốc còn 20 phút đến cuộc họp, và đổi đường xe đẩy. Không có lưu ý thực tế riêng.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc lại tổng quan và mười cảnh. S023 giữ được phép dùng phòng cũ, S003 là khách xem rồi tự chọn, S014 là đồng nghiệp kiểm an toàn trước khi báo khách. S012 giữ khoảng năm phút và mốc cập nhật tách riêng. Không có lưu ý thực tế.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+- H-040 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan bao quát đặt may và gói chăm sóc da. Sáu cảnh khớp tiêu chí nhận, tổng tiền ưu đãi, phạm vi chữ ký và khoản quyết toán mới đề xuất. Đã kiểm lưu ý với Q2/Q16, nội dung chỉ hướng dẫn hỏi theo gói cụ thể. Đề nghị người rà chú ý các mốc までに ở cảnh 19 và 36.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- S-050 · codex-ra-106 · approved.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. Tổng quan đúng mục tiêu hỏi dược sĩ và xác nhận lời hướng dẫn. Năm cảnh khớp V10/V11 về quầy tư vấn, nhận diện mỹ phẩm và tên thuốc, nhắc lại giờ dùng cho đúng hộp, hỏi lại liên hệ. PMDA và bài phân loại của MHLW khớp với vai dược sĩ ở nhóm 1 và tờ hướng dẫn. Hai PDF về sổ thuốc mở hoặc tìm trong web có kết quả không ổn định, nhờ reviewer đối chiếu đúng phần ghi nguồn. Thời điểm dùng chỉ xuất hiện trong hội thoại cụ thể.
+  - Worker codex-viet-so-136. Đọc kiểm của root so. R01 sửa đúng đề xuất của reviewer, giới hạn thể từ điển ＋ と trong ví dụ 飲むと. R02 đã ghi nghe hết phần trích trước と. Tổng quan, ba lưu ý thực tế và năm cảnh kiểm lại khớp V10/V11, phạm vi tư vấn theo từng hộp. Reviewer lượt trước đã xác nhận cả hai PDF về sổ thuốc.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- S-052 · codex-ra-100 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan đúng phạm vi gọi giúp và chọn đầu mối. Năm cảnh khớp V10/V11 về người ngã, mốc vị trí, đổi chỗ, chỉ đường đến chốt và liên lạc gia đình. Lưu ý tách trường hợp cấp cứu với thất lạc, hướng dẫn của FDMA và JR đã đối chiếu. Nhờ rà xem tình huống điện thoại không kết nối có cần nêu rõ nguồn FDMA đặt trong bối cảnh sự cố liên lạc.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. R01 ghi rõ sự cố liên lạc làm 119 từ di động khó kết nối, R02 cảnh 4 nêu cuộc gọi đầu không nối, R03 bản Việt thể hiện câu nhắc lại để xác nhận, R04 hướng dẫn bỏ な đúng. Tổng quan, cả ba lưu ý và năm cảnh khớp nguồn và V10/V11.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-049 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 19 cảnh, 15 nhánh, 9 mẫu, 46 cặp, 29 lượt riêng V11, 0 câu Nhật mới, 0 lỗi/cảnh báo. Ba lưu ý đối chiếu PMDA và MHLW, UTF-8 LF. Đọc tổng quan, ba lưu ý, các cảnh 1, 5, 10, 15, 19. Giữ phạm vi chỉ dẫn của đơn trong V11 và quyết định thuộc chuyên viên. Tách báo tiến độ, chờ bác sĩ, chờ hàng và thuốc đã nhận; 19 giữ túi cập nhật.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-050 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 20 cảnh, 14 nhánh, 8 mẫu, 56 cặp, 41 lượt riêng V11, 0 câu mới, 0 lỗi/cảnh báo. 6 vi_note, ba lưu ý từ bốn trang JIHS/MHLW, UTF-8 LF. Đọc tổng quan, ba lưu ý và các cảnh 1, 6, 11, 15, 20. Quy định theo cơ sở. Phân ngày dự kiến và ngày xác nhận theo từng nhánh. Cảnh 20 giữ thứ Bảy 15 giờ, nơi chờ và thứ Ba 10 giờ.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Kết luận: trong ngưỡng

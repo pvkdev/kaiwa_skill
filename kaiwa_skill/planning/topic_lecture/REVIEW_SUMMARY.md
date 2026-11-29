@@ -51,7 +51,9 @@
 | S-047 | đạt | 0 | 0 | 0 |  |
 | S-048 | đạt | 0 | 0 | 1 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
+| S-050 | đạt | 0 | 0 | 0 |  |
 | S-051 | đạt | 0 | 0 | 0 |  |
+| S-052 | đạt | 0 | 0 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
 | T-003 | đạt | 0 | 3 | 0 |  |
@@ -100,6 +102,8 @@
 | T-046 | đạt | 0 | 2 | 0 |  |
 | T-047 | đạt | 0 | 2 | 0 |  |
 | T-048 | đạt | 0 | 1 | 0 |  |
+| T-049 | đạt | 0 | 1 | 0 |  |
+| T-050 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -136,7 +140,9 @@
 | H-034 | đạt | 0 | 0 | 1 |  |
 | H-035 | đạt | 0 | 1 | 1 |  |
 | H-036 | đạt | 0 | 0 | 0 |  |
+| H-037 | đạt | 0 | 1 | 1 |  |
 | H-038 | đạt | 0 | 3 | 0 |  |
+| H-040 | đạt | 0 | 3 | 0 |  |
 
 ## S-001
 
@@ -443,7 +449,19 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân 
 
 - **Nên xem · Tình huống (dòng 231):** Hạn chót trong cảnh và bản dịch cả lượt lời đều đúng. Khi trích riêng 午後五時までに, người học có thể hiểu nhầm “nay” nằm trong cụm này. Ý đó đến từ 今日の ngay trước cụm được trích. Gợi ý: Trích cả 今日の午後五時までに, hoặc giảng riêng 午後五時までに là “chậm nhất 5 giờ chiều” và 今日の chỉ ngày hôm nay.
 
+## S-050
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
 ## S-051
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## S-052
 
 Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
@@ -770,6 +788,18 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 
 - **Nên xem · Mẫu ngữ pháp (dòng 111):** 引き受けられるか ở cảnh 13 hỏi Mori có thể đảm nhận các yêu cầu buổi chiều hay không. “Nhận được” có thể được hiểu là Mori có nhận được lời nhắn hoặc yêu cầu hay chưa, làm mờ điều kiện để điều chỉnh lịch. Gợi ý: Có thể dịch “Khi biết anh Mori có thể nhận phần việc đó hay không, ta sẽ điều chỉnh lịch.”
 
+## T-049
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 260):** Tình huống 11 dừng ở bước người học định gọi phòng khám vì thuốc sắp hết. Đến tình huống 12, bối cảnh V11 ghi người học đã liên hệ phòng khám và đã có đơn mới. Nhắc bước này sẽ làm rõ nhà thuốc thiếu một loại trong đơn mới, còn số thuốc đang dùng sắp hết là vấn đề ở tình huống trước. Gợi ý: Sau câu ghi mối nối, thêm một câu cho biết người học đã liên hệ phòng khám và hiện có đơn mới.
+
+## T-050
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 17):** Cách nói 'có thể giữ' dễ khiến người học hiểu だ tùy ý trong mọi mệnh đề đầy đủ có vị ngữ danh từ hoặc tính từ đuôi な. Câu ví dụ dùng cả cụm mốc hoặc lịch làm nội dung được nghe, nên cách nối đó dễ bị áp dụng quá rộng. Gợi ý: Nêu cách dùng thông thường của mệnh đề khẳng định hiện tại có vị ngữ danh từ hoặc tính từ đuôi な là だ＋と. Giữ ví dụ trích riêng cụm 金曜日の予定 trước と.
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1003,6 +1033,13 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - Không có phát hiện.
 
+## H-037
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 251):** Sau câu nhắc tới khách, ‘chị’ có thể được hiểu là khách. V11 tình huống 16 lượt 6 là Yui, đồng nghiệp lễ tân, xác nhận khả năng giữ chỗ. Gợi ý: Có thể viết ‘Đồng nghiệp nói có thể giữ chỗ đến 18 giờ 30.’
+- **Ghi chú · Tình huống:** Tóm tắt S012 trong RESEARCH.md vẫn ghi dự kiến 15 phút. V11 lượt 1 và 3 cùng V13 xác nhận khoảng năm phút. Bài giảng dùng đúng ước tính theo lời thoại và ghi riêng hạn cập nhật ở mốc còn 20 phút trước cuộc họp, theo lượt 5.
+
 ## H-038
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
@@ -1010,3 +1047,11 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Mẫu ngữ pháp (dòng 65):** 〜てから nêu thứ tự hoàn tất bước trước rồi đến bước sau. Trong hai ví dụ của bài, người nói còn dùng kết quả bước trước để chốt, nhưng sắc thái dựa vào kết quả phát sinh từ tình huống, chưa nằm sẵn trong mẫu. Gợi ý: Giải thích mẫu nói làm xong bước trước rồi mới làm bước sau. Nêu riêng trong hai ví dụ, bước sau còn phụ thuộc vào thông tin nhận được.
 - **Nên xem · Tình huống (dòng 217):** 予約があります chỉ xác nhận có đặt chỗ. Có vé có thể khiến người học hiểu việc cấp vé đã được xác nhận. Chỗ dịch này lặp ở dòng 87 và 359, trong bài có dạy riêng trạng thái phát hành vé. Gợi ý: Dịch Tôi có đặt chỗ chuyến đi Seoul, rồi giữ cùng cách dịch ở cả ba chỗ.
 - **Nên xem · Tình huống (dòng 245):** Câu mô tả giữ ý có thể giữ tạm ở lượt 1 và việc chốt sau cấp vé ở lượt 3. Lượt 3 còn xác nhận chỗ hiện đã ở trạng thái giữ tạm. Nêu rõ bước này giúp phân biệt với cảnh 13, nơi còn chưa giữ chỗ. Gợi ý: Nêu nhân viên đề xuất chuyến 15 giờ dự kiến tới 18 giờ rồi xác nhận chỗ hiện đã giữ tạm, sẽ chốt sau khi cấp lại vé.
+
+## H-040
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 31):** 十七時までに đặt hạn chót bao gồm 17 giờ. “Trước 17 giờ” dễ được hiểu là phải sớm hơn 17 giờ và lệch cách giải thích đúng của bài ở dòng 75. Gợi ý: Dịch “Xin cho biết quyết định cuối chậm nhất lúc 17 giờ”, thống nhất với mô tả cảnh 13 ở dòng 255.
+- **Nên xem · Tình huống (dòng 289):** Lượt 3 nói riêng phần vải bổ sung dùng cho tay áo chưa cắt. Thiếu chữ “bổ sung” ở đây dễ làm người học hiểu toàn bộ phần vải tay chưa cắt, nhất là sau cảnh 16 báo đã cắt xong. Gợi ý: Viết “họ nói phần vải A bổ sung dành cho tay áo chưa được cắt”.
+- **Nên xem · Tình huống (dòng 465):** Lượt 2 xác nhận ghi nhận thanh toán đã kiểm được, còn quy định áp dụng đang kiểm nên số quyết toán mới là đề xuất. Mô tả giữ đúng trạng thái số tiền, nhưng chưa nêu bước đã hoàn thành kể từ cảnh 35. Gợi ý: Nhắc thêm ghi nhận thanh toán đã được đối chiếu, rồi tách phần còn kiểm và số tiền chưa chốt.
