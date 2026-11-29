@@ -15,3 +15,4 @@ Với lộ trình V6, dùng .agents/skills/kaiwa-roadmap/SKILL.md. Khi chọn b�
 Với danh sách từ vựng chặng topic (V12), dùng .agents/skills/kaiwa-topic-vocabulary/SKILL.md.
 
 Với bài giảng chủ đề (text), dùng .agents/skills/kaiwa-topic-lecture/SKILL.md.
+Rà nội dung bài giảng chủ đề dùng .agents/skills/kaiwa-topic-lecture-review/SKILL.md.

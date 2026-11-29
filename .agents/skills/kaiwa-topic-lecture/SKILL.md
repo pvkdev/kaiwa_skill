@@ -106,6 +106,7 @@ Script `trace` tạo và cập nhật file này. Người viết bổ sung các 
 5. `lecture.py check <mã>`. Sửa hết LỖI. Đọc từng CẢNH BÁO, sửa hoặc ghi lý do giữ ở `notes`.
 6. Tự rà theo danh sách dưới đây.
 7. `lecture.py preview <mã> [<mã>…]` để dựng `kaiwa_skill/planning/topic_lecture/pilot/PREVIEW.html`.
+8. Bàn giao để rà nội dung bằng [kaiwa-topic-lecture-review](../kaiwa-topic-lecture-review/SKILL.md), chạy ở phiên khác. Sửa theo `review.json`, rồi trace và check lại. Chỉ đổi `status` sang `reviewed` khi review mới nhất là `dat`.
 
 Script chỉ kiểm định dạng và truy vết. Không coi kết quả `check` là nghiệm thu tiếng Nhật hay chất lượng giảng.
 

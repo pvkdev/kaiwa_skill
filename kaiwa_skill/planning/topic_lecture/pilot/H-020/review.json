@@ -1,0 +1,54 @@
+{
+  "code": "H-020",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Claude Opus 5.5 (Cowork)",
+  "independence": "cùng phiên với người viết",
+  "bai_giang_sha256": "2494bb988c1dde6295aec0d297daf1f7b946bb91db5742bfd7d49d2b1bb89019",
+  "verdict": "dat",
+  "checked": {
+    "q1": "So tổng quan với mục tiêu, 3 trọng tâm, 5 sự kiện; phần loại trừ (họp mức Trung, vai chủ trì) khớp coverage_note.",
+    "q2": "11 mẫu N3–N2 và kính ngữ công sở đều có trong hội thoại. Gợi ý máy cho mục 済み/暫定 là báo nhầm một phần (xem R02).",
+    "q3": "4 lưu ý là tập quán công sở phổ biến, viết ở mức nhiều nơi/có khi; không có dữ kiện thủ tục cần nguồn.",
+    "q4": "Đối chiếu 20 mô tả với V10 và V11; 12 nhánh nối tiếp đều ghi. Một chỗ gán lời hơi lệch (R01).",
+    "q5": "Tổng kết khớp các mẫu đã giảng; tên Takahashi, Tanaka, Matsumoto, Kobayashi và vai trò thống nhất."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 247,
+      "excerpt": "Hỏi căn cứ của một con số.",
+      "issue_vi": "Mô tả viết \"Bạn nói tỷ lệ này nên được ghi là tạm tính\", nhưng trong hội thoại người học chỉ xác nhận đó là số tạm tính, còn anh Tanaka là người nhận ghi chú vào tài liệu.",
+      "suggest_vi": "Sửa thành \"Bạn xác nhận đó là số tạm tính, anh Tanaka nhận ghi chú vào tài liệu.\""
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 177,
+      "excerpt": "Hay là ta chờ hỏi người phụ trách",
+      "issue_vi": "Ví dụ thứ hai của mục kính ngữ dùng để minh họa 〜ていただけませんか (nhờ cấp trên làm gì), nhưng bản dịch V11 dịch thoáng thành \"Hay là ta chờ…\", không còn thấy ý \"nhờ anh quyết\".",
+      "suggest_vi": "Dịch sát hơn, ví dụ \"… rồi anh mới quyết có chạy thử không, được không ạ?\", và ghi vi_note."
+    },
+    {
+      "id": "R03",
+      "question": 2,
+      "severity": "ghi_chu",
+      "line": 83,
+      "excerpt": "表にも「概算・未承認」と入れておきます。",
+      "issue_vi": "Tiêu đề mục ghi 済み, 暫定, 未確認 nhưng ví dụ thứ hai dùng 概算 và 未承認. Phần Ý nghĩa đã giải thích đủ năm từ nên không sai.",
+      "suggest_vi": "Có thể thêm 概算, 未承認 vào tiêu đề cho khớp."
+    },
+    {
+      "id": "R04",
+      "question": 5,
+      "severity": "ghi_chu",
+      "line": 257,
+      "excerpt": "Ý cô là số tôi tổng hợp không đáng tin à?",
+      "issue_vi": "Bản dịch giữ nguyên V11 nên người kia gọi người học là \"chị\"/\"cô\" (vai nữ), trong khi lời bài gọi người học là \"bạn\". Không sai, nhưng người duyệt nên biết đây là chủ ý giữ nguyên bản dịch gốc.",
+      "suggest_vi": ""
+    }
+  ]
+}
