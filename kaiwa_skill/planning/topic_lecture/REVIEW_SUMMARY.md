@@ -39,6 +39,8 @@
 | S-035 | đạt | 0 | 1 | 1 |  |
 | S-036 | đạt | 0 | 2 | 0 |  |
 | S-037 | đạt | 0 | 1 | 1 |  |
+| S-038 | đạt | 0 | 0 | 1 |  |
+| S-039 | đạt | 0 | 1 | 1 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -74,6 +76,7 @@
 | T-032 | đạt | 0 | 3 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | T-034 | đạt | 0 | 3 | 0 |  |
+| T-035 | đạt | 0 | 1 | 0 |  |
 | T-036 | đạt | 0 | 3 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -100,6 +103,9 @@
 | H-023 | đạt | 0 | 0 | 0 |  |
 | H-024 | đạt | 0 | 0 | 0 |  |
 | H-025 | đạt | 0 | 2 | 0 |  |
+| H-026 | đạt | 0 | 0 | 0 |  |
+| H-027 | đạt | 0 | 1 | 0 |  |
+| H-028 | đạt | 0 | 2 | 0 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
 ## S-001
@@ -333,6 +339,19 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 - **Nên xem · Mẫu ngữ pháp (dòng 97):** Ở hai ví dụ dạy なら, lời dịch ở dòng 97 chuyển そのころなら大丈夫です thành lời khẳng định mình rảnh, làm mờ ý chấp nhận mốc thời gian được đề nghị. Dòng 101 cũng làm mờ ý nêu màn hình phòng họp như một phương án thay thế. Gợi ý: Có thể dịch ‘Vâng, tầm đó thì được’ và ‘Nếu dùng màn hình trong phòng họp thì còn trống. Anh muốn kiểm tra kết nối không?’ để nghe rõ vai trò của なら.
 - **Ghi chú · Tình huống:** Bài dùng đúng lời V11 hiện hành. Các cảnh 6, 8, 10, 11, 12 và 13 vẫn có trạng thái drafted trong hồ sơ V11 vì SHA hiện hành khác SHA đã xác nhận. Bài giảng đã ghi nhận tình trạng này trong sources.json.
 
+## S-038
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Ghi chú · Tình huống:** Các cảnh nguồn V11 số 16, 17 và 19 còn ở trạng thái drafted do SHA hiện hành khác SHA xác nhận cũ. Bài giảng khớp ba cảnh hiện hành và đã ghi lại tình trạng này trong sources.json.
+
+## S-039
+
+Rà ngày 2026-11-29 · codex-ra-142 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 67):** Trong mẫu đang giảng, 置いてしまいました mang sắc thái lỡ đặt nhầm. Bản dịch giữ được lời xin lỗi và hành động đã xảy ra, nhưng chữ «đã» làm mờ sắc thái sai sót mà mục này muốn minh họa. Gợi ý: Cân nhắc «Xin lỗi, tôi lỡ đặt hộp giấy in lên kệ bút rồi» và đồng bộ ở tình huống 5 cùng vết nguồn nếu đổi.
+- **Ghi chú · Tình huống (dòng 197):** Metadata V11 của S012 vẫn ghi drafted do hash hiện hành khác reviewed_sha256. Bài dùng đúng lượt hiện hành, gồm hạn chậm nhất 3 giờ và yêu cầu chưa dùng số trong lúc chờ xác nhận.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -565,6 +584,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 73):** Câu này dễ được hiểu là quy tắc chung giới hạn vế sau vào việc đã làm hoặc việc dự định của chính người nói. Hai ví dụ trong mục đang nói về dự định, còn 〜てから chủ yếu xác định thứ tự và cũng dùng được khi vế sau là chỉ dẫn hoặc việc của người khác. Gợi ý: Giới hạn nhận xét về dự định vào hai ví dụ hoặc giải thích rằng thời và người làm việc sau được xác định theo vế chính và ngữ cảnh.
 - **Nên xem · Mẫu ngữ pháp (dòng 95):** “Tôi chưa ghi” có thể nghe như báo tình trạng tính đến hiện tại. しないようにします là việc nhân viên cam kết sẽ làm trong thời gian chờ, cùng với mốc 確認できるまで. Gợi ý: Có thể dịch “Tôi sẽ để ngày đó ở trạng thái chưa chốt cho tới khi xác nhận được.”
 
+## T-035
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 228):** Trong cảnh 14, 相談番号 là mã hồ sơ tư vấn đã dùng ở cảnh 13. Cụm “gọi lại theo số tư vấn” có thể được hiểu thành số điện thoại dùng để gọi, nhất là khi đang giải thích cách nhận phản hồi. Gợi ý: Có thể viết “họ dự kiến sẽ gọi lại trong tuần này và dùng mã tư vấn để đối chiếu”, rồi đồng bộ cách dịch ở ví dụ dòng 90.
+
 ## T-036
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
@@ -733,6 +758,25 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 
 - **Nên xem · Mẫu ngữ pháp (dòng 75):** Trong lượt V11, Takeda đang giải thích ý của nhận xét vừa đưa. “Không định” có thể được hiểu là nói về dự định từ thời điểm này, làm mờ chức năng đính chính của 評価したつもりはありません. Gợi ý: Có thể dịch “Tôi không có ý đánh giá con người em khi nói vậy” và áp dụng cho các lần lặp ở dòng 207 và 315.
 - **Nên xem · Tình huống (dòng 223):** それができたら nối lại việc làm bản thử với một loại đã bàn ở cảnh 13. “Làm xong bộ ví dụ” có thể khiến người đọc nghĩ Aki đang hỏi về một bộ đã hoàn chỉnh. Gợi ý: Viết rõ Aki hỏi khi làm được bản thử cho một loại thì có thể phụ trách đào tạo người mới hay không.
+
+## H-026
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## H-027
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tổng kết, nhất quán (dòng 269):** Cuối tuần có thể được hiểu là thứ Bảy hoặc Chủ nhật. Câu trước và tình huống 15 ấn định buổi cập nhật chiều thứ Sáu hằng tuần. 週の報告 ở đây trỏ tới buổi cập nhật tuần vừa nhắc. Gợi ý: Dùng báo ở buổi cập nhật tuần là đủ, hoặc báo trong buổi chiều thứ Sáu là đủ.
+
+## H-028
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** Cách nối bằng な có thể dùng trong lời nói. Cách viết hiện tại dễ gợi rằng danh từ luôn nối như tính từ đuôi な; mục N3_わけではない・わけじゃない・というわけではない_v01.md còn ghi cách nối N＋の và biến thể với という. Gợi ý: Có thể tách hướng dẫn danh từ thành một vế riêng, nói rõ đây là một cách nối trong văn nói và nêu thêm というわけではありません nếu muốn người học có lựa chọn phù hợp khi nói trang trọng.
+- **Nên xem · Tổng kết, nhất quán (dòng 229):** Bản dịch ở dòng 229 và 235 lấy cách nói trong V11, nhưng bỏ ‘chiều’ và dùng ‘trước’ cho cùng mốc mà cảnh 9 đã xác nhận là chậm nhất lúc ba giờ chiều thứ Sáu. Cách nói có thể khiến người học hiểu 15 giờ đã quá hạn. Gợi ý: Có thể giữ đầy đủ ‘ba giờ chiều thứ Sáu’ ở cả hai chỗ. Khi nói lại hạn cam kết, dùng ‘chậm nhất lúc ba giờ chiều thứ Sáu’ như cảnh 9.
 
 ## H-034
 

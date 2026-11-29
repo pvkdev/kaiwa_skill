@@ -1,0 +1,36 @@
+{
+  "code": "S-039",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "codex-ra-142 / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "ff77e5f8948d390dbb2224b7d6f2e793a738f7af884fce4ec582cd80c3d90dc7",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, ba sự kiện và phạm vi V10. Bài tập trung vào lời xin lỗi, báo sự việc và bước xử lý sai sót nhỏ.",
+    "q2": "Đã so tám mẫu với lượt V11. Ví dụ xin lỗi thứ hai minh họa cách tách lời xin lỗi thành câu riêng đã giải thích trong bài. Các mẫu dự kiến, điều kiện và hạn báo lại đều khớp ví dụ.",
+    "q3": "Bài không có lưu ý thực tế tách riêng. Đã rà các chi tiết về người nhận tin, cách xử lý tài liệu và thời hạn báo lại, đều được nêu trong các cảnh công ty hư cấu.",
+    "q4": "Đã so 12 mô tả và câu chọn với V11 và sáu mốc nối tiếp V10, gồm vai nói, việc đã làm, việc sẽ làm, điều chưa quyết định và mốc 3 giờ.",
+    "q5": "Đã so tổng kết với các mục ngữ pháp, bản dịch lặp, vai và các mốc giờ. Hẹn báo kết quả chậm nhất 3 giờ và chưa dùng con số trong lúc đợi kiểm tra đều giữ đúng phạm vi."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 67,
+      "excerpt": "Xin lỗi, tôi đã đặt hộp giấy in lên kệ bút.",
+      "issue_vi": "Trong mẫu đang giảng, 置いてしまいました mang sắc thái lỡ đặt nhầm. Bản dịch giữ được lời xin lỗi và hành động đã xảy ra, nhưng chữ «đã» làm mờ sắc thái sai sót mà mục này muốn minh họa.",
+      "suggest_vi": "Cân nhắc «Xin lỗi, tôi lỡ đặt hộp giấy in lên kệ bút rồi» và đồng bộ ở tình huống 5 cùng vết nguồn nếu đổi."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "ghi_chu",
+      "line": 197,
+      "excerpt": "Nêu điều chưa chắc và hẹn đối chiếu.",
+      "issue_vi": "Metadata V11 của S012 vẫn ghi drafted do hash hiện hành khác reviewed_sha256. Bài dùng đúng lượt hiện hành, gồm hạn chậm nhất 3 giờ và yêu cầu chưa dùng số trong lúc chờ xác nhận.",
+      "suggest_vi": ""
+    }
+  ]
+}
