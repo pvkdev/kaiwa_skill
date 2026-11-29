@@ -516,3 +516,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 7 `3a4be984`.
+
+## Mốc lấp slot 8 · 2026-11-29 19:44 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- S-035 · codex-ra-139 · approved.
+  - Worker codex-viet-so-112. Đọc kiểm của root so. Tổng quan bao quát nhờ bạn, nhờ người chưa quen, nhánh thay đổi và đáp lời. Năm mô tả khớp người nói, chọn tự mang túi, nhận điện thoại, lời cảm ơn và việc sẽ chuyển ghế. Không có mục thực tế riêng, phù hợp phạm vi luyện lời nhờ.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+- S-036 · codex-ra-106 · approved.
+  - Worker codex-viet-so-115. Đọc kiểm của root so. Tổng quan đủ xin chỗ/đồ, phối hợp, đề nghị giúp và quay lại. Năm mô tả đúng nhánh, giới hạn hôm nay, giờ dùng bếp, việc qua cửa có trong bối cảnh V11, và đã tắt đèn rồi mới hỏi chỗ đặt. Hai lưu ý ghi phạm vi riêng Chiyoda/Kobe và chuyển thành câu hỏi phù hợp.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- S-037 · codex-ra-127 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan đủ ba sự kiện và đúng giới hạn việc xin phép đơn giản. Năm mô tả khớp V11 về mẫu giấy, giờ 2:10, thiết bị thay và việc xem trước, bộ phận/nhận thẻ. Lưu ý giới hạn Google Calendar công việc, máy chiếu có thể là tài nguyên đặt riêng, dẫn tài liệu chính thức.
+  - Rà độc lập, 0 lech, 1 nen_xem, 1 ghi_chu.
+- T-032 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. drafted, 30/30 cảnh, 8 nhánh, 8 mẫu, 51 cặp, 0 câu Nhật mới, 0 cảnh báo, 3 vi_note. Bốn lưu ý có nguồn đã mở. Đọc tổng quan, bốn lưu ý và các cảnh 1, 8, 15, 23, 30. Cảnh 8 phân đúng tên con vật, cảnh 23 giữ mốc kiểm và gọi lại. Chỉ dẫn theo bệnh thuộc bác sĩ. Lượt rà kiểm phạm vi điều kiện nơi gửi và khu chung.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-034 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. drafted, 20/20 cảnh, 15 nhánh, 8 mẫu, 40 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai PDF ISA đã đối chiếu, URL lỗi 403 có ghi trong hồ sơ. Đọc tổng quan, hai lưu ý và các cảnh 1, 6, 11, 15, 20. Cảnh 15 giữ tình trạng chưa có văn bản và cuộc gọi chưa hoàn tất thủ tục. Lượt rà kiểm giới hạn áp dụng hồ sơ trực tuyến và yêu cầu gửi bổ sung.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+- T-036 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. drafted, 20/20 cảnh, 15 mối nối, 7 mẫu, 39 cặp, 0 câu Nhật mới, 0 cảnh báo, 5 vi_note. Đối chiếu nguồn Shinjuku và NTA. Đọc tổng quan, ba lưu ý và các cảnh 1, 6, 11, 15, 20. Cảnh 15 giữ đầu mối, ngày và tình trạng còn kiểm. Cảnh 20 phân số tư vấn thành phố với đầu mối trên thư sở thuế. Lượt rà kiểm phạm vi cách thu và tư vấn trực tiếp.
+  - Rà độc lập, 0 lech, 3 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Thượng: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 4/6
+- Kết luận: trong ngưỡng

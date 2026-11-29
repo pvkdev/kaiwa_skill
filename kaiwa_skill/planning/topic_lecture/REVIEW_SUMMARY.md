@@ -36,6 +36,9 @@
 | S-032 | đạt | 0 | 1 | 0 |  |
 | S-033 | đạt | 0 | 0 | 0 |  |
 | S-034 | đạt | 0 | 2 | 0 |  |
+| S-035 | đạt | 0 | 1 | 1 |  |
+| S-036 | đạt | 0 | 2 | 0 |  |
+| S-037 | đạt | 0 | 1 | 1 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -68,7 +71,10 @@
 | T-029 | đạt | 0 | 3 | 0 |  |
 | T-030 | đạt | 0 | 2 | 0 |  |
 | T-031 | đạt | 0 | 3 | 0 |  |
+| T-032 | đạt | 0 | 3 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
+| T-034 | đạt | 0 | 3 | 0 |  |
+| T-036 | đạt | 0 | 3 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -306,6 +312,27 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Tình huống (dòng 273):** Mô tả giữ đúng yêu cầu và giới hạn cắt. Bối cảnh V11 còn có việc nhìn gương rồi mới thấy mái hơi dài hơn ý, giúp phân biệt tình huống này với yêu cầu tỉa mái ngay từ đầu. Gợi ý: Có thể thêm rằng sau khi nhìn gương và thấy mái hơi dài, bạn mới nhờ chỉnh một chút.
 - **Nên xem · Tổng kết, nhất quán (dòng 345):** Cách nói này dễ gợi việc kể các bước chăm tóc đã làm. Cảnh 19 tập nêu phần khó tự tạo dáng, còn cảnh 22 tập kể điều xảy ra sau lần cắt trước. Gợi ý: Có thể nói cụ thể là nêu chỗ khó tự tạo dáng ở nhà hoặc điều nhận thấy sau lần cắt trước, rồi nói mình muốn đổi gì.
 
+## S-035
+
+Rà ngày 2026-11-29 · codex-ra-139 / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 31):** Bản Việt giữ nghĩa lời nhờ nhưng cách kết bằng ‘nhé?’ làm nhẹ đi sắc thái hỏi người lạ có thể giúp hay không, là điểm mục này đang dạy qua 〜ていただけますか. Câu này cũng xuất hiện ở dòng 193. Gợi ý: Dùng ‘Chị chụp giúp tôi một tấm ảnh được không ạ?’ ở cả hai lần xuất hiện.
+- **Ghi chú · Tình huống (dòng 147):** Pilot V11 có root_review complete trên đủ 20 cảnh. Hồ sơ phiên bản V11 vẫn ghi awaiting_user_review.
+
+## S-036
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 58):** Câu giải thích dễ khiến người học chốt đã được phép ngay khi nghe phần nêu giới hạn. Trong hai tình huống minh họa, phần sau là 延長できます hoặc 大丈夫です mới xác nhận người kia đồng ý. Gợi ý: Có thể nêu đầy đủ 五分だけなら延長できます và 少しなら大丈夫です, rồi chỉ rõ cách nghe phần giới hạn và phần đồng ý trong từng câu.
+- **Nên xem · Tình huống (dòng 240):** Tiêu đề có thể khiến người đọc hiểu người kia là người nhận làm giúp, hoặc chính họ hỏi điểm đến. Mô tả và V11 cho thấy người kia đồng ý để bạn mang túi, còn bạn hỏi cần mang tới đâu. Gợi ý: Có thể dùng tiêu đề Người kia đồng ý để bạn mang túi, bạn hỏi mang tới đâu.
+
+## S-037
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 97):** Ở hai ví dụ dạy なら, lời dịch ở dòng 97 chuyển そのころなら大丈夫です thành lời khẳng định mình rảnh, làm mờ ý chấp nhận mốc thời gian được đề nghị. Dòng 101 cũng làm mờ ý nêu màn hình phòng họp như một phương án thay thế. Gợi ý: Có thể dịch ‘Vâng, tầm đó thì được’ và ‘Nếu dùng màn hình trong phòng họp thì còn trống. Anh muốn kiểm tra kết nối không?’ để nghe rõ vai trò của なら.
+- **Ghi chú · Tình huống:** Bài dùng đúng lời V11 hiện hành. Các cảnh 6, 8, 10, 11, 12 và 13 vẫn có trạng thái drafted trong hồ sơ V11 vì SHA hiện hành khác SHA đã xác nhận. Bài giảng đã ghi nhận tình trạng này trong sources.json.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -515,12 +542,36 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Mẫu ngữ pháp (dòng 131):** Bản Việt giữ được ý xin gợi ý nhưng làm mờ よさそうですか, câu hỏi về phương án có vẻ phù hợp trong mục đang dạy nhận định với そう. Gợi ý: Có thể dịch ‘Hôm nay bắt đầu từ động tác nào thì có vẻ phù hợp ạ?’ hoặc nói rõ sắc thái ngay ở lời giải thích phía trên.
 - **Nên xem · Tình huống (dòng 199):** Lượt 2 của V11 nói 個別の指導は別の料金です. ‘Có giá khác’ hơi mờ ở đúng điểm cần phân biệt khoản nào nằm trong phí tháng và khoản nào thu riêng. Gợi ý: Dùng ‘còn tập riêng với huấn luyện viên tính phí riêng’.
 
+## T-032
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 74):** “Chưa đặt” có thể gợi ý quyết định vẫn để ngỏ. Lượt 4 và 5 của tình huống 18 nói rõ lần này khách sẽ tìm nơi khác và cơ sở sẽ không đặt chỗ. Gợi ý: Dùng “lần này không đặt ở đó và sẽ tìm nơi khác” để lời giảng giữ đúng phạm vi 今回 và khớp bản dịch ví dụ.
+- **Nên xem · Tình huống (dòng 246):** Lời dẫn nêu đúng kết quả nhưng bỏ người chủ động rút ngắn buổi đi dạo. Trong tình huống 14 lượt 3, người nuôi đã rút ngắn buổi đi dạo. Chi tiết này giúp bác sĩ phân biệt thay đổi trong nếp chăm sóc với hành vi quan sát được ở Coco. Gợi ý: Nêu người nuôi đã rút ngắn buổi đi dạo.
+- **Nên xem · Tình huống (dòng 278):** Bối cảnh V11 của tình huống 19 nói đây là một lượt hỏi khác. Thêm chi tiết đó sẽ tránh hiểu cảnh 19–20 nối với lượt hỏi ở tình huống 18, nơi nhân viên báo thứ Sáu đã kín. Gợi ý: Mở lời dẫn bằng “Ở một lượt hỏi khác” để giữ ranh giới của tình huống.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Tổng kết, nhất quán (dòng 271):** Cách tóm này dễ khiến người học tìm 〜のですが ngay sau vế kể việc chuyển nhà trong ví dụ. Ở dòng 29 và 155, mẫu đứng sau 手続きの名前が分からない để nêu việc chưa biết tên thủ tục. Vế kể mình chuyển nhà nằm sau đó. Gợi ý: Nhắc chung việc dùng 〜のですが để nêu hoàn cảnh, hoặc nói rõ trong ví dụ người học mở lời rằng mình chưa biết tên thủ tục.
 - **Ghi chú · Bám chủ đề (dòng 15):** Đã xác nhận tên chủ đề được nhắc đúng với stage_key S-44 trong chang_registry.json của V10. Mã hiển thị tương ứng là S-047. S-044 là mã của chủ đề điện thoại công sở.
+
+## T-034
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 47):** 日時 bao gồm cả giờ và ngày, trong khi bản dịch nêu ngày. Tình huống 4 bắt đầu từ việc khung giờ hiện tại chưa có người hỗ trợ tiếng Việt nên giờ trong lịch mới có ích cho người học. Bản dịch lặp ở tình huống 4. Gợi ý: Dùng “ngày giờ có thể hỗ trợ” ở cả hai chỗ.
+- **Nên xem · Mẫu ngữ pháp (dòng 73):** Câu này dễ được hiểu là quy tắc chung giới hạn vế sau vào việc đã làm hoặc việc dự định của chính người nói. Hai ví dụ trong mục đang nói về dự định, còn 〜てから chủ yếu xác định thứ tự và cũng dùng được khi vế sau là chỉ dẫn hoặc việc của người khác. Gợi ý: Giới hạn nhận xét về dự định vào hai ví dụ hoặc giải thích rằng thời và người làm việc sau được xác định theo vế chính và ngữ cảnh.
+- **Nên xem · Mẫu ngữ pháp (dòng 95):** “Tôi chưa ghi” có thể nghe như báo tình trạng tính đến hiện tại. しないようにします là việc nhân viên cam kết sẽ làm trong thời gian chờ, cùng với mốc 確認できるまで. Gợi ý: Có thể dịch “Tôi sẽ để ngày đó ở trạng thái chưa chốt cho tới khi xác nhận được.”
+
+## T-036
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 27):** “Thu trực tiếp” có thể gợi ý thu tại quầy. 普通徴収 ở đây nói người nộp tự nộp theo thông báo, như phần lưu ý và tình huống 4 đã giải thích. Gợi ý: Dùng “Thông báo này ghi ‘hình thức tự nộp’” để thống nhất với cách giải thích.
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** “Từ giờ đến khi” có thể gợi một khoảng thời gian. Ví dụ đang minh họa までに, lấy lúc kiểm tra xong làm hạn cho việc cần làm. Gợi ý: Thể hiện rõ hạn bằng “Anh/chị cho tôi biết tôi cần làm gì chậm nhất vào lúc việc kiểm tra số thuế hoàn tất được không ạ?”
+- **Nên xem · Lưu ý thực tế (dòng 133):** “Năm của thông báo” có thể bị đọc thành năm phát hành. Trong ngữ cảnh này 年度 là năm thuế ghi trên thông báo, còn năm thu nhập dùng để tính được xác định riêng. Trang Shinjuku cho ví dụ tách hai mốc này. Gợi ý: Gọi rõ là “năm thuế ghi trên thông báo” ở câu giải thích.
 
 ## H-001
 

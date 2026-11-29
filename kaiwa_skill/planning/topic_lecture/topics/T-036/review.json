@@ -1,0 +1,45 @@
+{
+  "code": "T-036",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "80db6bc39c38f2314cd0ae6e1ef1d2275863ad60d42aa618982f7684d65cdab6",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, năm nhóm sự kiện và phạm vi V10. Bài tập trung vào đọc thông báo, hỏi người phụ trách, bổ sung giấy và hẹn trao đổi tiếp.",
+    "q2": "Đã rà bảy mục mẫu, cách nối, công dụng và ví dụ V11. Đã kiểm câu dẫn lại chữ trên thông báo, câu hỏi lồng và cách thể hiện mốc bằng まで và までに.",
+    "q3": "Đã mở ba trang chính thức cho cả ba lưu ý. Bảng liên hệ Shinjuku xác nhận đầu mối về nội dung thông báo và tư vấn nộp thuế. Trang thuế cư dân Shinjuku xác nhận căn cứ năm thu nhập trước và cách tự nộp hoặc khấu trừ từ lương. Trang NTA hướng thư do sở thuế gửi tới đầu mối ghi trên thư, hướng thuế địa phương tới cơ quan địa phương và nêu phạm vi đặt hẹn tư vấn trực tiếp về quốc thuế.",
+    "q4": "Đã so 20 mô tả và 15 mối nối với các lượt V11, đối chiếu người nói, các mốc, phần còn chờ xác minh và đầu mối xử lý. Hai thông báo trong nhánh 17–20 giữ riêng phạm vi của thành phố và sở thuế.",
+    "q5": "Đã so tổng kết với phần giảng và kiểm các câu lặp, năm trên giấy, năm thu nhập, hạn nộp, số tư vấn và đầu mối."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 27,
+      "excerpt": "Thông báo này ghi “thu trực tiếp”.",
+      "issue_vi": "“Thu trực tiếp” có thể gợi ý thu tại quầy. 普通徴収 ở đây nói người nộp tự nộp theo thông báo, như phần lưu ý và tình huống 4 đã giải thích.",
+      "suggest_vi": "Dùng “Thông báo này ghi ‘hình thức tự nộp’” để thống nhất với cách giải thích."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 111,
+      "excerpt": "việc nào cần làm từ giờ đến khi kiểm tra xong số tiền thuế",
+      "issue_vi": "“Từ giờ đến khi” có thể gợi một khoảng thời gian. Ví dụ đang minh họa までに, lấy lúc kiểm tra xong làm hạn cho việc cần làm.",
+      "suggest_vi": "Thể hiện rõ hạn bằng “Anh/chị cho tôi biết tôi cần làm gì chậm nhất vào lúc việc kiểm tra số thuế hoàn tất được không ạ?”"
+    },
+    {
+      "id": "R03",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 133,
+      "excerpt": "年度 là năm của thông báo",
+      "issue_vi": "“Năm của thông báo” có thể bị đọc thành năm phát hành. Trong ngữ cảnh này 年度 là năm thuế ghi trên thông báo, còn năm thu nhập dùng để tính được xác định riêng. Trang Shinjuku cho ví dụ tách hai mốc này.",
+      "suggest_vi": "Gọi rõ là “năm thuế ghi trên thông báo” ở câu giải thích."
+    }
+  ]
+}

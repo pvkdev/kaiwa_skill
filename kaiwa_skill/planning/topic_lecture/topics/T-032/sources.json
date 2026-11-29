@@ -1,0 +1,512 @@
+{
+  "code": "T-032",
+  "stage_uid": "26cd5e21-056f-5386-8eb8-443696b9ac2c",
+  "title": "Sống cùng thú cưng: bác sĩ thú y, dịch vụ và khu phố",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-032/dialogues.json",
+    "v11_sha256": "83b3ccd1b0fe944ffb233882878a041ca57c677cddbdca15ed02f5393a319315",
+    "v13": "kaiwa_skill/planning/v13/stages/T-032/shadowing.json",
+    "v13_sha256": "ae3f15bf3ee4e581d2c55c49d75214b6f9252ecba38a7cc8cff29d131bcb5c86",
+    "bai_giang_sha256": "a11b7bb659ee058f79050690c17c52e0ebea9f129e1dd39a9e0292dd62df7eba"
+  },
+  "examples": [
+    {
+      "ja": "この建物で小型犬を飼えるか、契約と規則を確認したいです。",
+      "vi": "Tôi muốn kiểm hợp đồng và nội quy xem tòa nhà này có cho nuôi chó nhỏ không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0c811d4a-0646-59a0-8f74-4f76ea40a2e8",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先月、病院で診てもらいました。今は普段どおりですが、受け入れられるかは資料を見て判断してください。",
+      "vi": "Tháng trước Coco đã được khám. Nay nó như thường, nhưng xin xem giấy tờ rồi mới quyết có nhận được không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9cd0e417-4d3b-5393-b63f-588bbec80527",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、シャンプーではなく、金曜の夜から日曜の朝まで預かってほしいんです。",
+      "vi": "Xin lỗi, tôi không cần tắm; tôi cần gửi từ tối thứ Sáu đến sáng Chủ nhật.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "da711d21-e88c-5b2d-985b-dec48908397b",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二日後の再診までに、ココの食べた量や様子について何を記録しておけばいいですか。",
+      "vi": "Chậm nhất vào buổi tái khám sau hai ngày, tôi nên ghi lại những gì về lượng Coco ăn và tình trạng của nó ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v13",
+      "ref": {
+        "item_id": "T-032-V13-011"
+      },
+      "source_vi": "Đến hôm tái khám sau hai ngày, tôi nên ghi những gì về lượng ăn và tình trạng của Coco ạ?",
+      "vi_note": "二日後の再診までに là hạn chót vào buổi tái khám sau hai ngày, có thể làm trước. Bản dịch ghi rõ hạn và giữ ý ghi sẵn của 記録しておけばいいですか."
+    },
+    {
+      "ja": "ありがとうございます。通ると決まったわけではないので、書類を見て提出します。",
+      "vi": "Cảm ơn. Chưa có gì chắc chắn là đơn sẽ được duyệt, nên tôi sẽ xem giấy tờ rồi nộp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f10a69e9-9976-5f1e-96d2-3307f1d23536",
+        "turn": 4
+      },
+      "source_vi": "Cảm ơn. Chưa có nghĩa là được duyệt, nên tôi sẽ xem và nộp giấy tờ.",
+      "vi_note": "通ると決まったわけではない nói việc hồ sơ sẽ được duyệt chưa ngã ngũ. Giữ trạng thái trước khi nộp, không làm người đọc tưởng đã có quyết định."
+    },
+    {
+      "ja": "変更の相談は契約の窓口でできますが、認められるとは限りません。",
+      "vi": "Có thể hỏi bộ phận hợp đồng về thay đổi, nhưng không chắc được chấp thuận.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fd89477c-90d9-5c1e-b9d1-32318477e5c9",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。今回はここで予約せず、別の預け先を探します。",
+      "vi": "Tôi hiểu. Lần này tôi không đặt ở đây và sẽ tìm nơi khác.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a295e497-4fd6-58a2-918b-4412538883aa",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "食べた量、水、活動の様子を、分かる範囲でメモしてください。気になる変化は予定日を待たずに連絡してください。",
+      "vi": "Trong khả năng có thể, xin ghi lượng ăn, nước uống và mức hoạt động. Nếu có thay đổi đáng lo, xin liên hệ trước ngày hẹn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0c6019fd-4d47-5567-8639-5f5277aea54e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ココの薬について、袋の指示を一緒に読んでいただけますか。いつ与えるかを間違えたくありません。",
+      "vi": "Xin cùng tôi đọc hướng dẫn trên túi thuốc của Coco được không? Tôi không muốn nhầm thời điểm cho dùng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "50640f3e-a3fb-5683-b761-5c9b2955ed5d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ココを迎えに来ました。昨日から今朝までの食事と水の記録を見せていただけますか。",
+      "vi": "Tôi đến đón Coco. Xin cho tôi xem ghi chép ăn uống từ hôm qua đến sáng nay.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b44be59a-bb5e-5f60-8017-9c08c925520b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "九時に電話を待ちます。もしその前に様子が大きく変わったら、すぐ連絡してください。",
+      "vi": "Tôi sẽ đợi cuộc gọi lúc 9 giờ. Nếu trước đó tình trạng thay đổi nhiều, xin báo ngay.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5d013cde-123d-5abe-b194-6ee7ff8f6c57",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "大丈夫です。もしまた音が聞こえたら、時間と場所を教えてください。私も確認します。",
+      "vi": "Không sao. Nếu lại nghe tiếng, xin cho biết giờ và chỗ. Tôi cũng sẽ kiểm.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "09b06f53-afba-56a8-bc8c-e0c05a72e08e",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二日後に戻る理由は、変化を比べるためですね。何を記録しておけばいいですか。",
+      "vi": "Lý do quay lại sau hai ngày là để so sánh thay đổi, đúng không? Tôi nên ghi gì?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0c6019fd-4d47-5567-8639-5f5277aea54e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。気づいた時間もメモしておきます。",
+      "vi": "Được. Tôi cũng sẽ ghi giờ nghe thấy.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "84e82148-7045-5ec5-8f0e-2a80b586fb42",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "家では食べた量と水、元気の変化を記録して、薬はこの袋の指示どおりですね。",
+      "vi": "Ở nhà tôi ghi lượng ăn, nước uống và mức hoạt động; thuốc theo đúng túi này, đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d53a4f47-c18a-5c61-a054-bd7c80a61aca",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、食べないのはココです。ハルは普段どおり食べています。",
+      "vi": "Xin lỗi, Coco mới là con ăn ít. Haru vẫn ăn như thường.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f8764704-7d08-54ba-bf0d-cecda99b6e11",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "迎えたいのは成犬一匹です。体重は約五キロで、ほかに動物は飼っていません。",
+      "vi": "Tôi định nhận một con chó trưởng thành, khoảng 5 kg; hiện không nuôi con nào khác.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0348f35d-9493-5488-beaf-a515c3b44e1a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "一匹で、十キロ未満ですね。申請が通るまでは連れて来ません。",
+      "vi": "Một con, dưới 10 kg. Tôi sẽ chưa đưa chó về cho đến khi đơn được chấp thuận.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f10a69e9-9976-5f1e-96d2-3307f1d23536",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "申請する前に、書類と共用部分の規則をもう一度確認したいです。どこで受け取れますか。",
+      "vi": "Trước khi nộp, tôi muốn xem lại hồ sơ và nội quy khu chung. Tôi lấy ở đâu?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2b4effdf-f2cd-5b11-93a2-e1255376581c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "犬のココが昨夜から食べる量を減らし、今朝はいつもほど遊びません。",
+      "vi": "Chó Coco từ tối qua ăn ít hơn, sáng nay không chơi nhiều như thường.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e789ba65-0d7d-5722-beb6-ef0ea2e6ad56",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先月、別の病院でもらった薬はもう終わりました。袋を持ってきました。今は飲ませていません。",
+      "vi": "Thuốc bệnh viện khác cho tháng trước đã hết. Tôi mang túi thuốc theo; hiện không cho uống.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fbd3166a-f89d-5481-a99c-ba6e740a3796",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。結果はいつごろ、どの方法で聞けますか。",
+      "vi": "Tôi hiểu. Khoảng khi nào và bằng cách nào tôi có thể biết kết quả?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5e5845c2-e60e-5ff1-902c-cd26d39705dc",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今夜まったく飲めない、呼吸が苦しそうなどの場合は、紙の時間外連絡先に相談しますね。",
+      "vi": "Nếu tối nay hoàn toàn không uống được hoặc có vẻ khó thở, tôi sẽ hỏi nơi liên hệ ngoài giờ ghi trên giấy, đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "eb0e1d6c-d907-51dc-b696-f697110ff87e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日診ていただいたココが、帰宅してから食べず、水もほとんど飲みません。今、相談できますか。",
+      "vi": "Coco được bác sĩ khám hôm nay. Từ khi về nhà, nó không ăn gì và hầu như không uống nước. Giờ tôi có thể trao đổi với bác sĩ được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d41e48cc-5b6f-5075-a7bf-3cb4e8e349d5",
+        "turn": 1
+      },
+      "source_vi": "Coco vừa được khám hôm nay từ khi về không ăn và hầu như không uống. Bây giờ tôi có thể hỏi không?",
+      "vi_note": "Tách mệnh đề về buổi khám khỏi mốc bắt đầu bỏ ăn là từ khi về nhà, và dịch 今、相談できますか thành lời xin trao đổi với bác sĩ."
+    },
+    {
+      "ja": "十時の再診で来ました。ココは昨日より少し食べましたが、まだ普段の半分ほどです。",
+      "vi": "Tôi đến tái khám lúc 10 giờ. Coco ăn khá hơn hôm qua một chút nhưng vẫn chỉ khoảng nửa mức thường.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "98c57310-44d6-51ad-be83-34b0e1504c24",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来月、二泊出かけます。犬のココを預ける前に、普段の習慣をお伝えしたいです。",
+      "vi": "Tháng sau tôi đi xa hai đêm. Trước khi gửi chó Coco, tôi muốn nói thói quen của nó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "166cbee3-ec32-5cfc-b2ea-acb09e675511",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "こちらでは小型犬を二泊預かっていますか。ココをお願いできる条件も知りたいです。",
+      "vi": "Ở đây có nhận chó nhỏ hai đêm không? Tôi muốn biết điều kiện để gửi Coco.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9cd0e417-4d3b-5393-b63f-588bbec80527",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "宿泊だけで、シャンプーはなしですね。緊急時は私の携帯へ先に電話してください。",
+      "vi": "Chỉ trông qua đêm, không tắm, đúng không? Khi khẩn cấp xin gọi di động của tôi trước.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "7ad9f17b-50c9-5ce5-b222-2f867bad1da2",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ココを預けに来ました。フード、食器、いつもの毛布を持ってきました。",
+      "vi": "Tôi đưa Coco đến gửi. Tôi mang thức ăn, bát và chăn quen của nó.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "54259b2c-d352-5272-900e-bc2a3ee213eb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "連絡ありがとうございます。水は飲みましたか。動き方や呼吸は普段と比べてどうですか。",
+      "vi": "Cảm ơn đã báo. Nó có uống nước không? Vận động và thở so với thường thế nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "bd94cf51-fd88-5e98-8348-daff5256e6fa",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "教えてくださってありがとうございます。まだ普段の量ではないので、明朝も確認してもらえますか。",
+      "vi": "Cảm ơn đã báo. Nó vẫn chưa ăn lượng thường, sáng mai xin kiểm tiếp được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "faf460fe-79cd-5dd6-a60d-1671b08b1f05",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ココと散歩に出るとき、この建物ではどの出口を使っていますか。",
+      "vi": "Khi đưa Coco đi dạo, ở tòa này mọi người dùng lối ra nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a73c5a54-8eb0-5b07-865f-e8213b9c03fb",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "教えてくださってありがとうございます。何時ごろ、どの辺りで聞こえましたか。",
+      "vi": "Cảm ơn đã cho biết. Khoảng mấy giờ và nghe từ phía nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "39acf894-64b0-5914-9b9a-cd5a28c4e200",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ココは茶色です。昨日のその時間は家の中にいました。別の犬かもしれませんね。",
+      "vi": "Coco màu nâu. Giờ đó hôm qua nó ở trong nhà. Có thể là chó khác.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "09b06f53-afba-56a8-bc8c-e0c05a72e08e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今夜から玄関の近くに長くいさせず、何に反応しているか見ます。一週間後に、まだ聞こえるか伺ってもいいですか。",
+      "vi": "Từ tối nay tôi sẽ không để nó ở gần cửa lâu và xem nó phản ứng với điều gì. Một tuần nữa tôi hỏi lại có còn nghe không được chứ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "84e82148-7045-5ec5-8f0e-2a80b586fb42",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先週、夜の鳴き声についてお話ししました。その後も聞こえましたか。",
+      "vi": "Tuần trước ta đã nói chuyện tiếng sủa buổi tối. Sau đó anh/chị còn nghe không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f0db4ffc-45bd-5009-9ce0-a078ec7803ce",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜か trong câu hỏi lồng",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに (mốc kéo dài và hạn chót)",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜わけではない・〜とは限らない (khi việc còn chờ quyết định)",
+      "jlpt_hint": "N3–N2",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md ; N2/N2_とは限らない_v01.md"
+    },
+    {
+      "heading": "〜ずに (làm việc sau mà bỏ qua việc trước)",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N2/N2_ずにすむ_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか (nhờ làm giúp)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜たら (nếu có thay đổi)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuđiềukiện〜たら_v01.md"
+    },
+    {
+      "heading": "〜ておく (làm sẵn để lát nữa có cái dùng)",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ておきます_v01.md"
+    },
+    {
+      "heading": "〜どおり・〜とおり (theo đúng lời đã dặn)",
+      "jlpt_hint": "N3–N4",
+      "bunpou_ref": "N3/N3_とおり・どおり_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Điều kiện nuôi trong chung cư",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2202.pdf",
+          "title": "環境省 — 住宅密集地における犬猫の適正飼養ガイドライン",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục IV.5 (1), trang in 12, khuyên kiểm tra trước xem tòa có cho nuôi và có giới hạn cân nặng hoặc số con không. Khung 集合住宅のペット飼育について, trang in 14, nêu phía quản lý hoặc chủ cho thuê xác định điều kiện, còn nội quy chi tiết có thể ghi thủ tục; bài học gợi ý hỏi tài liệu nào áp dụng cho căn mình."
+        }
+      ]
+    },
+    {
+      "point": "Mang theo ghi chép khi đi khám",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.obihiro.ac.jp/facility/hospital/%E9%A3%BC%E3%81%84%E4%B8%BB%E3%81%AE%E7%9A%86%E6%A7%98%E3%81%B8",
+          "title": "帯広畜産大学動物医療センター — 飼い主の皆様へ",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 来院までにご用意いただくもの, tiểu mục 一次診療の場合, nói người tới khám ban đầu nên mang thuốc đang dùng nếu có và cho biết ghi chú về biểu hiện hoặc điều cần hỏi giúp buổi khám suôn sẻ. Ví dụ dùng bữa tối hay sáng nay làm mốc là gợi ý cách diễn đạt."
+        }
+      ]
+    },
+    {
+      "point": "Điều kiện ở nơi gửi qua đêm",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://aeonpet.com/service/pethotel/",
+          "title": "イオンペット PETEMO — ペットホテル",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Phần 持ち物・注意事項 của đơn vị vận hành liệt kê giấy chứng nhận tiêm phối hợp và tiêm dại. Phần 設備のご案内 nêu số và cỡ phòng thay đổi theo cửa hàng, có giống chó có thể không nhận do cỡ phòng, và hướng dẫn hỏi từng cửa hàng khi đặt. Bài gợi ý hỏi riêng đầu mối liên hệ thú y, không dùng trang để suy ra quy trình thú y chung."
+        }
+      ]
+    },
+    {
+      "point": "Gặp người khác ở khu dùng chung",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2202.pdf",
+          "title": "環境省 — 住宅密集地における犬猫の適正飼養ガイドライン",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục IV.5 (2), trang in 13, nhắc có người ngại đi cùng thú trong thang máy, khuyên hỏi sự đồng ý của người đi cùng hoặc xuống ở một tầng giữa chừng, và tuân theo nội quy của tòa. Bài học chỉ dùng gợi ý hỏi người đi cùng và xác nhận nội quy với quản lý."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và lời bình xưng mình là giọng nhân vật. Đã đối chiếu đủ 30 tình huống V10 với đúng lượt V11 đã rà độc lập, giữ các nhánh 3→5, 9→10, 13→14, 14→15, 19→20, 23→24, 24→25 và 29→30.",
+    "Dùng thêm một câu V13 đã có để minh họa までに; giữ nghĩa hạn chót chậm nhất vào mốc. Câu tình huống vẫn lấy đúng V11. Giới hạn cân nặng, số phòng, lịch hẹn và cách xử lý của các cơ sở trong hội thoại là dữ kiện riêng của từng cảnh. Lời bác sĩ về thuốc chỉ quy chiếu túi thuốc riêng của Coco.",
+    "Đối chiếu cách chia 〜ずに với mục cấu trúc của bài bunpou 〜ずにすむ và lời thoại V11; bài chỉ giảng phần 〜ずに. Đối chiếu cách nối và chức năng lời nhờ của 〜ていただけますか qua bài bunpou 〜ていただけませんか, đồng thời giữ đúng đuôi trong lời thoại."
+  ]
+}

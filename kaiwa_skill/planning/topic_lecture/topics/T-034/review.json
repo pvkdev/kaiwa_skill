@@ -1,0 +1,45 @@
+{
+  "code": "T-034",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "042b45fb11370bd71e1d4084afa5f819578abab4c539c5a59726f96f6fd432c6",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, năm nhóm sự kiện và phạm vi V10. Bài giữ việc hỏi đúng đầu mối, kể các mốc, nộp bổ sung và phân biệt tiếp nhận với chấp thuận.",
+    "q2": "Đã rà tám mục mẫu, cách nối, công dụng và ví dụ V11. Có ba điểm có thể làm rõ ở bản dịch lời xin lịch, phần giải thích thứ tự và câu đặt mốc chưa chốt.",
+    "q3": "Đã mở cả hai PDF chính thức của ISA và so đúng mục với bài, supports_vi và basis official. Phần 4 của tài liệu hướng dẫn và mục 8.1 trang 121–122 của thao tác hệ thống xác nhận 申請完了 và 審査中 là hai trạng thái trước khi có kết quả. Mục 8.2 trang 123–125 xác nhận email báo yêu cầu và gửi phần được yêu cầu qua hệ thống trong luồng trực tuyến.",
+    "q4": "Đã so đủ 20 mô tả với các lượt V11 và 15 mối nối V10, kiểm nhân vật, các mốc 31 tháng 10 và 10, 11, 5 tháng 11 theo từng nhánh, câu nào đã rồi hay còn chờ, và phạm vi hẹn gọi lại về cách nộp.",
+    "q5": "Đã so tổng kết và câu nhắc lại với phần giảng. Đã kiểm ngày dự kiến, tình trạng giấy công ty, số tiếp nhận, kênh thông báo và bản dịch các câu lặp."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 47,
+      "excerpt": "xin ghi ngày có thể hỗ trợ và cách đặt lịch",
+      "issue_vi": "日時 bao gồm cả giờ và ngày, trong khi bản dịch nêu ngày. Tình huống 4 bắt đầu từ việc khung giờ hiện tại chưa có người hỗ trợ tiếng Việt nên giờ trong lịch mới có ích cho người học. Bản dịch lặp ở tình huống 4.",
+      "suggest_vi": "Dùng “ngày giờ có thể hỗ trợ” ở cả hai chỗ."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 73,
+      "excerpt": "Động từ ở vế cuối cho biết người nói đã làm hay mới định làm.",
+      "issue_vi": "Câu này dễ được hiểu là quy tắc chung giới hạn vế sau vào việc đã làm hoặc việc dự định của chính người nói. Hai ví dụ trong mục đang nói về dự định, còn 〜てから chủ yếu xác định thứ tự và cũng dùng được khi vế sau là chỉ dẫn hoặc việc của người khác.",
+      "suggest_vi": "Giới hạn nhận xét về dự định vào hai ví dụ hoặc giải thích rằng thời và người làm việc sau được xác định theo vế chính và ngữ cảnh."
+    },
+    {
+      "id": "R03",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 95,
+      "excerpt": "Đến khi xác nhận được, tôi chưa ghi chốt ngày đó.",
+      "issue_vi": "“Tôi chưa ghi” có thể nghe như báo tình trạng tính đến hiện tại. しないようにします là việc nhân viên cam kết sẽ làm trong thời gian chờ, cùng với mốc 確認できるまで.",
+      "suggest_vi": "Có thể dịch “Tôi sẽ để ngày đó ở trạng thái chưa chốt cho tới khi xác nhận được.”"
+    }
+  ]
+}
