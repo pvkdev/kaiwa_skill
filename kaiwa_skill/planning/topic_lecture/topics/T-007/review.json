@@ -2,62 +2,26 @@
   "code": "T-007",
   "skill": "kaiwa-topic-lecture-review",
   "reviewed_on": "2026-11-29",
-  "reviewer": "codex-ra-29 / gpt-6.2-sol (reasoning high)",
+  "reviewer": "codex-ra-53 / gpt-6.2-sol (reasoning high)",
   "independence": "khác tác nhân với người viết",
-  "bai_giang_sha256": "a9bdea207e1e0f20c1ba1fb892989d4fbd9472c986b1e575955d85e37fc2c8c4",
-  "verdict": "can_sua",
+  "bai_giang_sha256": "33b791d0b81cdf9b3fba1574ac66815a95aa4abba8929221eaf42cf5ccd1024c",
+  "verdict": "dat",
   "checked": {
-    "q1": "Đã so mở đầu và tổng quan với mục tiêu, bốn trọng tâm, ba sự kiện và coverage_note V10. Bài tập trung vào chia sẻ cảm xúc và làm rõ nhu cầu.",
-    "q2": "Đã so bảy mục mẫu với ví dụ V11/V13 và cách nối. Ví dụ わけじゃない minh họa đúng biến thể kết câu đã ghi. Ví dụ 話せそう đúng nhưng cách nêu quy tắc thiếu bước chuyển sang thể khả năng.",
-    "q3": "Bài không có mục Lưu ý thực tế và hồ sơ không dẫn nguồn cho mục này. Các thỏa thuận báo đổi lịch được trình bày trong đúng ngữ cảnh của các nhân vật.",
-    "q4": "Đã so 15 mô tả với bối cảnh và lượt lời V11, kiểm đủ bảy điểm nối V10, người nói, diễn biến, phạm vi và mức chắc chắn.",
-    "q5": "Đã so tổng kết với các mẫu và tình huống, đối chiếu các vai xưng hô, mốc hẹn và bản dịch của câu lặp."
+    "q1": "Đã đối chiếu mở đầu và tổng quan với mục tiêu, bốn trọng tâm, ba sự kiện và phạm vi V10. Bản mới nói rõ nhu cầu muốn người kia nghe mình kể.",
+    "q2": "Đã so bảy mục ngữ pháp với cách nối và ví dụ V11/V13. Bản mới đã nêu bước chuyển sang dạng khả năng trước そう, tách vai trò của って và んだよね, làm rõ sắc thái của うれしくて và なら〜話せそう trong bản dịch. Ví dụ わけじゃない minh họa biến thể kết câu đã giảng.",
+    "q3": "Đã kiểm các đoạn về cách phối hợp khi đổi lịch. Đây là thỏa thuận trong hội thoại của các nhân vật. Bài không có lưu ý thực tế hay tuyên bố cần dẫn trang nguồn riêng.",
+    "q4": "Đã so 15 mô tả, câu then chốt và bảy điểm nối với V10 và từng hội thoại V11. Đã kiểm người nói, việc đã xảy ra hay dự kiến, điều kiện và mức chắc chắn.",
+    "q5": "Đã so tổng kết với các mẫu và tình huống, đối chiếu cách xưng hô, mốc hẹn và bản dịch của các câu được dùng lại."
   },
   "findings": [
     {
       "id": "R01",
       "question": 2,
-      "severity": "lech",
-      "line": 115,
-      "excerpt": "có thể lấy động từ thể ます, bỏ ます rồi thêm そう",
-      "issue_vi": "Hướng dẫn đang giải thích cách dự đoán khả năng thực hiện nhưng bỏ bước dùng dạng khả năng. Làm theo từ 話します sẽ ra 話しそう, nghĩa là có vẻ sẽ nói, còn 話せそう mới là có vẻ nói được.",
-      "suggest_vi": "Nêu rõ chuyển sang dạng khả năng trước, đưa về thể ます rồi bỏ ます và thêm そう. Giữ ví dụ 話します → 話せます → 話せそう."
-    },
-    {
-      "id": "R02",
-      "question": 2,
       "severity": "nen_xem",
-      "line": 103,
-      "excerpt": "có thể nói tiếp bằng một đuôi như 〜んだよね",
-      "issue_vi": "Cách diễn đạt dễ gợi rằng có thể gắn んだよね ngay sau って. Trong ví dụ, んだよね đứng sau vị ngữ 心配してくれてる của phần xác nhận.",
-      "suggest_vi": "Nói rõ って đánh dấu nội dung nhắc lại, còn んだよね kết thúc phần xác nhận ở sau đó."
-    },
-    {
-      "id": "R03",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 31,
-      "excerpt": "Tớ thấy vui vui.",
-      "issue_vi": "Ví dụ được chọn để dạy 〜くて bỏ lửng lý do cuối lượt lời. Dịch thành một câu cảm xúc trọn vẹn làm mờ đúng cách dùng đang giảng.",
-      "suggest_vi": "Có thể gợi ý «Tại tớ thấy vui vui ấy mà» hoặc ghi ngắn rằng người nói ngầm giải thích vì sao mình nhắc chuyện cây ra lá. Nếu đổi câu dịch, đồng bộ chỗ lặp."
-    },
-    {
-      "id": "R04",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 127,
-      "excerpt": "Tối mai có lẽ tớ sẽ nói chuyện bình tĩnh hơn.",
-      "issue_vi": "Câu Việt còn độ phỏng đoán nhưng làm mờ なら nêu phương án và khả năng trong 話せそう. Người học dễ hiểu thành một dự đoán chung về ngày mai.",
-      "suggest_vi": "Có thể dịch «Nếu là tối mai thì chắc tớ nói chuyện bình tĩnh được.»"
-    },
-    {
-      "id": "R05",
-      "question": 1,
-      "severity": "nen_xem",
-      "line": 11,
-      "excerpt": "khi nào mình muốn được nghe",
-      "issue_vi": "«Muốn được nghe» có thể được đọc là mình muốn nghe người kia, trong khi mục tiêu ở đây là nhờ người kia lắng nghe mình. Tổng kết dòng 231 cũng dùng cách nói này.",
-      "suggest_vi": "Có thể dùng «muốn được lắng nghe» hoặc «muốn người kia nghe mình kể» ở cả hai chỗ."
+      "line": 71,
+      "excerpt": "báo trước một tiếng ngay lúc có khả năng đổi",
+      "issue_vi": "Cụm «báo trước một tiếng» có thể được hiểu là báo sớm một giờ. Ví dụ V11 nhờ báo sơ ngay khi thấy có khả năng đổi lịch, dù lịch còn đang điều chỉnh.",
+      "suggest_vi": "Có thể viết «báo sơ ngay khi thấy có khả năng đổi lịch» để thời điểm nhờ báo rõ ngay từ phần giải thích."
     }
   ]
 }

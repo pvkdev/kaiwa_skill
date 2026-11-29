@@ -143,3 +143,29 @@ Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ m�
 - Hai root phụ xác nhận bàn giao đủ nhóm. Vòng có 13 drafted, gồm 7 bản đã sửa và 6 bài mới. Tổng cộng 18 approved, 0 blocked.
 - Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 1 lệch ở Sơ, 6 ở Trung và 2 ở Thượng. Vòng này chưa có lượt rà mới.
 - Preview có 13 bài Sơ, 9 bài Trung và 9 bài Thượng. Báo cáo đánh dấu các phiếu rà đã cũ của 7 bài sau sửa.
+- Commit vòng 5 `46cd5237`.
+
+## Vòng 6 · 2026-11-29 17:55 +0900
+
+- **Sơ** · ra S-006/S-010, ra S-008/S-012, ra S-009.
+  - S-006 · codex-ra-46 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - S-010 · codex-ra-46 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-008 · codex-ra-49 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - S-012 · codex-ra-49 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-009 · codex-ra-52 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+- **Trung** · ra T-004/T-006, ra T-005, ra T-007.
+  - T-004 · codex-ra-47 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - T-006 · codex-ra-47 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - T-005 · codex-ra-50 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - T-007 · codex-ra-53 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+- **Thượng** · ra H-003/H-007, ra H-005, ra H-006.
+  - H-003 · codex-ra-48 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - H-007 · codex-ra-48 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - H-005 · codex-ra-51 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - H-006 · codex-ra-54 · needs_fix. 1 lech, 1 nen_xem, 0 ghi_chu.
+    - Dòng 227. Tiêu đề dễ đọc thành Minh hỏi trực tiếp khách. Ở V11 S016, Minh hỏi Hana về phần hỗ trợ khách còn lại rồi hai người phân công nội bộ. Phần mô tả ngay sau tiêu đề đã đúng vai.
+
+- Root Trung đối chiếu trạng thái, hash và xác nhận độc lập của 13 bài. Hai root phụ bàn giao đủ nhóm đúng vòng.
+- Vòng này duyệt 12 bài. H-006 cần sửa. Có 30 approved trong lượt, với Sơ 13, Trung 9, Thượng 8. Không có blocked.
+- Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 0 lệch ở Sơ, 0 ở Trung và 1 ở Thượng.
+- Đã dựng lại ba preview và báo cáo rà cho 31 bài.

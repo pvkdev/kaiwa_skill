@@ -4,33 +4,14 @@
   "reviewed_on": "2026-11-29",
   "reviewer": "gpt-6.2-sol (Codex, reasoning high)",
   "independence": "khác tác nhân với người viết",
-  "bai_giang_sha256": "ca3218cd4424c7ad79eee82218303efcb1856ac8db9f7b868527a2fbb9e97e30",
-  "verdict": "can_sua",
+  "bai_giang_sha256": "b44a50a14a2d650afc8e072d7b051505a6a72085a8c3d852d9347164e3bf49d2",
+  "verdict": "dat",
   "checked": {
-    "q1": "Đối chiếu mở đầu và tổng quan với mục tiêu, ba trọng tâm, bốn sự kiện V10 và coverage_note. Phạm vi giữ ở gọi khách mới, thu xếp cuộc gặp và xử lý sau cuộc gọi, có phân biệt với kỹ năng điện thoại cơ bản và phát triển khách dài hạn.",
-    "q2": "Rà sáu mục, cách nối và ví dụ V11/V13 theo công dụng từng mẫu. Hai ví dụ mở rộng お取り次ぎいただけますか và 〜が主な目的でよろしいでしょうか có giải thích tương ứng. Cấu trúc 〜ていただけませんか thiếu ví dụ đúng dạng.",
-    "q3": "Bài không có mục Lưu ý thực tế và practical_notes trong sources.json rỗng. Các lưu ý về vai, kính ngữ và phân biệt giờ gọi lại với giờ gặp phục vụ trực tiếp kỹ năng đang luyện. Không thấy dữ kiện hoặc quy trình ngoài đời cần bổ sung nguồn.",
-    "q4": "Đặt đủ 16 mô tả cạnh hội thoại V11 và kiểm tiêu đề, mối nối V10, lượt lời, vai, thời điểm, điều kiện, mức chắc chắn và câu trích. Các diễn biến khớp. Bản Việt ở tình huống 13 hơi thu hẹp câu hỏi về thời điểm xem lại.",
-    "q5": "So các ý và câu ôn với phần đã dạy. Giờ gọi lại, giờ gặp, phạm vi dừng gọi và cách xưng hô thống nhất. Các câu Nhật lặp lại giữ cùng bản Việt."
+    "q1": "So mở đầu và tổng quan với mục tiêu, ba trọng tâm, bốn sự kiện và coverage_note V10. Bài giữ phạm vi hẹn khách mới, thu xếp cuộc gặp và xử lý khi chưa có hẹn.",
+    "q2": "Rà sáu mục ngữ pháp và độ phù hợp công dụng trong V11/V13. R01 đã được xử lý bằng 同席していただけませんか đúng thể て ở V13-016. お取り次ぎいただけますか và 〜が主な目的でよろしいでしょうか là hai dạng mở rộng được giải thích trong bài.",
+    "q3": "Bài không có mục Lưu ý thực tế và practical_notes rỗng. Hướng dẫn về kính ngữ theo vai và phân biệt giờ gọi lại với giờ gặp đã nằm trong phần dạy cách nói, không có dữ kiện hay quy trình cần dẫn nguồn riêng.",
+    "q4": "So đủ 16 mô tả và câu then chốt với V11 theo vai, thời điểm, điều kiện và mức chắc chắn, đồng thời kiểm tên và nhánh nối V10. R02 đã được xử lý bằng câu hỏi mở về thời điểm xem lại, bỏ hàm ý định kỳ và giữ sắc thái giới hạn của だけ.",
+    "q5": "So các ý và câu ôn với nội dung đã dạy. Giờ gọi lại, đối tượng, phạm vi dừng liên hệ và bản Việt của các câu lặp nhất quán."
   },
-  "findings": [
-    {
-      "id": "R01",
-      "question": 2,
-      "severity": "lech",
-      "line": 54,
-      "excerpt": "十五分ほどご説明する機会をいただけませんか。",
-      "issue_vi": "Đây là ví dụ phủ định duy nhất trong mục nhưng thuộc cấu trúc danh từ ＋ をいただけませんか để xin một cơ hội. Động từ ご説明する bổ nghĩa cho 機会, nên ví dụ chưa dạy được cấu trúc động từ thể て ＋ いただけませんか được nêu trong tiêu đề và phần cấu trúc.",
-      "suggest_vi": "Thêm ví dụ đúng mẫu 〜ていただけませんか, chẳng hạn câu nhờ chuyên viên khác cùng dự ở V13-016 có 同席していただけませんか. Có thể giữ câu xin cơ hội dưới dạng ví dụ mở rộng đã giải thích."
-    },
-    {
-      "id": "R02",
-      "question": 4,
-      "severity": "nen_xem",
-      "line": 202,
-      "excerpt": "có thời điểm nào thường xem lại cách vận hành tài liệu không ạ?",
-      "issue_vi": "Từ ‘thường’ hướng người nghe sang một lịch định kỳ, trong khi 見直す時期があるか chỉ hỏi có thời điểm xem lại hay không. Sato trả lời là thời điểm đó chưa được quyết định.",
-      "suggest_vi": "Bỏ ‘thường’ và giữ câu hỏi mở về thời điểm phía khách có thể xem lại cách vận hành tài liệu."
-    }
-  ]
+  "findings": []
 }

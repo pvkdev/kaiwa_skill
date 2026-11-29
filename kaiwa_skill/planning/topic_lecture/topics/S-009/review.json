@@ -1,0 +1,27 @@
+{
+  "code": "S-009",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex · gpt-6.2-sol (reasoning high) · codex-ra-52",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "b82ab54764fb9441977689f046c4390b04a5c03d0499103603e7fcaec2a31cdc",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, bốn sự kiện và phạm vi V10. Bài bao quát cả hỏi đường, dùng thư viện, dự buổi gặp và hỏi đặt, dùng phòng.",
+    "q2": "Đã so cách ghép, ngữ cảnh và câu minh họa của tám mẫu với hội thoại V11. 読んでもいいですか đúng mẫu xin phép. Ví dụ thứ hai của mục ありますか chuyển từ nêu địa điểm sang mô tả thư viện theo giờ mở cửa.",
+    "q3": "Đã mở cả hai trang chính thức của thư viện công Suginami và so với supports_vi. Trang đăng ký xác nhận điều kiện mượn và giấy tờ, trang tra cứu xác nhận vị trí, trạng thái, ký hiệu 禁帯 và dùng phiếu ở quầy. Gợi ý hỏi về cuốn cụ thể đi cùng phạm vi của từng lưu ý.",
+    "q4": "Đã đối chiếu đủ 21 tên với V10 và từng mô tả, câu Nhật với V11. Đã kiểm người nói, thời điểm, điều kiện, độ chắc chắn và đủ chín liên kết nối tiếp, kể cả tình huống 21 nối từ 19.",
+    "q5": "Đã so năm ý tổng kết và năm cặp câu với phần trên. Ngày giờ, địa điểm, số phòng, nhóm bốn người, hạn rời phòng và bản dịch câu lặp nhất quán."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 29,
+      "excerpt": "週末に開いている図書館はありますか。",
+      "issue_vi": "Ví dụ này hỏi có thư viện mở cuối tuần hay không. に đi với 開いている để chỉ thời điểm, còn trong ví dụ trước に đi với あります để chỉ nơi chốn. Lời giảng đã giải thích cách dùng 週末に nhưng vị trí câu dưới tiêu đề mẫu chỉ nơi chốn có thể khiến người mới tưởng hai câu dùng cùng cấu trúc.",
+      "suggest_vi": "Nêu rõ đây là câu mở rộng với 〜はありますか, trong đó 週末に開いている bổ nghĩa cho 図書館 và câu lược phần nêu địa điểm."
+    }
+  ]
+}
