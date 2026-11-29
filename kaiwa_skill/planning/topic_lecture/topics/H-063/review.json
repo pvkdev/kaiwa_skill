@@ -1,0 +1,54 @@
+{
+  "code": "H-063",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "f14dc6205f07d4b27da957143a7b352f19a222935c9eb6de10ec702d82f8b0f8",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mục tiêu, hai trọng tâm, sáu sự kiện và phạm vi bài tổng hợp V10; registry xác nhận H-57 hiển thị H-063. H1 dùng tên hiển thị được điều phối chốt ở roll-thuong-139; status.json và sources.json giữ tên V10.",
+    "q2": "Đã rà mười mục ngữ pháp, chức năng, ví dụ và các cụm chỉ dự kiến, hạn, chờ và đã xử lý; xác nhận bảy tệp Bunpou dẫn trong danh mục ngữ pháp.",
+    "q3": "Đã mở B25 bài 4 dòng 217–260 về chuyển lời và mức chắc chắn, cùng lesson.md và practice.json của sj-thuong-17. Tiệm in, giá và xử lý tiền là hư cấu theo V11. Bài không có mục lưu ý thực tế hay nguồn ngoài cần xác minh.",
+    "q4": "Đã đối chiếu đủ 30 cảnh và bảy nhánh nối tiếp V11. Kiểm các mốc gọi và nhận, điều kiện chọn 20 tờ A4 sau khi xem mẫu, họp lúc 11 giờ, giới hạn 12 giờ 45, cập nhật 11 giờ, 11 giờ 25 và 11 giờ 30. Ở nhánh Aki, kiểm ai gọi quán, chưa hẹn lại, không có phí và ai chủ động liên hệ. Đơn 427 giữ rõ phần đã giao hoặc đã sửa, khoản chờ quản lý rồi được duyệt 600 yên và cuộc hẹn đến quầy lúc 16 giờ.",
+    "q5": "Đã so tổng kết và ví dụ lặp với phần mẫu, các mốc và điều kiện trong V11. SHA-256 của bài, V11 và V13 khớp sources.json. Toàn bộ 37 lượt dẫn khớp nguyên văn Nhật với nguồn V11."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 1,
+      "severity": "ghi_chu",
+      "line": 1,
+      "excerpt": "Tổng hợp A: ứng biến trong một ngày ở Nhật",
+      "issue_vi": "Đây là H1 hiển thị đã được root Trung chốt cho mã này vì cụm từ trong tên V10 vướng bộ quét. Check báo đúng một cảnh báo dự kiến về chênh lệch tiêu đề. Tên V10 vẫn đúng trong trạng thái và hồ sơ nguồn, cùng lý do ở sources.notes.",
+      "suggest_vi": "Giữ phương án hiển thị và hồ sơ tên V10 theo quyết định đã ghi."
+    },
+    {
+      "id": "R02",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 203,
+      "excerpt": "Kenta nhờ bạn báo sớm, dù mới biết giờ dự kiến về.",
+      "issue_vi": "Ở S005, 帰る時刻だけでも先に送って là hãy báo trước ít nhất giờ về, tức Kenta ưu tiên nội dung cần nhận trước. Câu tóm tắt giữ được ý báo sớm nhưng đặt trọng tâm vào mức chắc của giờ về.",
+      "suggest_vi": "Nêu rằng nếu việc in hoặc họp kéo dài, Kenta nhờ Linh báo trước ít nhất giờ dự kiến về."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 297,
+      "excerpt": "Phần chênh tiền, khi nào tôi được trả lời?",
+      "issue_vi": "Trong S019, いつまでに hỏi mốc muộn nhất có thể nhận trả lời. Câu Việt có thể hiểu là hỏi giờ dự kiến nói chung.",
+      "suggest_vi": "Giữ chậm nhất trong câu Việt để khớp mô tả tình huống và phần ngữ pháp về hạn liên hệ."
+    },
+    {
+      "id": "R04",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 325,
+      "excerpt": "Bạn đồng ý để lịch trống.",
+      "issue_vi": "Cụm để lịch trống có thể gợi Linh sẽ giữ một khoảng rảnh. S024 nói rõ Linh sẽ không tự chọn và giữ một ngày hẹn mới.",
+      "suggest_vi": "Nêu cam kết Linh sẽ chưa chủ động chốt ngày hẹn lại với Aki."
+    }
+  ]
+}

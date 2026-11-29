@@ -1183,3 +1183,36 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 28 `83622e2d`.
+
+## Mốc lấp slot 29 · 2026-11-29 22:26 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-063 · codex-ra-147 · approved.
+  - Bàn giao roll-thuong-135: lecture.py từ chối chính tiêu đề V10 ở dòng 1 vì chứa ‘kịch bản’. check exit 1, mark drafted exit 2. Worker đã dừng và đã lưu bài cùng sources.json; status vẫn drafting với owner gốc.
+  - Tiếp bản đã lưu bằng chính tác nhân và owner codex-viet-thuong-129 ở roll-thuong-139. Tên V10 giữ nguyên trong metadata, tiêu đề hiển thị đã qua kiểm định và rà độc lập.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đã đọc tổng quan và sáu cảnh, đúng mốc, đầu mối chuyển việc và khoản còn chờ. Không có lưu ý thực tế. Bản đã lưu, giữ nguyên H1 canonical, chưa đạt kiểm vì một lỗi quét tiêu đề.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc lại tổng quan và sáu cảnh, kiểm H1 mới cùng V10 nguyên văn trong status/sources, sai khác được ghi để người rà kiểm. Giữ nội dung, không có lưu ý thực tế.
+  - Rà độc lập, 0 lech, 3 nen_xem, 1 ghi_chu.
+- T-081 · codex-ra-106 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 10 mối nối, 9 mẫu, 38 cặp, 26 lượt V11, 0 câu mới/cảnh báo, 6 vi_note. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1/5/8/11/15. Giữ ai gom và duyệt, bản nào dùng, 15/15:30, chưa hẹn đối tác, quầy nhận trước rồi mới cập nhật bản chung.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-083 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. Drafted 16 cảnh, 4 cụm, 9 nhánh, 8 mẫu, 36 cặp, 24 lượt V11, 0 câu mới/cảnh báo. Lưu ý OJT nguồn Gunma. Đọc tổng quan, lưu ý và cảnh 1/5/9/12/16. Giữ mã kiểu máy/số phiếu, phiếu thứ hai chỉ lưu nháp, Fujimoto kiểm và lịch xem lại 15 giờ thứ Năm.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-085 · codex-ra-103 · approved.
+  - Worker codex-viet-trung-154. Đọc kiểm của root so. Tổng quan, lưu ý và năm cảnh khớp V10/V11 về tên công ty, hạn chế chi tiết trước nối máy, đọc lại mã đã sửa, hẹn gọi lại theo đúng số và hạn gửi/nhận. Cục Văn hóa xác nhận dùng họ hoặc chức vụ の họ cho người bên mình. Nhờ rà sắc thái 予定 và ba mốc trong cảnh 9, 12.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-086 · codex-ra-149 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 12 cảnh, 7 nhánh, 8 mẫu, 45 cặp, 29 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Lưu ý Cơ quan Văn hóa Nhật. Đọc tổng quan, lưu ý và cảnh 1/4/7/9/12. Phân vai trực tổng đài, nhầm tên và người cần nối, giữ 3048 và mốc xin gọi lại 16 giờ có điều kiện.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-087 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 7 nhánh, 9 mẫu, 46 cặp, 23 lượt V11, 0 câu mới/cảnh báo, 3 vi_note. Không có lưu ý riêng. Đọc tổng quan, mục lưu ý trống và cảnh 1/4/7/9/12. Phân tổng đài/máy lẻ, chỉ chuyển lời và không gọi nhánh 4, người kiểm/người trả lời, 15 giờ và sau đó email.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 7 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 1 lệch · trung bình 0.2/bài · đạt 5/6
+- Kết luận: trong ngưỡng

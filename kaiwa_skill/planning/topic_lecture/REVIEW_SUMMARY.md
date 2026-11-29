@@ -163,7 +163,12 @@
 | T-078 | đạt | 0 | 0 | 0 |  |
 | T-079 | đạt | 0 | 1 | 0 |  |
 | T-080 | đạt | 0 | 0 | 0 |  |
+| T-081 | đạt | 0 | 1 | 0 |  |
 | T-082 | đạt | 0 | 1 | 0 |  |
+| T-083 | đạt | 0 | 0 | 0 |  |
+| T-085 | đạt | 0 | 1 | 0 |  |
+| T-086 | đạt | 0 | 0 | 0 |  |
+| T-087 | đạt | 0 | 0 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -226,6 +231,7 @@
 | H-060 | đạt | 0 | 1 | 0 |  |
 | H-061 | đạt | 0 | 1 | 0 |  |
 | H-062 | đạt | 0 | 3 | 0 |  |
+| H-063 | đạt | 0 | 3 | 1 |  |
 
 ## S-001
 
@@ -1246,11 +1252,41 @@ Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - Không có phát hiện.
 
+## T-081
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 231):** Cân nhắc làm nhẹ bước được đề nghị trong 一緒に判断していただけますか. Ở đây Thảo xin hai trưởng nhóm cùng ra quyết định vì Vận hành khó tự chốt việc gửi bản chưa đủ. Gợi ý: Có thể diễn đạt là nhờ hai trưởng nhóm cùng quyết định cách xử lý, dựa trên lịch kiểm của Vận hành và hạn của đối tác.
+
 ## T-082
 
 Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
 
 - **Nên xem · Tình huống (dòng 217):** Trong V11, đây là câu trả lời cho câu hỏi nếu bàn demo chuyển thì ảnh hưởng chỗ nào. Lời dẫn trên đã nêu đúng điều kiện, nhưng khi đọc riêng cặp ví dụ, bản dịch có thể nghe như việc thay đổi hướng dẫn đã chắc. Gợi ý: Có thể đặt lại điều kiện ngay đầu câu dịch, chẳng hạn Nếu bàn demo đổi vị trí thì hướng dẫn ở chỗ rẽ cuối sẽ thay đổi.
+
+## T-083
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-085
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 187):** Cụm ‘khung giờ giao chậm nhất bốn giờ chiều’ có thể được đọc là hạn giao hàng. Trong V11, bốn giờ là hạn Haruta cần biết thông tin về khung giờ giao để bố trí người nhận. Ba giờ là hạn dự kiến của cuộc gọi lại. Gợi ý: Có thể viết ‘Chậm nhất bốn giờ chiều, đối tác cần biết khung giờ giao hàng để bố trí người nhận.’
+
+## T-086
+
+Rà ngày 2026-11-29 · codex-ra-149 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-087
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
 
 ## H-001
 
@@ -1660,3 +1696,12 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Mẫu ngữ pháp (dòng 27):** Động từ chọn truyền được ý chọn tài liệu nhưng làm mờ thao tác thu hẹp phạm vi mà 〜に絞ります đang minh họa. Gợi ý: Diễn đạt Em sẽ giới hạn phạm vi ở thông báo lớp học công khai của trung tâm và đồng bộ các bản dịch lặp.
 - **Nên xem · Mẫu ngữ pháp (dòng 119):** Câu Việt đủ thông tin về số người nhưng chưa cho thấy sắc thái nhờ hai người hỗ trợ của 協力してもらって trong mục đang giảng. Gợi ý: Viết rõ Ngày mai em sẽ nhờ hai người hỗ trợ thử quy trình mới và đồng bộ với bản dịch ở S015.
 - **Nên xem · Tình huống (dòng 339):** S018 có だけ để giới hạn phần Kenta sẽ nói vào số người và cách thử. Câu tóm tắt nêu đúng hai phần nhưng còn có thể làm rõ giới hạn này. Gợi ý: Thêm chỉ trước bổ sung để giữ rõ phạm vi phát biểu của Kenta trong phần hỏi đáp.
+
+## H-063
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 203):** Ở S005, 帰る時刻だけでも先に送って là hãy báo trước ít nhất giờ về, tức Kenta ưu tiên nội dung cần nhận trước. Câu tóm tắt giữ được ý báo sớm nhưng đặt trọng tâm vào mức chắc của giờ về. Gợi ý: Nêu rằng nếu việc in hoặc họp kéo dài, Kenta nhờ Linh báo trước ít nhất giờ dự kiến về.
+- **Nên xem · Tình huống (dòng 297):** Trong S019, いつまでに hỏi mốc muộn nhất có thể nhận trả lời. Câu Việt có thể hiểu là hỏi giờ dự kiến nói chung. Gợi ý: Giữ chậm nhất trong câu Việt để khớp mô tả tình huống và phần ngữ pháp về hạn liên hệ.
+- **Nên xem · Tình huống (dòng 325):** Cụm để lịch trống có thể gợi Linh sẽ giữ một khoảng rảnh. S024 nói rõ Linh sẽ không tự chọn và giữ một ngày hẹn mới. Gợi ý: Nêu cam kết Linh sẽ chưa chủ động chốt ngày hẹn lại với Aki.
+- **Ghi chú · Bám chủ đề (dòng 1):** Đây là H1 hiển thị đã được root Trung chốt cho mã này vì cụm từ trong tên V10 vướng bộ quét. Check báo đúng một cảnh báo dự kiến về chênh lệch tiêu đề. Tên V10 vẫn đúng trong trạng thái và hồ sơ nguồn, cùng lý do ở sources.notes. Gợi ý: Giữ phương án hiển thị và hồ sơ tên V10 theo quyết định đã ghi.
