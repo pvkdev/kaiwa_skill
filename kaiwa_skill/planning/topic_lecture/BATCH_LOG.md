@@ -1092,3 +1092,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 25 `12909a76`.
+
+## Mốc lấp slot 26 · 2026-11-29 22:03 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-057 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-129. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh. Các ví dụ cụ thể giữ hai cách phân tích, phân biệt trận cũ/mới, tin fan và nguồn chính thức. Đã đọc cả tám dòng có cảnh báo và xác nhận tất cả là nghĩa đen. Không có lưu ý thực tế vì tên người và sự kiện giả định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-058 · codex-ra-144 · approved.
+  - Worker codex-viet-thuong-132. Đọc kiểm của root thuong. Đọc tổng quan, lưu ý và sáu cảnh. Bài giữ phạm vi từng gia đình, các mùa và quyền chọn tham gia. Lưu ý dùng dụng cụ chung khớp mục lẫn chất gây dị ứng của CAA, cảnh 22 hỏi trước khi nói về nếm hay làm.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- H-059 · codex-ra-141 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Đọc tổng quan và sáu cảnh. Giữ lịch sử theo trưng bày, trải nghiệm theo đường đi, ký ức chưa chắc và cách hỏi nhiều người trước khi công khai. Không có lưu ý thực tế cho thị trấn giả định.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-075 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-143. Đọc kiểm của root Trung. Drafted 15 cảnh, 4 cụm, 11 mối nối, 9 mẫu, 53 cặp, 35 lượt V11, 0 câu mới/cảnh báo. Hai vi_note, đối chiếu B24/B03/bunpou, không có lưu ý riêng. Sửa R01 17 giờ gồm đúng hạn và R02 có thể nhận làm 12 dòng ở các ví dụ lặp. 0 câu mới/cảnh báo. Đọc tổng quan, mục lưu ý trống, cảnh 1, 5, 8, 11, 15. Giữ việc/giờ ưu tiên, ai kiểm/ai tự nộp, hạn 17:00 khác gửi 16:48 và xác nhận 16:53. Đọc lại năm cảnh và đối chiếu hai cặp đã sửa ở hai chỗ lặp, giữ đúng nghĩa và thời gian.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-076 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 6 nhánh, 8 mẫu, 44 cặp, 26 lượt V11, 0 câu mới/cảnh báo, 5 vi_note. Không lưu ý riêng. Đọc tổng quan, mục lưu ý trống, cảnh 1, 4, 7, 9, 12. Giữ vai gợi ý, điều thử và chờ khách, ba trong năm người, tình trạng chỉ mới trao đổi đến bước thử.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-077 · codex-ra-140 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. Drafted 12 cảnh, 3 cụm, 6 mối nối, 9 mẫu, 31 cặp, 19 lượt V11, 0 câu Nhật mới/cảnh báo, 3 vi_note. Đọc tổng quan, mục lưu ý trống, cảnh 1, 4, 7, 9, 12. Giữ mốc 13–15 thứ Tư, chưa quyết việc đối chiếu bìa, hẹn riêng và phân công hiện tại tiếp tục.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

@@ -152,6 +152,9 @@
 | T-072 | đạt | 0 | 1 | 0 |  |
 | T-073 | đạt | 0 | 0 | 0 |  |
 | T-074 | đạt | 0 | 0 | 0 |  |
+| T-075 | đạt | 0 | 0 | 0 |  |
+| T-076 | đạt | 0 | 1 | 0 |  |
+| T-077 | đạt | 0 | 1 | 0 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
 | H-003 | đạt | 0 | 0 | 0 |  |
@@ -208,6 +211,9 @@
 | H-054 | đạt | 0 | 1 | 0 |  |
 | H-055 | đạt | 0 | 2 | 0 |  |
 | H-056 | đạt | 0 | 3 | 0 |  |
+| H-057 | đạt | 0 | 1 | 0 |  |
+| H-058 | đạt | 0 | 1 | 0 |  |
+| H-059 | đạt | 0 | 1 | 0 |  |
 
 ## S-001
 
@@ -1161,6 +1167,24 @@ Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân v�
 
 - Không có phát hiện.
 
+## T-075
+
+Rà ngày 2026-11-29 · codex-ra-161 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-076
+
+Rà ngày 2026-11-29 · codex-ra-152 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 57):** Bản dịch đã thể hiện đúng nguồn lời thuật là Ishida. ‘Đa số’ gợi một tỷ lệ trên một nửa, trong khi 多かった có thể chỉ nói lần đó có nhiều người. 実際に使っている nhấn việc họ trực tiếp sử dụng trong công việc. Dòng 195 lặp lại bản dịch và dòng 187 cũng tóm là ‘đa số’. Gợi ý: Có thể viết ‘Vâng, theo chị ấy thì lần đó có nhiều người trực tiếp sử dụng trong công việc’ và dùng cùng cách nói ở dòng 187 và 195.
+
+## T-077
+
+Rà ngày 2026-11-29 · codex-ra-140 / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 215):** V11 đặt câu xin gọi người phụ trách vào trường hợp nhận một cuộc gọi gấp đã có người đứng tên. Lời nhắc cuối nói rộng hơn về việc báo Toda khi có việc gấp mà không liên hệ được. Viết chung là việc gấp có thể làm hai phạm vi này lẫn nhau. Gợi ý: Có thể viết “Nếu nhận cuộc gọi gấp mà mục đã có người phụ trách, Linh sẽ gọi người đó trước. Nếu không liên hệ được thì báo anh Toda.”
+
 ## H-001
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -1531,3 +1555,21 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 - **Nên xem · Mẫu ngữ pháp (dòng 67):** Câu Việt nhấn hành động chuyển thùng, trong khi ví dụ ở đây minh họa trạng thái thùng đã tới nơi khi Linh biết chuyện qua 届いていた. Gợi ý: Nêu rõ thùng đã tới thư viện, nơi dự kiến trưng bày ban đầu, để nối trực tiếp với giải thích ngay trên ví dụ.
 - **Nên xem · Mẫu ngữ pháp (dòng 115):** Cụm cứ tưởng có thể khiến người học nghĩ ký ức ấy đã được chứng minh sai. Ở S013, người nói chỉ thuật lại cảm giác lúc trước và giờ vẫn chưa rõ ai đề xuất. Gợi ý: Cân nhắc diễn đạt Lúc trước tớ có cảm giác là mình đã nói. Nhưng giờ không chắc nữa và đồng bộ bản dịch lặp ở S013.
 - **Nên xem · Tình huống (dòng 293):** Nơi gửi có thể được hiểu là nơi xuất phát của thùng. 宛先 trong S019 chỉ đích nhận, là địa chỉ Linh quên kiểm. Gợi ý: Dùng địa chỉ giao hàng hoặc địa chỉ nhận như trong phần tóm tắt tình huống để giữ cùng một nghĩa.
+
+## H-057
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 91):** Đây là câu mẫu cho ように見えた. ‘Tớ thấy’ có thể là cảm nhận của Mai, nhưng cũng dễ đọc như Mai nhìn thấy Mina đang chờ. Cảnh chỉ cho thấy Mina còn cầm chìa khóa, từ đó Mai suy ra một cách đọc. Gợi ý: Có thể dịch ‘Tớ thấy như cô ấy vẫn đang chờ ai quay lại, vì vẫn cầm chìa khóa trong tay’ để giữ rõ sắc thái của mẫu.
+
+## H-058
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 347):** Mô tả giữ đúng thứ tự và chưa cam kết được nếm hoặc làm. Tuy nhiên, V11 lượt 2 đặt 個別に vào bước trao đổi sau khi hỏi điều kiện. Cách viết hiện tại gắn ‘riêng’ với bước hỏi nên chưa nói rõ sẽ bàn từng trường hợp với người tham gia. Bản dịch ở dòng 151 đã thể hiện đúng bước này. Gợi ý: Có thể dùng ‘hỏi điều kiện của người dự rồi mới trao đổi riêng với họ về việc nếm hoặc làm’ như câu minh họa ở dòng 151.
+
+## H-059
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol, reasoning high · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 111):** Đây là ví dụ duy nhất trong mục 〜ようです／〜ようですね. Cụm “theo bác” giữ nguồn lời kể, còn bản dịch làm mờ mức suy đoán của よう và lời mời xác nhận qua ね. Câu dịch lặp lại ở cảnh 17 và tổng kết. Gợi ý: Có thể dịch “Bảng ghi ‘việc chỉnh trang diễn ra trong một năm’, còn theo lời bác thì có vẻ các tiệm giảm dần trong thời gian dài hơn, đúng không ạ?”. Nếu chỉnh, giữ cùng bản dịch ở dòng 111, 337 và 503.
