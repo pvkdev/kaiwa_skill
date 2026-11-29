@@ -1,0 +1,36 @@
+{
+  "code": "T-024",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex / gpt-6.2-sol (high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "1de6d261d3a96bb81ed0de534dec9bf9d49a60e3ef991a2c4390e2855468655c",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã đối chiếu mở đầu và tổng quan với mục tiêu, hai trọng tâm, năm nhóm sự kiện và phạm vi V10. Bài bám các cuộc gọi nhiều bước và cách đối chiếu tại quầy.",
+    "q2": "Đã rà tám mục mẫu, cách nối và ví dụ V11. Câu kết bằng 四名ですね minh họa cách xác nhận ngắn đã giải thích ngay trong mục ということでよろしいですか. Bản dịch của 七時までに còn có thể nêu rõ hơn ý hạn chót.",
+    "q3": "Đã mở lại ba nguồn và đối chiếu từng supports_vi. Sushi Azabu công bố thời lượng dùng bàn theo bữa và riêng khung 18 giờ ngày thường. TableCheck xác nhận tùy quán, phí hủy có thể áp dụng khi đổi giờ hoặc số người. Trung tâm Quốc dân về Đời sống Nhật Bản khuyên kiểm tra cả hạn hủy miễn phí và mức phí.",
+    "q4": "Đã đặt 25 mô tả và năm mối nối cạnh các lượt thoại V11 để kiểm người nói, thời điểm, điều kiện và mức chắc chắn. Các cảnh giữ được khác biệt giữa đang hỏi, đang chờ kiểm và đã chốt.",
+    "q5": "Đã so từng ý tổng kết và ví dụ lặp với phần giảng. Đã đối chiếu tên Yamada, Satō, ngày thứ, giờ, số người, loại bàn và ghế cho bé theo từng nhánh."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 99,
+      "excerpt": "Tôi sẽ gọi lại trước 7 giờ tối nay.",
+      "issue_vi": "Phần giảng chỉ rõ 七時までに lấy 7 giờ làm hạn chót, còn cách dịch “trước 7 giờ” dễ được đọc thành phải gọi sớm hơn mốc đó. Câu lặp lại ở tình huống 18 và tổng kết.",
+      "suggest_vi": "Có thể dùng “Tôi sẽ gọi lại chậm nhất lúc 7 giờ tối nay” ở cả ba vị trí và đồng bộ cách tóm tắt hạn gọi lại trong tình huống 18."
+    },
+    {
+      "id": "R02",
+      "question": 5,
+      "severity": "nen_xem",
+      "line": 332,
+      "excerpt": "dùng 念のため hoặc 〜ということでよろしいですか",
+      "issue_vi": "Chữ “hoặc” dễ làm người học hiểu rằng riêng 念のため có thể thay cho phần xin xác nhận. Mục ngữ pháp đã nêu đúng rằng cụm này mở lời để kiểm cho chắc, còn phần hỏi lại trong ví dụ dùng ですね hoặc 〜ということでよろしいですか.",
+      "suggest_vi": "Nhắc 念のため là cách mở lời, rồi nêu 〜ですね hoặc 〜ということでよろしいですか làm cách xin xác nhận."
+    }
+  ]
+}

@@ -390,3 +390,33 @@ Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022
 - Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
 - Kết luận: trong ngưỡng
+- Commit mốc lấp slot 3 `63981c9b`.
+
+## Mốc lấp slot 4 · 2026-11-29 19:14 +0900
+
+Lần tái giao đầu giữ /root/ra_152 và owner codex-ra-152, từ rà T-022 sang rà T-023. Worker viết và worker rà giữ vai riêng trong các job kế tiếp.
+
+- H-017 · codex-ra-147 · approved.
+  - Worker codex-viet-thuong-99. Đọc kiểm của root thuong. Tổng quan giữ phạm vi lời trao đổi trong dự án cá nhân, không đưa tư cách pháp lý hay quy trình hợp đồng. Không có lưu ý thực tế. Sáu mô tả giữ đúng phạm vi trả tiền, bước giao riêng, nhánh 10 nối 7, phần bản đồ và người duyệt trước khi đăng. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 4 nen_xem, 0 ghi_chu.
+- H-018 · codex-ra-138 · approved.
+  - Worker codex-viet-thuong-135. Đọc kiểm của root thuong. Tổng quan đúng năm sự kiện và tách khỏi phỏng vấn tuyển dụng. Không có lưu ý thực tế. Sáu mô tả giữ rõ mục đích, phạm vi tiết lộ, người quyết, quyền từ chối và chỉ xin một câu hỏi nếu cần. check 0 cảnh báo.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- S-030 · codex-ra-139 · approved.
+  - Worker codex-viet-so-133. Đọc kiểm của root so. Tổng quan đủ bốn sự kiện và giữ ranh giới với chọn mua quần áo. Năm mô tả khớp bên phải/trái, thứ Tư, trình tự kiểm rồi nhận sửa, và trạng thái áo đã xong. Hai lưu ý chỉ dẫn báo tiệm việc đã xử lý và giờ theo chi nhánh, có FAQ nhà vận hành.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+- T-023 · codex-ra-152 · approved.
+  - Worker codex-viet-trung-146. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 8 mẫu, 44 cặp, 36 câu V11 khác nhau, 0 câu Nhật mới, 0 cảnh báo, 7 vi_note. Bản sửa thu hẹp công thức thời hạn và làm rõ điều kiện kèm sạc. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Giữ mức người bán chưa tìm bộ sạc và điều kiện người quen đồng ý chuyển dây. Lượt rà đối chiếu phạm vi nguồn cho lưu ý về nền tảng giao dịch. Đọc lại sau sửa cùng hai lưu ý thực tế.
+  - Rà độc lập, 0 lech, 0 nen_xem, 0 ghi_chu.
+- T-024 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-158. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 8 mẫu, 47 cặp, 0 câu Nhật mới và 0 cảnh báo. Hai lưu ý có nguồn đối chiếu. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 19 giữ việc đã hỏi gia đình và điều kiện ghế cho bé. Cảnh 25 phân việc đã cập nhật ba người với phần hỏi xác nhận.
+  - Rà độc lập, 0 lech, 2 nen_xem, 0 ghi_chu.
+- T-025 · codex-ra-161 · approved.
+  - Worker codex-viet-trung-155. Đọc kiểm của root Trung. drafted, 25/25 cảnh, 7 mẫu, 44 cặp, 0 câu Nhật mới, 0 cảnh báo và 5 vi_note. Dùng nguồn Hiroshima thay chuyên mục cũ đã đóng. Đọc tổng quan, hai lưu ý và các cảnh 1, 7, 13, 19, 25. Cảnh 13 giữ điều kiện chưa bớt riêng được. Cảnh 19 phân hẹn báo tình hình với giờ giao. Lượt rà kiểm phạm vi chỉ dẫn của nguồn Hiroshima.
+  - Rà độc lập, 0 lech, 1 nen_xem, 0 ghi_chu.
+
+- Chốt 6 mã đã bàn giao. Preview và tổng hợp dựng từ index của mốc. Có 9 mã còn giữ trong nhóm khác.
+- Sơ: 6 lượt rà gần nhất · 2 lệch · trung bình 0.3/bài · đạt 5/6
+- Trung: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Thượng: 6 lượt rà gần nhất · 0 lệch · trung bình 0.0/bài · đạt 6/6
+- Kết luận: trong ngưỡng

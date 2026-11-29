@@ -1,0 +1,425 @@
+{
+  "code": "T-025",
+  "stage_uid": "d9759ad0-9e1f-541f-8fa9-fcb58d6cbed0",
+  "title": "Điện thoại: đặt hàng, nhờ giao hàng & hỏi thông tin",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-025/dialogues.json",
+    "v11_sha256": "394ee41ef12278802c86c83db48a371ac1f5b8ec890f2d57da4d3be7b2762f62",
+    "v13": "kaiwa_skill/planning/v13/stages/T-025/shadowing.json",
+    "v13_sha256": "f8a8d6746034379ee96aea82c64b8ac1b83b9357e2d519060ceb19c1ce158c08",
+    "bai_giang_sha256": "8904d81b4b50ec09ab2920a97faa8c36f4cc1e86f463e539d073f9d90c42bee2"
+  },
+  "examples": [
+    {
+      "ja": "まだ出荷前なら、一脚減らせるか確認してもらえますか。",
+      "vi": "Nếu chưa giao cho bên vận chuyển, anh/chị kiểm giúp có thể bớt một chiếc không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "723b719a-509f-5922-a6ab-4e786998ce55",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "こちらへ取り寄せてもらうか、別の店舗で受け取るか、選べますか。",
+      "vi": "Tôi có thể chọn chuyển về cửa hàng này hoặc sang cửa hàng kia nhận không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "00b6846a-9980-5b1b-82b6-eb233595ea87",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "椅子三脚の合計は、配達料込みでいくらですか。",
+      "vi": "Tổng tiền ba ghế gồm phí giao là bao nhiêu ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "13471448-bb50-5cc2-913c-b36877f754db",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "地域によって変わるので、住所を伺ってから最終額をお伝えします。",
+      "vi": "Tùy khu vực, tôi sẽ hỏi địa chỉ rồi báo tổng tiền cuối cùng.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "13471448-bb50-5cc2-913c-b36877f754db",
+        "turn": 4
+      },
+      "source_vi": "Tùy khu vực, tôi sẽ hỏi địa chỉ rồi báo số cuối.",
+      "vi_note": "Dịch 最終額 thành “tổng tiền cuối cùng” để nói rõ nhân viên kiểm địa chỉ rồi mới báo tổng của cả đơn."
+    },
+    {
+      "ja": "その額なら続けたいです。配達日と支払い方法も確認してから確定します。",
+      "vi": "Với số tiền đó tôi muốn tiếp tục. Tôi sẽ kiểm ngày giao và cách trả rồi mới chốt.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2150c19b-5ef9-57e9-b05e-dac8676946aa",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "外側の番号を一緒に確認してから受け取ってもいいですか。",
+      "vi": "Ta cùng kiểm số bên ngoài trước khi tôi nhận được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86bd81b9-34c3-5b86-bdb1-c61816a4f8d6",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "椅子の数は四脚のままで大丈夫です。金曜は不在なので、土曜に配達を変えられますか。",
+      "vi": "Số ghế giữ nguyên bốn chiếc cũng được. Thứ Sáu tôi vắng, có thể đổi giao sang thứ Bảy không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "76daa3b7-bcc2-5ef9-a038-418cb0fb690c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。数は四脚のまま、七千八百円ですね。",
+      "vi": "Đúng. Số lượng vẫn bốn chiếc, tổng 7.800 yên nhỉ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f4658b41-e482-5599-80af-4917ad190b7f",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "私の控えでは、受け取り時に現金払いです。注文番号六一五を確認していただけますか。",
+      "vi": "Trong thông tin tôi giữ, đơn trả tiền mặt lúc nhận. Anh/chị kiểm lại mã 615 giúp được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "197e0495-eac2-54bd-b31e-711b3ddbc16e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "注文九三二の残り一箱ですね。伝票の番号と、中の青い椅子を確認してもいいですか。",
+      "vi": "Đây là thùng cuối của đơn 932 đúng không? Tôi kiểm số trên phiếu và chiếc ghế xanh bên trong được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b8cb2481-7409-5adb-b0ac-b2fb6c5ee31a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "使うのは来週の金曜です。それまでに受け取れる方法を教えてください。",
+      "vi": "Tôi cần dùng vào thứ Sáu tuần tới. Xin báo cách nào nhận kịp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "00b6846a-9980-5b1b-82b6-eb233595ea87",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認後、いつまでに連絡をいただけますか。",
+      "vi": "Sau khi kiểm, chậm nhất khi nào anh/chị liên hệ lại với tôi được ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5a0b78b8-3792-5df8-9576-eede47e05afd",
+        "turn": 2
+      },
+      "source_vi": "Sau khi kiểm, khi nào anh/chị sẽ liên hệ?",
+      "vi_note": "Thêm “chậm nhất” cho いつまでに, vì người học hỏi hạn liên hệ lại. Hai lần trích dùng cùng bản dịch."
+    },
+    {
+      "ja": "今日の午後六時までに、分かった範囲を私からお電話します。",
+      "vi": "Chậm nhất sáu giờ chiều nay, tôi sẽ gọi để báo những gì đã biết.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "147c2102-764e-564c-9350-a1bf0229a431",
+        "turn": 4
+      },
+      "source_vi": "Tôi sẽ tự gọi báo những gì đã biết trước 6 giờ chiều nay.",
+      "vi_note": "Dùng “chậm nhất sáu giờ” cho 六時までに để bao gồm chính mốc sáu giờ. Lời hẹn là báo những gì đã biết."
+    },
+    {
+      "ja": "注文九三二の残り一箱は月曜に届くと聞いていましたが、まだ来ていません。状況を確認できますか。",
+      "vi": "Tôi được báo thùng còn thiếu của đơn 932 sẽ đến thứ Hai, nhưng vẫn chưa tới. Anh/chị kiểm tra tình hình được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "147c2102-764e-564c-9350-a1bf0229a431",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "青い折りたたみ椅子を探しています。背もたれ付きの型はありますか。",
+      "vi": "Tôi đang tìm ghế xếp màu xanh. Còn loại có tựa lưng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f64c1351-225b-5d7d-8932-1d48fa74d05c",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "混ぜて三脚にする場合、価格は同じですか。",
+      "vi": "Nếu lấy đủ ba chiếc pha màu, giá có giống nhau không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "67e41a6c-b5ef-57a0-92b0-284c14d8b134",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "金曜の集まりに使うので、それでは間に合いません。今回は注文を見送ります。",
+      "vi": "Tôi cần dùng cho buổi họp thứ Sáu, vậy không kịp. Lần này tôi xin thôi đặt.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "29c372dd-a7d4-579b-a581-d2850549a9b4",
+        "turn": 2
+      },
+      "source_vi": "Tôi cần dùng cho buổi họp thứ Sáu, vậy không kịp. Lần này tôi chưa đặt.",
+      "vi_note": "Dịch 注文を見送ります là “xin thôi đặt” để rõ người nói quyết định không đặt lần này."
+    },
+    {
+      "ja": "注文前に確認します。背もたれ付き、普通の高さ、青を三脚ですね。",
+      "vi": "Trước khi đặt, tôi xin kiểm lại: ghế có tựa, cao bình thường, màu xanh, ba chiếc đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "37d6e49d-a39d-5cc5-b7ba-3724bf8fe6a2",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "配達先は緑町三丁目二番、一号棟の三〇二号室です。",
+      "vi": "Địa chỉ giao là Midori-machi 3-chome, số 2, tòa 1, phòng 302.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "23f8afed-ff6d-54b9-ad0c-a2c84db3a7b5",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "部屋番号だけ違います。二階の二〇二ではなく、三階の三〇二です。",
+      "vi": "Chỉ sai số phòng. Không phải 202 tầng hai mà là 302 tầng ba.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "82dd76f8-67b7-571a-ad42-2a3e3775942a",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認します。青い椅子三脚、配達料込みで六千三百円ですね。",
+      "vi": "Tôi xác nhận: ba ghế màu xanh, tổng gồm giao là 6.300 yên đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0898fbd9-8f96-5507-a3bb-1a7284c3f649",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "注文した青い椅子を四脚から三脚に減らしたいです。人数が変わりました。",
+      "vi": "Tôi muốn giảm ghế xanh đã đặt từ bốn xuống ba chiếc vì số người thay đổi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "9c930606-405c-599a-b69a-d7b71c6bb33d",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。まず四脚を受け取る場合、余った一脚について店に相談できますか。",
+      "vi": "Tôi hiểu. Nếu nhận cả bốn, tôi có thể hỏi cửa hàng về một chiếc dư không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b00614c6-f953-5aef-909f-da19fa4d6136",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、金曜の予定を取り消して、土曜の午前中にお願いします。",
+      "vi": "Vậy xin bỏ lịch thứ Sáu và giao sáng thứ Bảy.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f4658b41-e482-5599-80af-4917ad190b7f",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。注文九三二は椅子三脚です。箱は何個ありますか。",
+      "vi": "Đúng. Đơn 932 gồm ba ghế. Có mấy kiện vậy?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "86bd81b9-34c3-5b86-bdb1-c61816a4f8d6",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "注文は三脚ですが、ここには二箱しかありません。一箱足りないようです。",
+      "vi": "Đơn là ba ghế, nhưng ở đây chỉ có hai thùng. Có vẻ thiếu một.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4c9024d6-1392-5852-85d7-aa9f110d054f",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "二箱だけ受け取ったことと、一箱が未着だと記録されますか。",
+      "vi": "Có ghi rằng tôi chỉ nhận hai thùng và một thùng chưa đến không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "a64f7fdd-3a04-5df4-83f7-6d758e003942",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "注文九三二の椅子三脚のうち、昨日は二箱だけ受け取りました。一箱がまだ届いていません。",
+      "vi": "Với đơn 932 gồm ba ghế, hôm qua tôi chỉ nhận hai thùng. Một thùng vẫn chưa tới.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f3772b4e-230b-540b-b445-d83cabc2f2dd",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。値段を聞いてから、白にするか待つか決めます。",
+      "vi": "Tôi hiểu. Tôi sẽ nghe giá rồi mới quyết định đổi sang trắng hay chờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4600de03-ecf7-5458-8dd7-ed8a95fabe3a",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "水曜に使う予定です。木曜だと間に合わないので、別の色を水曜までに受け取れますか。",
+      "vi": "Tôi định dùng vào thứ Tư. Thứ Năm thì không kịp. Tôi có thể nhận màu khác chậm nhất là thứ Tư không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "856f74c8-e775-5fbf-a705-4fbcca224b65",
+        "turn": 2
+      },
+      "source_vi": "Tôi cần dùng vào thứ Tư. Thứ Năm thì muộn, tôi có thể nhận màu khác trước thứ Tư không?",
+      "vi_note": "Dịch 水曜までに là “chậm nhất là thứ Tư” để giữ cả chính mốc ngày thứ Tư. 予定です giữ sắc thái dự định."
+    },
+    {
+      "ja": "青い椅子が一脚入っています。これで三脚そろいました。代金の精算はどうなっていますか。",
+      "vi": "Trong thùng có một ghế xanh. Vậy đủ ba chiếc rồi. Còn việc thanh toán đã được xử lý ra sao?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b8cb2481-7409-5adb-b0ac-b2fb6c5ee31a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "Lồng câu hỏi với 〜か",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜込みで và 〜によって khi hỏi giá",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_によって・により・による_v01.md"
+    },
+    {
+      "heading": "〜てから: làm xong việc này rồi mới làm việc kia",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜のまま: giữ nguyên",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ていただけますか và 〜てもいいですか",
+      "jlpt_hint": "N5–N4",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md ; N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜までに: hạn chót",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜と聞いていましたが: nhắc điều mình được báo",
+      "jlpt_hint": "N4–N3",
+      "bunpou_ref": "N4/N4_と言いました・と言っていました_v01.md ; N3/N3_ということだ_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Đọc địa chỉ từng cụm",
+      "basis": "general",
+      "sources": []
+    },
+    {
+      "point": "Đối chiếu món sau khi nhận",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.pref.hiroshima.lg.jp/shouhi-faq/faqpost-84.html",
+          "title": "広島県消費生活センター — インターネットで注文した商品がサイズ違いだった。自己都合の返品は不可とあるがクーリング・オフはできないのか。",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục 3 khuyến nghị kiểm hàng ngay sau khi nhận để phát hiện sai món, kích cỡ, màu hoặc số lượng. Bài dùng lời khuyên đối chiếu hàng thực nhận trong phạm vi đó."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Mở đầu và các lời bình xưng “mình” dùng giọng nhân vật. Tên cửa hàng, địa chỉ, mã, phí và thời điểm trong các đơn đều theo các tình huống giả định.",
+    "Đối chiếu 25 tình huống và bốn nhánh nối với V11 đã rà độc lập. Mã 816 là đơn bốn ghế, mã 615 là cảnh nhầm hình thức thanh toán và mã 932 là đơn ba ghế có nhánh giao thiếu. Phân biệt giờ hẹn báo tin với lịch giao.",
+    "Mẫu 〜ていただけますか dùng dạng khẳng định của lời nhờ với いただく; tài liệu bunpou đối chiếu ghi biến thể 〜ていただけませんか. Hai tài liệu cho 〜と聞いていましたが đối chiếu cách dẫn ở thể thường trước と và sắc thái thông tin đã nghe.",
+    "URL 国民生活センター trong RESEARCH.md hiện chuyển sang trang thông báo đóng chuyên mục ngày 2026-09-07. Đã thay bằng khuyến nghị đang truy cập được của Trung tâm Bảo vệ người tiêu dùng tỉnh Hiroshima. Chỉ vận dụng lời khuyên kiểm món sau khi nhận."
+  ]
+}

@@ -29,6 +29,7 @@
 | S-025 | đạt | 0 | 1 | 0 |  |
 | S-026 | đạt | 0 | 0 | 1 |  |
 | S-028 | đạt | 0 | 1 | 0 |  |
+| S-030 | đạt | 0 | 1 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -52,6 +53,9 @@
 | T-020 | đạt | 0 | 1 | 0 |  |
 | T-021 | đạt | 0 | 1 | 0 |  |
 | T-022 | đạt | 0 | 2 | 0 |  |
+| T-023 | đạt | 0 | 0 | 0 |  |
+| T-024 | đạt | 0 | 2 | 0 |  |
+| T-025 | đạt | 0 | 1 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -69,6 +73,8 @@
 | H-014 | đạt | 0 | 2 | 0 |  |
 | H-015 | đạt | 0 | 2 | 0 |  |
 | H-016 | đạt | 0 | 1 | 0 |  |
+| H-017 | đạt | 0 | 4 | 0 |  |
+| H-018 | đạt | 0 | 1 | 0 |  |
 | H-020 | đạt | 0 | 1 | 1 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
@@ -238,6 +244,12 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 - **Nên xem · Mẫu ngữ pháp (dòng 102):** Bản Việt dễ được hiểu là xin phép đặt ghế cho nhân viên xem, làm mờ ý nhờ người kia thực hiện hành động của 〜てもらえますか. Gợi ý: Có thể dùng ‘Chị xem giúp tôi ở đây được không ạ?’ để làm rõ người thực hiện việc xem. Nếu đổi, đồng bộ bản dịch trong tình huống 12 và hồ sơ nguồn.
 
+## S-030
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 188):** Bản Việt thể hiện thứ tự của 先に nhưng để mờ giới hạn của だけ. Mô tả ngay trên đã nói rõ chỉ sửa tay ở lượt này và giữ nguyên phần eo, nên diễn biến vẫn khớp hội thoại. Gợi ý: Dùng ‘Vậy trước mắt nhờ sửa riêng phần tay áo ạ’ để giữ cả だけ và 先に.
+
 ## S-049
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -386,6 +398,25 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với ng�
 - **Nên xem · Lưu ý thực tế (dòng 141):** Trang Docomo và supports_vi đang nói cụ thể về chuyển từ nhà mạng khác sang Docomo. Câu trong bài nêu Docomo là ví dụ nhưng để người đọc tự suy ra Docomo là bên nhận chuyển. Gợi ý: Viết rõ ‘Chẳng hạn, khi chuyển sang Docomo, bạn có thể đăng ký trên web theo diện ワンストップ…’ để giữ đúng phạm vi của trang.
 - **Nên xem · Tình huống (dòng 231):** Bản Việt giữ được hai ý nhưng tách thành hai câu nên quan hệ ‘hỏi xong rồi mới trả lời’ của 聞いてから kém rõ. Gợi ý: Có thể dịch ‘Sau khi hỏi người phụ trách, tôi cần trả lời anh chậm nhất khi nào?’ để giữ cả trình tự và hạn trả lời.
 
+## T-023
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- Không có phát hiện.
+
+## T-024
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 99):** Phần giảng chỉ rõ 七時までに lấy 7 giờ làm hạn chót, còn cách dịch “trước 7 giờ” dễ được đọc thành phải gọi sớm hơn mốc đó. Câu lặp lại ở tình huống 18 và tổng kết. Gợi ý: Có thể dùng “Tôi sẽ gọi lại chậm nhất lúc 7 giờ tối nay” ở cả ba vị trí và đồng bộ cách tóm tắt hạn gọi lại trong tình huống 18.
+- **Nên xem · Tổng kết, nhất quán (dòng 332):** Chữ “hoặc” dễ làm người học hiểu rằng riêng 念のため có thể thay cho phần xin xác nhận. Mục ngữ pháp đã nêu đúng rằng cụm này mở lời để kiểm cho chắc, còn phần hỏi lại trong ví dụ dùng ですね hoặc 〜ということでよろしいですか. Gợi ý: Nhắc 念のため là cách mở lời, rồi nêu 〜ですね hoặc 〜ということでよろしいですか làm cách xin xác nhận.
+
+## T-025
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (high) · khác tác nhân với người viết
+
+- **Nên xem · Tình huống (dòng 297):** Câu hỏi 代金の精算はどうなっていますか kiểm tình trạng thanh toán của cả đơn sau hai lần nhận. Cách dịch “đã được xử lý ra sao” có thể gợi rằng khoản này đã được xử lý, trong khi người học đang hỏi để biết đơn còn phải trả hay không. Gợi ý: Có thể dịch “Còn tiền của đơn này thì hiện thanh toán thế nào ạ?” và tóm tắt trong mô tả rằng bạn hỏi tình trạng thanh toán của đơn.
+
 ## T-033
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
@@ -492,6 +523,21 @@ Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Bám chủ đề (dòng 9):** Cụm “khi bắt đầu giao” có thể được hiểu là lúc bắt đầu vận chuyển. Tình huống 17 đặt câu hỏi sau khi phần hàng giao trước đã tới và cửa hàng đã bắt đầu dùng. Gợi ý: Nếu cần làm rõ mốc trong tổng quan, viết ‘Khi lô đầu đã tới cửa hàng, bạn hỏi khách dùng có ổn không’.
+
+## H-017
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 43):** Bản dịch giữ thứ tự hai bước nhưng chưa diễn đạt rõ bước cuối của phạm vi, đúng điểm đang giảng với ところまで. Gợi ý: Có thể dịch “Phạm vi mình bàn lúc đầu tới bước nhận đăng ký rồi phía xưởng trả lời xác nhận”, đồng thời giữ thống nhất bản dịch lặp ở cảnh 3.
+- **Nên xem · Mẫu ngữ pháp (dòng 69):** Ví dụ V11 nêu ngày có thể cho khách xem màn hình đầu. Chữ “giao” dễ gợi ngày bàn giao sản phẩm, nhất là khi lặp lại ở dòng 273. Gợi ý: Ở phần giải thích và tổng kết, dùng “cho khách xem màn hình đầu vào ngày đã nêu” khi nhắc đến ví dụ này.
+- **Nên xem · Tình huống (dòng 203):** Mô tả nêu tình trạng hiện tại. まだどちらも着手しません còn báo trước Nam sẽ tạm chưa bắt tay vào phương án nào. Gợi ý: Ghi rõ “Bạn nói trước mắt sẽ chưa bắt đầu phương án nào cho nhóm”, như bản dịch ngay dưới tình huống.
+- **Nên xem · Tình huống (dòng 261):** Cụm “khách xin gửi” có thể được hiểu là khách xin phép tự gửi. 先に送ってください là lời Aki nhờ Nam gửi trước bản để hai người xem. Gợi ý: Đổi thành “Khách nhờ bạn gửi trước bản để hai người xem”.
+
+## H-018
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 85):** Cách giải thích hơi chắc hơn mẫu. 必ずしも〜わけではありません bác cách hiểu rằng điều vừa nói luôn đúng. Ở tình huống 13, Yuki đính chính rằng đổi giáo cụ không nhất thiết do cả nhóm cùng quyết; đến tình huống 14 mới nói rõ ai quyết cuối. Gợi ý: Có thể diễn đạt là người nói muốn để ngỏ khả năng khác, chẳng hạn không phải cứ đổi giáo cụ thì cả nhóm cùng quyết.
 
 ## H-020
 

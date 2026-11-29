@@ -1,0 +1,495 @@
+{
+  "code": "T-023",
+  "stage_uid": "42eefb91-eeca-5edf-8dcb-7b612a4f88c6",
+  "title": "Gặp để mua bán và trao lại đồ cá nhân",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-023/dialogues.json",
+    "v11_sha256": "6dbed3ad4771a5241ac4d6839ff7a490dbab501c0f87545f35db6a96cd15eb22",
+    "v13": "kaiwa_skill/planning/v13/stages/T-023/shadowing.json",
+    "v13_sha256": "a56322270af4d1fd36d93c3ab254962b79414aedbcd123f4c0e8172b94610c91",
+    "bai_giang_sha256": "7a87fe22cacfd437119c1d238153e4a3f085720bcc08fc693ec8d281ffae15ad"
+  },
+  "examples": [
+    {
+      "ja": "駅前なら、日曜の昼しか行けません。",
+      "vi": "Nếu trước ga, tôi chỉ tới được vào trưa Chủ Nhật.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dc364285-372e-5027-bfdb-59faa2774d6e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "本体だけでは使えないので、充電器も付けられるなら購入を考えます。",
+      "vi": "Chỉ có thân máy thì tôi không dùng được. Nếu anh/chị có thể để kèm bộ sạc, tôi sẽ cân nhắc mua.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cf7a9a79-517f-5624-90eb-3e80bd186d5a",
+        "turn": 1
+      },
+      "source_vi": "Chỉ có thân máy thì tôi không dùng được; nếu kèm bộ sạc tôi sẽ cân nhắc mua.",
+      "vi_note": "Nêu rõ 付けられる là người bán có thể để kèm bộ sạc, rồi mới đến chuyện cân nhắc mua."
+    },
+    {
+      "ja": "その価格で買うかは、傷と点灯を見てから決めたいです。",
+      "vi": "Tôi muốn xem vết xước và thử đèn sáng rồi mới quyết định có mua ở giá đó không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1d539c97-4e85-5459-8a9e-0b262af7b883",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。状態を見てから、受け取るか決めます。",
+      "vi": "Tôi hiểu. Tôi sẽ xem tình trạng rồi quyết định có nhận không.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a1eb15c-786e-535a-899b-9908efc94403",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "実物は確認できました。少し考えてから返事してもいいですか。",
+      "vi": "Tôi đã xem món thật. Tôi suy nghĩ thêm rồi trả lời được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8814aefa-e4c9-5682-a38f-57d07c1b2197",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい、同じものですね。ここで電源を入れてみてもいいですか。",
+      "vi": "Đúng là chiếc đó. Tôi bật thử ở đây được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b700d721-138f-56e3-b1f6-6672366fa0ff",
+        "turn": 2
+      },
+      "source_vi": "Đúng là chiếc đó. Tôi cắm thử ở đây được không?",
+      "vi_note": "電源を入れる là bật nguồn. Câu không nói rõ có phải cắm điện hay không."
+    },
+    {
+      "ja": "傷の場所を、会う前にもう少し教えてもらえますか。",
+      "vi": "Trước khi gặp, anh/chị nói rõ hơn vị trí vết xước được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d3448ba8-db8d-54c3-b721-4838d7df9caf",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。先端に青いシールがあります。確認していただけますか。",
+      "vi": "Đúng. Đầu dây có miếng dán màu xanh. Anh/chị kiểm tra giúp được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e6ef3795-82d3-5201-8333-f50f14ff85c4",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "取り置きをお願いしているわけではありません。今夜八時までに連絡します。",
+      "vi": "Ý tôi không phải là nhờ anh/chị giữ món. Tôi sẽ liên hệ chậm nhất lúc 8 giờ tối nay.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "8814aefa-e4c9-5682-a38f-57d07c1b2197",
+        "turn": 3
+      },
+      "source_vi": "Tôi không yêu cầu giữ món. Tôi sẽ liên hệ trước 8 giờ tối nay.",
+      "vi_note": "Dịch rõ cách đính chính cách hiểu với わけではありません và hạn chót với までに."
+    },
+    {
+      "ja": "ありがとうございます。まだ受け取ると確定したわけではないですね。",
+      "vi": "Cảm ơn. Vậy tôi vẫn chưa chốt sẽ nhận nhé?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "feb36827-f9e8-5e4d-af1d-7bc7ecdce5c1",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "来週の日曜までに連絡します。それまで預かってもらえますか。",
+      "vi": "Tôi sẽ liên hệ chậm nhất vào Chủ Nhật tuần sau. Anh/chị giữ giúp đến lúc đó được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "feb36827-f9e8-5e4d-af1d-7bc7ecdce5c1",
+        "turn": 3
+      },
+      "source_vi": "Tôi sẽ liên hệ trước Chủ Nhật tuần sau. Anh/chị giữ giúp đến lúc đó được không?",
+      "vi_note": "Dùng chậm nhất vào Chủ Nhật để giữ cả khả năng liên hệ đúng Chủ Nhật, làm rõ mẫu までに."
+    },
+    {
+      "ja": "はい、その日までは私が持っています。受け渡しの場所は返事の後に決めましょう。",
+      "vi": "Được, đến hôm đó tôi giữ. Ta chọn chỗ trao sau khi anh/chị trả lời.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "feb36827-f9e8-5e4d-af1d-7bc7ecdce5c1",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先ほど会ったとき、私の充電器をベンチに置いたままにしたかもしれません。見かけませんでしたか。",
+      "vi": "Lúc gặp vừa rồi, có thể tôi để quên bộ sạc của mình trên ghế. Anh/chị có thấy không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e6ef3795-82d3-5201-8333-f50f14ff85c4",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "三千円受け取りました。本体とケーブルをお渡しします。",
+      "vi": "Tôi đã nhận 3.000 yên. Tôi trao loa và dây cáp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d01ed33-e89a-5e3b-b605-570e2716f708",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お忘れになったケーブルは私が保管していますが、今週は会う時間が取れません。",
+      "vi": "Tôi đang giữ dây cáp anh/chị để quên, nhưng tuần này không có thời gian gặp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4077d859-eb14-5ef3-85ae-13f87b2dc789",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "掲載されている白いデスクライトを見たいのですが、まだありますか。",
+      "vi": "Tôi muốn xem chiếc đèn bàn màu trắng đã đăng. Món đó còn không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d3448ba8-db8d-54c3-b721-4838d7df9caf",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、試せる場所を決めてから時間を確定しましょう。",
+      "vi": "Vậy mình chọn được chỗ thử rồi hãy chốt giờ.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4f0bc0b6-ae6f-5545-8e5e-0c35f4a5f91c",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "別の日にもう少し時間を取れますか。難しければ今回は見送ります。",
+      "vi": "Ngày khác anh/chị có thể dành thêm chút thời gian không? Nếu khó thì lần này tôi xin thôi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1bc8f600-efbe-5562-a847-c190e3cd8730",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そこは場所が分からないので、駅前の明るい場所に変えられますか。",
+      "vi": "Tôi không rõ chỗ đó. Mình đổi sang nơi sáng trước ga được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "dc364285-372e-5027-bfdb-59faa2774d6e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認します。白いデスクライトを見に、日曜の正午に駅前の案内板で会う、で合っていますか。",
+      "vi": "Để tôi xác nhận. Đúng 12 giờ trưa Chủ Nhật, mình gặp ở bảng chỉ dẫn trước ga để xem đèn bàn trắng, đúng chứ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "1d539c97-4e85-5459-8a9e-0b262af7b883",
+        "turn": 1
+      },
+      "source_vi": "Để tôi xác nhận: trưa Chủ Nhật gặp trước bảng chỉ dẫn ở ga để xem đèn bàn trắng, đúng chứ?",
+      "vi_note": "Giữ giờ đúng giữa trưa của 正午 và vị trí trước ga của 駅前."
+    },
+    {
+      "ja": "試す前にお伝えします。裏側に小さな傷があります。写真では見えにくかったところです。",
+      "vi": "Trước khi anh/chị thử, tôi xin nói rõ: mặt sau có vết xước nhỏ, trên ảnh hơi khó thấy.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "61f0d576-38e3-548f-98ff-8f286f8b514e",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "本体のほかに、充電器や箱も付きますか。",
+      "vi": "Ngoài thân máy, có kèm bộ sạc và hộp không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "29cfab39-3a07-53a6-89e0-4f657400b4a7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "そうでしたか。電池も含むと思っていました。価格は本体と充電器だけの額ですね。",
+      "vi": "Vậy à. Tôi đã tưởng có cả pin. Giá đó chỉ dành cho thân máy và bộ sạc đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5c4db923-8492-550e-8372-ad6995a1092a",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "電源は入りましたが、シャッターを押しても写真が撮れません。何か操作が必要ですか。",
+      "vi": "Máy bật được, nhưng bấm nút chụp không chụp được. Có cần thao tác gì nữa không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "89c1a05a-01a1-5896-8a67-3c2b7c058e7a",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "もう一度試しても撮れませんでした。本体は買わず、充電器だけ譲ってもらうことはできますか。",
+      "vi": "Thử lại vẫn không chụp được. Tôi không mua thân máy; anh/chị có thể bán riêng bộ sạc không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "edab1407-ac1a-5919-aeef-7acde01fe5c0",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この状態では使うのが不安なので、今日は買いません。",
+      "vi": "Với tình trạng này tôi không yên tâm dùng, nên hôm nay tôi không mua.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "238ea367-f691-550e-814d-0ca63cc5366d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "こちらが三千円です。お互いに数と品物を確認しましょう。",
+      "vi": "Đây là 3.000 yên. Ta cùng kiểm số tiền và món đồ nhé.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0d01ed33-e89a-5e3b-b605-570e2716f708",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "確認します。受け取ったのはスピーカー本体とケーブルの二点ですね。",
+      "vi": "Để tôi kiểm: tôi đã nhận loa và dây cáp, hai món đúng không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "fea8b4d6-265e-54b5-babd-ffe5c1f19344",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "この小さい扇風機、まだ動きます。ただ、首振りの機能は使えません。",
+      "vi": "Chiếc quạt nhỏ này vẫn chạy, nhưng không dùng được chế độ quay đầu.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4a1eb15c-786e-535a-899b-9908efc94403",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "使わなくなった小さい本棚があります。もし必要ならお譲りしたいのですが、どうですか。",
+      "vi": "Tôi có chiếc giá sách nhỏ không dùng nữa. Nếu anh/chị cần thì tôi muốn tặng lại, anh/chị thấy sao?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "590c060b-5854-5deb-ae28-e3b34ddf9797",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "いえ。ほかに必要な人がいるか、私のほうで探します。",
+      "vi": "Không có gì. Tôi sẽ tự tìm xem có ai khác cần không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6495baf1-73ea-5bba-9ce5-9cd118d691e6",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "先日お話しした小さい扇風機です。首振りは動きませんが、風は二段階とも出ます。",
+      "vi": "Đây là chiếc quạt nhỏ mình đã nói hôm trước. Chế độ quay đầu không chạy, nhưng hai mức gió đều hoạt động.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b700d721-138f-56e3-b1f6-6672366fa0ff",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ご連絡ありがとうございます。どの接続で、いつからそうなりますか。",
+      "vi": "Cảm ơn đã liên hệ. Anh/chị kết nối theo cách nào, và tình trạng đó xảy ra từ khi nào?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "72e8ea1c-be08-50ab-bf89-ea944bf43e71",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "お渡ししたときの説明を見直します。右側の音について、今夜八時までに返事してもいいですか。",
+      "vi": "Tôi sẽ xem lại phần mô tả lúc trao. Tôi trả lời về âm thanh bên phải chậm nhất lúc 8 giờ tối nay được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5ae996a8-9a23-5800-8716-4126afd47e31",
+        "turn": 1
+      },
+      "source_vi": "Tôi sẽ xem lại phần mô tả lúc trao. Tôi trả lời về âm thanh bên phải trước 8 giờ tối nay được không?",
+      "vi_note": "Dùng chậm nhất lúc tám giờ để giữ cả khả năng trả lời đúng giờ."
+    },
+    {
+      "ja": "この状態では説明と違います。まず品物を預かって確認し、結果を明日の夕方までに伝える方法でどうですか。",
+      "vi": "Tình trạng này khác mô tả. Hay để tôi tạm giữ món để kiểm tra rồi báo kết quả chậm nhất vào chiều tối mai?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c4fb3456-a89d-5256-9ec3-1ae2c46405e5",
+        "turn": 3
+      },
+      "source_vi": "Tình trạng này khác mô tả. Tôi nhận lại món để kiểm tra rồi báo kết quả trước tối mai, anh/chị thấy sao?",
+      "vi_note": "預かる là giữ tạm để kiểm. Dịch rõ lời đề nghị và hạn chót vào chiều tối mai, tránh hiểu là đã nhận lại món."
+    },
+    {
+      "ja": "共通の知人に預ける方法はどうでしょう。ただ、まずその人に頼めるか確認します。",
+      "vi": "Hay gửi qua người quen chung? Nhưng trước tiên tôi phải hỏi người đó có giúp được không.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4077d859-eb14-5ef3-85ae-13f87b2dc789",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜なら, nêu một phương án hoặc điều kiện",
+      "jlpt_hint": "N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜てから, làm xong một việc rồi mới làm việc sau",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜てもいいですか, hỏi mình làm thế có được không",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Vてもいいです（か）_v01.md"
+    },
+    {
+      "heading": "〜てもらえますか và 〜ていただけますか, nhờ người kia làm giúp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Phânbiệtてあげる・てくれる・てもらう_v01.md"
+    },
+    {
+      "heading": "〜わけではありません, đính chính một điều dễ hiểu lầm",
+      "jlpt_hint": "N3",
+      "bunpou_ref": "N3/N3_わけではない・わけじゃない・というわけではない_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに, giữ đến một mốc và báo chậm nhất vào mốc đó",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜かもしれません, nói điều mình chưa chắc",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_かもしれません_v01.md"
+    },
+    {
+      "heading": "Kính ngữ khi trao và trả đồ",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_CáchsửdụngKhiêmNhườngNgữtrongTiếngNhật_v01.md ; N4/N4_CáchsửdụngTônKínhNgữtrongTiếngNhật_v01.md"
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Chọn nơi đông người khi hẹn trao đồ với người chưa quen",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://jmty.jp/safety",
+          "title": "ジモティーあんしん・あんぜんの取り組み 詐欺やトラブルを防止！",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Ở mục an toàn giao dịch, nhà vận hành khuyến nghị gặp ở chỗ đông người như ga, cửa hàng tiện lợi hoặc trung tâm mua sắm để trao món, và cân nhắc dừng giao dịch nếu cảm thấy không yên tâm."
+        }
+      ]
+    },
+    {
+      "point": "Xem cách liên hệ hỗ trợ nếu phát sinh trục trặc khi giao dịch qua ứng dụng",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://www.kokusen.go.jp/news/data/n-20250902_2.html",
+          "title": "購入・出品した商品が偽物？！フリマサービスのトラブルに注意！",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục lời khuyên của 国民生活センター đề nghị đọc điều khoản và xem trước cách liên hệ nhà vận hành dịch vụ. Nếu hai bên đã trao đổi mà chưa giải quyết được vấn đề, trung tâm khuyên trình bày sự việc cho nhà vận hành và hỏi họ có thể hỗ trợ ra sao."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Lời xưng mình ở mở đầu, tổng quan và lưu ý thực tế là giọng nhân vật.",
+    "Đã đối chiếu 25 tình huống và bốn nhánh nối với hội thoại V11 đã có rà độc lập. Giữ tách bạch hẹn xem, cân nhắc, đã bàn giao, tạm giữ để kiểm và cách xử lý sẽ bàn sau.",
+    "Lưu ý chỗ hẹn chỉ dùng lời khuyên an toàn chung của nhà vận hành. Lưu ý hỗ trợ giới hạn ở giao dịch khởi đầu qua ứng dụng và không ngầm hứa đổi trả hay hoàn tiền.",
+    "R01: Công thức まで và までに giới hạn ở cụm chỉ mốc thời gian để khớp hai lượt V11 trong tình huống 19. Đã đối chiếu N5/N5_Trợtừまで_v01.md và mục までに của Japan Foundation, https://www.kyozai.jpf.go.jp/kyozai/material/BTS00033/ja/render.do, ngày 2026-11-29.",
+    "R02: Sửa lời giải thích 付けられるなら theo lượt 1 tình huống 13, giữ khả năng kèm bộ sạc là điều kiện để người mua cân nhắc."
+  ]
+}

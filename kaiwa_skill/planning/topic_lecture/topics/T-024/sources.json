@@ -1,0 +1,456 @@
+{
+  "code": "T-024",
+  "stage_uid": "1e5169b4-48e7-51f8-92d3-3a3c963f7fe7",
+  "title": "Điện thoại đời sống: đặt chỗ, hỏi thông tin, báo vắng",
+  "level": "Trung",
+  "skill": "kaiwa-topic-lecture",
+  "status": "reviewed",
+  "inputs": {
+    "v11": "kaiwa_skill/planning/v11/stages/T-024/dialogues.json",
+    "v11_sha256": "58e574b9898cb4abaad6d248671a33581dcaa000533da970d6b3875f6240c231",
+    "v13": "kaiwa_skill/planning/v13/stages/T-024/shadowing.json",
+    "v13_sha256": "cafe758dffef73e4b3fedcf056d5b55ab1fead9ab8441a94a9d21c0c72cd0dba",
+    "bai_giang_sha256": "1de6d261d3a96bb81ed0de534dec9bf9d49a60e3ef991a2c4390e2855468655c"
+  },
+  "examples": [
+    {
+      "ja": "山田の名前で予約しています。子ども連れなのですが、入口は大通り側ですか。",
+      "vi": "Tôi đã đặt tên Yamada. Tôi đi cùng trẻ nhỏ; lối vào có ở phía đường lớn không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6da1d83-04e1-56a1-b529-7b361ea42d98",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "山田の予約で、ベビーカーの置き場所を確認していただいています。五時までのお電話を待っていたのですが。",
+      "vi": "Tôi đặt tên Yamada, đang nhờ kiểm tra chỗ để xe đẩy. Tôi đã đợi cuộc gọi hẹn báo chậm nhất lúc 5 giờ ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "42b7229e-0a21-542f-b9a9-0d9929b05304",
+        "turn": 1
+      },
+      "source_vi": "Tôi đặt tên Yamada, đang nhờ kiểm tra chỗ để xe đẩy. Tôi đã đợi cuộc gọi trước 5 giờ.",
+      "vi_note": "Làm rõ 五時まで bổ nghĩa cho cuộc gọi hẹn báo, đồng thời giữ giọng nhắc nhẹ của 〜のですが."
+    },
+    {
+      "ja": "私の控えでは、十二月五日の土曜日、六時です。日付と曜日を一緒に確認していただけますか。",
+      "vi": "Trong ghi chú của tôi là thứ Bảy ngày 5 tháng 12 lúc 6 giờ. Anh/chị kiểm tra cả ngày và thứ giúp được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "25774dbd-b42e-5a0c-93ce-745046feb748",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "大人二人と子ども一人です。子ども用の椅子も必要です。席に案内する前に確認していただけますか。",
+      "vi": "Chúng tôi gồm hai người lớn, một trẻ nhỏ; vẫn cần ghế cho bé. Xin kiểm tra trước khi dẫn vào bàn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2d1fd666-5e02-5480-86be-b8d96e65f66e",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "分かりました。六時の枠を残せるか、確認してお返事します。",
+      "vi": "Tôi hiểu. Tôi sẽ kiểm tra có giữ được khung 6 giờ không rồi trả lời.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "075ed2d5-8ec2-5707-93b0-6e76f6a696ad",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "六時ごろです。子ども用の椅子も使えるか伺いたいです。",
+      "vi": "Khoảng 6 giờ. Tôi cũng muốn hỏi có dùng được ghế cho bé không ạ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5d9c3461-d593-5a3f-b2de-00bacc1bd3b3",
+        "turn": 3
+      },
+      "source_vi": "Khoảng 6 giờ. Tôi cũng muốn hỏi có ghế cho trẻ nhỏ không.",
+      "vi_note": "Làm rõ 使えるか là hỏi có dùng được ghế hay không và giữ phép lịch sự của 伺いたいです."
+    },
+    {
+      "ja": "分かりました。家族に時間を確認してから返事します。今はまだ予約しないでください。",
+      "vi": "Tôi hiểu. Tôi sẽ hỏi lại gia đình về giờ rồi trả lời. Giờ xin chưa đặt bàn.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "be93a3c0-5c7a-5826-81de-90e88e8419c7",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "日曜に空きがあると分かってから、元の予約を変更したいです。",
+      "vi": "Tôi muốn biết Chủ Nhật còn chỗ rồi mới đổi lượt đặt ban đầu.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "4b5c7ad6-2d42-5d85-92cb-e1ab076cefb9",
+        "turn": 5
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "六時の席はありますが、この席は七時半までです。",
+      "vi": "Còn bàn lúc 6 giờ, nhưng bàn này chỉ dùng đến 7 rưỡi.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "be93a3c0-5c7a-5826-81de-90e88e8419c7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "今日の午後七時までに私から電話します。それまでは元の席のままにしてください。",
+      "vi": "Tôi sẽ gọi lại trước 7 giờ tối nay. Đến lúc đó xin giữ bàn cũ.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0a4037de-44d7-5291-a5e3-c857ff2896b7",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。子ども用の椅子が置けるなら、奥の席で大丈夫です。",
+      "vi": "Được. Nếu đặt được ghế cho bé thì bàn phía trong phù hợp.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "997ea8fa-c6ad-5ffb-8e9c-570590aabc53",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "子ども用の椅子を置けて、通路をふさがないなら、窓側でも大丈夫です。",
+      "vi": "Nếu đặt được ghế cho bé mà không chắn lối đi thì bàn gần cửa sổ cũng được.",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "0c0ae405-5383-515e-bd2f-f26e131de249",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "六時の予約を四名から三名に変えたいのですが、時間はそのままにできますか。",
+      "vi": "Tôi muốn đổi lượt đặt 6 giờ từ bốn xuống ba người, vẫn giữ giờ được không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "075ed2d5-8ec2-5707-93b0-6e76f6a696ad",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、その席でお願いします。時間は六時のままですね。",
+      "vi": "Vậy xin đổi sang bàn đó. Giờ vẫn 6 giờ đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "f102122f-5a4a-5040-b4a2-a20770eaf13d",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "予約の日に一台置ける、ということでよろしいですか。",
+      "vi": "Nghĩa là ngày tôi đặt bàn có thể để một xe, đúng không ạ?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "42b7229e-0a21-542f-b9a9-0d9929b05304",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "念のため最後に確認します。十二月五日土曜日の六時、山田で四名ですね。",
+      "vi": "Để chắc, tôi xin xác nhận lần cuối: thứ Bảy ngày 5 tháng 12 lúc 6 giờ, tên Yamada, bốn người đúng không?",
+      "section": "Mẫu ngữ pháp cần nắm",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "cda306ed-cb18-54f9-bdc3-ec11ac2f9d32",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "土曜の夜、子ども一人を含む四人で席をお願いできますか。",
+      "vi": "Tối thứ Bảy, quán có thể xếp bàn cho bốn người, trong đó có một trẻ nhỏ, được không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5d9c3461-d593-5a3f-b2de-00bacc1bd3b3",
+        "turn": 1
+      },
+      "source_vi": "Tối thứ Bảy, quán còn bàn cho bốn người, trong đó có một trẻ nhỏ, không ạ?",
+      "vi_note": "Dịch sát 席をお願いできますか là hỏi nhờ xếp bàn, giữ sắc thái lịch sự của lời nhờ."
+    },
+    {
+      "ja": "はい、一つお願いします。通路に近い席なら助かりますが、可能ですか。",
+      "vi": "Có, xin một ghế. Nếu ngồi gần lối đi thì tiện, có được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "6a12b091-613b-5930-8663-fc42ecd1017d",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "七時半に席を空けるのは、子ども連れだと難しそうです。今回は予約を見送ります。",
+      "vi": "Với trẻ nhỏ, có lẽ nhóm tôi khó trả bàn lúc 7 rưỡi. Lần này tôi xin không đặt.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "303ef770-9881-59bb-a157-9a956d4b5d41",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "はい。十二月五日土曜日、六時、山田の名前でお願いします。入口近くの席ですね。",
+      "vi": "Đúng. Xin đặt 6 giờ tối thứ Bảy ngày 5 tháng 12, tên Yamada. Bàn gần cửa vào đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "517a77b1-536b-5f6c-8ae9-a590ac1bf32e",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "ベビーカーで入る場合、段差はありますか。",
+      "vi": "Nếu đi xe đẩy em bé, cửa có bậc không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6da1d83-04e1-56a1-b529-7b361ea42d98",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "では、山田の予約に一台と伝えて、置けるか確認していただけますか。",
+      "vi": "Vậy anh/chị báo giúp là lượt đặt tên Yamada có một xe đẩy, rồi kiểm tra xem có chỗ để không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "b6f5857f-db9b-51a0-b602-ac625c7b46c4",
+        "turn": 3
+      },
+      "source_vi": "Vậy anh/chị ghi một xe cho lượt đặt tên Yamada rồi kiểm tra giúp có để được không?",
+      "vi_note": "Giữ nghĩa 伝えて là chuyển lời, chưa hàm ý ghi nhận hoặc giữ chỗ để xe."
+    },
+    {
+      "ja": "いいえ。予約したのは駅前通りの一階です。店名と住所をもう一度確認できますか。",
+      "vi": "Không ạ. Tôi đặt quán tầng một trên đường trước ga. Anh/chị kiểm tra lại tên quán và địa chỉ được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "db35a83f-6bc1-5302-96f2-adadf88cf93f",
+        "turn": 3
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "五時を過ぎても連絡がなければ、私から電話していいですか。",
+      "vi": "Nếu qua 5 giờ chưa được liên hệ, tôi gọi lại được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "5e93fa07-b71d-5e5a-b740-b2613e9c8ff5",
+        "turn": 4
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "山田で四人の予約をしていますが、一人来られなくなりました。",
+      "vi": "Tôi đặt tên Yamada cho bốn người, nhưng một người không đến được.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "e5a03c7c-a646-5670-a48e-b12ab9346fb1",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "日曜の七時には空きがあります。元の予約を変更する場合、この予約の条件では変更料はかかりません。",
+      "vi": "Chủ Nhật lúc 7 giờ còn bàn. Nếu đổi lượt đặt ban đầu, theo điều kiện của lượt này, anh/chị không mất phí đổi.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5a4fd23-6f53-5027-aa66-a3ca61c32c11",
+        "turn": 1
+      },
+      "source_vi": "Chủ Nhật lúc 7 giờ còn bàn. Theo điều kiện của lượt đặt này, đổi lịch không mất phí.",
+      "vi_note": "Giữ đủ điều kiện 元の予約を変更する場合 và phạm vi この予約の条件では."
+    },
+    {
+      "ja": "ありがとうございます。土曜六時は取り消して、日曜七時に三名でお願いします。",
+      "vi": "Cảm ơn. Xin bỏ lượt 6 giờ thứ Bảy và đổi sang 7 giờ Chủ Nhật cho ba người.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "d5a4fd23-6f53-5027-aa66-a3ca61c32c11",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "すみません、こちらが騒がしくて後半が聞き取れませんでした。もう一度お願いできますか。",
+      "vi": "Xin lỗi, chỗ tôi khá ồn nên tôi không nghe rõ phần sau. Anh/chị nhắc lại được không?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "24a9be3f-0f88-5370-982d-2cefec53fcd4",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "山田で予約しています。昨日電話で、四名から三名に変更をお願いしました。",
+      "vi": "Tôi đặt tên Yamada. Hôm qua tôi đã gọi xin đổi từ bốn xuống ba người.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "191734a8-3632-52a3-8f56-7e349276beb7",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日の午後三時ごろ、電話で三名に変えたいと伝えました。担当の方のお名前は佐藤さんでした。",
+      "vi": "Khoảng 3 giờ chiều hôm qua tôi đã gọi báo muốn đổi thành ba. Người nghe là Satō.",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "2d1fd666-5e02-5480-86be-b8d96e65f66e",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "昨日の電話では三名に変更したと聞きましたが、こちらの記録は四名です。どなたに確認していただけますか。",
+      "vi": "Qua điện thoại hôm qua tôi được báo đã đổi thành ba, nhưng hồ sơ ở đây ghi bốn. Ai có thể kiểm tra giúp tôi ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "c36c7d80-553a-5bb1-a209-26c0e77b409b",
+        "turn": 1
+      },
+      "vi_note": "giữ nguyên"
+    },
+    {
+      "ja": "大人二人と子ども一人、子ども用の椅子一つで合っていますか。",
+      "vi": "Hai người lớn, một trẻ nhỏ và một ghế cho bé, đúng không ạ?",
+      "section": "Các tình huống có thể gặp",
+      "origin": "v11",
+      "ref": {
+        "situation_uid": "ac847c64-1b73-5c4f-8571-be8e5fb65340",
+        "turn": 2
+      },
+      "vi_note": "giữ nguyên"
+    }
+  ],
+  "grammar": [
+    {
+      "heading": "〜のですが: nêu bối cảnh rồi hỏi",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_んです_v01.md"
+    },
+    {
+      "heading": "〜ていただけますか: nhờ người kia làm giúp",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_ていただけませんか_v01.md"
+    },
+    {
+      "heading": "〜か: đưa điều cần kiểm vào trong câu",
+      "jlpt_hint": "N4",
+      "bunpou_ref": "N4/N4_Câuhỏilựachọncó–không「〜かどうか」_v01.md"
+    },
+    {
+      "heading": "〜てから: làm xong một việc rồi mới làm tiếp",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_てから〜_v01.md"
+    },
+    {
+      "heading": "〜まで và 〜までに: nói rõ mốc giờ",
+      "jlpt_hint": "N5",
+      "bunpou_ref": "N5/N5_Trợtừまで_v01.md"
+    },
+    {
+      "heading": "〜なら: nêu điều kiện để chọn một phương án",
+      "jlpt_hint": "N4",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜のまま và そのまま: giữ nguyên một phần",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    },
+    {
+      "heading": "〜ということでよろしいですか: kiểm lại cách mình hiểu",
+      "jlpt_hint": "N3",
+      "bunpou_ref": ""
+    }
+  ],
+  "practical_notes": [
+    {
+      "point": "Có quán giới hạn thời lượng dùng bàn và áp dụng thời lượng khác nhau theo khung giờ. Khi có giới hạn, hỏi mốc phải trả bàn.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://balconyby6th.com/sushiazabu-reserve-lp/",
+          "title": "鮨麻布 東京｜麻布台ヒルズの江戸前鮨 おまかせコースのご予約",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Mục ご予約について của đơn vị vận hành công bố thời lượng dùng bàn khác nhau giữa bữa trưa và bữa tối, riêng khung 18:00 ngày thường lại dùng giới hạn khác. Bài chỉ nêu khả năng có giới hạn theo khung, không áp thời lượng của nhà hàng này cho mọi quán."
+        }
+      ]
+    },
+    {
+      "point": "Đổi ngày giờ hoặc số người có thể phát sinh phí theo điều kiện của quán. Khi cần hủy có thể hỏi hạn hủy miễn phí và mức phí của lượt đặt.",
+      "basis": "official",
+      "sources": [
+        {
+          "url": "https://support-diners.tablecheck.com/hc/ja/articles/16098265347609",
+          "title": "キャンセル料金を確認したい – TableCheck - Diners Help Center",
+          "checked_on": "2026-11-29",
+          "supports_vi": "TableCheck nêu rằng chính sách hủy do từng quán đặt và một số quán có thể thu phí hủy cả khi thay đổi số người hoặc ngày giờ. Hỏi trực tiếp cơ sở về điều kiện cụ thể."
+        },
+        {
+          "url": "https://www.cht.kokusen.go.jp/ja/faq/000045.html",
+          "title": "予約していたレストランに行かなかったところ、キャンセル料を請求された",
+          "checked_on": "2026-11-29",
+          "supports_vi": "Trung tâm Quốc dân về Đời sống Nhật Bản khuyên kiểm tra trước thời hạn hủy miễn phí và mức phí qua trang đặt chỗ hoặc điện thoại."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Câu mở đầu và lời bình dùng giọng nhân vật người Việt sống lâu năm tại Nhật.",
+    "Đã tự rà 25 hội thoại cùng thứ tự và ghi đủ năm liên kết continues_from ở tình huống 5, 10, 15, 20 và 25. Tình huống 19 nói rõ đã hỏi gia đình rồi gọi lại theo nội dung thoại, không gắn số liên kết ngoài V10.",
+    "Ngày, giờ, thời lượng, kết quả và điều kiện phí trong các cảnh là chi tiết của quán giả định trong lời thoại. Hai lưu ý thực tế được kiểm riêng. URL FAQ cũ ở RESEARCH.md chuyển đến trang tổng, dùng bài FAQ khác của chính 国民生活センター cho hạn hủy miễn phí.",
+    "Tham chiếu bài 〜ていただけませんか để kiểm cấu tạo thể て và hướng của hành động nhờ. Mẫu dùng trong bài là dạng hỏi khẳng định 〜ていただけますか.",
+    "Nhãn JLPT là gợi ý biên tập. Có 32 câu Nhật khác nhau nguyên văn V11, không biên soạn câu Nhật mới.",
+    "Cảnh báo từ tuyệt đối hóa ở tình huống 20 đã được xử lý bằng cách diễn đạt rõ nhân viên xác nhận những thông tin còn lại giữ nguyên theo đúng lượt 4."
+  ]
+}
