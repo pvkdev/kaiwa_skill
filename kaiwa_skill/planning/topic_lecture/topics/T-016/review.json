@@ -1,0 +1,27 @@
+{
+  "code": "T-016",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "d644a933366170bfd8766f9e86e2a44c52113370b174b3d3ac192b6e5b613bd6",
+  "verdict": "dat",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, năm nhóm sự kiện và phạm vi điện, nước, gas của V10.",
+    "q2": "Đã đọc tám mục ngữ pháp, so cách nối và chức năng với câu mẫu và tình huống V11. Câu dùng つないでいただけますか minh họa đúng cách nhờ chuyển máy.",
+    "q3": "Đã mở hai FAQ của Tokyo Gas về mở và ngừng gas cùng FAQ của Cục Nước sạch Tokyo về ngày ngừng nước. Đã đối chiếu từng supports_vi với nội dung nguồn của nhà vận hành và cơ quan cấp nước.",
+    "q4": "Đã so 25 tình huống và bảy chỗ nối tiếp với V10 và từng lượt thoại V11, gồm người nói, ngày giờ, điều kiện, phần đã tiếp nhận và phần còn chờ kiểm.",
+    "q5": "Đã so tổng kết với phần giải thích trước và kiểm tính nhất quán của căn 201, căn 302, các mốc dịch vụ và các câu mẫu lặp lại."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 3,
+      "severity": "nen_xem",
+      "line": 141,
+      "excerpt": "vẫn dùng được nước đến hết ngày đã chọn làm ngày ngừng",
+      "issue_vi": "FAQ xác nhận có thể dùng nước đến ngày ngừng đã chọn ở độ chính xác theo ngày. Cụm “đến hết ngày” trong bài và supports_vi dễ được hiểu là cam kết tới 24 giờ, trong khi FAQ không nêu giờ cụ thể.",
+      "suggest_vi": "Nói còn dùng được nước trong ngày đã đăng ký ngừng, và hỏi Cục Nước sạch về giờ nếu cần dùng tới một khung giờ cụ thể. Dùng cùng mức độ chính xác trong supports_vi."
+    }
+  ]
+}

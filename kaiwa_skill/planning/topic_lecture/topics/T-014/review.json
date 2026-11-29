@@ -4,33 +4,33 @@
   "reviewed_on": "2026-11-29",
   "reviewer": "gpt-6.2-sol (reasoning high)",
   "independence": "khác tác nhân với người viết",
-  "bai_giang_sha256": "eea5f3daf7fadf4b24289a8abf99e53ac81d33885829c9d8e83a2f9d910cd2c2",
-  "verdict": "can_sua",
+  "bai_giang_sha256": "bb7661e4eca32a8ee0692a18c95f1da07c9be81c1b8457de3391d9f02189b238",
+  "verdict": "dat",
   "checked": {
-    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, sáu sự kiện và phạm vi V10.",
-    "q2": "Đã rà cấu trúc, cách dùng và từng ví dụ của chín mẫu, gồm mốc までに, nhận định với そう và bước tiếp với 次第.",
-    "q3": "Đã mở cả bốn nguồn MLIT, đối chiếu sáu mục supports_vi và căn cứ official. Trang 007, 008, 017 của hướng dẫn tiếng Việt, mục phí khi thuê, trang liệt kê các điểm quan trọng và Q&A 1–2 xác nhận đúng phạm vi của ba lưu ý.",
-    "q4": "Đã đối chiếu 30 mô tả và câu then chốt với các lượt V11, gồm sáu nhánh nối, người phụ trách, khoản phí, ngày bàn giao và trạng thái hồ sơ.",
-    "q5": "Đã so tổng kết với phần giảng, bản dịch câu lặp và các mốc trong ví dụ với mô tả tương ứng."
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, hai trọng tâm, sáu sự kiện và phạm vi V10. Phần hỏi đầu mối báo hỏng dừng ở việc kiểm điều kiện trước khi thuê.",
+    "q2": "Đã rà cấu trúc và ví dụ của chín mẫu trong các tình huống. Hai bản dịch 次第 đã hiện rõ sắc thái ‘ngay khi’ theo R02 lượt trước.",
+    "q3": "Đã mở lại bốn nguồn MLIT và đối chiếu sáu mục supports_vi với ba lưu ý. Đã so trang in 007, 008 và 017 của hướng dẫn tiếng Việt, mục phí khi thuê trong 住まリテ, bảng các điểm cần giải thích trong hợp đồng thuê nhà và Q&A câu 1–2. Tài liệu về thí điểm năm 2019 được dùng cho danh mục điểm cần giải thích.",
+    "q4": "Đã so 30 mô tả và câu then chốt với bối cảnh và lượt lời V11, gồm sáu nhánh nối, ngày vào ở, khoản phí, đầu mối và trạng thái hồ sơ. Đã kiểm lại ghi chú cũ về tình huống 22.",
+    "q5": "Đã so tổng kết với phần giảng, đối chiếu các bản dịch câu lặp và các mốc hẹn trong ví dụ với tình huống. Hạn ở ví dụ lượt 3 tình huống 23 nay khớp với lời Nhật và mô tả theo R01 lượt trước."
   },
   "findings": [
     {
-      "id": "R01",
-      "question": 5,
-      "severity": "lech",
-      "line": 147,
-      "excerpt": "xin chị trả lời trước chiều thứ Sáu",
-      "issue_vi": "金曜の夕方まで ở lượt 3 tình huống 23 đặt hạn trả lời đến chiều thứ Sáu. ‘Trước chiều thứ Sáu’ khiến người học hiểu phải trả lời trước khi tới buổi chiều, lệch với hạn trong câu Nhật và mô tả ‘chậm nhất chiều thứ Sáu’ ở dòng 307.",
-      "suggest_vi": "Đổi thành ‘xin chị trả lời chậm nhất vào chiều thứ Sáu’ để khớp mốc trong câu Nhật và mô tả tình huống."
-    },
-    {
-      "id": "R02",
+      "id": "R04",
       "question": 2,
       "severity": "nen_xem",
-      "line": 87,
-      "excerpt": "Khi kiểm xong, tôi sẽ chỉ đúng phần trong giấy tờ.",
-      "issue_vi": "Cả hai bản dịch ở dòng 87 và 91 dùng ‘khi kiểm xong’, làm mờ sắc thái ‘ngay khi’ mà phần giảng phân biệt với 〜てから.",
-      "suggest_vi": "Dùng ‘ngay khi kiểm xong’ trong hai ví dụ để làm rõ chức năng của 次第."
+      "line": 97,
+      "excerpt": "まで cho biết bạn sẽ làm hoặc giữ một trạng thái đến mốc nào.",
+      "issue_vi": "Cách diễn giải có thể khiến người học tưởng まで luôn đi với một việc kéo dài. Chính ví dụ 今回のお返事は金曜の夕方まで ở phần 予定 dùng まで làm vị ngữ để nêu hạn trả lời.",
+      "suggest_vi": "Nêu rõ phần giải thích ở đây đang nói đến まで đi với hành động hoặc trạng thái kéo dài. Có thể liên hệ ví dụ お返事は〜まで để phân biệt hai cấu trúc."
+    },
+    {
+      "id": "R05",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 343,
+      "excerpt": "Lần sau khi nào tôi hỏi tình trạng được?",
+      "issue_vi": "確認できますか hỏi mốc có thể biết hoặc xác nhận tình hình. Cách dịch ‘tôi hỏi’ có thể gợi người thuê phải chủ động gọi, trong khi lượt sau người quản lý hẹn chủ động báo.",
+      "suggest_vi": "Có thể dịch ‘Tôi hiểu. Khi nào tôi có thể biết thêm tình hình?’ để khớp cách diễn đạt của mô tả ngay trên câu."
     },
     {
       "id": "R03",

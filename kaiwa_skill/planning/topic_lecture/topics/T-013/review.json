@@ -4,51 +4,14 @@
   "reviewed_on": "2026-11-29",
   "reviewer": "Codex / gpt-6.2-sol (reasoning high)",
   "independence": "khác tác nhân với người viết",
-  "bai_giang_sha256": "89e73293830bc4603f5ff02fc3abce7e50487084a53ab45b47c85c73a230eb7d",
-  "verdict": "can_sua",
+  "bai_giang_sha256": "db1d2476508440d69f937e0ad0de80bd343f13c1a94177e3318b40372f8f6a35",
+  "verdict": "dat",
   "checked": {
-    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, năm sự kiện và phạm vi V10.",
-    "q2": "Đã đối chiếu cách nối và cách dùng ở bảy mục ngữ pháp với ví dụ. Bはどう？ đúng biến thể danh từ đã giảng, còn って話は không minh họa って聞いた.",
-    "q3": "Bài không có mục Lưu ý thực tế. Giá thuê, phụ thu và tình trạng trống đều là dữ kiện của tình huống giả định, không có quy tắc thuê phòng cần dẫn nguồn.",
-    "q4": "Đã đối chiếu đủ 25 mô tả với tên, nhánh nối tiếp trong V10 và lời thoại V11, gồm người nói, thời điểm, phạm vi và mức chắc chắn.",
-    "q5": "Đã so các ý tổng kết với những điều đã dạy, đồng thời kiểm việc đổi lịch, hai báo giá, cách xưng hô và các bản dịch câu lặp."
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, trọng tâm, năm sự kiện và phạm vi V10. Các ý đều phục vụ việc nghe ưu tiên, cân nhắc và thuyết phục nhẹ khi chọn nơi tổ chức.",
+    "q2": "Đã so cách nối, cách dùng và ví dụ của bảy mục. Đã kiểm lại R01–R03: ví dụ って聞いた có đúng cấu trúc, bản dịch 乗り気 giữ sắc thái dò ý và mục で合ってる？ nêu rõ cách nối sau danh từ và sau ってこと.",
+    "q3": "Đã xem việc bỏ mục lưu ý thực tế. Báo giá, phụ thu, thời lượng và lịch trống là tình tiết của cuộc trao đổi giả định, không được trình bày như quy định chung.",
+    "q4": "Đã đối chiếu 25 mô tả, tên và nhánh nối tiếp với V10 và lời thoại V11. R04 đã được xử lý ở tình huống 18: thông tin nghe lại về số bàn tách khỏi kết quả giá không đổi.",
+    "q5": "Đã kiểm tổng kết, các câu lặp, cách chia vai, thời điểm xác nhận lịch và hai mức báo giá với phần thân bài."
   },
-  "findings": [
-    {
-      "id": "R01",
-      "question": 2,
-      "severity": "lech",
-      "line": 97,
-      "excerpt": "音が響くって話は友達から聞いただけなんだ。",
-      "issue_vi": "Trong ví dụ thứ hai của mục 〜と聞いた／〜って聞いた, って dẫn vào danh từ 話. Động từ 聞く xuất hiện sau 友達から, nên ví dụ không có cấu trúc 〜って聞いた mà đề mục cần minh họa.",
-      "suggest_vi": "Dùng câu V11 ở tình huống 10 có 机を二列に置けるって聞いた làm ví dụ cho biến thể って. Giữ câu tình huống 11 nếu chú thích riêng đây là cách nói 〜って話は友達から聞いただけ."
-    },
-    {
-      "id": "R02",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 35,
-      "excerpt": "cậu có vẻ không thích?",
-      "issue_vi": "あまり乗り気じゃない？ dò xem Yuta có vẻ chưa mấy hào hứng với A. “Không thích” chuyển sang hỏi về ác cảm hoặc sự không ưa, mạnh hơn lời lấy ý kiến nhẹ đang được dạy.",
-      "suggest_vi": "Đổi thành “cậu có vẻ không hào hứng lắm nhỉ?” trong ví dụ ngữ pháp và câu lặp ở tình huống 9."
-    },
-    {
-      "id": "R03",
-      "question": 2,
-      "severity": "nen_xem",
-      "line": 119,
-      "excerpt": "nêu điều mình hiểu rồi thêm で合ってる？",
-      "issue_vi": "Cách viết có thể khiến người học gắn trực tiếp で vào mọi câu đầy đủ. Ví dụ đang dùng một cụm danh từ 道案内 để xác nhận phần việc.",
-      "suggest_vi": "Ghi rõ có thể nối sau danh từ hoặc cụm danh từ như 道案内で合ってる？. Khi nhắc lại nội dung cả câu, có thể dùng 〜ってことで合ってる？."
-    },
-    {
-      "id": "R04",
-      "question": 4,
-      "severity": "nen_xem",
-      "line": 251,
-      "excerpt": "nghe nói A không đủ bàn và giá vẫn không đổi",
-      "issue_vi": "Cách nối khiến “nghe nói” có thể được hiểu là bao trùm cả số bàn lẫn giá. Trong lời thoại, そう chỉ đánh dấu nguồn nghe lại ở thông tin bàn không đủ. Giá không đổi được người nói nêu riêng.",
-      "suggest_vi": "Tách hai thông tin: “Bạn báo nghe nói A không đủ bàn. Giá cũng không đổi.”"
-    }
-  ]
+  "findings": []
 }

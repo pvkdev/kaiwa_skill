@@ -17,9 +17,13 @@
 | S-013 | đạt | 0 | 0 | 0 |  |
 | S-014 | đạt | 0 | 0 | 0 |  |
 | S-015 | đạt | 0 | 2 | 0 |  |
-| S-016 | cần sửa | 1 | 1 | 0 | bài đã đổi sau lần rà |
+| S-016 | đạt | 0 | 0 | 0 |  |
 | S-017 | đạt | 0 | 2 | 0 |  |
 | S-018 | đạt | 0 | 1 | 0 |  |
+| S-019 | đạt | 0 | 1 | 0 |  |
+| S-020 | cần sửa | 1 | 2 | 0 |  |
+| S-021 | đạt | 0 | 1 | 0 |  |
+| S-022 | cần sửa | 1 | 0 | 0 |  |
 | S-049 | đạt | 0 | 1 | 0 |  |
 | T-001 | đạt | 0 | 4 | 0 |  |
 | T-002 | đạt | 0 | 1 | 0 |  |
@@ -33,8 +37,10 @@
 | T-010 | đạt | 0 | 1 | 0 |  |
 | T-011 | đạt | 0 | 1 | 0 |  |
 | T-012 | đạt | 0 | 0 | 0 |  |
-| T-013 | cần sửa | 1 | 3 | 0 | bài đã đổi sau lần rà |
-| T-014 | cần sửa | 1 | 1 | 1 | bài đã đổi sau lần rà |
+| T-013 | đạt | 0 | 0 | 0 |  |
+| T-014 | đạt | 0 | 2 | 1 |  |
+| T-015 | cần sửa | 1 | 3 | 0 |  |
+| T-016 | đạt | 0 | 1 | 0 |  |
 | T-033 | đạt | 0 | 1 | 1 |  |
 | H-001 | đạt | 0 | 0 | 0 |  |
 | H-002 | đạt | 0 | 1 | 0 |  |
@@ -44,9 +50,9 @@
 | H-006 | đạt | 0 | 0 | 0 |  |
 | H-007 | đạt | 0 | 1 | 0 |  |
 | H-008 | đạt | 0 | 2 | 0 |  |
-| H-009 | cần sửa | 1 | 2 | 0 | bài đã đổi sau lần rà |
-| H-010 | cần sửa | 1 | 2 | 0 | bài đã đổi sau lần rà |
-| H-011 | cần sửa | 1 | 1 | 0 | bài đã đổi sau lần rà |
+| H-009 | đạt | 0 | 2 | 0 |  |
+| H-010 | đạt | 0 | 0 | 0 |  |
+| H-011 | đạt | 0 | 0 | 0 |  |
 | H-020 | đạt | 0 | 1 | 1 |  |
 | H-034 | đạt | 0 | 0 | 1 |  |
 
@@ -147,8 +153,7 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Tình huống (dòng 139):** Lượt 3 của V11 dừng ở 失礼しました。青葉の予定を見ますね, tức lễ tân xin lỗi và báo sẽ xem lịch Aoba. Mô tả kể việc chuyển sang xem như hành động đã được thực hiện trong cảnh. Gợi ý: Viết rằng lễ tân xin lỗi và nói sẽ xem lịch của Aoba.
-- **Nên xem · Mẫu ngữ pháp (dòng 101):** Dòng ví dụ đầu tiên dưới mục 〜てください dùng お＋thân động từ＋ください. Phần cấu trúc có giới thiệu cách nói thêm này, nhưng hai ví dụ đặt liên tiếp dưới cùng tiêu đề khiến người học dễ tìm thể て trong お待ちください. Gợi ý: Đặt câu có 来てください trước và ghi nhãn cách nói thêm ngay trước ví dụ お待ちください.
+- Không có phát hiện.
 
 ## S-017
 
@@ -162,6 +167,32 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với n
 Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
 - **Nên xem · Mẫu ngữ pháp (dòng 77):** Bản dịch đúng thứ tự hành động nhưng dùng cùng cách diễn đạt “trước khi” với ví dụ 〜前に ngay trên. Người học khó thấy cách 〜てから trình bày việc làm trước rồi mới đến việc sau. Gợi ý: Thử dịch “Vâng. Chị hỏi tôi rồi mới vào phòng hồ sơ nhé.” để giữ nguyên ý và làm rõ thứ tự của 〜てから.
+
+## S-019
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 79):** Bản dịch hợp cảnh nhưng chữ ‘khi’ làm mờ thứ tự hoàn tất việc quay về rồi mới xem tài liệu mà đoạn này đang phân biệt qua 〜てから. Gợi ý: Thể hiện thứ tự ngay ở bản dịch, chẳng hạn ‘Vậy chị về công ty rồi hãy xem tài liệu nhé.’
+
+## S-020
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Lệch · Bám chủ đề (dòng 7):** Tổng quan nêu việc hỏi danh tính người nhận, trong khi tình huống 12 lượt 1 hỏi có cần báo người ca tối không. Người phụ trách nêu tên Tanaka ở lượt 2 và nhân viên xác nhận sẽ chuyển tài liệu ở lượt 3. Gợi ý: Đổi thành hỏi có cần báo người ca tối không và xác nhận người nhận bàn giao.
+- **Nên xem · Mẫu ngữ pháp (dòng 55):** Cách gọi thể lịch sự có phạm vi rộng hơn 〜ます. Người mới học có thể hiểu cần đổi cả các dạng như 〜ました hoặc 〜ません sang 〜ます trước khi thêm ね. Gợi ý: Giới hạn câu giải thích vào động từ đang ở dạng 〜ます, rồi nêu rằng dạng này thêm ね thành 〜ますね.
+- **Nên xem · Tình huống (dòng 137):** V11 giữ hai giờ của tình huống 1. Người phụ trách sửa chỗ bạn gán nhầm 11 giờ cho cuộc họp, nên cách nói ‘hai mốc vừa được sửa’ dễ gợi ý lịch đã đổi. Gợi ý: Viết rằng bạn nhắc lại đúng giờ nhận hàng và giờ họp.
+
+## S-021
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Mẫu ngữ pháp (dòng 87):** Mục 〜だけ giải thích đúng là chỉ một bộ bị thiếu trang, nhưng bản dịch dùng 'có một bộ' nên làm mờ ý giới hạn của 一部だけ. Câu này lặp lại cùng bản dịch ở tình huống 14, dòng 259. Gợi ý: Dùng 'chỉ có một bộ thiếu trang ba' ở cả hai chỗ để thể hiện rõ だけ.
+
+## S-022
+
+Rà ngày 2026-11-29 · Codex gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Lệch · Mẫu ngữ pháp (dòng 67):** Công thức ‘động từ thể thường’ bao gồm cả dạng quá khứ, khiến người học có thể tạo 終わったまで cho nghĩa ‘đến khi kết thúc’. Mẫu thời gian trong ví dụ 確認が終わるまで nối với thể từ điển theo Irodori Sơ cấp 2, bài 12. Gợi ý: Ghi ‘Động từ thể từ điển ＋ まで’ cho mốc kết thúc một hành động, giữ cách nối ‘danh từ chỉ mốc thời gian ＋ まで’ và giữ ví dụ hiện có.
 
 ## S-049
 
@@ -252,18 +283,30 @@ Rà ngày 2026-11-29 · Codex codex-ra-71 / gpt-6.2-sol (reasoning high) · khá
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Mẫu ngữ pháp (dòng 97):** Trong ví dụ thứ hai của mục 〜と聞いた／〜って聞いた, って dẫn vào danh từ 話. Động từ 聞く xuất hiện sau 友達から, nên ví dụ không có cấu trúc 〜って聞いた mà đề mục cần minh họa. Gợi ý: Dùng câu V11 ở tình huống 10 có 机を二列に置けるって聞いた làm ví dụ cho biến thể って. Giữ câu tình huống 11 nếu chú thích riêng đây là cách nói 〜って話は友達から聞いただけ.
-- **Nên xem · Mẫu ngữ pháp (dòng 35):** あまり乗り気じゃない？ dò xem Yuta có vẻ chưa mấy hào hứng với A. “Không thích” chuyển sang hỏi về ác cảm hoặc sự không ưa, mạnh hơn lời lấy ý kiến nhẹ đang được dạy. Gợi ý: Đổi thành “cậu có vẻ không hào hứng lắm nhỉ?” trong ví dụ ngữ pháp và câu lặp ở tình huống 9.
-- **Nên xem · Mẫu ngữ pháp (dòng 119):** Cách viết có thể khiến người học gắn trực tiếp で vào mọi câu đầy đủ. Ví dụ đang dùng một cụm danh từ 道案内 để xác nhận phần việc. Gợi ý: Ghi rõ có thể nối sau danh từ hoặc cụm danh từ như 道案内で合ってる？. Khi nhắc lại nội dung cả câu, có thể dùng 〜ってことで合ってる？.
-- **Nên xem · Tình huống (dòng 251):** Cách nối khiến “nghe nói” có thể được hiểu là bao trùm cả số bàn lẫn giá. Trong lời thoại, そう chỉ đánh dấu nguồn nghe lại ở thông tin bàn không đủ. Giá không đổi được người nói nêu riêng. Gợi ý: Tách hai thông tin: “Bạn báo nghe nói A không đủ bàn. Giá cũng không đổi.”
+- Không có phát hiện.
 
 ## T-014
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Tổng kết, nhất quán (dòng 147):** 金曜の夕方まで ở lượt 3 tình huống 23 đặt hạn trả lời đến chiều thứ Sáu. ‘Trước chiều thứ Sáu’ khiến người học hiểu phải trả lời trước khi tới buổi chiều, lệch với hạn trong câu Nhật và mô tả ‘chậm nhất chiều thứ Sáu’ ở dòng 307. Gợi ý: Đổi thành ‘xin chị trả lời chậm nhất vào chiều thứ Sáu’ để khớp mốc trong câu Nhật và mô tả tình huống.
-- **Nên xem · Mẫu ngữ pháp (dòng 87):** Cả hai bản dịch ở dòng 87 và 91 dùng ‘khi kiểm xong’, làm mờ sắc thái ‘ngay khi’ mà phần giảng phân biệt với 〜てから. Gợi ý: Dùng ‘ngay khi kiểm xong’ trong hai ví dụ để làm rõ chức năng của 次第.
+- **Nên xem · Mẫu ngữ pháp (dòng 97):** Cách diễn giải có thể khiến người học tưởng まで luôn đi với một việc kéo dài. Chính ví dụ 今回のお返事は金曜の夕方まで ở phần 予定 dùng まで làm vị ngữ để nêu hạn trả lời. Gợi ý: Nêu rõ phần giải thích ở đây đang nói đến まで đi với hành động hoặc trạng thái kéo dài. Có thể liên hệ ví dụ お返事は〜まで để phân biệt hai cấu trúc.
+- **Nên xem · Tình huống (dòng 343):** 確認できますか hỏi mốc có thể biết hoặc xác nhận tình hình. Cách dịch ‘tôi hỏi’ có thể gợi người thuê phải chủ động gọi, trong khi lượt sau người quản lý hẹn chủ động báo. Gợi ý: Có thể dịch ‘Tôi hiểu. Khi nào tôi có thể biết thêm tình hình?’ để khớp cách diễn đạt của mô tả ngay trên câu.
 - **Ghi chú · Tình huống (dòng 301):** Tên tình huống 22 trong V10 nhắc đến đặt cọc, còn V11 dựng hiểu nhầm quanh việc tiến hành đơn. Tình huống trong bài bám đúng các lượt V11. Gợi ý: Giữ diễn biến theo V11 khi đối chiếu với nhãn V10.
+
+## T-015
+
+Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Lệch · Tình huống (dòng 163):** Tiêu đề nói người thuê hỏi ai sẽ chỉ khu chung. Trong V11 tình huống 5, người thuê xin vào mùng năm rồi hỏi điều kiện thuê và đồ cần mang. Người quản lý tự báo ở lượt 2 rằng chính họ sẽ hướng dẫn. Gợi ý: Có thể đặt tên “Đề nghị ngày vào ở, quản lý nhận chỉ khu chung”. Phần mô tả đã khớp với lời thoại.
+- **Nên xem · Mẫu ngữ pháp (dòng 63):** “Khó ngủ” rộng hơn 寝つきにくい, trong khi giải thích ngay trước ví dụ dạy cụ thể là khó vào giấc. Gợi ý: Dùng “nên tớ khó vào giấc” ở cả ba lần câu xuất hiện để giữ cùng bản dịch.
+- **Nên xem · Mẫu ngữ pháp (dòng 95):** “Thì tốt” dễ được hiểu là người nói đánh giá phương án chung. Mẫu てもらえると助かる vừa là lời nhờ, vừa nói việc đó sẽ giúp người nói. Gợi ý: Có thể dịch “Cậu cất túi vào phòng riêng giúp tớ thì tớ dễ đi qua hơn.”
+- **Nên xem · Mẫu ngữ pháp (dòng 127):** Lời dịch nghe như dặn người kia, làm mờ おこう là đề nghị hai bên cùng tạm để nguyên chiếc nồi đến khi xác nhận xong. Gợi ý: Có thể dịch “Ừ. Mình cứ để nguyên cái nồi đến khi xác nhận xong nhé.”
+
+## T-016
+
+Rà ngày 2026-11-29 · gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
+
+- **Nên xem · Lưu ý thực tế (dòng 141):** FAQ xác nhận có thể dùng nước đến ngày ngừng đã chọn ở độ chính xác theo ngày. Cụm “đến hết ngày” trong bài và supports_vi dễ được hiểu là cam kết tới 24 giờ, trong khi FAQ không nêu giờ cụ thể. Gợi ý: Nói còn dùng được nước trong ngày đã đăng ký ngừng, và hỏi Cục Nước sạch về giờ nếu cần dùng tới một khung giờ cụ thể. Dùng cùng mức độ chính xác trong supports_vi.
 
 ## T-033
 
@@ -325,24 +368,20 @@ Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân 
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Mẫu ngữ pháp (dòng 101):** Câu dẫn đặt phía khách vào vai chủ thể chốt chuyện mở rộng. Tình huống 20, lượt 2, là Yuki hỏi Nam trong cuộc trao đổi nội bộ xem việc dùng ở bộ phận khác đã được quyết chưa. Lượt này để mở ai quyết, và lượt 3 xác nhận Nam mới nghe khách bày tỏ quan tâm. Gợi ý: Viết «Khi đồng nghiệp hỏi việc mở rộng đã được quyết chưa» để bám câu hỏi của Yuki và giữ đúng trạng thái của việc đang xem xét.
-- **Nên xem · Mẫu ngữ pháp (dòng 105):** Bản Việt cho biết đây mới là sự quan tâm nhưng lược động tác 伺った, điểm cần thấy khi học cách nói mình mới chỉ tiếp nhận ý khách bằng 〜ただけです. Bản dịch này cũng xuất hiện ở tình huống 20. Gợi ý: Có thể dịch «Chưa, tôi mới chỉ nghe khách bày tỏ quan tâm thôi» ở cả hai chỗ và cập nhật truy vết bản dịch.
-- **Nên xem · Tình huống (dòng 233):** Cụm này có thể được đọc là Nam sẽ báo ngay kết quả sau khi kiểm lịch. Bản Việt V11, tình huống 19 lượt 3, xác định điều Nam sẽ báo sau khi kiểm lịch là thời điểm phản hồi về kết quả. Gợi ý: Ghi rõ Nam sẽ xác nhận đã nhận điều kiện trước, rồi kiểm lịch để báo khi nào có thể phản hồi về kết quả.
+- **Nên xem · Mẫu ngữ pháp (dòng 75):** Cách giải nghĩa hợp ví dụ kiểm dữ liệu trước khi bàn giá. Nếu áp dụng ra ngoài ví dụ, «kết quả đó» dễ khiến người học nghĩ bước đầu phải tạo ra kết quả để dùng. 〜たうえで cũng dùng khi việc hoàn tất bước đầu là điều kiện để làm bước sau, như ví dụ tắm xong rồi bôi thuốc ở mục 3.4.2.1 của nghiên cứu về 上 tại Đại học Utsunomiya (https://uuair.repo.nii.ac.jp/record/10927/files/DT_INTL_000016_FULL.pdf). Gợi ý: Có thể giải thích «Làm xong một việc cần thiết rồi mới làm bước tiếp theo». Giữ ý dựa vào hai thông tin đã kiểm cho riêng ví dụ bàn giá.
+- **Nên xem · Tình huống (dòng 181):** Cụm «báo trước lúc liên hệ lại» có thể được đọc là Nam sẽ gửi thông báo trước khi gọi, nhưng chưa rõ thông báo ấy gồm gì. V11, tình huống 11 lượt 5, nêu nội dung được báo trước là thời điểm liên hệ. Gợi ý: Có thể viết «bạn nói sẽ cho khách biết trước thời điểm liên hệ lại».
 
 ## H-010
 
 Rà ngày 2026-11-29 · Codex / gpt-6.2-sol (reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Tình huống (dòng 257):** Cụm “chỉ hỏi trước khi có thông tin mới” dễ được đọc theo nghĩa hỏi vào thời điểm chưa có thông tin mới. Ở lượt 3 V11 S019, 条件に合う新しい情報がある場合だけ đặt việc có thông tin mới phù hợp làm điều kiện bắt buộc để Nam hỏi ý khách trước. Gợi ý: Viết rõ “Bạn xác nhận chỉ khi có thông tin mới phù hợp với điều kiện khách nêu thì mới hỏi ý khách trước.” Có thể lấy trật tự câu ở bản dịch ngay dưới làm chuẩn.
-- **Nên xem · Mẫu ngữ pháp (dòng 93):** Nghĩa tiếng Việt đúng. Ví dụ duy nhất lại dùng まだでも, trong khi phần trên chỉ nêu でも sau danh từ hoặc tính từ đuôi な. Người học có thể khó áp dụng cấu trúc vào một câu tương tự. Gợi ý: Giải thích đây là cách nói gọn của ý 結論がまだ出ていなくても, hoặc thêm dạng đầy đủ ngay sau ví dụ để nối với quy tắc động từ thể て ＋ も.
-- **Nên xem · Tình huống (dòng 235):** “Trước buổi trình diễn” dễ gợi một buổi trình diễn đã được dự kiến. Trong V11 S015, Nam ưu tiên xác nhận sẽ xử lý các quyền xem đang có thế nào, rồi Kato mới tính bước tiếp theo. “Cách xử lý quyền xem hiện nay” cũng dễ được hiểu là hỏi về cách làm hiện tại. Gợi ý: Dịch theo hướng “Tôi hiểu. Trước khi tính chuyện trình diễn, tôi sẽ xác nhận với phụ trách kỹ thuật xem sẽ xử lý các quyền xem hiện có thế nào.”
+- Không có phát hiện.
 
 ## H-011
 
 Rà ngày 2026-11-29 · gpt-6.2-sol (Codex, reasoning high) · khác tác nhân với người viết
 
-- **Lệch · Mẫu ngữ pháp (dòng 69):** Tiêu đề và phần cấu trúc dạy cả hai cách. Câu mẫu duy nhất ở dòng 77 chỉ cho thấy 差し支えない範囲で. Người học chưa có ví dụ dùng 差し支えなければ như cách hỏi có điều kiện ‘nếu tiện’. Gợi ý: Giữ câu V11 cho 差し支えない範囲で và thêm H-011-V13-016 cho 差し支えなければ, hoặc chỉ đặt 差し支えない範囲で làm mẫu của mục này.
-- **Nên xem · Mẫu ngữ pháp (dòng 119):** 見直し trong 試行と見直しまで chỉ việc xem lại, không chỉ thời điểm xem lại. Cách dịch bằng ‘mốc’ làm mờ phạm vi của まで, trong khi lượt trước đã nói sẽ xem kết quả sau hai tuần rồi mới quyết có tiếp tục hay không. Gợi ý: Dịch ‘hôm nay chỉ quyết việc thử và việc xem lại kết quả’, rồi dùng nhất quán ở giải thích, tình huống 20 và câu lặp ở tổng kết.
+- Không có phát hiện.
 
 ## H-020
 

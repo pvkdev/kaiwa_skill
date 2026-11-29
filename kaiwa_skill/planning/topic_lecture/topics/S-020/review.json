@@ -1,0 +1,45 @@
+{
+  "code": "S-020",
+  "skill": "kaiwa-topic-lecture-review",
+  "reviewed_on": "2026-11-29",
+  "reviewer": "Codex gpt-6.2-sol (reasoning high)",
+  "independence": "khác tác nhân với người viết",
+  "bai_giang_sha256": "50617eae5cd7ec523142c644486117a3a60d03a76f99f008076b62b515863947",
+  "verdict": "can_sua",
+  "checked": {
+    "q1": "Đã so mở đầu và tổng quan với mục tiêu, ba trọng tâm, ba sự kiện và phạm vi lịch ngày trong V10. Cách nêu việc bàn giao lệch hành động của người học trong tình huống 12.",
+    "q2": "Đã so bảy mục và các ví dụ với V11, V13. Ba ví dụ về giờ có đủ に, から, まで. Ví dụ phân việc có 先に và そのあと, bổ sung cho câu hỏi dùng どちら. Câu ですか minh họa cách hỏi riêng một mốc còn lấn cấn đã được giải thích ngay trước đó.",
+    "q3": "Bài không có mục lưu ý thực tế và practical_notes rỗng. Đã xem hồ sơ V11, các mốc lịch và cách bàn giao thuộc công ty hư cấu, không có thủ tục hoặc lưu ý ngoài đời thiết yếu bị bỏ sót.",
+    "q4": "Đã đối chiếu 12 mô tả và câu Nhật với từng lượt V11, gồm vai nói, việc dự kiến hay đã xong, điều kiện, độ chắc chắn và các mốc giờ. Tên cảnh đúng nội dung V10 và đủ sáu liên kết nối tiếp.",
+    "q5": "Đã so các ý tổng kết với phần đã giảng, kiểm vai, tên người, mốc giờ và bản dịch của các câu Nhật lặp lại."
+  },
+  "findings": [
+    {
+      "id": "R01",
+      "question": 1,
+      "severity": "lech",
+      "line": 7,
+      "excerpt": "hỏi ai sẽ nhận bàn giao",
+      "issue_vi": "Tổng quan nêu việc hỏi danh tính người nhận, trong khi tình huống 12 lượt 1 hỏi có cần báo người ca tối không. Người phụ trách nêu tên Tanaka ở lượt 2 và nhân viên xác nhận sẽ chuyển tài liệu ở lượt 3.",
+      "suggest_vi": "Đổi thành hỏi có cần báo người ca tối không và xác nhận người nhận bàn giao."
+    },
+    {
+      "id": "R02",
+      "question": 2,
+      "severity": "nen_xem",
+      "line": 55,
+      "excerpt": "Khi câu kết thúc bằng động từ ở thể lịch sự, dùng 〜ますね.",
+      "issue_vi": "Cách gọi thể lịch sự có phạm vi rộng hơn 〜ます. Người mới học có thể hiểu cần đổi cả các dạng như 〜ました hoặc 〜ません sang 〜ます trước khi thêm ね.",
+      "suggest_vi": "Giới hạn câu giải thích vào động từ đang ở dạng 〜ます, rồi nêu rằng dạng này thêm ね thành 〜ますね."
+    },
+    {
+      "id": "R03",
+      "question": 4,
+      "severity": "nen_xem",
+      "line": 137,
+      "excerpt": "Bạn đọc lại hai mốc vừa được sửa.",
+      "issue_vi": "V11 giữ hai giờ của tình huống 1. Người phụ trách sửa chỗ bạn gán nhầm 11 giờ cho cuộc họp, nên cách nói ‘hai mốc vừa được sửa’ dễ gợi ý lịch đã đổi.",
+      "suggest_vi": "Viết rằng bạn nhắc lại đúng giờ nhận hàng và giờ họp."
+    }
+  ]
+}

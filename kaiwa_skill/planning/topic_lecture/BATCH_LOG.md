@@ -257,3 +257,30 @@ Mỗi root giao ba tác nhân mới rà độc lập, mỗi tác nhân giữ m�
 - Hai root phụ bàn giao đủ nhóm. Vòng có 12 drafted, gồm 6 bản đã sửa và 6 bài mới. Tổng cộng 41 approved, 0 blocked.
 - Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 1 lệch ở Sơ, 2 ở Trung và 3 ở Thượng. Vòng chưa có lượt rà mới.
 - Preview có 23 bài Sơ, 17 bài Trung và 13 bài Thượng. Báo cáo đánh dấu những phiếu rà cũ của 6 bản đã sửa.
+- Commit vòng 9 `b9dc8da6`.
+
+## Vòng 10 · 2026-11-29 18:31 +0900
+
+- **Sơ** · ra S-016/S-021, ra S-019/S-022, ra S-020.
+  - S-016 · codex-ra-82 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - S-021 · codex-ra-82 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-019 · codex-ra-85 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+  - S-022 · codex-ra-85 · needs_fix. 1 lech, 0 nen_xem, 0 ghi_chu.
+    - Dòng 67. Công thức ‘động từ thể thường’ bao gồm cả dạng quá khứ, khiến người học có thể tạo 終わったまで cho nghĩa ‘đến khi kết thúc’. Mẫu thời gian trong ví dụ 確認が終わるまで nối với thể từ điển theo Irodori Sơ cấp 2, bài 12.
+  - S-020 · codex-ra-88 · needs_fix. 1 lech, 2 nen_xem, 0 ghi_chu.
+    - Dòng 7. Tổng quan nêu việc hỏi danh tính người nhận, trong khi tình huống 12 lượt 1 hỏi có cần báo người ca tối không. Người phụ trách nêu tên Tanaka ở lượt 2 và nhân viên xác nhận sẽ chuyển tài liệu ở lượt 3.
+- **Trung** · ra T-013/T-015, ra T-014, ra T-016.
+  - T-013 · codex-ra-83 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - T-015 · codex-ra-83 · needs_fix. 1 lech, 3 nen_xem, 0 ghi_chu.
+    - Dòng 163. Tiêu đề nói người thuê hỏi ai sẽ chỉ khu chung. Trong V11 tình huống 5, người thuê xin vào mùng năm rồi hỏi điều kiện thuê và đồ cần mang. Người quản lý tự báo ở lượt 2 rằng chính họ sẽ hướng dẫn.
+  - T-014 · codex-ra-86 · approved. 0 lech, 2 nen_xem, 1 ghi_chu.
+  - T-016 · codex-ra-89 · approved. 0 lech, 1 nen_xem, 0 ghi_chu.
+- **Thượng** · ra H-009, ra H-010, ra H-011.
+  - H-009 · codex-ra-84 · approved. 0 lech, 2 nen_xem, 0 ghi_chu.
+  - H-010 · codex-ra-87 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+  - H-011 · codex-ra-90 · approved. 0 lech, 0 nen_xem, 0 ghi_chu.
+
+- Root Trung đối chiếu 12 trạng thái, hash và xác nhận rà độc lập. Hai root phụ bàn giao đủ nhóm đúng vòng.
+- Vòng này duyệt 9 bài, 3 cần sửa và 0 blocked. Tổng số approved trong lượt là 50, gồm Sơ 21, Trung 16 và Thượng 13.
+- Metrics nằm trong ngưỡng. Sáu lượt rà gần nhất mỗi cấp có 2 lệch ở Sơ, 1 ở Trung và 0 ở Thượng.
+- Đã dựng lại ba preview và báo cáo rà cho 53 bài.
