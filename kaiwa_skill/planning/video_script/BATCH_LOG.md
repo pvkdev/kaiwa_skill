@@ -39,11 +39,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-027 | Sub Sơ | blocked | 29 | 2956 | 0 |
 | S-028 | Sub Sơ | blocked | 26 | 2551 | 0 |
 | S-029 | Sub Sơ | reviewed | 32 | 2845 | 0 |
-| S-030 | Sub Sơ | draft | — | — | 0 |
-| sj-so-07 | Sub Sơ | chờ | — | — | 0 |
-| S-031 | Sub Sơ | chờ | — | — | 0 |
-| S-032 | Sub Sơ | chờ | — | — | 0 |
-| S-033 | Sub Sơ | chờ | — | — | 0 |
+| S-030 | Sub Sơ | reviewed | 28 | 2588 | 0 |
+| sj-so-07 | Sub Sơ | reviewed | 24 | 1286 | 0 |
+| S-031 | Sub Sơ | reviewed | 28 | 2504 | 0 |
+| S-032 | Sub Sơ | blocked | 31 | 2640 | 0 |
+| S-033 | Sub Sơ | draft | — | — | 0 |
 | S-034 | Sub Sơ | chờ | — | — | 0 |
 | sj-so-08 | Sub Sơ | chờ | — | — | 0 |
 | S-035 | Sub Sơ | chờ | — | — | 0 |
@@ -158,19 +158,19 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-044 | Sub Trung | reviewed | 32 | 3181 | 0 |
 | T-045 | Root | reviewed | 38 | 3353 | 1 |
 | T-046 | Sub Trung | reviewed | 28 | 2994 | 0 |
-| sj-trung-12 | Root | needs_fix | 23 | 1144 | 1 |
+| sj-trung-12 | Root | reviewed | 23 | 1144 | 1 |
 | T-047 | Sub Trung | reviewed | 28 | 3216 | 1 |
 | T-048 | Root | reviewed | 33 | 2989 | 1 |
 | T-049 | Sub Trung | reviewed | 35 | 3275 | 1 |
-| T-050 | Root | needs_fix | 29 | 2863 | 1 |
+| T-050 | Root | reviewed | 29 | 2863 | 1 |
 | T-051 | Sub Trung | reviewed | 29 | 2963 | 0 |
 | sj-trung-13 | Root | chờ | — | — | 0 |
 | T-052 | Sub Trung | reviewed | 29 | 3134 | 0 |
-| T-053 | Root | checked | 32 | 3034 | 0 |
+| T-053 | Root | reviewed | 32 | 3047 | 1 |
 | T-054 | Sub Trung | reviewed | 35 | 3703 | 0 |
-| T-055 | Root | draft | — | — | 0 |
+| T-055 | Root | reviewed | 37 | 3739 | 1 |
 | sj-trung-14 | Sub Trung | reviewed | 26 | 1258 | 0 |
-| T-056 | Root | chờ | — | — | 0 |
+| T-056 | Root | checked | 23 | 2524 | 0 |
 | T-057 | Sub Trung | reviewed | 36 | 3401 | 0 |
 | T-058 | Root | chờ | — | — | 0 |
 | sj-trung-15 | Sub Trung | reviewed | 22 | 1201 | 0 |
@@ -181,15 +181,15 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-062 | Root | chờ | — | — | 0 |
 | T-063 | Sub Trung | reviewed | 37 | 3572 | 0 |
 | T-064 | Root | chờ | — | — | 0 |
-| T-065 | Sub Trung | draft | — | — | 0 |
+| T-065 | Sub Trung | reviewed | 29 | 3094 | 0 |
 | T-066 | Root | chờ | — | — | 0 |
-| T-067 | Sub Trung | chờ | — | — | 0 |
+| T-067 | Sub Trung | blocked | 30 | 3351 | 1 |
 | sj-trung-17 | Root | chờ | — | — | 0 |
-| T-068 | Sub Trung | chờ | — | — | 0 |
+| T-068 | Sub Trung | blocked | 29 | 2611 | 0 |
 | T-069 | Root | chờ | — | — | 0 |
-| T-070 | Sub Trung | chờ | — | — | 0 |
+| T-070 | Sub Trung | blocked | 26 | 2440 | 1 |
 | T-071 | Root | chờ | — | — | 0 |
-| sj-trung-18 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-18 | Sub Trung | draft | — | — | 0 |
 | T-072 | Root | chờ | — | — | 0 |
 | T-073 | Sub Trung | chờ | — | — | 0 |
 | T-074 | Root | chờ | — | — | 0 |
@@ -320,12 +320,12 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | H-026 | Sub Thượng | blocked | 32 | 3293 | 0 |
 | sj-thuong-08 | Sub Thượng | reviewed | 26 | 1582 | 0 |
 | H-027 | Sub Thượng | reviewed | 34 | 3467 | 0 |
-| H-028 | Sub Thượng | draft | — | — | 0 |
-| H-029 | Sub Thượng | chờ | — | — | 0 |
-| H-030 | Sub Thượng | chờ | — | — | 0 |
-| sj-thuong-09 | Sub Thượng | chờ | — | — | 0 |
-| H-031 | Sub Thượng | chờ | — | — | 0 |
-| H-032 | Sub Thượng | chờ | — | — | 0 |
+| H-028 | Sub Thượng | reviewed | 37 | 3426 | 0 |
+| H-029 | Sub Thượng | reviewed | 34 | 3468 | 0 |
+| H-030 | Sub Thượng | blocked | 32 | 3283 | 0 |
+| sj-thuong-09 | Sub Thượng | reviewed | 19 | 1256 | 0 |
+| H-031 | Sub Thượng | checked | 35 | 3422 | 0 |
+| H-032 | Sub Thượng | draft | — | — | 0 |
 | H-033 | Sub Thượng | chờ | — | — | 0 |
 | sj-thuong-10 | Sub Thượng | chờ | — | — | 0 |
 | H-035 | Sub Thượng | chờ | — | — | 0 |
@@ -384,3 +384,7 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 - H-013, mục とすると ghi `いただく` đổi sang thể `ば` thành `いただければ`. Dạng đó đi từ thể khả năng `いただける`, còn dạng `ば` trực tiếp của `いただく` là `いただけば`. Kịch bản giữ ví dụ, diễn giải chức năng nêu điều kiện và bỏ lời chia sai. Cặp bắt buộc chứa “tài liệu” vẫn chờ quyết định về checker.
 - S-027 đã qua check và rà nội dung. H1 bắt buộc của bài giảng chứa “home center”, xung đột guide §3.0 như T-015. Cần chốt cách hiện tiêu đề tiếng Việt hoặc phạm vi ngoại lệ; nếu thay H1 trong kịch bản hiện tại checker từ chối.
 - S-028 có hai xung đột độc lập. Ví dụ và câu nói trôi giữ nguyên “dây nguồn” của chiếc đèn, bộ kiểm tra cấm từ “nguồn”. H1 bắt buộc còn chứa “recycle shop”, xung đột hướng dẫn ngôn ngữ hiển thị.
+- T-067: bản dịch bắt buộc có “tài liệu”; tiêu đề bắt buộc còn có “offer”, xung đột quy định chữ trên màn hình. T-068: mẫu 3.3 có “tài liệu” trong bản dịch bắt buộc.
+- H-030: giữ nguyên tiền tố “Có hai cách:” ở ví dụ 3.2 và câu nhắc. Bộ tách lời coi tiền tố là nhãn vai nên check báo lỗi.
+- S-031: cảnh 18 chốt hóa đơn 2.000 yên, cảnh 19 nói đưa 2.000 yên và nhận lại 700 yên. Bài giảng không ghi hai cảnh nối nhau. Kịch bản giữ riêng bối cảnh của hai cảnh.
+- S-032: tiêu đề bắt buộc chứa “fast-food”, xung đột quy định chữ trên màn hình. T-070: bản dịch bắt buộc ở hai mẫu và tổng kết chứa “tài liệu”.
