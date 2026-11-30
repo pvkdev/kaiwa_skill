@@ -242,9 +242,9 @@
 **Nhật:** 金曜は私は行けないけど、佐藤さんが前に手伝いたいと言ってたよ。片づけもできるか、本人に聞いてみる？
 **Việt:** Thứ Sáu tớ không đi được, nhưng Sato từng nói muốn giúp. Cậu thử hỏi trực tiếp xem cậu ấy có giúp dọn được không?
 
-**Tình huống:** Bạn và Yuta đã bàn là bạn chỉ xem hai tấm trong mười phút. Trước khi bắt đầu, bạn nhắc lại hai tấm này, còn những ảnh khác Yuta tự quyết.
-**Nhật:** 確認するね。今見るのはこの二枚だけで、ほかの写真はユウタが決めるんだね。
-**Việt:** giờ mình chỉ xem hai tấm này, các ảnh khác cậu tự quyết nhé.
+**Tình huống:** Yuta muốn bạn cùng xem ảnh khoảng một tiếng, nhưng bạn chỉ rảnh mười phút. Bạn đề nghị xem hai tấm cậu ấy phân vân nhất rồi hỏi vậy có giúp ích không.
+**Nhật:** 今は十分だけなら空いてる。その間に一番迷っている二枚を見るならできるけど、役に立つ？
+**Việt:** Giờ tớ chỉ rảnh mười phút. Nếu xem hai tấm cậu phân vân nhất thì được, có ích không?
 
 ### 4.4 Khi việc đã nhờ có thay đổi
 

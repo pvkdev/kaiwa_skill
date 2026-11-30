@@ -230,9 +230,9 @@
 **Nhật:** Bの最終的な料金がまだ分からないから、今日は決めないでおきたい。
 **Việt:** Chưa biết giá cuối của B nên hôm nay tớ muốn khoan chốt.
 
-**Tình huống:** Bạn và Yuta vừa so hai báo giá. Bạn nhắc lại phương án dùng B ba giờ vào Chủ nhật, giá mười hai nghìn yên, rồi hỏi có đăng ký theo phương án đó không.
-**Nhật:** 確認するね。日曜にBを三時間使って、見積もりは一万二千円。これで申し込む？
-**Việt:** Chủ nhật dùng B ba giờ, báo giá là mười hai nghìn yên. Mình đăng ký chứ?
+**Tình huống:** Bạn và Yuta đã cùng chọn phòng B cho buổi xem ảnh Chủ nhật. Bạn nhận hỏi người phụ trách xem còn chỗ không và cách đăng ký, rồi sẽ báo cả nhóm.
+**Nhật:** 分かった。私が担当者に空きと申込方法を確認してから、みんなに知らせる。
+**Việt:** Được. Tớ hỏi người phụ trách còn chỗ và cách đăng ký rồi báo mọi người.
 
 ### 4.4 Bàn khi có ý khác nhau
 

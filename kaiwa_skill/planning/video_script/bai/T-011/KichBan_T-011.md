@@ -259,13 +259,13 @@
 
 **Lời kể:** Khi nhóm mừng Sato mở lớp, bạn hỏi nên góp một món hay mỗi người tự tặng, rồi nói mình góp được khoảng hai nghìn yên. Nếu nhóm đề xuất năm nghìn, bạn nói rõ mức mình thấy vừa rồi hỏi có thể đổi mức hoặc mừng riêng không. Nếu quyết định không góp chung lần này, bạn nói sẽ tự chúc mừng Sato. Còn khi nhóm đồng ý để mỗi người góp tùy khả năng, Yuta nhận việc trao quà và bạn muốn cùng nói lời chúc.
 
+**Tình huống:** Nhóm đang bàn góp quà mừng Sato mở lớp. Bạn nói khoảng hai nghìn yên là mức mình góp thoải mái và hỏi xem mọi người thấy thế nào.
+**Nhật:** 私が無理なく出せるのは二千円くらいだよ。みんなはどうかな。
+**Việt:** Tớ góp thoải mái được khoảng hai nghìn yên. Mọi người thì sao?
+
 **Tình huống:** Nhóm đang tính góp năm nghìn yên mỗi người. Bạn nói mức mình thấy vừa và hỏi có thể đổi mức hoặc để bạn mừng theo cách khác không.
 **Nhật:** 私は二千円までなら気持ちよく出せるけど、五千円は難しい。金額を変えるか、私は別の形でお祝いしてもいい？
 **Việt:** Tớ góp thoải mái được đến hai nghìn, năm nghìn thì khó. Nhóm có thể đổi mức, hoặc để tớ mừng theo cách khác được không?
-
-**Tình huống:** Nhóm đã đồng ý để mỗi người góp tùy khả năng. Yuta nhận phần trao quà, còn bạn muốn cùng nói lời chúc mừng Sato mở lớp.
-**Nhật:** うん。「教室の開講、おめでとうございます」と伝えたい。
-**Việt:** “Chúc mừng anh mở lớp.”
 
 ## 5. Tổng kết
 

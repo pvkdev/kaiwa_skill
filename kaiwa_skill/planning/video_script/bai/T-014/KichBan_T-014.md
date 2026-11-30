@@ -269,7 +269,7 @@
 
 **Tình huống:** Môi giới đã hỏi chủ căn về việc nuôi mèo và có thêm người ở cùng. Bạn nhắc lại hai điều kiện vừa nghe để kiểm mình hiểu đúng.
 **Nhật:** 確認します。同居は事前の承諾が必要で、猫は飼えない。これで合っていますか。
-**Việt:** ở thêm người cần được đồng ý trước, và không thể nuôi mèo. Đúng không?
+**Việt:** Để tôi nhắc lại: ở thêm người cần được đồng ý trước, và không thể nuôi mèo. Đúng không?
 
 **Tình huống:** Căn vừa xem không cho nuôi mèo. Vì cần sống cùng mèo, bạn nói sẽ bỏ qua căn đó và cảm ơn môi giới đã kiểm giúp.
 **Nhật:** 猫と一緒に住むことが必要なので、この部屋は見送ります。確認してくださってありがとうございました。
@@ -330,7 +330,7 @@
 
 **Tình huống:** Bạn đã nghe đề xuất mới về gia hạn. Trước khi đi tiếp, bạn nhắc lại tiền thuê, phí và thời hạn rồi hỏi còn điểm nào đổi không.
 **Nhật:** 確認します。今回の案は、家賃は今と同じ、更新時の費用は案内のこの金額、期間は二年ですね。ほかに変わる点はありますか。
-**Việt:** đề xuất lần này tiền thuê giữ như hiện tại, phí khi gia hạn là số ghi trong giấy này, thời hạn hai năm. Còn điểm nào đổi nữa không?
+**Việt:** Để tôi xác nhận: đề xuất lần này tiền thuê giữ như hiện tại, phí khi gia hạn là số ghi trong giấy này, thời hạn hai năm. Còn điểm nào đổi nữa không?
 
 ## 6. Tổng kết
 
@@ -359,4 +359,4 @@
 **Việt:** Tôi gọi về điều kiện gia hạn. Anh hẹn liên lạc chiều thứ Năm; chủ nhà đã trả lời chưa?
 
 **Nhật:** 確認します。今回の案は、家賃は今と同じ、更新時の費用は案内のこの金額、期間は二年ですね。ほかに変わる点はありますか。
-**Việt:** đề xuất lần này tiền thuê giữ như hiện tại, phí khi gia hạn là số ghi trong giấy này, thời hạn hai năm. Còn điểm nào đổi nữa không?
+**Việt:** Để tôi xác nhận: đề xuất lần này tiền thuê giữ như hiện tại, phí khi gia hạn là số ghi trong giấy này, thời hạn hai năm. Còn điểm nào đổi nữa không?
