@@ -1,0 +1,372 @@
+# Tiến độ kịch bản video NotebookLM
+
+Đợt bắt đầu ngày 30/11/2026 với 360 mã trong `video.py queue`. Năm bài đã reviewed trước đợt này gồm T-002, S-003, H-034, sj-so-01 và sj-trung-02.
+
+Mỗi người giữ một mã đang viết. Hàng đợi từng người theo thứ tự các dòng được giao. Root chia cấp Trung luân phiên với sub Trung. Khi xong cấp của mình, sub Sơ và sub Thượng lấy mã Trung chưa được giữ. Cột số lần sửa đếm những lượt trả bài sau khi rà.
+
+| Mã | Người viết | Trạng thái | Câu Nhật | Số chữ | Số lần sửa |
+| --- | --- | --- | ---: | ---: | ---: |
+| S-001 | Sub Sơ | reviewed | 26 | 2066 | 0 |
+| S-002 | Sub Sơ | reviewed | 22 | 1879 | 0 |
+| S-004 | Sub Sơ | reviewed | 24 | 2081 | 0 |
+| S-005 | Sub Sơ | draft | — | — | 0 |
+| S-006 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-02 | Sub Sơ | chờ | — | — | 0 |
+| S-007 | Sub Sơ | chờ | — | — | 0 |
+| S-008 | Sub Sơ | chờ | — | — | 0 |
+| S-009 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-03 | Sub Sơ | chờ | — | — | 0 |
+| S-010 | Sub Sơ | chờ | — | — | 0 |
+| S-011 | Sub Sơ | chờ | — | — | 0 |
+| S-012 | Sub Sơ | chờ | — | — | 0 |
+| S-013 | Sub Sơ | chờ | — | — | 0 |
+| S-014 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-04 | Sub Sơ | chờ | — | — | 0 |
+| S-015 | Sub Sơ | chờ | — | — | 0 |
+| S-016 | Sub Sơ | chờ | — | — | 0 |
+| S-017 | Sub Sơ | chờ | — | — | 0 |
+| S-018 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-05 | Sub Sơ | chờ | — | — | 0 |
+| S-019 | Sub Sơ | chờ | — | — | 0 |
+| S-020 | Sub Sơ | chờ | — | — | 0 |
+| S-021 | Sub Sơ | chờ | — | — | 0 |
+| S-022 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-06 | Sub Sơ | chờ | — | — | 0 |
+| S-023 | Sub Sơ | chờ | — | — | 0 |
+| S-024 | Sub Sơ | chờ | — | — | 0 |
+| S-025 | Sub Sơ | chờ | — | — | 0 |
+| S-026 | Sub Sơ | chờ | — | — | 0 |
+| S-027 | Sub Sơ | chờ | — | — | 0 |
+| S-028 | Sub Sơ | chờ | — | — | 0 |
+| S-029 | Sub Sơ | chờ | — | — | 0 |
+| S-030 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-07 | Sub Sơ | chờ | — | — | 0 |
+| S-031 | Sub Sơ | chờ | — | — | 0 |
+| S-032 | Sub Sơ | chờ | — | — | 0 |
+| S-033 | Sub Sơ | chờ | — | — | 0 |
+| S-034 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-08 | Sub Sơ | chờ | — | — | 0 |
+| S-035 | Sub Sơ | chờ | — | — | 0 |
+| S-036 | Sub Sơ | chờ | — | — | 0 |
+| S-037 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-09 | Sub Sơ | chờ | — | — | 0 |
+| S-038 | Sub Sơ | chờ | — | — | 0 |
+| S-039 | Sub Sơ | chờ | — | — | 0 |
+| S-040 | Sub Sơ | chờ | — | — | 0 |
+| S-041 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-10 | Sub Sơ | chờ | — | — | 0 |
+| S-042 | Sub Sơ | chờ | — | — | 0 |
+| S-043 | Sub Sơ | chờ | — | — | 0 |
+| S-044 | Sub Sơ | chờ | — | — | 0 |
+| S-045 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-11 | Sub Sơ | chờ | — | — | 0 |
+| S-046 | Sub Sơ | chờ | — | — | 0 |
+| S-047 | Sub Sơ | chờ | — | — | 0 |
+| S-048 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-12 | Sub Sơ | chờ | — | — | 0 |
+| S-049 | Sub Sơ | chờ | — | — | 0 |
+| S-050 | Sub Sơ | chờ | — | — | 0 |
+| S-051 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-13 | Sub Sơ | chờ | — | — | 0 |
+| S-052 | Sub Sơ | chờ | — | — | 0 |
+| S-053 | Sub Sơ | chờ | — | — | 0 |
+| S-054 | Sub Sơ | chờ | — | — | 0 |
+| S-055 | Sub Sơ | chờ | — | — | 0 |
+| S-056 | Sub Sơ | chờ | — | — | 0 |
+| S-081 | Sub Sơ | chờ | — | — | 0 |
+| S-057 | Sub Sơ | chờ | — | — | 0 |
+| S-058 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-14 | Sub Sơ | chờ | — | — | 0 |
+| S-059 | Sub Sơ | chờ | — | — | 0 |
+| S-060 | Sub Sơ | chờ | — | — | 0 |
+| S-061 | Sub Sơ | chờ | — | — | 0 |
+| S-062 | Sub Sơ | chờ | — | — | 0 |
+| S-063 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-15 | Sub Sơ | chờ | — | — | 0 |
+| S-064 | Sub Sơ | chờ | — | — | 0 |
+| S-065 | Sub Sơ | chờ | — | — | 0 |
+| S-066 | Sub Sơ | chờ | — | — | 0 |
+| S-067 | Sub Sơ | chờ | — | — | 0 |
+| S-068 | Sub Sơ | chờ | — | — | 0 |
+| S-069 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-16 | Sub Sơ | chờ | — | — | 0 |
+| S-070 | Sub Sơ | chờ | — | — | 0 |
+| S-071 | Sub Sơ | chờ | — | — | 0 |
+| S-072 | Sub Sơ | chờ | — | — | 0 |
+| S-073 | Sub Sơ | chờ | — | — | 0 |
+| S-074 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-17 | Sub Sơ | chờ | — | — | 0 |
+| S-075 | Sub Sơ | chờ | — | — | 0 |
+| S-076 | Sub Sơ | chờ | — | — | 0 |
+| S-077 | Sub Sơ | chờ | — | — | 0 |
+| S-078 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-18 | Sub Sơ | chờ | — | — | 0 |
+| S-079 | Sub Sơ | chờ | — | — | 0 |
+| S-080 | Sub Sơ | chờ | — | — | 0 |
+| T-001 | Sub Trung | reviewed | 27 | 2827 | 1 |
+| T-003 | Root | reviewed | 24 | 2556 | 0 |
+| sj-trung-01 | Sub Trung | reviewed | 26 | 1405 | 0 |
+| T-004 | Root | reviewed | 25 | 2570 | 1 |
+| T-005 | Sub Trung | checked | 30 | 3099 | 0 |
+| T-006 | Root | reviewed | 24 | 2807 | 0 |
+| T-007 | Sub Trung | chờ | — | — | 0 |
+| T-008 | Root | chờ | — | — | 0 |
+| T-009 | Sub Trung | chờ | — | — | 0 |
+| T-010 | Root | chờ | — | — | 0 |
+| T-011 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-03 | Root | chờ | — | — | 0 |
+| T-012 | Sub Trung | chờ | — | — | 0 |
+| T-013 | Root | chờ | — | — | 0 |
+| T-014 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-04 | Root | chờ | — | — | 0 |
+| T-015 | Sub Trung | chờ | — | — | 0 |
+| T-016 | Root | chờ | — | — | 0 |
+| T-017 | Sub Trung | chờ | — | — | 0 |
+| T-018 | Root | chờ | — | — | 0 |
+| sj-trung-05 | Sub Trung | chờ | — | — | 0 |
+| T-019 | Root | chờ | — | — | 0 |
+| T-020 | Sub Trung | chờ | — | — | 0 |
+| T-021 | Root | chờ | — | — | 0 |
+| T-022 | Sub Trung | chờ | — | — | 0 |
+| T-023 | Root | chờ | — | — | 0 |
+| sj-trung-06 | Sub Trung | chờ | — | — | 0 |
+| T-024 | Root | chờ | — | — | 0 |
+| T-025 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-07 | Root | chờ | — | — | 0 |
+| T-026 | Sub Trung | chờ | — | — | 0 |
+| T-027 | Root | chờ | — | — | 0 |
+| T-028 | Sub Trung | chờ | — | — | 0 |
+| T-029 | Root | chờ | — | — | 0 |
+| sj-trung-08 | Sub Trung | chờ | — | — | 0 |
+| T-030 | Root | chờ | — | — | 0 |
+| T-031 | Sub Trung | chờ | — | — | 0 |
+| T-032 | Root | chờ | — | — | 0 |
+| sj-trung-09 | Sub Trung | chờ | — | — | 0 |
+| T-033 | Root | chờ | — | — | 0 |
+| T-034 | Sub Trung | chờ | — | — | 0 |
+| T-035 | Root | chờ | — | — | 0 |
+| T-036 | Sub Trung | chờ | — | — | 0 |
+| T-037 | Root | chờ | — | — | 0 |
+| T-038 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-10 | Root | chờ | — | — | 0 |
+| T-039 | Sub Trung | chờ | — | — | 0 |
+| T-040 | Root | chờ | — | — | 0 |
+| T-041 | Sub Trung | chờ | — | — | 0 |
+| T-042 | Root | chờ | — | — | 0 |
+| T-043 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-11 | Root | chờ | — | — | 0 |
+| T-044 | Sub Trung | chờ | — | — | 0 |
+| T-045 | Root | chờ | — | — | 0 |
+| T-046 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-12 | Root | chờ | — | — | 0 |
+| T-047 | Sub Trung | chờ | — | — | 0 |
+| T-048 | Root | chờ | — | — | 0 |
+| T-049 | Sub Trung | chờ | — | — | 0 |
+| T-050 | Root | chờ | — | — | 0 |
+| T-051 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-13 | Root | chờ | — | — | 0 |
+| T-052 | Sub Trung | chờ | — | — | 0 |
+| T-053 | Root | chờ | — | — | 0 |
+| T-054 | Sub Trung | chờ | — | — | 0 |
+| T-055 | Root | chờ | — | — | 0 |
+| sj-trung-14 | Sub Trung | chờ | — | — | 0 |
+| T-056 | Root | chờ | — | — | 0 |
+| T-057 | Sub Trung | chờ | — | — | 0 |
+| T-058 | Root | chờ | — | — | 0 |
+| sj-trung-15 | Sub Trung | chờ | — | — | 0 |
+| T-059 | Root | chờ | — | — | 0 |
+| T-060 | Sub Trung | chờ | — | — | 0 |
+| T-061 | Root | chờ | — | — | 0 |
+| sj-trung-16 | Sub Trung | chờ | — | — | 0 |
+| T-062 | Root | chờ | — | — | 0 |
+| T-063 | Sub Trung | chờ | — | — | 0 |
+| T-064 | Root | chờ | — | — | 0 |
+| T-065 | Sub Trung | chờ | — | — | 0 |
+| T-066 | Root | chờ | — | — | 0 |
+| T-067 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-17 | Root | chờ | — | — | 0 |
+| T-068 | Sub Trung | chờ | — | — | 0 |
+| T-069 | Root | chờ | — | — | 0 |
+| T-070 | Sub Trung | chờ | — | — | 0 |
+| T-071 | Root | chờ | — | — | 0 |
+| sj-trung-18 | Sub Trung | chờ | — | — | 0 |
+| T-072 | Root | chờ | — | — | 0 |
+| T-073 | Sub Trung | chờ | — | — | 0 |
+| T-074 | Root | chờ | — | — | 0 |
+| T-075 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-19 | Root | chờ | — | — | 0 |
+| T-076 | Sub Trung | chờ | — | — | 0 |
+| T-077 | Root | chờ | — | — | 0 |
+| T-078 | Sub Trung | chờ | — | — | 0 |
+| T-079 | Root | chờ | — | — | 0 |
+| sj-trung-20 | Sub Trung | chờ | — | — | 0 |
+| T-080 | Root | chờ | — | — | 0 |
+| T-081 | Sub Trung | chờ | — | — | 0 |
+| T-082 | Root | chờ | — | — | 0 |
+| sj-trung-21 | Sub Trung | chờ | — | — | 0 |
+| T-083 | Root | chờ | — | — | 0 |
+| T-084 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-22 | Root | chờ | — | — | 0 |
+| T-085 | Sub Trung | chờ | — | — | 0 |
+| T-086 | Root | chờ | — | — | 0 |
+| T-087 | Sub Trung | chờ | — | — | 0 |
+| T-088 | Root | chờ | — | — | 0 |
+| sj-trung-23 | Sub Trung | chờ | — | — | 0 |
+| T-089 | Root | chờ | — | — | 0 |
+| T-090 | Sub Trung | chờ | — | — | 0 |
+| T-091 | Root | chờ | — | — | 0 |
+| T-092 | Sub Trung | chờ | — | — | 0 |
+| T-093 | Root | chờ | — | — | 0 |
+| sj-trung-24 | Sub Trung | chờ | — | — | 0 |
+| T-094 | Root | chờ | — | — | 0 |
+| T-095 | Sub Trung | chờ | — | — | 0 |
+| T-096 | Root | chờ | — | — | 0 |
+| T-097 | Sub Trung | chờ | — | — | 0 |
+| T-098 | Root | chờ | — | — | 0 |
+| T-099 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-25 | Root | chờ | — | — | 0 |
+| T-100 | Sub Trung | chờ | — | — | 0 |
+| T-101 | Root | chờ | — | — | 0 |
+| T-102 | Sub Trung | chờ | — | — | 0 |
+| T-103 | Root | chờ | — | — | 0 |
+| sj-trung-26 | Sub Trung | chờ | — | — | 0 |
+| T-104 | Root | chờ | — | — | 0 |
+| T-105 | Sub Trung | chờ | — | — | 0 |
+| T-106 | Root | chờ | — | — | 0 |
+| T-107 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-27 | Root | chờ | — | — | 0 |
+| T-108 | Sub Trung | chờ | — | — | 0 |
+| T-109 | Root | chờ | — | — | 0 |
+| T-110 | Sub Trung | chờ | — | — | 0 |
+| T-146 | Root | chờ | — | — | 0 |
+| T-111 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-28 | Root | chờ | — | — | 0 |
+| T-112 | Sub Trung | chờ | — | — | 0 |
+| T-113 | Root | chờ | — | — | 0 |
+| T-114 | Sub Trung | chờ | — | — | 0 |
+| T-115 | Root | chờ | — | — | 0 |
+| sj-trung-29 | Sub Trung | chờ | — | — | 0 |
+| T-116 | Root | chờ | — | — | 0 |
+| T-117 | Sub Trung | chờ | — | — | 0 |
+| T-118 | Root | chờ | — | — | 0 |
+| sj-trung-30 | Sub Trung | chờ | — | — | 0 |
+| T-119 | Root | chờ | — | — | 0 |
+| T-120 | Sub Trung | chờ | — | — | 0 |
+| T-121 | Root | chờ | — | — | 0 |
+| T-122 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-31 | Root | chờ | — | — | 0 |
+| T-123 | Sub Trung | chờ | — | — | 0 |
+| T-124 | Root | chờ | — | — | 0 |
+| T-125 | Sub Trung | chờ | — | — | 0 |
+| T-126 | Root | chờ | — | — | 0 |
+| sj-trung-32 | Sub Trung | chờ | — | — | 0 |
+| T-127 | Root | chờ | — | — | 0 |
+| T-128 | Sub Trung | chờ | — | — | 0 |
+| T-129 | Root | chờ | — | — | 0 |
+| T-130 | Sub Trung | chờ | — | — | 0 |
+| T-131 | Root | chờ | — | — | 0 |
+| sj-trung-33 | Sub Trung | chờ | — | — | 0 |
+| T-132 | Root | chờ | — | — | 0 |
+| T-133 | Sub Trung | chờ | — | — | 0 |
+| T-134 | Root | chờ | — | — | 0 |
+| T-135 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-34 | Root | chờ | — | — | 0 |
+| T-136 | Sub Trung | chờ | — | — | 0 |
+| T-137 | Root | chờ | — | — | 0 |
+| T-138 | Sub Trung | chờ | — | — | 0 |
+| T-139 | Root | chờ | — | — | 0 |
+| sj-trung-35 | Sub Trung | chờ | — | — | 0 |
+| T-140 | Root | chờ | — | — | 0 |
+| T-141 | Sub Trung | chờ | — | — | 0 |
+| T-147 | Root | chờ | — | — | 0 |
+| T-148 | Sub Trung | chờ | — | — | 0 |
+| T-142 | Root | chờ | — | — | 0 |
+| sj-trung-36 | Sub Trung | chờ | — | — | 0 |
+| T-143 | Root | chờ | — | — | 0 |
+| T-144 | Sub Trung | chờ | — | — | 0 |
+| T-145 | Root | chờ | — | — | 0 |
+| H-001 | Sub Thượng | reviewed | 26 | 3004 | 1 |
+| H-002 | Sub Thượng | reviewed | 25 | 2858 | 0 |
+| sj-thuong-01 | Sub Thượng | draft | — | — | 0 |
+| H-003 | Sub Thượng | chờ | — | — | 0 |
+| H-004 | Sub Thượng | chờ | — | — | 0 |
+| H-005 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-02 | Sub Thượng | chờ | — | — | 0 |
+| H-006 | Sub Thượng | chờ | — | — | 0 |
+| H-007 | Sub Thượng | chờ | — | — | 0 |
+| H-008 | Sub Thượng | chờ | — | — | 0 |
+| H-009 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-03 | Sub Thượng | chờ | — | — | 0 |
+| H-010 | Sub Thượng | chờ | — | — | 0 |
+| H-011 | Sub Thượng | chờ | — | — | 0 |
+| H-012 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-04 | Sub Thượng | chờ | — | — | 0 |
+| H-013 | Sub Thượng | chờ | — | — | 0 |
+| H-014 | Sub Thượng | chờ | — | — | 0 |
+| H-015 | Sub Thượng | chờ | — | — | 0 |
+| H-016 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-05 | Sub Thượng | chờ | — | — | 0 |
+| H-017 | Sub Thượng | chờ | — | — | 0 |
+| H-018 | Sub Thượng | chờ | — | — | 0 |
+| H-019 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-06 | Sub Thượng | chờ | — | — | 0 |
+| H-020 | Sub Thượng | chờ | — | — | 0 |
+| H-021 | Sub Thượng | chờ | — | — | 0 |
+| H-022 | Sub Thượng | chờ | — | — | 0 |
+| H-023 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-07 | Sub Thượng | chờ | — | — | 0 |
+| H-024 | Sub Thượng | chờ | — | — | 0 |
+| H-025 | Sub Thượng | chờ | — | — | 0 |
+| H-026 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-08 | Sub Thượng | chờ | — | — | 0 |
+| H-027 | Sub Thượng | chờ | — | — | 0 |
+| H-028 | Sub Thượng | chờ | — | — | 0 |
+| H-029 | Sub Thượng | chờ | — | — | 0 |
+| H-030 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-09 | Sub Thượng | chờ | — | — | 0 |
+| H-031 | Sub Thượng | chờ | — | — | 0 |
+| H-032 | Sub Thượng | chờ | — | — | 0 |
+| H-033 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-10 | Sub Thượng | chờ | — | — | 0 |
+| H-035 | Sub Thượng | chờ | — | — | 0 |
+| H-036 | Sub Thượng | chờ | — | — | 0 |
+| H-037 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-11 | Sub Thượng | chờ | — | — | 0 |
+| H-038 | Sub Thượng | chờ | — | — | 0 |
+| H-039 | Sub Thượng | chờ | — | — | 0 |
+| H-040 | Sub Thượng | chờ | — | — | 0 |
+| H-041 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-12 | Sub Thượng | chờ | — | — | 0 |
+| H-042 | Sub Thượng | chờ | — | — | 0 |
+| H-043 | Sub Thượng | chờ | — | — | 0 |
+| H-044 | Sub Thượng | chờ | — | — | 0 |
+| H-045 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-13 | Sub Thượng | chờ | — | — | 0 |
+| H-046 | Sub Thượng | chờ | — | — | 0 |
+| H-047 | Sub Thượng | chờ | — | — | 0 |
+| H-048 | Sub Thượng | chờ | — | — | 0 |
+| H-049 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-14 | Sub Thượng | chờ | — | — | 0 |
+| H-050 | Sub Thượng | chờ | — | — | 0 |
+| H-051 | Sub Thượng | chờ | — | — | 0 |
+| H-052 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-15 | Sub Thượng | chờ | — | — | 0 |
+| H-053 | Sub Thượng | chờ | — | — | 0 |
+| H-054 | Sub Thượng | chờ | — | — | 0 |
+| H-055 | Sub Thượng | chờ | — | — | 0 |
+| H-056 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-16 | Sub Thượng | chờ | — | — | 0 |
+| H-057 | Sub Thượng | chờ | — | — | 0 |
+| H-058 | Sub Thượng | chờ | — | — | 0 |
+| H-059 | Sub Thượng | chờ | — | — | 0 |
+| H-060 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-17 | Sub Thượng | chờ | — | — | 0 |
+| H-061 | Sub Thượng | chờ | — | — | 0 |
+| H-062 | Sub Thượng | chờ | — | — | 0 |
+| H-063 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-18 | Sub Thượng | chờ | — | — | 0 |
+| H-064 | Sub Thượng | chờ | — | — | 0 |
+
+## Cần chủ dự án quyết
+
+- Guide mục 4.1 ghi Tình huống là mục 5 và Tổng kết là mục 6 kể cả khi Lưu ý thực tế là tùy chọn. Khung sinh, skill và TuyChinh đánh số liên tục theo phần hiện có. Các bài thiếu Lưu ý như T-001, T-003, T-004 và S-002 dùng mục 4–5. Cần chốt cách ghi trong guide trước khi cập nhật tài liệu dùng chung.
