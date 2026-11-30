@@ -12,11 +12,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-005 | Sub Sơ | reviewed | 24 | 2330 | 0 |
 | S-006 | Sub Sơ | reviewed | 30 | 2658 | 0 |
 | sj-so-02 | Sub Sơ | reviewed | 16 | 1021 | 0 |
-| S-007 | Sub Sơ | checked | 21 | 2120 | 0 |
-| S-008 | Sub Sơ | checked | 23 | 2005 | 0 |
-| S-009 | Sub Sơ | chờ | — | — | 0 |
-| sj-so-03 | Sub Sơ | chờ | — | — | 0 |
-| S-010 | Sub Sơ | chờ | — | — | 0 |
+| S-007 | Sub Sơ | reviewed | 21 | 2120 | 0 |
+| S-008 | Sub Sơ | reviewed | 23 | 1998 | 0 |
+| S-009 | Sub Sơ | reviewed | 28 | 2489 | 0 |
+| sj-so-03 | Sub Sơ | checked | 19 | 1238 | 0 |
+| S-010 | Sub Sơ | draft | — | — | 0 |
 | S-011 | Sub Sơ | chờ | — | — | 0 |
 | S-012 | Sub Sơ | chờ | — | — | 0 |
 | S-013 | Sub Sơ | chờ | — | — | 0 |
@@ -115,15 +115,15 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-010 | Root | reviewed | 27 | 2717 | 1 |
 | T-011 | Sub Trung | reviewed | 28 | 2714 | 0 |
 | sj-trung-03 | Root | reviewed | 24 | 1361 | 1 |
-| T-012 | Sub Trung | needs_fix | 29 | 2985 | 1 |
-| T-013 | Root | checked | 30 | 2855 | 0 |
-| T-014 | Sub Trung | checked | 33 | 3700 | 0 |
-| sj-trung-04 | Root | draft | — | — | 0 |
-| T-015 | Sub Trung | draft | — | — | 0 |
-| T-016 | Root | chờ | — | — | 0 |
-| T-017 | Sub Trung | chờ | — | — | 0 |
-| T-018 | Root | chờ | — | — | 0 |
-| sj-trung-05 | Sub Trung | chờ | — | — | 0 |
+| T-012 | Sub Trung | reviewed | 29 | 2985 | 1 |
+| T-013 | Root | reviewed | 30 | 2861 | 1 |
+| T-014 | Sub Trung | reviewed | 33 | 3700 | 0 |
+| sj-trung-04 | Root | reviewed | 24 | 1254 | 1 |
+| T-015 | Sub Trung | blocked | 28 | 2862 | 0 |
+| T-016 | Root | checked | 29 | 2959 | 0 |
+| T-017 | Sub Trung | reviewed | 30 | 3133 | 0 |
+| T-018 | Root | draft | — | — | 0 |
+| sj-trung-05 | Sub Trung | checked | 27 | 1345 | 0 |
 | T-019 | Root | chờ | — | — | 0 |
 | T-020 | Sub Trung | chờ | — | — | 0 |
 | T-021 | Root | chờ | — | — | 0 |
@@ -290,11 +290,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-thuong-01 | Sub Thượng | reviewed | 21 | 1394 | 0 |
 | H-003 | Sub Thượng | blocked | 24 | 2637 | 0 |
 | H-004 | Sub Thượng | blocked | 28 | 2843 | 0 |
-| H-005 | Sub Thượng | checked | 28 | 3129 | 0 |
-| sj-thuong-02 | Sub Thượng | checked | 18 | 1342 | 0 |
-| H-006 | Sub Thượng | chờ | — | — | 0 |
-| H-007 | Sub Thượng | chờ | — | — | 0 |
-| H-008 | Sub Thượng | chờ | — | — | 0 |
+| H-005 | Sub Thượng | reviewed | 28 | 3129 | 0 |
+| sj-thuong-02 | Sub Thượng | reviewed | 18 | 1342 | 0 |
+| H-006 | Sub Thượng | blocked | 22 | 2735 | 0 |
+| H-007 | Sub Thượng | reviewed | 19 | 2571 | 0 |
+| H-008 | Sub Thượng | draft | — | — | 0 |
 | H-009 | Sub Thượng | chờ | — | — | 0 |
 | sj-thuong-03 | Sub Thượng | chờ | — | — | 0 |
 | H-010 | Sub Thượng | chờ | — | — | 0 |
@@ -377,3 +377,5 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
   - Trung (20) T-008, T-022, sj-trung-06, T-033, T-037, T-067, T-068, T-069, T-070, T-072, T-073, T-074, sj-trung-19, T-080, sj-trung-22, T-088, T-090, T-104, T-115, sj-trung-31.
   - Thượng (21) H-003, H-004, H-006, H-008, H-009, sj-thuong-03, H-010, H-011, sj-thuong-04, H-013, H-015, H-021, H-026, H-038, H-043, H-045, H-055, H-059, H-062, H-063, H-064.
 - T-007, mẫu 〜ていただけますか. Cụm “báo trước một tiếng ngay lúc có khả năng đổi” có thể bị nghe thành báo trước một giờ. Ví dụ và tình huống 9 chỉ yêu cầu báo ngay khi lịch có khả năng đổi. Kịch bản dùng cách nói rõ thời điểm theo hai phần đó.
+- T-015. H1 đã duyệt là “Share house & sống chung”. Checker bắt kịch bản dùng nguyên H1, đoạn tùy chỉnh chỉ dẫn hiện tiêu đề đó, còn guide mục 3.0 cấm tiếng Anh trên màn hình. Bản soạn đã qua check cơ học. Cần chốt tên hiển thị hoặc ngoại lệ.
+- Tiêu đề gốc cần rà theo cùng quy tắc với T-015 khi đến lượt: S-027 “home center”, S-028 “recycle shop”, S-032 “fast-food”, T-136 “workshop”. Các từ thường dùng trong câu tiếng Việt như “video” và “email” được giữ nguyên trong bản dịch đã duyệt.
