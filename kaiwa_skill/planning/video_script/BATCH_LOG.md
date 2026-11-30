@@ -9,11 +9,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-001 | Sub Sơ | reviewed | 26 | 2066 | 0 |
 | S-002 | Sub Sơ | reviewed | 22 | 1879 | 0 |
 | S-004 | Sub Sơ | reviewed | 24 | 2081 | 0 |
-| S-005 | Sub Sơ | draft | — | — | 0 |
-| S-006 | Sub Sơ | chờ | — | — | 0 |
-| sj-so-02 | Sub Sơ | chờ | — | — | 0 |
-| S-007 | Sub Sơ | chờ | — | — | 0 |
-| S-008 | Sub Sơ | chờ | — | — | 0 |
+| S-005 | Sub Sơ | reviewed | 24 | 2330 | 0 |
+| S-006 | Sub Sơ | reviewed | 30 | 2658 | 0 |
+| sj-so-02 | Sub Sơ | reviewed | 16 | 1021 | 0 |
+| S-007 | Sub Sơ | checked | 21 | 2120 | 0 |
+| S-008 | Sub Sơ | checked | 23 | 2005 | 0 |
 | S-009 | Sub Sơ | chờ | — | — | 0 |
 | sj-so-03 | Sub Sơ | chờ | — | — | 0 |
 | S-010 | Sub Sơ | chờ | — | — | 0 |
@@ -107,19 +107,19 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-003 | Root | reviewed | 24 | 2556 | 0 |
 | sj-trung-01 | Sub Trung | reviewed | 26 | 1405 | 0 |
 | T-004 | Root | reviewed | 25 | 2570 | 1 |
-| T-005 | Sub Trung | checked | 30 | 3099 | 0 |
+| T-005 | Sub Trung | reviewed | 30 | 3102 | 0 |
 | T-006 | Root | reviewed | 24 | 2807 | 0 |
-| T-007 | Sub Trung | chờ | — | — | 0 |
-| T-008 | Root | chờ | — | — | 0 |
-| T-009 | Sub Trung | chờ | — | — | 0 |
-| T-010 | Root | chờ | — | — | 0 |
-| T-011 | Sub Trung | chờ | — | — | 0 |
-| sj-trung-03 | Root | chờ | — | — | 0 |
-| T-012 | Sub Trung | chờ | — | — | 0 |
-| T-013 | Root | chờ | — | — | 0 |
-| T-014 | Sub Trung | chờ | — | — | 0 |
-| sj-trung-04 | Root | chờ | — | — | 0 |
-| T-015 | Sub Trung | chờ | — | — | 0 |
+| T-007 | Sub Trung | reviewed | 24 | 2576 | 0 |
+| T-008 | Root | blocked | 25 | 2338 | 0 |
+| T-009 | Sub Trung | reviewed | 25 | 2657 | 0 |
+| T-010 | Root | reviewed | 27 | 2717 | 1 |
+| T-011 | Sub Trung | reviewed | 28 | 2714 | 0 |
+| sj-trung-03 | Root | reviewed | 24 | 1361 | 1 |
+| T-012 | Sub Trung | needs_fix | 29 | 2985 | 1 |
+| T-013 | Root | checked | 30 | 2855 | 0 |
+| T-014 | Sub Trung | checked | 33 | 3700 | 0 |
+| sj-trung-04 | Root | draft | — | — | 0 |
+| T-015 | Sub Trung | draft | — | — | 0 |
 | T-016 | Root | chờ | — | — | 0 |
 | T-017 | Sub Trung | chờ | — | — | 0 |
 | T-018 | Root | chờ | — | — | 0 |
@@ -287,11 +287,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-145 | Root | chờ | — | — | 0 |
 | H-001 | Sub Thượng | reviewed | 26 | 3004 | 1 |
 | H-002 | Sub Thượng | reviewed | 25 | 2858 | 0 |
-| sj-thuong-01 | Sub Thượng | draft | — | — | 0 |
-| H-003 | Sub Thượng | chờ | — | — | 0 |
-| H-004 | Sub Thượng | chờ | — | — | 0 |
-| H-005 | Sub Thượng | chờ | — | — | 0 |
-| sj-thuong-02 | Sub Thượng | chờ | — | — | 0 |
+| sj-thuong-01 | Sub Thượng | reviewed | 21 | 1394 | 0 |
+| H-003 | Sub Thượng | blocked | 24 | 2637 | 0 |
+| H-004 | Sub Thượng | blocked | 28 | 2843 | 0 |
+| H-005 | Sub Thượng | checked | 28 | 3129 | 0 |
+| sj-thuong-02 | Sub Thượng | checked | 18 | 1342 | 0 |
 | H-006 | Sub Thượng | chờ | — | — | 0 |
 | H-007 | Sub Thượng | chờ | — | — | 0 |
 | H-008 | Sub Thượng | chờ | — | — | 0 |
@@ -370,3 +370,10 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 ## Cần chủ dự án quyết
 
 - Guide mục 4.1 ghi Tình huống là mục 5 và Tổng kết là mục 6 kể cả khi Lưu ý thực tế là tùy chọn. Khung sinh, skill và TuyChinh đánh số liên tục theo phần hiện có. Các bài thiếu Lưu ý như T-001, T-003, T-004 và S-002 dùng mục 4–5. Cần chốt cách ghi trong guide trước khi cập nhật tài liệu dùng chung.
+- T-008 và H-003. Bộ kiểm tra quét toàn kịch bản và coi “tài liệu” là nhắc đến nguồn dựng. Trong các bản dịch bắt buộc, từ này chỉ đồ dùng chuẩn bị họp hoặc tài liệu đưa cho khách. T-008 giữ nguyên hai ví dụ và câu nhắc lại, bị chặn ở bước check. Cần chốt cách áp dụng lệnh cấm trong guide và checker khi từ bị cấm là nội dung của câu Nhật–Việt nguyên văn.
+- S-006, tình huống 1. 田中さん ở đầu câu có thể nghe như lời gọi trực tiếp, trong khi bản Việt hỏi cách gọi cả hai người. Giữ bài giảng hiện có. Kịch bản chọn câu tình huống khác cho nhóm này.
+- Rà trước theo mẫu từ cấm trong `video.py` phát hiện 54 mã có xung đột ngay trong ví dụ thuộc phần bắt buộc. Đây là danh sách dự kiến. Chỉ ghi `blocked` sau khi đã soạn và chạy check cho từng mã.
+  - Sơ (13) S-015, S-018, sj-so-05, S-019, S-021, S-028, S-037, S-039, S-041, S-044, S-062, S-063, S-065.
+  - Trung (20) T-008, T-022, sj-trung-06, T-033, T-037, T-067, T-068, T-069, T-070, T-072, T-073, T-074, sj-trung-19, T-080, sj-trung-22, T-088, T-090, T-104, T-115, sj-trung-31.
+  - Thượng (21) H-003, H-004, H-006, H-008, H-009, sj-thuong-03, H-010, H-011, sj-thuong-04, H-013, H-015, H-021, H-026, H-038, H-043, H-045, H-055, H-059, H-062, H-063, H-064.
+- T-007, mẫu 〜ていただけますか. Cụm “báo trước một tiếng ngay lúc có khả năng đổi” có thể bị nghe thành báo trước một giờ. Ví dụ và tình huống 9 chỉ yêu cầu báo ngay khi lịch có khả năng đổi. Kịch bản dùng cách nói rõ thời điểm theo hai phần đó.
