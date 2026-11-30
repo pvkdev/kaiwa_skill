@@ -43,10 +43,10 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-so-07 | Sub Sơ | reviewed | 24 | 1286 | 0 |
 | S-031 | Sub Sơ | reviewed | 28 | 2504 | 0 |
 | S-032 | Sub Sơ | blocked | 31 | 2640 | 0 |
-| S-033 | Sub Sơ | draft | — | — | 0 |
-| S-034 | Sub Sơ | chờ | — | — | 0 |
-| sj-so-08 | Sub Sơ | chờ | — | — | 0 |
-| S-035 | Sub Sơ | chờ | — | — | 0 |
+| S-033 | Sub Sơ | reviewed | 27 | 2453 | 0 |
+| S-034 | Sub Sơ | reviewed | 41 | 3307 | 0 |
+| sj-so-08 | Sub Sơ | reviewed | 29 | 1636 | 0 |
+| S-035 | Sub Sơ | draft | — | — | 0 |
 | S-036 | Sub Sơ | chờ | — | — | 0 |
 | S-037 | Sub Sơ | chờ | — | — | 0 |
 | sj-so-09 | Sub Sơ | chờ | — | — | 0 |
@@ -170,15 +170,15 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-054 | Sub Trung | reviewed | 35 | 3703 | 0 |
 | T-055 | Root | reviewed | 37 | 3739 | 1 |
 | sj-trung-14 | Sub Trung | reviewed | 26 | 1258 | 0 |
-| T-056 | Root | checked | 23 | 2524 | 0 |
+| T-056 | Root | reviewed | 23 | 2569 | 1 |
 | T-057 | Sub Trung | reviewed | 36 | 3401 | 0 |
-| T-058 | Root | chờ | — | — | 0 |
+| T-058 | Root | reviewed | 33 | 3179 | 1 |
 | sj-trung-15 | Sub Trung | reviewed | 22 | 1201 | 0 |
-| T-059 | Root | chờ | — | — | 0 |
+| T-059 | Root | needs_fix | 33 | 3393 | 1 |
 | T-060 | Sub Trung | reviewed | 26 | 2993 | 0 |
-| T-061 | Root | chờ | — | — | 0 |
+| T-061 | Root | checked | 33 | 3192 | 0 |
 | sj-trung-16 | Sub Trung | reviewed | 20 | 1124 | 0 |
-| T-062 | Root | chờ | — | — | 0 |
+| T-062 | Root | draft | — | — | 0 |
 | T-063 | Sub Trung | reviewed | 37 | 3572 | 0 |
 | T-064 | Root | chờ | — | — | 0 |
 | T-065 | Sub Trung | reviewed | 29 | 3094 | 0 |
@@ -189,13 +189,13 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-069 | Root | chờ | — | — | 0 |
 | T-070 | Sub Trung | blocked | 26 | 2440 | 1 |
 | T-071 | Root | chờ | — | — | 0 |
-| sj-trung-18 | Sub Trung | draft | — | — | 0 |
+| sj-trung-18 | Sub Trung | reviewed | 22 | 1260 | 0 |
 | T-072 | Root | chờ | — | — | 0 |
-| T-073 | Sub Trung | chờ | — | — | 0 |
+| T-073 | Sub Trung | blocked | 35 | 3902 | 0 |
 | T-074 | Root | chờ | — | — | 0 |
-| T-075 | Sub Trung | chờ | — | — | 0 |
+| T-075 | Sub Trung | reviewed | 35 | 3108 | 0 |
 | sj-trung-19 | Root | chờ | — | — | 0 |
-| T-076 | Sub Trung | chờ | — | — | 0 |
+| T-076 | Sub Trung | checked | 29 | 2892 | 0 |
 | T-077 | Root | chờ | — | — | 0 |
 | T-078 | Sub Trung | chờ | — | — | 0 |
 | T-079 | Root | chờ | — | — | 0 |
@@ -324,11 +324,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | H-029 | Sub Thượng | reviewed | 34 | 3468 | 0 |
 | H-030 | Sub Thượng | blocked | 32 | 3283 | 0 |
 | sj-thuong-09 | Sub Thượng | reviewed | 19 | 1256 | 0 |
-| H-031 | Sub Thượng | checked | 35 | 3422 | 0 |
-| H-032 | Sub Thượng | draft | — | — | 0 |
-| H-033 | Sub Thượng | chờ | — | — | 0 |
-| sj-thuong-10 | Sub Thượng | chờ | — | — | 0 |
-| H-035 | Sub Thượng | chờ | — | — | 0 |
+| H-031 | Sub Thượng | reviewed | 35 | 3422 | 0 |
+| H-032 | Sub Thượng | reviewed | 38 | 3385 | 0 |
+| H-033 | Sub Thượng | reviewed | 33 | 3522 | 0 |
+| sj-thuong-10 | Sub Thượng | reviewed | 27 | 1496 | 0 |
+| H-035 | Sub Thượng | draft | — | — | 0 |
 | H-036 | Sub Thượng | chờ | — | — | 0 |
 | H-037 | Sub Thượng | chờ | — | — | 0 |
 | sj-thuong-11 | Sub Thượng | chờ | — | — | 0 |
@@ -388,3 +388,4 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 - H-030: giữ nguyên tiền tố “Có hai cách:” ở ví dụ 3.2 và câu nhắc. Bộ tách lời coi tiền tố là nhãn vai nên check báo lỗi.
 - S-031: cảnh 18 chốt hóa đơn 2.000 yên, cảnh 19 nói đưa 2.000 yên và nhận lại 700 yên. Bài giảng không ghi hai cảnh nối nhau. Kịch bản giữ riêng bối cảnh của hai cảnh.
 - S-032: tiêu đề bắt buộc chứa “fast-food”, xung đột quy định chữ trên màn hình. T-070: bản dịch bắt buộc ở hai mẫu và tổng kết chứa “tài liệu”.
+- T-073: ví dụ bắt buộc tại mục 3.3 có “tài liệu” trong bản dịch.
