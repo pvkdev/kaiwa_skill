@@ -20,11 +20,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-011 | Sub Sơ | reviewed | 33 | 2557 | 0 |
 | S-012 | Sub Sơ | reviewed | 28 | 2788 | 0 |
 | S-013 | Sub Sơ | reviewed | 30 | 2725 | 0 |
-| S-014 | Sub Sơ | checked | 24 | 2343 | 0 |
-| sj-so-04 | Sub Sơ | checked | 16 | 1018 | 0 |
-| S-015 | Sub Sơ | chờ | — | — | 0 |
-| S-016 | Sub Sơ | chờ | — | — | 0 |
-| S-017 | Sub Sơ | chờ | — | — | 0 |
+| S-014 | Sub Sơ | reviewed | 24 | 2343 | 0 |
+| sj-so-04 | Sub Sơ | reviewed | 16 | 1019 | 0 |
+| S-015 | Sub Sơ | blocked | 19 | 1933 | 0 |
+| S-016 | Sub Sơ | reviewed | 24 | 2144 | 0 |
+| S-017 | Sub Sơ | draft | — | — | 0 |
 | S-018 | Sub Sơ | chờ | — | — | 0 |
 | sj-so-05 | Sub Sơ | chờ | — | — | 0 |
 | S-019 | Sub Sơ | chờ | — | — | 0 |
@@ -126,24 +126,24 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-trung-05 | Sub Trung | reviewed | 27 | 1345 | 0 |
 | T-019 | Root | reviewed | 29 | 3018 | 1 |
 | T-020 | Sub Trung | reviewed | 30 | 2947 | 0 |
-| T-021 | Root | checked | 26 | 2606 | 0 |
+| T-021 | Root | reviewed | 26 | 2622 | 1 |
 | T-022 | Sub Trung | blocked | 28 | 3147 | 0 |
-| T-023 | Root | chờ | — | — | 0 |
+| T-023 | Root | needs_fix | 33 | 2855 | 1 |
 | sj-trung-06 | Sub Trung | blocked | 22 | 1219 | 0 |
-| T-024 | Root | chờ | — | — | 0 |
+| T-024 | Root | checked | 35 | 2879 | 0 |
 | T-025 | Sub Trung | reviewed | 29 | 2799 | 0 |
-| sj-trung-07 | Root | chờ | — | — | 0 |
-| T-026 | Sub Trung | checked | 33 | 3542 | 0 |
+| sj-trung-07 | Root | draft | — | — | 0 |
+| T-026 | Sub Trung | reviewed | 33 | 3552 | 1 |
 | T-027 | Root | chờ | — | — | 0 |
-| T-028 | Sub Trung | draft | — | — | 0 |
+| T-028 | Sub Trung | reviewed | 31 | 3286 | 0 |
 | T-029 | Root | chờ | — | — | 0 |
-| sj-trung-08 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-08 | Sub Trung | reviewed | 22 | 1165 | 0 |
 | T-030 | Root | chờ | — | — | 0 |
-| T-031 | Sub Trung | chờ | — | — | 0 |
+| T-031 | Sub Trung | reviewed | 36 | 3403 | 0 |
 | T-032 | Root | chờ | — | — | 0 |
-| sj-trung-09 | Sub Trung | chờ | — | — | 0 |
+| sj-trung-09 | Sub Trung | reviewed | 22 | 1310 | 0 |
 | T-033 | Root | chờ | — | — | 0 |
-| T-034 | Sub Trung | chờ | — | — | 0 |
+| T-034 | Sub Trung | reviewed | 30 | 3095 | 0 |
 | T-035 | Root | chờ | — | — | 0 |
 | T-036 | Sub Trung | chờ | — | — | 0 |
 | T-037 | Root | chờ | — | — | 0 |
@@ -299,12 +299,12 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-thuong-03 | Sub Thượng | blocked | 22 | 1202 | 0 |
 | H-010 | Sub Thượng | blocked | 29 | 3186 | 0 |
 | H-011 | Sub Thượng | blocked | 26 | 3084 | 0 |
-| H-012 | Sub Thượng | checked | 26 | 3101 | 0 |
+| H-012 | Sub Thượng | reviewed | 26 | 3101 | 0 |
 | sj-thuong-04 | Sub Thượng | blocked | 25 | 1409 | 0 |
-| H-013 | Sub Thượng | draft | — | — | 0 |
-| H-014 | Sub Thượng | chờ | — | — | 0 |
-| H-015 | Sub Thượng | chờ | — | — | 0 |
-| H-016 | Sub Thượng | chờ | — | — | 0 |
+| H-013 | Sub Thượng | blocked | 24 | 3099 | 0 |
+| H-014 | Sub Thượng | reviewed | 25 | 3125 | 0 |
+| H-015 | Sub Thượng | blocked | 28 | 3506 | 0 |
+| H-016 | Sub Thượng | draft | — | — | 0 |
 | sj-thuong-05 | Sub Thượng | chờ | — | — | 0 |
 | H-017 | Sub Thượng | chờ | — | — | 0 |
 | H-018 | Sub Thượng | chờ | — | — | 0 |
@@ -381,3 +381,4 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 - Tiêu đề gốc cần rà theo cùng quy tắc với T-015 khi đến lượt: S-027 “home center”, S-028 “recycle shop”, S-032 “fast-food”, T-136 “workshop”. Các từ thường dùng trong câu tiếng Việt như “video” và “email” được giữ nguyên trong bản dịch đã duyệt.
 - T-014. Bộ tách coi tiền tố ngắn trước dấu hai chấm là nhãn vai dù là nội dung tiếng Việt. Câu nói trôi phải giữ “Để tôi xác nhận:” nguyên văn nên check đang từ chối. Đã mở lại và đối chiếu nguyên văn từ bài giảng ở các bài có dấu hiệu tương tự. T-011, T-012, T-013 và T-016 dùng cặp nguyên văn khác ở cảnh tùy chọn. Cần chốt thay đổi bộ tách để chỉ bỏ nhãn vai thật của chuyên đề.
 - Soát trước lỗi dấu hai chấm: 41 dòng ở các bài chủ đề có nguy cơ bị bộ tách cắt. Tám mã có tiền tố ở mục bắt buộc gồm S-036, S-042, T-014, T-041, H-030, H-039, H-043 và H-044. Các bài được đối chiếu lại trực tiếp với dòng H6; chỉ ghi blocked sau khi chạy check trên bản nguyên văn.
+- H-013, mục とすると ghi `いただく` đổi sang thể `ば` thành `いただければ`. Dạng đó đi từ thể khả năng `いただける`, còn dạng `ば` trực tiếp của `いただく` là `いただけば`. Kịch bản giữ ví dụ, diễn giải chức năng nêu điều kiện và bỏ lời chia sai. Cặp bắt buộc chứa “tài liệu” vẫn chờ quyết định về checker.
