@@ -34,7 +34,7 @@
 
 **Nhật:** 井上様、本日はお越しいただきありがとうございます。駅から、こちらまでは分かりやすかったですか。
 **Việt:** Cảm ơn chị Inoue đã đến hôm nay. Từ ga tới đây có dễ tìm không ạ?
-**Tô màu:** 本日はお越しいただきありがとうございます
+**Tô màu:** 井上様、本日はお越しいただきありがとうございます
 **Tô màu Việt:** Cảm ơn chị Inoue đã đến hôm nay
 
 **Nhật:** お声がけいただきありがとうございます。今晩は先約があり、残念ですが参加できません。
@@ -71,15 +71,13 @@
 
 **Lời giảng:** Inoue nghe lời gợi ý về quán ăn và hỏi có phải hai bên đi ăn cùng nhau bằng という意味でしたか. Sakurai nói 紛らわしい言い方ですみません để nhận mình nói chưa rõ. Anh nhắc lại lời muốn gợi ý về phố mua sắm rồi dùng というつもりでした.
 
-**Nhật:** あの、お食事はご一緒に、という意味でしたか。夕方なら少し空いていますが。
-**Việt:** Cho tôi hỏi, ý anh là mình đi ăn cùng nhau ạ? Chiều tối tôi rảnh một lúc.
-**Tô màu:** お食事はご一緒に、という意味でしたか
-**Tô màu Việt:** ý anh là mình đi ăn cùng nhau ạ
-
-**Nhật:** 紛らわしい言い方ですみません。お帰りに時間があれば、商店街をのぞいてみてください、というつもりでした。
-**Việt:** Xin lỗi vì tôi nói chưa rõ. Ý tôi là lúc về nếu có thời gian thì chị ghé qua phố mua sắm xem sao ạ.
-**Tô màu:** お帰りに時間があれば、商店街をのぞいてみてください、というつもりでした
-**Tô màu Việt:** Ý tôi là lúc về nếu có thời gian thì chị ghé qua phố mua sắm xem sao ạ
+**Hội thoại:** Inoue hỏi lại lời gợi ý ghé phố mua sắm
+**A:** あの、お食事はご一緒に、という意味でしたか。夕方なら少し空いていますが。
+**A dịch:** Cho tôi hỏi, ý anh là mình đi ăn cùng nhau ạ? Chiều tối tôi rảnh một lúc.
+**B:** 紛らわしい言い方ですみません。お帰りに時間があれば、商店街をのぞいてみてください、というつもりでした。
+**B dịch:** Xin lỗi vì tôi nói chưa rõ. Ý tôi là lúc về nếu có thời gian thì chị ghé qua phố mua sắm xem sao ạ.
+**Tô màu:** お食事はご一緒に、という意味でしたか; お帰りに時間があれば、商店街をのぞいてみてください、というつもりでした
+**Tô màu Việt:** ý anh là mình đi ăn cùng nhau ạ; Ý tôi là lúc về nếu có thời gian thì chị ghé qua phố mua sắm xem sao ạ
 
 ### 3.4 よろしければ・いかがですか: mời hoặc gợi ý phương án
 
@@ -139,7 +137,7 @@
 
 **Nhật:** ありがとうございます。私はお酒は結構です。温かいお茶をお願いします。
 **Việt:** Cảm ơn chị. Tôi xin phép không uống đồ có cồn. Cho tôi trà nóng ạ.
-**Tô màu:** お酒は結構です。温かいお茶をお願いします
+**Tô màu:** 私はお酒は結構です。温かいお茶をお願いします
 **Tô màu Việt:** Tôi xin phép không uống đồ có cồn. Cho tôi trà nóng ạ
 
 ### 3.7 〜予定です・〜わけではない: nêu dự kiến, gỡ cách hiểu
@@ -154,15 +152,13 @@
 
 **Lời giảng:** Dùng 予定です sau động từ thể từ điển hoặc danh từ với の để báo dự kiến phát hướng dẫn tháng sau. Điều đó chưa cho biết ngày mở đăng ký đã chốt. Inoue nhắc cả ý đang hiểu rồi dùng 決まったわけではないんですね để hỏi lại. Với danh từ hoặc tính từ đuôi な ở khẳng định hiện tại, có thể dùng な trước わけ, bỏ だ.
 
-**Nhật:** 企画に確認しました。来月、申し込みのご案内をお出しする予定です。開始日と料金は、その案内でご確認いただく形です。
-**Việt:** Tôi đã hỏi bên kế hoạch. Dự kiến tháng sau bên tôi sẽ gửi hướng dẫn đăng ký. Ngày bắt đầu và giá chị xem trong hướng dẫn đó ạ.
-**Tô màu:** 来月、申し込みのご案内をお出しする予定です
-**Tô màu Việt:** Dự kiến tháng sau bên tôi sẽ gửi hướng dẫn đăng ký
-
-**Nhật:** 来月から申し込める、と決まったわけではないんですね。
-**Việt:** Tức là chưa chốt có thể đăng ký từ tháng sau đúng không?
-**Tô màu:** 来月から申し込める、と決まったわけではないんですね
-**Tô màu Việt:** Tức là chưa chốt có thể đăng ký từ tháng sau đúng không
+**Hội thoại:** Báo tháng dự kiến gửi hướng dẫn đăng ký
+**A:** 企画に確認しました。来月、申し込みのご案内をお出しする予定です。開始日と料金は、その案内でご確認いただく形です。
+**A dịch:** Tôi đã hỏi bên kế hoạch. Dự kiến tháng sau bên tôi sẽ gửi hướng dẫn đăng ký. Ngày bắt đầu và giá chị xem trong hướng dẫn đó ạ.
+**B:** 来月から申し込める、と決まったわけではないんですね。
+**B dịch:** Tức là chưa chốt có thể đăng ký từ tháng sau đúng không?
+**Tô màu:** 来月、申し込みのご案内をお出しする予定です; 来月から申し込める、と決まったわけではないんですね
+**Tô màu Việt:** Dự kiến tháng sau bên tôi sẽ gửi hướng dẫn đăng ký; Tức là chưa chốt có thể đăng ký từ tháng sau đúng không
 
 ### 3.8 〜までに・〜次第です: hẹn hạn, nói điều còn tùy
 
@@ -198,7 +194,7 @@
 - Làm rõ ý ghé lúc về
 - Chuyển sang ngày giao đợt đầu
 
-**Lời kể:** Inoue tìm thấy tòa nhà ngay nhưng ra nhầm cửa ga nên phải đi vòng, bạn chỉ cho chị lối gần hơn để dùng lúc về. Khi chị hỏi về phía bên kia ga, bạn kể phố mua sắm có nhiều quán mở từ chiều tối, gợi ý ghé nếu còn thời gian và hỏi có thể bắt đầu xem giấy tờ buổi họp chưa. Nếu chị tưởng được rủ đi ăn cùng và nói chiều tối rảnh, bạn xin lỗi, nói rõ ý để chị ghé phố lúc về, rồi đề nghị bắt đầu khi chị hiểu. Khi vào việc, bạn hỏi về ngày giao đợt đầu, chị muốn nhận tuần tới nhưng thứ Tư vắng người phụ trách, thứ Năm hoặc thứ Sáu thuận tiện hơn.
+**Lời kể:** Inoue tìm thấy tòa nhà ngay nhưng ra nhầm cửa ga nên phải đi vòng, bạn chỉ cho chị lối gần hơn để dùng lúc về. Khi chị hỏi về phía bên kia ga, bạn kể phố mua sắm có nhiều quán mở từ chiều tối, gợi ý ghé nếu còn thời gian và hỏi có thể bắt đầu xem giấy tờ buổi họp chưa. Khi chị tưởng được rủ đi ăn cùng và nói chiều tối rảnh, bạn xin lỗi, nói rõ ý để chị ghé phố lúc về, rồi đề nghị bắt đầu khi chị hiểu. Khi vào việc, bạn hỏi về ngày giao đợt đầu, chị muốn nhận tuần tới nhưng thứ Tư vắng người phụ trách, thứ Năm hoặc thứ Sáu thuận tiện hơn.
 
 **Tình huống:** Bạn cảm ơn khách đã tới rồi hỏi đường từ ga có dễ tìm không.
 **Nhật:** 井上様、本日はお越しいただきありがとうございます。駅から、こちらまでは分かりやすかったですか。
@@ -242,7 +238,7 @@
 - Hẹn hỏi kế hoạch rồi gọi lại
 - Nêu dự kiến phát hướng dẫn
 
-**Lời kể:** Inoue mời bia, bạn cảm ơn và xin trà nóng, chị sẽ gọi thêm trà. Khi chị hỏi giá dịch vụ mới để xem nội bộ, bạn nói giá vẫn chưa công bố, kể cả mức ước chừng cũng chưa thể chia sẻ, rồi đề nghị giải thích gói đang bán. Khi chị chỉ hỏi ngày bắt đầu đăng ký, bạn hẹn hỏi bên kế hoạch về phạm vi được chia sẻ rồi gọi lúc mười bốn giờ thứ Năm, và chị muốn nghe kể cả khi chưa có ngày. Sau khi hỏi, bạn báo dự kiến tháng sau phát hướng dẫn có ngày bắt đầu và giá, chị xác nhận ngày mở đăng ký chưa chốt và bạn sẽ báo khi có hướng dẫn.
+**Lời kể:** Inoue mời bia, bạn cảm ơn và xin trà nóng, chị sẽ gọi thêm trà. Khi chị hỏi giá dịch vụ mới để xem nội bộ, bạn nói dịch vụ chưa công bố, nên kể cả mức ước chừng cũng chưa thể chia sẻ, rồi đề nghị giải thích gói đang bán. Khi chị chỉ hỏi ngày bắt đầu đăng ký, bạn hẹn hỏi bên kế hoạch về phạm vi được chia sẻ rồi gọi lúc mười bốn giờ thứ Năm, và chị muốn nghe kể cả khi chưa có ngày. Sau khi hỏi, bạn báo dự kiến tháng sau phát hướng dẫn có ngày bắt đầu và giá, chị xác nhận ngày mở đăng ký chưa chốt và bạn sẽ báo khi có hướng dẫn.
 
 **Tình huống:** Bạn nêu món không dùng và gọi món mình muốn khi Inoue mời bia.
 **Nhật:** ありがとうございます。私はお酒は結構です。温かいお茶をお願いします。
@@ -252,9 +248,9 @@
 **Nhật:** はい。今お話しできるのは、現在のプランの内容と料金です。そちらでしたらご説明できます。
 **Việt:** Vâng. Hiện tôi có thể nói về nội dung và giá gói đang bán. Phần đó tôi có thể giải thích.
 
-**Tình huống:** Inoue xác nhận lại tháng sau là dự kiến có hướng dẫn, ngày bắt đầu đăng ký vẫn chưa chốt.
-**Nhật:** 来月から申し込める、と決まったわけではないんですね。
-**Việt:** Tức là chưa chốt có thể đăng ký từ tháng sau đúng không?
+**Tình huống:** Inoue thu hẹp câu hỏi còn ngày bắt đầu đăng ký, bạn xin hỏi bên kế hoạch rồi gọi lại.
+**Nhật:** 日程については企画の担当が確認できます。公開してよい範囲を聞いて、木曜の十四時に私からお電話してもよろしいでしょうか。
+**Việt:** Về lịch, người phụ trách kế hoạch có thể kiểm. Tôi xin hỏi phần được phép chia sẻ rồi gọi chị lúc 14 giờ thứ Năm được không ạ?
 
 ### 4.4 Khép buổi gặp và báo việc đã kiểm
 
@@ -265,13 +261,13 @@
 
 **Lời kể:** Bạn cảm ơn Inoue đã dành thời gian và giải thích cách nhận hàng, rồi hẹn hỏi kho về hai mươi thùng và báo chậm nhất ngày mai, chị nhờ báo số có thể giao trước nếu được. Khi chị định báo người nhận rằng ngày mai biết ngày giao đủ, bạn giải thích kết quả còn tùy kho, chị chưa giữ giờ nhận và bạn hẹn gọi mười lăm giờ cả khi vẫn đang kiểm. Đúng giờ bạn báo kho có mười thùng và đang kiểm xem phần còn lại có về sáng thứ Năm, chị sẽ nói ngày nhận một lần vẫn chưa chốt. Bạn hẹn kiểm sáng thứ Năm, đủ thì báo ngày giao một lượt, còn thiếu thì báo số thùng có thể giao trước.
 
-**Tình huống:** Bạn hẹn hỏi kho và đặt hạn báo phần đã biết.
-**Nhật:** 倉庫に二十箱そろうか確認します。明日までに、分かったところをお知らせします。
-**Việt:** Tôi sẽ kiểm kho có đủ 20 thùng không. Chậm nhất mai tôi báo phần đã biết.
+**Tình huống:** Cuối buổi, bạn cảm ơn Inoue vì đã dành thời gian và giải thích cách nhận hàng.
+**Nhật:** 本日はお時間をいただき、ありがとうございました。受け取り側のお話が聞けて助かりました。
+**Việt:** Cảm ơn chị đã dành thời gian hôm nay. Biết cách bên chị nhận hàng như vậy rất có ích cho tôi.
 
-**Tình huống:** Khi khách tưởng đã có ngày giao vào ngày mai, bạn làm rõ hạn cập nhật và điều còn tùy kho.
-**Nhật:** 言い方が分かりにくくてすみません。明日は確認した内容をお知らせします。納品日まで決められるかは、倉庫の返事次第です。
-**Việt:** Xin lỗi vì tôi nói chưa rõ. Mai tôi báo phần đã kiểm. Có chốt được ngày giao không còn tùy kho trả lời.
+**Tình huống:** Bạn hẹn cập nhật lúc mười lăm giờ, kể cả khi kho vẫn đang kiểm.
+**Nhật:** 十五時にお電話します。まだ決まっていなければ、その時点で確認中のところもお話しします。
+**Việt:** Tôi gọi lúc 15 giờ. Nếu chưa chốt, tôi cũng nói phần còn đang kiểm ở thời điểm đó.
 
 **Tình huống:** Đến mười lăm giờ, bạn báo số đã có và số còn chờ.
 **Nhật:** お約束どおり、十五時にお電話しました。倉庫に十箱はあります。残りの十箱は補充が必要で、木曜の朝に入るか確認中です。
