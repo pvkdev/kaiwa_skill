@@ -38,7 +38,7 @@ ALLOWED = {"Lời kể", "Tiêu đề", "Trên màn hình", "Lời giảng", "M�
            "Câu nên nói trôi"}
 FORBIDDEN = [(re.compile(r"chặng", re.I), "từ 'chặng'"),
              (re.compile(r"\bsj-(so|trung|thuong)-\d+|\b[STH]-\d{3}\b"), "mã chặng"),
-             (re.compile(r"\bnguồn\b|kịch bản|tài liệu|\bguide\b|NotebookLM", re.I), "nhắc tới nguồn, kịch bản, công cụ"),
+             (re.compile(r"(?<!dây )(?<!ổ )nguồn|kịch bản|tài liệu|\bguide\b|NotebookLM", re.I), "nhắc tới nguồn, kịch bản, công cụ"),
              (re.compile(r"[《》｜【】]"), "ký hiệu cấm"),
              (re.compile(r"<!--"), "chú thích HTML")]
 
@@ -141,7 +141,7 @@ def parse_lecture(text):
             vi = vi[2:].strip() if vi.startswith("→ ") else vi
             m = LABEL.match(vi)
             spk, vtext = (m.group(1), m.group(2)) if m and not JA.search(m.group(1)) and len(m.group(1)) <= 16 else ("", vi)
-            pair = {"ja": pending or "", "vi": vtext, "speaker": spk, "group": group, "lead": lead}
+            pair = {"ja": pending or "", "vi": vtext, "vi_full": vi, "speaker": spk, "group": group, "lead": lead}
             target = h3 if h3 is not None else h2
             if target is not None:
                 target["pairs"].append(pair)
@@ -175,13 +175,31 @@ def pair_map(doc):
     m = {}
     for h2 in doc["h2"]:
         for p in h2["pairs"]:
-            m.setdefault(norm(p["ja"]), set()).add(norm(p["vi"]).rstrip("."))
+            m.setdefault(norm(p["ja"]), set()).update({norm(p["vi"]).rstrip("."), norm(p.get("vi_full", p["vi"])).rstrip(".")})
     return m
 
 
 # ---------- dựng khung ----------
 
 PH = "{{%s}}"
+LATIN = re.compile(r"[A-Za-zÀ-ỹ]")
+
+
+def mau_line(raw):
+    m = raw.strip().replace(" và ", " ／ ").replace("（", "(").replace("）", ")")
+    if LATIN.search(m):
+        return PH % f"chỉ phần tiếng Nhật, nhiều mẫu nối bằng ／: {m}"
+    return m
+
+
+def short_or_ph(text, limit, hint):
+    text = text.strip().strip('"')
+    if not text:
+        return PH % hint
+    text = text.replace("（", "(").replace("）", ")")
+    if len(text.split()) > limit:
+        return PH % f"{hint}, rút từ: {text}"
+    return text
 
 
 def emit_single(out, p, situation=None):
@@ -231,11 +249,11 @@ def build_topic(doc, row):
     gram = secs.get("Mẫu ngữ pháp cần nắm", {"h3": []})
     for i, h in enumerate(gram["h3"], 1):
         mau, _, nghia = h["title"].partition(":")
-        o += [f"### 3.{i} {h['title']}", "", f"**Mẫu:** {mau.strip()}",
-              f"**Nghĩa:** {nghia.strip().strip(chr(34)) or PH % 'nghĩa ≤ 8 từ'}", "**Trên màn hình:**",
+        o += [f"### 3.{i} {h['title'].replace('（', '(').replace('）', ')')}", "", f"**Mẫu:** {mau_line(mau)}",
+              f"**Nghĩa:** {short_or_ph(nghia, 8, 'nghĩa ≤ 8 từ')}", "**Trên màn hình:**",
               f"- {PH % '2–4 ý ngắn ≤ 12 từ, lấy từ Ý nghĩa và Dùng khi nào'}"]
         cau = field(h["prose"], "Cấu trúc")
-        o += [f"**Cấu trúc:** {cau or PH % 'công thức một dòng – không có thì xóa dòng'}", "",
+        o += [f"**Cấu trúc:** {short_or_ph(cau, 14, 'một dòng công thức, phần giải thích đưa vào Lời giảng') if cau else PH % 'công thức một dòng – không có thì xóa dòng'}", "",
               f"**Lời giảng:** {PH % '2–5 câu viết lại Ý nghĩa và Dùng khi nào của bài giảng; không thêm dữ kiện'}", ""]
         for g in groups_of(h["pairs"]):
             for p in g:
@@ -281,16 +299,16 @@ def build_sj(doc, row):
          "## 2. Tổng quan", "", f"**Tiêu đề:** {doc['h1']}", "", "**Trên màn hình:**"]
     secs = doc["h2"]
     tq = next((h for h in secs if h["title"] == "Tổng quan"), {"prose": []})
-    o += [f"- {b.rstrip('.')}" for b in bullets(tq["prose"])] + ["",
+    o += [f"- {short_or_ph(b.rstrip('.'), 12, 'cụm Nhật: việc nó làm, ≤ 12 từ')}" for b in bullets(tq["prose"])] + ["",
           f"**Lời giảng:** {PH % '60–120 chữ theo phần Tổng quan của bài giảng'}", ""]
     items = [h for h in secs if h["title"] not in ("Tổng quan", "Phân biệt các cách nói dễ nhầm", "Tổng kết")]
     for i, h in enumerate(items, 1):
         mau, _, nghia = h["title"].partition(":")
-        o += [f"## 3.{i} {h['title']}", "", f"**Mẫu:** {mau.strip()}", f"**Nghĩa:** {PH % 'nghĩa ≤ 8 từ'}",
+        o += [f"## 3.{i} {h['title'].replace('（', '(').replace('）', ')')}", "", f"**Mẫu:** {mau_line(mau)}", f"**Nghĩa:** {PH % 'nghĩa ≤ 8 từ; mục có hai chữ thì một nghĩa chung'}",
               "**Trên màn hình:**", f"- {PH % '3–4 ý ngắn ≤ 12 từ, từ Dùng khi nào và Sắc thái'}"]
         cau = field(h["prose"], "Cấu trúc")
         if cau:
-            o.append(f"**Cấu trúc:** {cau}")
+            o.append(f"**Cấu trúc:** {short_or_ph(cau, 14, 'một dòng công thức, phần giải thích đưa vào Lời giảng')}")
         o += ["", f"**Lời giảng:** {PH % '3–6 câu viết lại Ý nghĩa, Dùng khi nào, Sắc thái của bài giảng; không thêm dữ kiện'}", ""]
         for g in groups_of(h["pairs"]):
             if len(g) > 1:
@@ -399,6 +417,7 @@ def parse_script(text):
                 if lab != want:
                     s["errors"].append(f"dòng {no}: sau **{cur['turns'][-1]['role']}:** phải là **{want}:**")
                 cur["turns"][-1]["vi"] = val
+                cur["turns"][-1]["vline"] = no
         elif lab == "Tô màu" and cur is not None:
             cur["hl"] = (no, val)
         elif lab == "Tô màu Việt" and cur is not None:
@@ -465,7 +484,8 @@ def run_check(code):
             exp.append(f"{nxt}. Phân biệt các cách nói dễ nhầm")
             nxt += 1
         exp.append(f"{nxt}. Tổng kết")
-        if [h.split(":")[0] for h in s["h2"]] != [h.split(":")[0] for h in exp]:
+        key2 = lambda h: re.sub(r"[（）()]", "", h.split(":")[0])
+        if [key2(h) for h in s["h2"]] != [key2(h) for h in exp]:
             E.append("các mục H2 phải theo bài giảng: " + " | ".join(h.split(":")[0] for h in exp))
 
     for need in ("Lời kể", "Lời giảng"):
@@ -519,17 +539,33 @@ def run_check(code):
                 seen.append(norm(t["ja"]))
 
     for i, l in enumerate(s["lines"], 1):
+        if (l.startswith(("#", "**Mẫu:**", "**Cấu trúc:**", "**Nghĩa:**", "- ", "**Tiêu đề:**"))) and re.search(r"[（）]", l):
+            E.append(f"dòng {i}: chữ hiện trên màn hình không dùng ngoặc toàn góc （ ）; dùng ( ) thường: {l[:60]}")
+        if l.startswith("**Mẫu:**") and LATIN.search(l[8:]):
+            W.append(f"dòng {i}: dòng Mẫu chỉ nên có tiếng Nhật; nhiều mẫu nối bằng ／")
         if l.startswith("**Cấu trúc:**") and len(l.split()) > 22:
             W.append(f"dòng {i}: Cấu trúc dài; thẻ công thức chỉ nên là một dòng ngắn, phần giải thích đưa vào Lời giảng")
     for (a, b), items in s["screen"].items():
         for no, it in items:
             if len(it.split()) > 16:
                 W.append(f"dòng {no}: ý trên màn hình dài {len(it.split())} chữ; nên ≤ 12")
+    verbatim = set()
+    for bl in s["blocks"]:
+        for t in bl["turns"]:
+            verbatim.update({t["line"], t.get("vline", -1)})
+        for h in (bl["hl"], bl["hlvi"]):
+            if h:
+                verbatim.add(h[0])
+    for i, l in enumerate(s["lines"], 1):
+        if l.startswith("# ") or l.startswith("**Tiêu đề:**"):
+            verbatim.add(i)
     for rx, why in FORBIDDEN:
         for m in rx.finditer(text):
+            if text.count(chr(10), 0, m.start()) + 1 in verbatim:
+                continue
             E.append(f"dòng {text.count(chr(10), 0, m.start()) + 1}: {why}: '{m.group(0)}'")
     words = len(re.findall(r"[A-Za-zÀ-ỹ]+", text))
-    limit = 3800 if kind == "chu_de" else 2300
+    limit = 4500 if kind == "chu_de" else 2500
     if words > limit:
         W.append(f"kịch bản khoảng {words} chữ; thường dưới {limit}")
     nja = sum(len(bl["turns"]) for bl in s["blocks"])
@@ -551,7 +587,7 @@ LỜI ĐỌC – BẮT BUỘC: mọi câu Nhật hiện trên màn hình phải 
 HỘI THOẠI: mỗi lượt một khung, hai vai hai màu khung và hai nhân vật; KHÔNG hiện chữ "A", "B" (guide_kaiwa mục 3.2).
 
 CHỮ TRÊN MÀN HÌNH – BẮT BUỘC TUYỆT ĐỐI:
-1. CHỈ tiếng Việt và tiếng Nhật. CẤM mọi chữ tiếng Anh. Không tự thêm chú thích ngoài kịch bản.
+1. CHỈ tiếng Việt và tiếng Nhật. CẤM mọi chữ tiếng Anh. Không tự thêm chú thích ngoài kịch bản.{TITLE_NOTE}
 2. Khung tiêu đề: CHỈ tên {TEN}, thật to.
 3. Câu Nhật và câu Việt XẾP DỌC trong một khung: Nhật trên (chữ lớn, đúng từng chữ), Việt dưới. CẤM đặt cạnh nhau trái – phải. Không cách đọc, furigana, ngoặc; không bao giờ hiện 《 》 ｜ （ ） 【 】.
 4. CẤM hiện tên nhãn ("Nhật:", "Việt:", "A:", "B:", "A dịch:", "B dịch:", "Tô màu:", "Lời giảng:", "Lời kể:", "Giảng:", "Tình huống:", "Hội thoại:"…); chỉ hiện nội dung. Không gạch đầu dòng trước câu.
@@ -600,7 +636,8 @@ def make_tuychinh(code, info):
                   "rồi từng đoạn hội thoại với hình minh họa đúng cảnh.")
         loai, muc, ten = "CHUYÊN ĐỀ", "4.2", "chuyên đề"
     return TC_HEAD.format(LOAI=loai, TITLE=title, LEVEL=meta["level"], COUNTS=counts, CODE=code, EXTRA=extra,
-                          MUC=muc, SEQ=" → ".join(seq), DETAIL=detail, TEN=ten)
+                          MUC=muc, SEQ=" → ".join(seq), DETAIL=detail, TEN=ten,
+                          TITLE_NOTE=(f' Ngoại lệ duy nhất: khung tiêu đề giữ nguyên chữ của tên "{title}" như đã viết.' if re.search(r"[A-Za-z]", title) else ""))
 
 
 def cmd_check(code):
