@@ -11,10 +11,10 @@
 **Trên màn hình:**
 - 耳を傾ける: nói người đã lắng nghe chăm chú
 - 森さんには感心する: nói mình khâm phục
-- 日曜はちょっと…: làm nhẹ lời từ chối
+- 日曜はちょっと…: nói nhẹ điều còn vướng
 - 言いにくいんですが: báo trước điều khó nói
 
-**Lời giảng:** Buổi này có cách nói về người đã nghe mình và cách mở lời khi khó nói thẳng. Dùng 耳を傾ける để kể có người lắng nghe chăm chú, và 感心する khi ấn tượng với việc người khác làm. Còn ちょっと và 言いにくいんですが thường xuất hiện lúc người kia ngập ngừng. Mình đợi nghe hết để biết họ đang từ chối một ngày hẹn hay sắp nói điều mình chưa biết.
+**Lời giảng:** Buổi này có cách nói về người chịu lắng nghe và cách mở lời khi khó nói thẳng. Dùng 耳を傾ける để kể có người lắng nghe chăm chú, và 感心する khi ấn tượng với việc người khác làm. Còn ちょっと và 言いにくいんですが thường xuất hiện lúc người kia ngập ngừng. Mình đợi nghe hết để biết họ đang từ chối một ngày hẹn hay sắp nói điều mình chưa biết.
 
 ## 3.1 耳を傾ける: nói người lắng nghe chăm chú
 
@@ -77,7 +77,7 @@
 - Nêu ngày không thu xếp được
 - Có thể dừng ở ちょっと
 - Nghe xem còn bàn cách xử lý không
-**Cấu trúc:** ちょっと ＋ điểm bất tiện ／ việc đang bàn ＋ はちょっと…
+**Cấu trúc:** ちょっと ＋ động từ ／ tính từ ／ việc đang bàn ＋ はちょっと…
 
 **Lời giảng:** ちょっと làm nhẹ một điều khó nói. Có thể nói điểm vướng sau đó, như ちょっと困る, hoặc nêu ngày rồi bỏ lửng. Nếu hai bên vừa bàn lịch, câu bỏ lửng có thể là cách từ chối nhẹ. Khi người nói còn giải thích chỗ bất tiện và bàn cách thu xếp, họ có thể chỉ đang nêu phần còn vướng.
 

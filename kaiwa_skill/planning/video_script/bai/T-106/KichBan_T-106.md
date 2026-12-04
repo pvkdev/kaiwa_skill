@@ -187,7 +187,7 @@
 ## 4. Lưu ý thực tế
 
 **Trên màn hình:**
-- Kiểm phạm vi đổi nơi làm
+- Kiểm phạm vi đổi nơi, đổi việc
 
 **Lời giảng:** Ở Nhật, khi gia hạn hợp đồng có thời hạn, công ty phải nêu phạm vi có thể thay đổi nơi làm và công việc trong kỳ. Trên mẫu thông báo điều kiện lao động, đó là mục 変更の範囲. Nếu thấy một cơ sở khác trong mục này, bạn có thể hỏi nhân sự đó là nơi có thể được điều sang hay đã có lịch cụ thể, rồi hỏi số ngày nếu cần.
 
@@ -223,7 +223,7 @@
 - Đề xuất đổi nửa tiếng trực
 - Kiểm lịch trực của phương án
 
-**Lời kể:** Bạn đang nhập đơn ở tòa chính từ chín tới mười bảy giờ, nhân sự nêu phương án vẫn ở đó, làm tới mười bảy giờ ba mươi và thêm tiếp nhận, chuyển cuộc gọi cho nhóm xử lý đổi đơn, còn giờ trực thì chờ nhóm. Vì thứ Tư phải đón con chậm nhất mười bảy giờ bốn mươi lăm và đi ít nhất hai mươi phút, bạn xin tan lúc mười bảy giờ riêng ngày đó, nhân sự sẽ hỏi nhóm và đồng ý báo chậm nhất trưa thứ Sáu dù vẫn chưa xếp xong để cùng xác nhận ngày trả lời. Khi nghe thứ Tư cần trực tới mười bảy giờ ba mươi, bạn xin có người thay nửa tiếng cuối và nhận ca muộn thứ Năm, giữ giờ buổi sáng, nhân sự sẽ hỏi có xếp được cả hai phần không. Ở nhánh nhắc lại phương án thứ Hai tới thứ Sáu, bạn kiểm giờ làm, phạm vi chuyển cuộc gọi và bảng trực, nhân sự nói bảng còn đang lập và hẹn thứ Ba nói riêng điều kiện công ty với tiến độ xếp trực.
+**Lời kể:** Bạn đang nhập đơn ở tòa chính từ chín tới mười bảy giờ, nhân sự nêu phương án vẫn ở đó, làm tới mười bảy giờ ba mươi và thêm tiếp nhận rồi chuyển cuộc gọi cho người phụ trách trong nhóm xử lý đổi đơn, còn giờ trực thì chờ nhóm. Vì thứ Tư phải đón con chậm nhất mười bảy giờ bốn mươi lăm và đi ít nhất hai mươi phút, bạn xin tan lúc mười bảy giờ riêng ngày đó, nhân sự sẽ hỏi nhóm và đồng ý báo chậm nhất trưa thứ Sáu dù vẫn chưa xếp xong để cùng xác nhận ngày trả lời. Khi nghe thứ Tư cần trực tới mười bảy giờ ba mươi, bạn xin có người thay nửa tiếng cuối và nhận ca muộn thứ Năm, giữ giờ buổi sáng, nhân sự sẽ hỏi có xếp được cả hai phần không. Ở nhánh nhắc lại phương án thứ Hai tới thứ Sáu, bạn kiểm giờ làm, phạm vi chuyển cuộc gọi và bảng trực, nhân sự nói bảng còn đang lập và hẹn thứ Ba nói riêng điều kiện công ty với tiến độ xếp trực.
 
 **Tình huống:** Bạn đối chiếu giờ, nơi và nhiệm vụ hiện tại với phương án kỳ tới.
 **Nhật:** 今は本館で、９時から１７時まで、受注入力をしています。来期の案では、時間、勤務地、担当のうち、どこが変わりますか。
@@ -242,7 +242,7 @@
 - Kiểm giờ buổi hướng dẫn mới
 - Hỏi ai và khi nào báo nhóm
 
-**Lời kể:** Ở nhánh đồng ý, bạn nhận ba tháng tại tòa chính từ chín tới mười bảy giờ, nhân sự sẽ gửi bản cuối ngày mai để bạn đối chiếu và hỏi nếu thấy khác. Nếu buổi hướng dẫn ngày đầu đổi từ sáng sang mười sáu giờ, bạn tham gia được nhưng hỏi có xong vào giờ tan ca không, quản lý dự kiến mười sáu giờ bốn mươi lăm và sẽ báo nhân sự. Ở nhánh dừng, bạn làm đến hết tháng, còn hai hồ sơ chờ trả lời nên hẹn chiều ngày hai mươi bảy với quản lý để chọn người nhận, anh sẽ báo nhóm sau đó, bạn sẽ trao đổi riêng với người nhận và chào mọi người sau thông báo chung. Nếu bạn còn muốn hiểu cách tính tiền đi cả hai tòa, nhân sự sẽ hỏi bộ phận lương, đồng ý dời hạn từ thứ Sáu tới mười bảy giờ thứ Hai và báo khi có giải thích.
+**Lời kể:** Ở nhánh đồng ý, bạn nhận ba tháng tại tòa chính từ chín tới mười bảy giờ, nhân sự sẽ gửi bản cuối ngày mai để bạn đối chiếu và hỏi nếu thấy khác. Nếu chọn dừng, bạn làm đến hết tháng và hẹn quản lý chiều ngày hai mươi bảy xem hai hồ sơ còn chờ để chọn người nhận. Nếu còn cần hiểu tiền đi lại giữa hai tòa, nhân sự sẽ hỏi bộ phận lương, đồng ý dời hạn từ thứ Sáu tới mười bảy giờ thứ Hai và báo khi có giải thích, còn ở nhánh gia hạn, quản lý đề nghị đổi buổi hướng dẫn sang mười sáu giờ, bạn hỏi giờ kết thúc và anh dự kiến mười sáu giờ bốn mươi lăm, sẽ báo nhân sự. Trong nhánh dừng, quản lý sẽ chọn người nhận hồ sơ rồi mới báo nhóm, bạn trao đổi riêng với người nhận và sẽ có thời gian chào mọi người sau thông báo.
 
 **Tình huống:** Bạn cần hiểu cách tính tiền đi lại rồi mới quyết, nên xin dời hạn.
 **Nhật:** 金曜までに返事をする予定でしたが、金額の出し方を聞いてから決めたいです。月曜まで待っていただけませんか。
@@ -265,7 +265,7 @@
 - Hẹn nghe nốt điều kiện
 - Kiểm đường đi và đồng ý
 
-**Lời kể:** Bạn nghe hạn trả lời là thứ Tư nhưng chưa thấy số ngày sang tòa phụ, quản lý nói nhóm mới đề xuất và hướng bạn hỏi Hayashi, bạn sẽ liên hệ nhân sự trong ngày. Vì thứ Năm nhân sự mới trao đổi được với nhóm, bạn xin dời hạn, chị ghi đang xác nhận và hẹn chậm nhất sáng thứ Tư báo có dời được không, khi bạn hỏi về con số hai ngày, chị nói đó vẫn là phương án còn khung chín tới mười bảy giờ đã là điều kiện công ty đưa ra. Sau khi được dời tới mười bảy giờ thứ Sáu, bạn nói đã rõ giờ và hẹn mười lăm giờ thứ Năm nghe số ngày, có cố định thứ nào không. Khi biết chỉ thứ Ba ở tòa phụ, ngày khác ở tòa chính và cả hai cùng khung giờ, bạn xác nhận sẽ đến thẳng tòa phụ sáng thứ Ba rồi đồng ý, nhân sự sẽ gửi bản điều kiện để đối chiếu.
+**Lời kể:** Bạn nghe hạn trả lời là thứ Tư nhưng chưa thấy số ngày sang tòa phụ, quản lý nói nhóm mới đề xuất và hướng bạn hỏi Hayashi, bạn sẽ liên hệ nhân sự trong ngày. Vì thứ Năm nhân sự mới trao đổi được với người phụ trách bố trí, bạn xin dời hạn, chị ghi đang xác nhận và hẹn chậm nhất sáng thứ Tư báo có dời được không, khi bạn hỏi về con số hai ngày, chị nói đó vẫn là phương án còn khung chín tới mười bảy giờ đã là điều kiện công ty đưa ra. Sau khi được dời tới mười bảy giờ thứ Sáu, bạn nói đã rõ giờ và hẹn mười lăm giờ thứ Năm nghe số ngày, có cố định thứ nào không. Khi biết chỉ thứ Ba ở tòa phụ, ngày khác ở tòa chính và cả hai cùng khung giờ, bạn xác nhận sẽ đến thẳng tòa phụ sáng thứ Ba rồi đồng ý, nhân sự sẽ gửi bản điều kiện để đối chiếu.
 
 **Tình huống:** Giấy thiếu số ngày làm ở tòa phụ, bạn hỏi ai phụ trách xác nhận.
 **Nhật:** 更新の返事は水曜までと聞きました。別館に行く日数だけ記載がないんですが、岡田さんに確認すればいいですか。

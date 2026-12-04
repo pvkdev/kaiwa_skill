@@ -29,7 +29,7 @@
 - から và まで cho hai đầu ca
 - に cho giờ hẹn cụ thể
 - で cho chỗ bàn giao
-**Cấu trúc:** Giờ bắt đầu ＋ から ＋ giờ kết thúc ＋ まで ／ Giờ hẹn ＋ に ／ Nơi làm ＋ で
+**Cấu trúc:** Giờ ＋ から ＋ giờ ＋ まで ／ Giờ ＋ に ／ Nơi ＋ で
 
 **Lời giảng:** Khi nhận ca, nói đủ giờ bắt đầu với から và giờ kết thúc với まで. Khi hẹn giao ca, 十時に chốt đúng lúc mười giờ và レジの横で cho người nghe biết cần đứng cạnh quầy tính tiền.
 
@@ -219,7 +219,7 @@
 
 ## 5. Các tình huống có thể gặp
 
-**Lời dẫn:** Mình đi qua mười bảy tình huống, từ lúc báo vướng ca đến khi hỏi đơn hôm qua đã xử lý ra sao. Để ý xem người kia mới nhận lời hay đã xác nhận xong.
+**Lời giảng:** Có mười bảy tình huống chia thành bốn nhóm, từ lúc báo vướng ca đến khi hỏi đơn hôm qua đã xử lý ra sao. Để ý xem người kia mới nhận lời hay đã xác nhận xong.
 
 ### 5.1 Báo trước khi cần đổi ca
 
@@ -254,17 +254,17 @@
 - Đồng nghiệp bận, bạn hỏi người khác
 - Hẹn giao ca lúc 10 giờ cạnh quầy
 
-**Lời kể:** Bạn nhờ đồng nghiệp nhận ca mai bắt đầu lúc tám giờ và nói ca kéo tới trưa khi họ hỏi. Nếu họ nhận trọn ca, bạn nhắc lại giờ bắt đầu và nói sẽ xác nhận với người phụ trách, còn nếu họ bận thì bạn cảm ơn rồi thử hỏi người khác. Nếu họ chỉ làm từ tám đến mười giờ, bạn hỏi ai có thể nhận từ mười giờ đến trưa, đồng nghiệp gợi ý hỏi Tanaka và báo người phụ trách. Ở nhánh chia ca, bạn nhờ bàn giao cạnh quầy lúc mười giờ, đồng nghiệp đồng ý đợi ở đó và bạn sẽ hỏi người phụ trách rồi báo tên khi chốt được người tiếp.
+**Lời kể:** Bạn nhờ đồng nghiệp nhận ca mai bắt đầu lúc tám giờ và nói ca kéo tới trưa khi họ hỏi. Nếu họ nhận trọn ca, bạn nhắc lại giờ bắt đầu và nói sẽ xác nhận với người phụ trách. Nếu họ chỉ làm từ tám đến mười giờ, bạn hỏi ai có thể nhận từ mười giờ đến trưa và họ gợi ý hỏi Tanaka và báo người phụ trách, còn nếu họ bận thì bạn cảm ơn rồi thử hỏi người khác. Ở nhánh chia ca, bạn nhờ bàn giao cạnh quầy lúc mười giờ, đồng nghiệp đồng ý đợi ở đó và bạn sẽ hỏi người phụ trách rồi báo tên khi chốt được người tiếp.
+
+**Tình huống:** Đồng nghiệp nhận đủ ca 8–12 giờ, bạn nhắc lại giờ bắt đầu và nói sẽ xác nhận ca.
+**Nhật:** ありがとうございます。八時開始ですね。これから責任者にも確認します。
+**Việt:** Cảm ơn bạn. Bắt đầu lúc 8 giờ nhé. Tôi sẽ báo người phụ trách để xác nhận.
 
 **Hội thoại:** Đồng nghiệp chỉ nhận được từ 8 đến 10 giờ. Bạn hỏi ai nhận phần còn lại.
 **A:** 八時から十時までなら入れます。
 **A dịch:** Tôi chỉ làm được từ 8 đến 10 giờ.
 **B:** ありがとうございます。十時から十二時は、誰に聞けばいいですか。
 **B dịch:** Cảm ơn bạn. Từ 10 đến 12 giờ tôi nên hỏi ai ạ?
-
-**Tình huống:** Đồng nghiệp nhận đủ ca 8–12 giờ, bạn nhắc lại giờ bắt đầu và nói sẽ xác nhận ca.
-**Nhật:** ありがとうございます。八時開始ですね。これから責任者にも確認します。
-**Việt:** Cảm ơn bạn. Bắt đầu lúc 8 giờ nhé. Tôi sẽ báo người phụ trách để xác nhận.
 
 **Tình huống:** Đồng nghiệp bận ngày mai, bạn cảm ơn và nói sẽ thử nhờ người khác.
 **Nhật:** 分かりました。ありがとうございます。ほかの人にも聞いてみます。
@@ -276,9 +276,9 @@
 - Hỏi ai phụ quầy ngay
 - Tanaka vào quầy 12 giờ, bàn giao 11 giờ 50
 - Ưu tiên quầy, sắp kệ sau
-- Báo khách dự kiến thêm khoảng 5 phút
+- Báo khách khoảng 5 phút nữa tới lượt
 
-**Lời kể:** Có một người báo không đến được hôm nay, bạn là trưởng ca nên hỏi ai có thể phụ quầy ngay và một nhân viên nhận đến giờ nghỉ của họ lúc mười hai giờ. Khi họ hỏi ai làm sau đó, bạn chốt Tanaka vào quầy lúc mười hai giờ và nhờ họ bàn giao lúc mười một giờ năm mươi, họ nhắc lại tên và giờ để xác nhận. Khi nhân viên hỏi nên lo quầy hay kệ, bạn nhờ họ ưu tiên quầy và nói mình sẽ sắp kệ sau. Lúc đang hỗ trợ quầy, bạn xin lỗi khách và ước tính khoảng năm phút nữa sẽ tới lượt, họ nói sẽ đợi ở đó.
+**Lời kể:** Có một người báo không đến được hôm nay, bạn là trưởng ca nên hỏi ai có thể phụ quầy ngay, một nhân viên nhận đến giờ nghỉ lúc mười hai giờ và bạn nói sẽ kiểm ai làm tiếp. Khi họ hỏi ai làm sau đó, bạn chốt Tanaka vào quầy lúc mười hai giờ và nhờ họ bàn giao lúc mười một giờ năm mươi, họ nhắc lại tên và giờ để xác nhận. Khi nhân viên hỏi nên lo quầy hay kệ, bạn nhờ họ ưu tiên quầy và nói mình sẽ sắp kệ sau. Lúc đang hỗ trợ quầy, bạn xin lỗi khách và ước tính khoảng năm phút nữa sẽ tới lượt, họ nói sẽ đợi ở đó.
 
 **Tình huống:** Bạn là trưởng ca và vừa biết hôm nay có người không đến được. Bạn hỏi ai có thể hỗ trợ quầy ngay.
 **Nhật:** 今日、一人来られなくなりました。今、レジを手伝える人はいますか。
@@ -298,9 +298,9 @@
 - Hỏi kết quả đơn hôm qua
 - Quầy tuần sau đã đủ người
 
-**Lời kể:** Bạn chỉ phiếu đặt hai cốc xanh cho đồng nghiệp, nói chưa kiểm có đủ hàng hay không và nhờ họ kiểm rồi liên lạc với khách. Khi đồng nghiệp tưởng đơn đã được kiểm, bạn nói lại là mới có phiếu và họ sẽ kiểm trước. Hôm sau bạn hỏi về đơn, đồng nghiệp báo đã có đủ hai cốc và đã gọi khách. Ở cảnh xem bảng ca tuần sau, bạn báo trưởng ca giờ nào ở quầy cũng đã có người, và họ nói sẽ giữ cách bố trí bình thường.
+**Lời kể:** Bạn chỉ phiếu đặt hai cốc xanh cho đồng nghiệp, nói chưa kiểm có đủ hàng hay không và nhờ họ kiểm rồi liên lạc với khách, đồng nghiệp nói sẽ kiểm trước rồi mới báo khách. Khi họ tưởng đơn đã được kiểm, bạn nói lại là mới có phiếu, và đồng nghiệp nói sẽ kiểm trước. Hôm sau bạn hỏi về đơn, đồng nghiệp báo đã có đủ hai cốc và đã gọi khách. Ở cảnh xem bảng ca tuần sau, bạn báo trưởng ca giờ nào ở quầy cũng đã có người, và họ nói sẽ giữ cách bố trí bình thường.
 
-**Hội thoại:** Đồng nghiệp tưởng kho đã được kiểm. Bạn nói có phiếu rồi và vẫn cần xem có đủ hai cốc không.
+**Hội thoại:** Đồng nghiệp tưởng đơn đã được kiểm. Bạn nói có phiếu rồi và vẫn cần xem có đủ hai cốc không.
 **A:** この二つは、もう在庫を確認したんだよね。
 **A dịch:** Hai cốc này mình đã kiểm còn hàng rồi đúng không?
 **B:** まだだよ。伝票はあるけど、青いカップが二つそろうか確認していない。
