@@ -80,6 +80,10 @@ def build(publish=False):
     for row in rows:
         if row["uid"] in loaded:
             row["practice_by_item"] = loaded[row["uid"]]["items"]
+    tracks = {row["uid"]: row["track"] for row in rows if row.get("track")}
+    for stage in payload["stages"]:
+        if stage["uid"] in tracks:
+            stage["track"] = tracks[stage["uid"]]
     (OUT / "KAIWA_CHANG_V10.jsonl").write_bytes(
         "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows).encode("utf8"))
     write(OUT / "learner.json", payload)

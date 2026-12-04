@@ -76,9 +76,9 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-081 | Sub Sơ | chờ | — | — | 0 |
 | S-057 | Sub Sơ | reviewed | 37 | 3345 | 0 |
 | S-058 | Sub Sơ | reviewed | 30 | 2768 | 0 |
-| sj-so-14 | Sub Sơ | checked | 16 | 1012 | 0 |
+| sj-so-14 | Sub Sơ | reviewed | 16 | 1012 | 0 |
 | S-059 | Sub Sơ | checked | 34 | 3049 | 0 |
-| S-060 | Sub Sơ | chờ | — | — | 0 |
+| S-060 | Sub Sơ | draft | — | — | 0 |
 | S-061 | Sub Sơ | chờ | — | — | 0 |
 | S-062 | Sub Sơ | chờ | — | — | 0 |
 | S-063 | Sub Sơ | chờ | — | — | 0 |
@@ -234,9 +234,9 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-105 | Sub Trung | reviewed | 31 | 3532 | 0 |
 | T-106 | Root | checked | 29 | 3381 | 0 |
 | T-107 | Sub Trung | reviewed | 43 | 3968 | 0 |
-| sj-trung-27 | Root | chờ | — | — | 0 |
+| sj-trung-27 | Root | checked | 25 | 1186 | 0 |
 | T-108 | Sub Trung | reviewed | 24 | 2923 | 0 |
-| T-109 | Root | chờ | — | — | 0 |
+| T-109 | Root | draft | — | — | 0 |
 | T-110 | Sub Trung | reviewed | 26 | 3359 | 1 |
 | T-146 | Root | chờ | — | — | 0 |
 | T-111 | Sub Trung | reviewed | 33 | 3512 | 1 |
@@ -253,11 +253,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-119 | Root | chờ | — | — | 0 |
 | T-120 | Sub Trung | reviewed | 31 | 3125 | 0 |
 | T-121 | Root | chờ | — | — | 0 |
-| T-122 | Sub Trung | checked | 40 | 3825 | 0 |
+| T-122 | Sub Trung | reviewed | 40 | 3825 | 0 |
 | sj-trung-31 | Root | chờ | — | — | 0 |
 | T-123 | Sub Trung | checked | 37 | 3893 | 0 |
 | T-124 | Root | chờ | — | — | 0 |
-| T-125 | Sub Trung | draft | — | — | 0 |
+| T-125 | Sub Trung | checked | 48 | 4405 | 0 |
 | T-126 | Root | chờ | — | — | 0 |
 | sj-trung-32 | Sub Trung | chờ | — | — | 0 |
 | T-127 | Root | chờ | — | — | 0 |
@@ -358,7 +358,7 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-thuong-16 | Sub Thượng | reviewed | 21 | 1246 | 0 |
 | H-057 | Sub Thượng | reviewed | 37 | 3772 | 1 |
 | H-058 | Sub Thượng | checked | 43 | 4234 | 0 |
-| H-059 | Sub Thượng | draft | — | — | 0 |
+| H-059 | Sub Thượng | checked | 38 | 3871 | 0 |
 | H-060 | Sub Thượng | chờ | — | — | 0 |
 | sj-thuong-17 | Sub Thượng | chờ | — | — | 0 |
 | H-061 | Sub Thượng | chờ | — | — | 0 |

@@ -152,6 +152,14 @@ button:focus-visible, summary:focus-visible, a:focus-visible, input:focus-visibl
 .stage-number { font-size: 11px; color: var(--muted); min-width: 23px; font-variant-numeric: tabular-nums; }
 .specialty-marker { color: var(--accent); font-size: 18px; line-height: 1; }
 .stage-button[aria-current="page"] .stage-number { color: var(--accent); }
+.track-filter { display: flex; gap: 6px; margin-top: 10px; }
+.track-chip { flex: 1; display: flex; align-items: center; justify-content: center; gap: 5px; padding: 7px 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--muted); font-size: 12px; font-weight: 600; line-height: 1.3; }
+.track-chip span { font-size: 10.5px; font-weight: 500; opacity: .75; }
+.track-chip:hover { border-color: var(--accent); }
+.track-chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+.track-dot { flex: none; width: 7px; height: 7px; margin-left: auto; border-radius: 50%; align-self: center; background: var(--muted); opacity: .55; }
+.track-dot.work { background: #4f78c4; opacity: .85; }
+.track-dot.life { background: #4aa377; opacity: .85; }
 .no-results { color: var(--muted); padding: 25px 12px; font-size: 13px; }
 .sidebar-foot { padding: 13px 20px; border-top: 1px solid var(--line); font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; }
 
@@ -599,6 +607,7 @@ html[data-vi="off"] .bubble:not(.reveal)::after, html[data-vi="off"] .sentence:n
   <div class="sidebar-head">
     <div class="sidebar-title"><h2 id="nav-title">Lộ trình của bạn</h2><span class="count" id="nav-count"></span><button class="drawer-close" id="close-nav" aria-label="Đóng danh sách chặng">×</button></div>
     <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Tìm chặng" placeholder="Tìm chặng, chủ đề, tình huống…" autocomplete="off"></label>
+    <div class="track-filter" id="track-filter" role="group" aria-label="Lọc nhóm chặng"></div>
   </div>
   <nav class="stage-list" id="stage-list" aria-label="Các chặng"></nav>
   <div class="sidebar-foot"><span id="foot-count"></span><span id="nav-version"></span></div>
@@ -703,6 +712,21 @@ const rememberedFilters = readPreference("filters", {});
 for (const type of Object.keys(types)) {
   if (typeof rememberedFilters[type] === "boolean") enabled[type] = rememberedFilters[type];
 }
+const trackGroups = [
+  { id: "life", label: "Đời sống", hint: "Chặng chủ đề thường ngày" },
+  { id: "work", label: "Công việc", hint: "Chặng chủ đề công việc" },
+  { id: "specialty", label: "Chuyên đề", hint: "Chặng chuyên đề Speak Japanese" }
+];
+function stageGroup(stage) {
+  if (stage.stage_kind === "speak_japanese") return "specialty";
+  return stage.track === "Công việc" ? "work" : "life";
+}
+const trackOn = Object.fromEntries(trackGroups.map(g => [g.id, true]));
+const rememberedTracks = readPreference("trackFilter", {});
+for (const g of trackGroups) {
+  if (typeof rememberedTracks[g.id] === "boolean") trackOn[g.id] = rememberedTracks[g.id];
+}
+const visibleStages = level => stageLists[level].filter(stage => trackOn[stageGroup(stage)]);
 const savedLevels = readPreference("lastByLevel", {});
 const lastByLevel = savedLevels && typeof savedLevels === "object" && !Array.isArray(savedLevels) ? savedLevels : {};
 let current = null;
@@ -1418,7 +1442,7 @@ function renderTabs() {
   container.replaceChildren();
   for (const level of levels) {
     const tab = button(level, () => selectLevel(level), "level-tab");
-    tab.append(make("span", "", stageLists[level].length));
+    tab.append(make("span", "", visibleStages(level).length));
     tab.setAttribute("role", "tab");
     tab.setAttribute("aria-selected", String(level === current.level));
     tab.tabIndex = level === current.level ? 0 : -1;
@@ -1440,13 +1464,15 @@ function selectLevel(level) {
   $("search").value = "";
   const remembered = lastByLevel[level];
   const stage = byId.get(remembered);
-  navigate(stage && stage.level === level ? stage.uid : stageLists[level][0].uid);
+  const visible = visibleStages(level);
+  if (stage && stage.level === level && trackOn[stageGroup(stage)]) navigate(stage.uid);
+  else navigate((visible[0] || stageLists[level][0]).uid);
 }
 function renderNavigation() {
   const nav = $("stage-list");
   const previousScroll = nav.scrollTop;
   const query = fold($("search").value.trim());
-  const stages = stageLists[current.level].filter(stage => !query || fold([
+  const stages = visibleStages(current.level).filter(stage => !query || fold([
     stage.title, stage.cluster, stage.code,
     ...stage.situations.map(s => s.title), ...stage.selections.map(s => s.title)
   ].join(" ")).includes(query));
@@ -1466,11 +1492,18 @@ function renderNavigation() {
     const marker = make("span", "stage-number" + (specialty ? " specialty-marker" : ""),
       specialty ? "◈" : pad(stage.number));
     if (specialty) marker.setAttribute("aria-label", "Chặng chuyên đề");
-    item.append(marker, make("span", "", stage.title));
+    const dot = make("span", "track-dot " + stageGroup(stage));
+    dot.title = trackGroups.find(g => g.id === stageGroup(stage)).label;
+    item.append(marker, make("span", "", stage.title), dot);
     if (stage.uid === current.uid) item.setAttribute("aria-current", "page");
     group.append(item);
   }
-  if (!stages.length) nav.append(make("p", "no-results", "Không tìm thấy chặng phù hợp. Thử từ khóa khác."));
+  if (!stages.length) {
+    const filtered = visibleStages(current.level).length < stageLists[current.level].length;
+    nav.append(make("p", "no-results", filtered && !query
+      ? "Không có chặng nào ở cấp này với bộ lọc đang chọn. Bật thêm nhóm chặng ở trên."
+      : "Không tìm thấy chặng phù hợp. Thử từ khóa khác."));
+  }
   nav.scrollTop = previousScroll;
   const selected = nav.querySelector('[aria-current="page"]');
   if (selected) {
@@ -1479,6 +1512,39 @@ function renderNavigation() {
     if (item.top < bounds.top) nav.scrollTop += item.top - bounds.top;
     else if (item.bottom > bounds.bottom) nav.scrollTop += item.bottom - bounds.bottom;
   }
+}
+function renderTrackFilter() {
+  const container = $("track-filter");
+  container.replaceChildren();
+  for (const group of trackGroups) {
+    const total = stageLists[current.level].filter(stage => stageGroup(stage) === group.id).length;
+    const chip = button(group.label, () => {
+      trackOn[group.id] = !trackOn[group.id];
+      savePreference("trackFilter", trackOn);
+      applyTrackFilter();
+    }, "track-chip");
+    chip.append(make("span", "", total));
+    chip.title = group.hint;
+    chip.setAttribute("aria-pressed", String(trackOn[group.id]));
+    container.append(chip);
+  }
+}
+function updateStageNav() {
+  const full = stageLists[current.level];
+  const at = full.findIndex(s => s.uid === current.uid);
+  const visible = visibleStages(current.level);
+  const shown = visible.findIndex(s => s.uid === current.uid);
+  $("previous").disabled = !full.slice(0, at).some(s => trackOn[stageGroup(s)]);
+  $("next").disabled = !full.slice(at + 1).some(s => trackOn[stageGroup(s)]);
+  $("stage-position").textContent = current.level + " · " + (shown >= 0
+    ? (shown + 1) + " / " + visible.length
+    : "ngoài bộ lọc · " + visible.length + " chặng");
+}
+function applyTrackFilter() {
+  renderTabs();
+  renderTrackFilter();
+  renderNavigation();
+  updateStageNav();
 }
 function stat(value, label) {
   const element = make("span", "stat");
@@ -1709,6 +1775,7 @@ function showStage(uid) {
   savePreference("lastByLevel", lastByLevel);
   savePreference("lastStage", current.uid);
   renderTabs();
+  renderTrackFilter();
   renderNavigation();
   renderHeading();
   renderLessons();
@@ -1717,11 +1784,7 @@ function showStage(uid) {
   setDrawer(false);
   setOutline(false);
   document.body.classList.remove("chrome-hidden");
-  const stages = stageLists[current.level];
-  const index = stages.findIndex(s => s.uid === current.uid);
-  $("previous").disabled = index === 0;
-  $("next").disabled = index === stages.length - 1;
-  $("stage-position").textContent = current.level + " · " + (index + 1) + " / " + stages.length;
+  updateStageNav();
   document.title = "Chặng " + pad(current.number) + " · " + current.title + " — Harumii Kaiwa";
   window.scrollTo({ top: 0, behavior: "instant" });
   const first = (course.version === "14.0-pilot" && currentNodes.find(n => n.kind === "lecture")) ||
@@ -1826,11 +1889,13 @@ addEventListener("scroll", () => {
 addEventListener("resize", () => { if (!spyFrame) spyFrame = requestAnimationFrame(updateSpy); });
 $("previous").addEventListener("click", () => {
   const list = stageLists[current.level], index = list.findIndex(s => s.uid === current.uid);
-  if (index > 0) navigate(list[index - 1].uid);
+  const target = list.slice(0, index).reverse().find(s => trackOn[stageGroup(s)]);
+  if (target) navigate(target.uid);
 });
 $("next").addEventListener("click", () => {
   const list = stageLists[current.level], index = list.findIndex(s => s.uid === current.uid);
-  if (index < list.length - 1) navigate(list[index + 1].uid);
+  const target = list.slice(index + 1).find(s => trackOn[stageGroup(s)]);
+  if (target) navigate(target.uid);
 });
 addEventListener("hashchange", () => {
   const id = readStageId();
