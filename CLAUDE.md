@@ -19,3 +19,5 @@ Rà nội dung bài giảng chủ đề dùng .agents/skills/kaiwa-topic-lecture
 Chạy hàng loạt bài giảng chủ đề dùng .agents/skills/kaiwa-topic-lecture-batch/SKILL.md.
 Với bài giảng chuyên đề Speak Japanese (text), dùng .agents/skills/kaiwa-chuyen-de-lecture/SKILL.md.
 Với kịch bản video NotebookLM cho từng chặng, dùng .agents/skills/kaiwa-video-script/SKILL.md.
+
+Với tình huống Kaiwa AI (entry cuối nhóm tình huống và cuối chặng), dùng .agents/skills/kaiwa-ai-scenario/SKILL.md; rà bằng .agents/skills/kaiwa-ai-scenario-review/SKILL.md.

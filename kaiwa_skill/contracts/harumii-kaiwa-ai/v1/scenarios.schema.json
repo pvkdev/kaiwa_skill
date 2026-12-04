@@ -1,0 +1,553 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://harumii.local/contracts/kaiwa-ai/v1/scenarios.schema.json",
+  "title": "Harumii Kaiwa AI Scenario Exchange 1.0.0 — scenarios.json (một chặng)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "schema_version",
+    "course_id",
+    "roadmap_version",
+    "revision",
+    "stage",
+    "entries",
+    "retired"
+  ],
+  "properties": {
+    "schema": {
+      "const": "harumii.kaiwa-ai-scenarios"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "course_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+    },
+    "roadmap_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "stage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage_uid",
+        "display_code",
+        "level",
+        "track",
+        "title_vi"
+      ],
+      "properties": {
+        "stage_uid": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+        },
+        "display_code": {
+          "type": "string",
+          "pattern": "^[STH]-\\d{3}$"
+        },
+        "level": {
+          "enum": [
+            "so",
+            "trung",
+            "thuong"
+          ]
+        },
+        "track": {
+          "enum": [
+            "life",
+            "work"
+          ]
+        },
+        "title_vi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "scope",
+          "event_id",
+          "group_title_vi",
+          "situation_uids",
+          "default_mode",
+          "character",
+          "learner_view",
+          "prompt"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(grp-E\\d{2}|stage)$"
+          },
+          "scope": {
+            "enum": [
+              "group",
+              "stage"
+            ]
+          },
+          "event_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^E\\d{2}$"
+          },
+          "group_title_vi": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "situation_uids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "default_mode": {
+            "enum": [
+              "practice",
+              "real"
+            ]
+          },
+          "character": {
+            "enum": [
+              "harumi",
+              "akio"
+            ]
+          },
+          "learner_view": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title_vi",
+              "profile_points_vi",
+              "traits_vi",
+              "moment_vi",
+              "you_can_vi",
+              "teaser_vi",
+              "suggestions",
+              "vocabulary"
+            ],
+            "properties": {
+              "title_vi": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60
+              },
+              "traits_vi": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 3,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 30
+                }
+              },
+              "moment_vi": {
+                "type": "string",
+                "minLength": 30,
+                "maxLength": 300
+              },
+              "you_can_vi": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 5,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 100
+                }
+              },
+              "teaser_vi": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 10,
+                "maxLength": 200
+              },
+              "suggestions": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 5,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "template_ja",
+                    "when_vi",
+                    "example"
+                  ],
+                  "properties": {
+                    "template_ja": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 120
+                    },
+                    "when_vi": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 100
+                    },
+                    "example": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "ja",
+                        "vi",
+                        "source"
+                      ],
+                      "properties": {
+                        "ja": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 200
+                        },
+                        "vi": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 300
+                        },
+                        "source": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "kind",
+                            "situation_uid",
+                            "turn"
+                          ],
+                          "properties": {
+                            "kind": {
+                              "const": "lecture_example"
+                            },
+                            "situation_uid": {
+                              "type": "string",
+                              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                            },
+                            "turn": {
+                              "type": "integer",
+                              "minimum": 1
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "vocabulary": {
+                "type": "array",
+                "maxItems": 15,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "ja",
+                    "reading",
+                    "vi"
+                  ],
+                  "properties": {
+                    "ja": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 30
+                    },
+                    "reading": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 60
+                    },
+                    "vi": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 160
+                    }
+                  }
+                },
+                "minItems": 8
+              },
+              "profile_points_vi": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 4,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 60
+                }
+              }
+            }
+          },
+          "prompt": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "persona",
+              "situation",
+              "knowledge",
+              "prompt_vi"
+            ],
+            "properties": {
+              "persona": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "profile_vi",
+                  "stories_vi",
+                  "register"
+                ],
+                "properties": {
+                  "profile_vi": {
+                    "type": "string",
+                    "minLength": 80,
+                    "maxLength": 300
+                  },
+                  "register": {
+                    "enum": [
+                      "casual",
+                      "polite",
+                      "business"
+                    ]
+                  },
+                  "stories_vi": {
+                    "type": "array",
+                    "maxItems": 2,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 150
+                    }
+                  }
+                }
+              },
+              "situation": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "setting_vi",
+                  "learner_role_vi",
+                  "facts_vi",
+                  "threads_vi"
+                ],
+                "properties": {
+                  "setting_vi": {
+                    "type": "string",
+                    "minLength": 60,
+                    "maxLength": 600
+                  },
+                  "learner_role_vi": {
+                    "type": "string",
+                    "minLength": 10,
+                    "maxLength": 300
+                  },
+                  "facts_vi": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 300
+                    },
+                    "minItems": 3,
+                    "maxItems": 5
+                  },
+                  "threads_vi": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 120
+                    },
+                    "minItems": 5,
+                    "maxItems": 7
+                  }
+                }
+              },
+              "knowledge": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "grammar_ja",
+                  "key_sentences",
+                  "vocabulary_ja"
+                ],
+                "properties": {
+                  "grammar_ja": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 30
+                    },
+                    "minItems": 0,
+                    "maxItems": 24,
+                    "uniqueItems": true
+                  },
+                  "key_sentences": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "ja",
+                        "vi",
+                        "source"
+                      ],
+                      "properties": {
+                        "ja": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 200
+                        },
+                        "vi": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 300
+                        },
+                        "source": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "kind",
+                            "situation_uid",
+                            "turn"
+                          ],
+                          "properties": {
+                            "kind": {
+                              "const": "lecture_example"
+                            },
+                            "situation_uid": {
+                              "type": "string",
+                              "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+                            },
+                            "turn": {
+                              "type": "integer",
+                              "minimum": 1
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "minItems": 3,
+                    "maxItems": 10
+                  },
+                  "vocabulary_ja": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 30
+                    },
+                    "minItems": 0,
+                    "maxItems": 150,
+                    "uniqueItems": true
+                  }
+                }
+              },
+              "prompt_vi": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 7000
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "scope": {
+                  "const": "group"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "event_id": {
+                  "type": "string"
+                },
+                "group_title_vi": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "scope": {
+                  "const": "stage"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "id": {
+                  "const": "stage"
+                },
+                "event_id": {
+                  "type": "null"
+                },
+                "group_title_vi": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 2
+    },
+    "retired": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "reason_vi",
+          "replaced_by"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(grp-E\\d{2}|stage)$"
+          },
+          "reason_vi": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "replaced_by": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "minItems": 0
+    }
+  }
+}

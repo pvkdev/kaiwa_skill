@@ -22,7 +22,15 @@ git push -u origin main
 py -X utf8 tools/build_review_site.py --lectures
 ```
 
-Lệnh giữ dữ liệu từ vựng, shadowing và hội thoại của bản lộ trình đang dùng. Dữ liệu bài giảng được nhúng vào HTML nên có thể xem toàn bộ ngay khi mở file.
+Lệnh giữ dữ liệu từ vựng, shadowing và hội thoại của bản lộ trình đang dùng.
+
+Để cập nhật tình huống Kaiwa AI (entry cuối mỗi nhóm tình huống và cuối chặng) đã `checked` hoặc `reviewed` trong `kaiwa_skill/planning/kaiwa_ai/stages/`, chạy:
+
+```powershell
+py -X utf8 tools/build_review_site.py --kaiwa-ai
+```
+
+Skill `kaiwa-ai-scenario` tự chạy lệnh này sau mỗi lần `mark`. Có thể gộp hai việc: `--lectures --kaiwa-ai`. Sau khi dựng lại toàn bộ lộ trình từ đầu (`build_review_site.py` không tham số), chạy thêm `--lectures --kaiwa-ai` để đưa bài giảng và Kaiwa AI trở lại trang. Dữ liệu bài giảng được nhúng vào HTML nên có thể xem toàn bộ ngay khi mở file.
 
 Sau khi thay đổi lộ trình và xuất lại JSON, chạy bộ dựng trang trước khi commit và push:
 

@@ -589,6 +589,44 @@ html[data-vi="off"] .bubble:not(.reveal)::after, html[data-vi="off"] .sentence:n
 .lecture-markdown a { text-decoration: underline; }
 .lecture-video { margin-top: 1.5rem; padding: .8rem 0; border-top: 1px solid var(--line); }
 .lecture-video summary { cursor: pointer; }
+/* Kaiwa AI */
+.kai-card { margin: 14px 0 6px; padding: 16px 18px; border: 1px solid color-mix(in srgb, #b67a9d 40%, var(--line)); border-left: 4px solid #b67a9d; border-radius: 14px; background: var(--surface); }
+.kai-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.kai-tag { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #9b5f84; }
+.kai-badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: #fff1d6; color: #8a5a00; }
+.kai-title { margin: 6px 0 8px; font-size: 17px; }
+.kai-who { display: flex; gap: 10px; align-items: center; }
+.kai-who small { display: block; color: var(--muted); font-size: 12px; }
+.kai-av { width: 36px; height: 36px; flex: none; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; }
+.kai-av.female { background: #d0789a; } .kai-av.male { background: #4f78c4; }
+.kai-list { margin: 6px 0 6px 18px; padding: 0; font-size: 14px; line-height: 1.6; }
+.kai-moment { margin: 4px 0 8px; font-size: 14px; color: var(--muted); }
+.kai-sub { font-size: 13px; font-weight: 650; margin-top: 6px; }
+.kai-teaser { margin: 8px 0; padding: 8px 10px; border-radius: 10px; background: color-mix(in srgb, #f0c46a 18%, var(--surface)); font-size: 13.5px; }
+.kai-teaser b { color: #9a6a10; margin-right: 4px; }
+.kai-more { margin: 8px 0; font-size: 14px; }
+.kai-more > summary, .kai-prompt > summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.kai-sg { margin: 8px 0; padding: 8px 10px; border-radius: 10px; background: var(--soft); }
+.kai-k { color: var(--muted); }
+.kai-tpl { font-weight: 650; }
+.kai-when { font-size: 13.5px; margin: 2px 0 4px; }
+.kai-exl { font-size: 12px; margin-top: 4px; }
+.kai-sg h5 { margin: 2px 0 0; font-size: calc(15px * var(--ja-scale, 1)); font-weight: 500; }
+.kai-sg h6 { margin: 2px 0 0; font-size: 13px; font-weight: 400; color: var(--muted); }
+.kai-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.kai-chip { border: 1px solid var(--line); border-radius: 8px; padding: 3px 8px; font-size: 12.5px; }
+.kai-chip i { color: var(--muted); font-style: normal; }
+.kai-btns { display: flex; gap: 8px; margin: 12px 0 6px; }
+.kai-btn { flex: 1; text-align: center; padding: 8px; border-radius: 10px; border: 1px solid var(--accent); color: var(--accent); font-size: 13px; font-weight: 600; }
+.kai-btn.on { background: var(--accent); color: var(--surface); }
+.kai-prompt { margin-top: 6px; font-size: 13px; }
+.kai-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0; }
+.kai-tabs button { border: 1px solid var(--line); background: var(--surface); border-radius: 9px; padding: 5px 10px; font-size: 12.5px; }
+.kai-tabs button.on { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.kai-pre { white-space: pre-wrap; word-break: break-word; font-family: inherit; font-size: 12.5px; line-height: 1.55; background: var(--soft); border-radius: 10px; padding: 12px; max-height: 520px; overflow: auto; margin: 0; }
+.kai-jump { list-style: none; padding: 0; margin: 8px 0; }
+.kai-jump li { margin: 6px 0; }
+.kai-jump button { background: none; border: 0; padding: 0; color: var(--accent); text-align: left; font-size: 14px; cursor: pointer; text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -652,8 +690,8 @@ const types = {
   reading: { label: "Tài liệu bổ trợ", icon: "▤" },
   lecture: { label: "Bài giảng chặng", icon: "▣" },
   situations: { label: "Thực hành tình huống", icon: "☏" },
-  challenge: { label: "Challenge Live AI", icon: "ϟ" },
-  free: { label: "Free Kaiwa", icon: "✦" }
+  challenge: { label: "Kaiwa AI theo nhóm", icon: "ϟ" },
+  free: { label: "Kaiwa AI cuối chặng", icon: "✦" }
 };
 if (["6.4", "6.5", "8.0"].includes(course.version)) {
   delete types.speak_video;
@@ -890,6 +928,84 @@ function renderScene(scenario, number) {
   scene.append(summary, body);
   return scene;
 }
+const KAI_NAMES = { harumi: ["Harumi", "はるみ", "female"], akio: ["Akio", "あきお", "male"] };
+const KAI_MODES = { practice: "Luyện tập", real: "Thực chiến" };
+function kaiwaEntry(id) { return current.kaiwa_ai?.entries.find(e => e.id === id); }
+function renderKaiwaCard(entry) {
+  const lv = entry.learner_view, n = KAI_NAMES[entry.character] || ["?", "?", ""];
+  const card = make("article", "kai-card");
+  card.id = "kai-" + entry.id;
+  card.dataset.spy = card.id;
+  const head = make("div", "kai-head");
+  head.append(make("span", "kai-tag", entry.scope === "stage" ? "Kaiwa AI cuối chặng" : "Kaiwa AI cuối nhóm"));
+  if (current.kaiwa_ai.status !== "reviewed") head.append(make("span", "kai-badge", "Chưa duyệt"));
+  card.append(head, make("h3", "kai-title", lv.title_vi));
+  const who = make("div", "kai-who"), whoText = make("div");
+  whoText.append(make("b", "", "Bạn sẽ gặp " + n[0] + " (" + n[1] + ")"), make("small", "", lv.traits_vi.join(" · ")));
+  who.append(make("span", "kai-av " + n[2], n[1][0]), whoText);
+  const list = items => { const ul = make("ul", "kai-list"); items.forEach(x => ul.append(make("li", "", x))); return ul; };
+  card.append(who, list(lv.profile_points_vi), make("p", "kai-moment", lv.moment_vi), make("div", "kai-sub", "Bạn có thể"), list(lv.you_can_vi));
+  if (lv.teaser_vi) {
+    const teaser = make("div", "kai-teaser");
+    teaser.append(make("b", "", "Điều thú vị"), document.createTextNode(lv.teaser_vi));
+    card.append(teaser);
+  }
+  const sg = make("details", "kai-more");
+  sg.open = true;
+  sg.append(make("summary", "", "Gợi ý cách nói (" + lv.suggestions.length + ")"));
+  for (const s of lv.suggestions) {
+    const item = make("div", "kai-sg");
+    const use = make("div"), tpl = make("span", "kai-tpl", s.template_ja);
+    tpl.lang = "ja";
+    use.append(make("span", "kai-k", "Dùng "), tpl);
+    const when = make("div", "kai-when");
+    when.append(make("span", "kai-k", "khi muốn "), document.createTextNode(s.when_vi));
+    const h5 = make("h5", "", s.example.ja);
+    h5.lang = "ja";
+    item.append(use, when, make("div", "kai-k kai-exl", "Ví dụ"), h5, make("h6", "vi", "→ " + s.example.vi));
+    sg.append(item);
+  }
+  const vb = make("details", "kai-more"), chips = make("div", "kai-chips");
+  vb.append(make("summary", "", "Từ có thể dùng (" + lv.vocabulary.length + ")"));
+  for (const v of lv.vocabulary) {
+    const chip = make("span", "kai-chip"), word = make("b", "", v.ja);
+    word.lang = "ja";
+    chip.append(word, make("i", "", " " + v.reading + " · "), document.createTextNode(v.vi));
+    chips.append(chip);
+  }
+  vb.append(chips);
+  const btns = make("div", "kai-btns");
+  for (const m of ["practice", "real"]) btns.append(make("span", "kai-btn" + (m === entry.default_mode ? " on" : ""), KAI_MODES[m] + (m === entry.default_mode ? " · mặc định" : "")));
+  const prompt = make("details", "kai-prompt"), tabs = make("div", "kai-tabs"), pre = make("pre", "kai-pre");
+  prompt.append(make("summary", "", "Prompt gửi AI (để kiểm tra)"));
+  const show = mode => {
+    pre.textContent = mode === "dyn" ? entry.prompt_vi : (course.kaiwa_ai_modes?.[mode] || "") + "\n\n" + entry.prompt_vi;
+    tabs.querySelectorAll("button").forEach(b => b.classList.toggle("on", b.dataset.m === mode));
+  };
+  for (const [mode, label] of [["practice", "Luyện tập"], ["real", "Thực chiến"], ["dyn", "Chỉ phần động"]]) {
+    const b = button(label, () => show(mode));
+    b.dataset.m = mode;
+    tabs.append(b);
+  }
+  prompt.append(tabs, pre);
+  prompt.addEventListener("toggle", () => { if (prompt.open && !pre.textContent) show(entry.default_mode); });
+  card.append(sg, vb, btns, prompt);
+  return card;
+}
+function renderKaiwaIndex(body) {
+  const groups = (current.kaiwa_ai?.entries || []).filter(e => e.scope === "group");
+  if (!groups.length) { body.append(placeholder("ϟ", "Kaiwa AI theo nhóm tình huống · Chờ biên soạn")); return; }
+  body.append(make("p", "quiet", "Mỗi nhóm tình huống có một cuộc gọi Kaiwa AI ở cuối nhóm, trong mục Thực hành tình huống. Bấm để mở:"));
+  const ul = make("ul", "kai-jump");
+  const situationsNode = currentNodes.find(n => n.kind === "situations");
+  for (const e of groups) {
+    const ev = current.events.find(x => x.id === e.event_id);
+    const li = make("li");
+    li.append(button((ev ? ev.name + " · " : "") + e.learner_view.title_vi, () => goTo({ id: "kai-" + e.id, lesson: situationsNode?.id, event: "ev-" + e.event_id })));
+    ul.append(li);
+  }
+  body.append(ul);
+}
 function renderSituations(body) {
   const total = current.situations.length;
   const ready = current.situations.filter(s => s.dialogue).length;
@@ -916,6 +1032,8 @@ function renderSituations(body) {
     summary.append(head, make("span", "event-count", scenarios.length + " tình huống"));
     const inner = make("div", "event-body");
     for (const scenario of scenarios) inner.append(renderScene(scenario, numbers.get(scenario.id)));
+    const kai = kaiwaEntry("grp-" + event.id);
+    if (kai) inner.append(renderKaiwaCard(kai));
     details.append(summary, inner);
     body.append(details);
   });
@@ -1173,8 +1291,8 @@ function nodesFor(stage) {
       case "merged_shadowing": kind = "shadowing"; title = "Shadowing tổng hợp"; break;
       case "stage_lecture": kind = "lecture"; title = stage.lecture?.title_vi || "Kiến thức tổng hợp của chặng"; break;
       case "v5_situations": kind = "situations"; title = "Các tình huống thực hành"; break;
-      case "live_challenges": kind = "challenge"; title = "Vận dụng cùng Live AI"; break;
-      case "free_kaiwa": kind = "free"; title = "Trò chuyện tự do"; break;
+      case "live_challenges": kind = "challenge"; title = "Kaiwa AI theo nhóm tình huống"; break;
+      case "free_kaiwa": kind = "free"; title = "Kaiwa AI cuối chặng"; break;
       default: continue;
     }
     const specialtyLecture = kind === "lecture" && stage.stage_kind === "speak_japanese";
@@ -1312,11 +1430,13 @@ function renderBody(node, body) {
       break;
     case "situations": renderSituations(body); break;
     case "challenge":
-      body.append(placeholder("ϟ", "Challenge tổng hợp cùng Live AI · Chờ biên soạn nhiệm vụ"));
+      renderKaiwaIndex(body);
       break;
-    case "free":
-      body.append(placeholder("✦", "Free Kaiwa cuối chặng · Chờ chuẩn bị context trò chuyện"));
+    case "free": {
+      const kai = kaiwaEntry("stage");
+      body.append(kai ? renderKaiwaCard(kai) : placeholder("✦", "Kaiwa AI cuối chặng · Chờ biên soạn"));
       break;
+    }
   }
 }
 function lessonCount(node) {
@@ -1326,6 +1446,8 @@ function lessonCount(node) {
     case "shadowing": case "speak_shadow":
       return current.shadowing && !node.selection ? current.shadowing.items.length + " câu / đoạn" : "";
     case "situations": return current.situations.length + " tình huống";
+    case "challenge": { const k = (current.kaiwa_ai?.entries || []).filter(e => e.scope === "group").length; return k ? k + " cuộc gọi" : ""; }
+    case "free": return kaiwaEntry("stage") ? "1 cuộc gọi" : "";
     case "reading": return node.selection?.practice?.length ? "+" + node.selection.practice.length + " ví dụ luyện" : "";
     default: return "";
   }
@@ -1633,7 +1755,7 @@ function buildOutline() {
   for (const node of currentNodes) {
     const entry = { id: node.id, lesson: node.id };
     const heading = node.kind === "reading" ? node.title : types[node.kind].label;
-    const placeholderKind = (node.kind === "lecture" && !current.lecture) || ["challenge", "free"].includes(node.kind);
+    const placeholderKind = (node.kind === "lecture" && !current.lecture) || (node.kind === "challenge" && !current.kaiwa_ai) || (node.kind === "free" && !kaiwaEntry("stage"));
     const children = [];
     if ((node.kind === "shadowing" || node.kind === "speak_shadow") && current.shadowing && !node.selection) {
       current.shadowing.items.forEach((item, index) => {
@@ -1651,6 +1773,8 @@ function buildOutline() {
       current.events.forEach((event, eventIndex) => {
         const scenes = current.situations.filter(s => s.event_id === event.id).map(s =>
           olLeaf(olLink(s.title, { no: pad(numbers.get(s.id)), level: 2, entry: { id: "sit-" + s.id, lesson: node.id, event: "ev-" + event.id } })));
+        const kai = kaiwaEntry("grp-" + event.id);
+        if (kai) scenes.push(olLeaf(olLink("Kaiwa AI · " + kai.learner_view.title_vi, { no: "AI", level: 2, entry: { id: "kai-" + kai.id, lesson: node.id, event: "ev-" + event.id } })));
         children.push(olGroup(olLink(event.name, {
           no: String(eventIndex + 1), level: 2, count: String(scenes.length), entry: { id: "ev-" + event.id, lesson: node.id }
         }), scenes));

@@ -75,6 +75,71 @@ def publish_lectures():
     print(f"Published {len(course['stages'])} reviewed lectures → docs/index.html")
 
 
+KAIWA_AI = PLANNING / "kaiwa_ai" / "stages"
+KAIWA_AI_CONTRACT = ROOT / "kaiwa_skill/contracts/harumii-kaiwa-ai/v1"
+
+
+def kaiwa_ai_payload():
+    """Read Kaiwa AI scenarios (checked or reviewed) that still pass the exchange contract."""
+    import re
+    import sys
+    sys.path.insert(0, str(KAIWA_AI_CONTRACT))
+    import validate as contract
+    blocks = re.findall(r"### 6\.\d [^\n]*\n\n```text\n(.*?)```",
+                        (KAIWA_AI_CONTRACT / "CONTRACT.md").read_text("utf8"), re.S)
+    modes = {"real": blocks[0].strip(), "practice": blocks[1].strip()}
+    by_uid, skipped = {}, []
+    for meta_path in sorted(KAIWA_AI.glob("*/_phu/meta.json")):
+        folder = meta_path.parents[1]
+        meta = json.loads(meta_path.read_text("utf8"))
+        scenarios = folder / "scenarios.json"
+        if meta.get("status") not in ("checked", "reviewed") or not scenarios.exists():
+            continue
+        raw = scenarios.read_bytes()
+        doc = json.loads(raw.decode("utf8"))
+        info = {"stage_uid": doc["stage"]["stage_uid"], "revision": doc["revision"],
+                "display_code": doc["stage"]["display_code"], "entry_count": len(doc["entries"])}
+        errors = [e for e in contract.check_stage(raw, info, doc["course_id"]) if not e.startswith("(bỏ qua")]
+        if errors:
+            skipped.append(f"{folder.name}: {errors[0]}")
+            continue
+        by_uid[doc["stage"]["stage_uid"]] = {
+            "status": meta["status"], "revision": doc["revision"],
+            "entries": [{"id": e["id"], "scope": e["scope"], "event_id": e["event_id"],
+                         "default_mode": e["default_mode"], "character": e["character"],
+                         "learner_view": e["learner_view"], "prompt_vi": e["prompt"]["prompt_vi"]}
+                        for e in doc["entries"]]}
+    return modes, by_uid, skipped
+
+
+def publish_kaiwa_ai():
+    """Embed checked/reviewed Kaiwa AI scenarios into the current docs/index.html."""
+    page = OUTPUT / "index.html"
+    original = page.read_bytes()
+    match = COURSE_SCRIPT.search(original.decode("utf-8-sig"))
+    if not match:
+        raise ValueError("Published roadmap is missing its course data")
+    course = json.loads(match.group(1))
+    modes, by_uid, skipped = kaiwa_ai_payload()
+    course["kaiwa_ai_modes"] = modes
+    shown = 0
+    for stage in course["stages"]:
+        if stage["uid"] in by_uid:
+            stage["kaiwa_ai"] = by_uid[stage["uid"]]
+            shown += 1
+        else:
+            stage.pop("kaiwa_ai", None)
+    template = (ROOT / "tools/review_site.html").read_text("utf8")
+    updated = render_course(template, course)
+    if page.read_bytes() != original:
+        raise RuntimeError("Roadmap changed during compilation. Rerun on the latest snapshot.")
+    write_html(page, updated)
+    reviewed = sum(1 for v in by_uid.values() if v["status"] == "reviewed")
+    print(f"Kaiwa AI: {shown} chặng ({reviewed} reviewed, {shown - reviewed} checked) → docs/index.html")
+    for s in skipped:
+        print("BỎ QUA " + s)
+
+
 def build_v8(source):
     entries = []
     for stage in roadmap.rows(source):
@@ -193,8 +258,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lectures", action="store_true",
                         help="add reviewed topic and specialty lectures to the current docs/index.html")
+    parser.add_argument("--kaiwa-ai", action="store_true",
+                        help="add checked/reviewed Kaiwa AI scenarios to the current docs/index.html")
     args = parser.parse_args()
-    if args.lectures:
-        publish_lectures()
+    if args.lectures or args.kaiwa_ai:
+        if args.lectures:
+            publish_lectures()
+        if args.kaiwa_ai:
+            publish_kaiwa_ai()
     else:
         build()
