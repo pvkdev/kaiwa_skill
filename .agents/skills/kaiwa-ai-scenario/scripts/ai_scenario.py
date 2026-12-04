@@ -10,6 +10,7 @@ Từ gốc repo (Windows dùng `py -X utf8`):
   python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py status
   python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py export
   python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py site
+  python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py batch --chat 1
 
 mark tự cập nhật docs/index.html (GitHub Pages) sau mỗi lần đổi trạng thái; site cập nhật thủ công.
 
@@ -435,7 +436,10 @@ def run_check(code, write=True):
     E += errs
     raw = (json.dumps(doc, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     meta = {"stage_uid": doc["stage"]["stage_uid"], "revision": doc["revision"], "display_code": code, "entry_count": len(doc["entries"])}
-    E += [x for x in contract.check_stage(raw, meta, "kaiwa-main") if not x.startswith("(bỏ qua")]
+    found = contract.check_stage(raw, meta, "kaiwa-main")
+    E += [x for x in found if not x.startswith("(bỏ qua")]
+    if any(x.startswith("(bỏ qua") for x in found):
+        E.append("chưa cài jsonschema nên chưa kiểm được schema hợp đồng; chạy: pip install jsonschema")
     expected = [f"grp-{ev['id']}" for ev in st["row"]["events"]] + ["stage"]
     if [e["id"] for e in doc["entries"]] != expected:
         E.append("entries phải đúng thứ tự: " + ", ".join(expected))
@@ -568,6 +572,9 @@ def refresh_site():
     if os.environ.get("KAIWA_AI_DIR"):
         print("(bỏ qua cập nhật trang: đang chạy với KAIWA_AI_DIR thử nghiệm)")
         return
+    if not (ROOT / "tools" / "build_review_site.py").exists() or not (ROOT / "docs" / "index.html").exists():
+        print("(bỏ qua cập nhật trang: thư mục này không có tools/build_review_site.py hoặc docs/index.html, ví dụ gói làm việc ở máy khác)")
+        return
     r = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "build_review_site.py"), "--kaiwa-ai"],
                        cwd=str(ROOT), capture_output=True, text=True)
     print((r.stdout or "").strip() or (r.stderr or "").strip()[-400:])
@@ -627,6 +634,29 @@ def cmd_status():
         print(f"{k:16}{v}")
 
 
+def cmd_batch(chat=None):
+    """Tiến độ theo phân công trong kaiwa_ai/batch/ASSIGNMENTS.json."""
+    path = PLAN / "kaiwa_ai" / "batch" / "ASSIGNMENTS.json"
+    if not path.exists():
+        die(f"Chưa có {rel(path)}")
+    plan = read(path)
+    for ch, subs in plan["chats"].items():
+        if chat and str(chat) != ch:
+            continue
+        print(f"## Chat {ch}")
+        for name, d in subs.items():
+            c = collections.Counter()
+            nxt = None
+            for code in d["stages"]:
+                s = stage_status(code) or "chưa làm"
+                c[s] += 1
+                if nxt is None and s in ("chưa làm", "draft", "needs_fix"):
+                    nxt = f"{code} ({s})"
+            done = c["reviewed"]
+            print(f"{name}: {done}/{len(d['stages'])} reviewed · " + ", ".join(f"{k} {v}" for k, v in sorted(c.items()) if k != "reviewed")
+                  + f" · việc tiếp theo: {nxt or 'không còn'}")
+
+
 def cmd_export():
     rows = v10_rows()
     stages = []
@@ -659,6 +689,7 @@ def main():
     m = sub.add_parser("mark"); m.add_argument("code"); m.add_argument("status", choices=STATUSES); m.add_argument("--note", default="")
     m.add_argument("--no-site", action="store_true", help="không cập nhật docs/index.html sau khi đổi trạng thái")
     sub.add_parser("site")
+    bt = sub.add_parser("batch"); bt.add_argument("--chat", default=None)
     q = sub.add_parser("queue"); q.add_argument("--next", type=int, default=10)
     sub.add_parser("status"); sub.add_parser("export")
     a = ap.parse_args()
@@ -674,6 +705,8 @@ def main():
         cmd_mark(a.code, a.status, a.note, not a.no_site)
     elif a.cmd == "site":
         refresh_site()
+    elif a.cmd == "batch":
+        cmd_batch(a.chat)
     elif a.cmd == "queue":
         cmd_queue(a.next)
     elif a.cmd == "status":

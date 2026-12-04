@@ -44,7 +44,7 @@ python3 -X utf8 $S export              # gom chặng reviewed vào kaiwa_skill/h
 python3 -X utf8 $S site                # cập nhật trang GitHub Pages (docs/index.html)
 ```
 
-**Trang GitHub Pages luôn hiện kết quả mới.** `mark` tự chạy `tools/build_review_site.py --kaiwa-ai` sau mỗi lần đổi trạng thái: mọi chặng `checked` hoặc `reviewed` còn đạt hợp đồng được nhúng vào `docs/index.html`. Entry nhóm hiện ở cuối từng nhóm trong "Thực hành tình huống"; entry cuối chặng hiện ở mục "Kaiwa AI cuối chặng". Chặng `checked` có nhãn "Chưa duyệt". Khi commit, stage cả `docs/index.html`. Chỉ dùng `--no-site` khi cố ý gom nhiều lần đổi trạng thái rồi chạy `site` một lần.
+**Trang GitHub Pages luôn hiện kết quả mới** (khi chạy trong repo; gói làm việc ở máy khác không có trang nên `mark` bỏ qua bước này). `mark` tự chạy `tools/build_review_site.py --kaiwa-ai` sau mỗi lần đổi trạng thái: mọi chặng `checked` hoặc `reviewed` còn đạt hợp đồng được nhúng vào `docs/index.html`. Entry nhóm hiện ở cuối từng nhóm trong "Thực hành tình huống"; entry cuối chặng hiện ở mục "Kaiwa AI cuối chặng". Chặng `checked` có nhãn "Chưa duyệt". Khi commit, stage cả `docs/index.html`. Chỉ dùng `--no-site` khi cố ý gom nhiều lần đổi trạng thái rồi chạy `site` một lần.
 
 ## Quy trình một chặng
 
@@ -108,5 +108,6 @@ python3 -X utf8 $S site                # cập nhật trang GitHub Pages (docs/i
 - Root điều phối, giao mỗi sub-agent một chặng một lần, hai sub không giữ cùng mã.
 - Sub chỉ ghi trong `kaiwa_skill/planning/kaiwa_ai/stages/<mã>/`, không dùng Git, không sửa hợp đồng, bài giảng, V11, V12 hay script.
 - Root rà bằng skill `kaiwa-ai-scenario-review`, mark `reviewed` hoặc trả về kèm điểm cần sửa (tối đa 2 lần, quá thì `blocked --note`).
-- Ghi `kaiwa_skill/planning/kaiwa_ai/BATCH_LOG.md`: mỗi mã một dòng (trạng thái, số entry, số lần sửa, ghi chú). Commit khoảng mỗi 10 chặng reviewed, stage đúng đường dẫn, không `git add .`.
-- Thấy lỗi ở bài giảng, V11 hay hợp đồng thì ghi vào BATCH_LOG mục "Cần chủ dự án quyết", không tự sửa nguồn.
+- **Chạy theo phân công nhiều chat** (`kaiwa_skill/planning/kaiwa_ai/batch/ASSIGNMENTS.md`, lệnh `batch --chat <n>`): mỗi chat chỉ ghi log riêng `kaiwa_skill/planning/kaiwa_ai/batch/LOG_CHAT_<n>.md`, không ghi `BATCH_LOG.md` chung, không dùng Git. Kết quả được đưa về repo sau.
+- **Chạy một root duy nhất trong repo**: ghi `kaiwa_skill/planning/kaiwa_ai/BATCH_LOG.md`, mỗi mã một dòng (trạng thái, số entry, số lần sửa, ghi chú). Commit khoảng mỗi 10 chặng reviewed, stage đúng đường dẫn (kể cả `docs/index.html`), không `git add .`.
+- Thấy lỗi ở bài giảng, V11 hay hợp đồng thì ghi vào mục "Cần chủ dự án quyết" của log đang dùng, không tự sửa nguồn.
