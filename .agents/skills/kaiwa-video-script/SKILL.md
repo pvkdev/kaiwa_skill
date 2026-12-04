@@ -43,7 +43,7 @@ Nhãn và lộ trình phải đúng như guide. Chỉ dùng các nhãn: Lời k�
 ### Chủ đề
 
 1. `## 1. Mở màn` – **Lời kể** 50–100 chữ, viết lại từ đoạn mở đầu của bài giảng, giọng "mình", kết bằng câu hỏi dẫn vào chủ đề.
-2. `## 2. Tổng quan chủ đề` – **Tiêu đề** (tên chủ đề), **Trên màn hình** 3–6 ý ngắn (các phần của chủ đề), **Lời giảng** 80–150 chữ tóm phần Tổng quan của bài giảng.
+2. `## 2. Tổng quan chủ đề` – **Tiêu đề** (tên chủ đề), **Trên màn hình** 3–6 ý ngắn (các phần của chủ đề), **Lời giảng** 80–180 chữ tóm phần Tổng quan của bài giảng.
 3. `## 3. Mẫu câu cần nắm` – **Lời giảng** 1–2 câu dẫn; mỗi mẫu của bài giảng một mục `### 3.k <tên mẫu>: <nghĩa>`, đủ mọi mẫu, đúng thứ tự, gồm:
    - **Mẫu**, **Nghĩa** (≤ 8 từ), **Trên màn hình** 2–4 ý ≤ 12 từ, **Cấu trúc** một dòng công thức (bỏ nếu mục bài giảng không có);
    - **Lời giảng** 2–5 câu viết gọn Ý nghĩa và Dùng khi nào của bài giảng;
@@ -52,7 +52,8 @@ Nhãn và lộ trình phải đúng như guide. Chỉ dùng các nhãn: Lời k�
 5. `## N. Các tình huống có thể gặp` – **Lời giảng** nói có bao nhiêu tình huống, chia mấy nhóm. Mỗi nhóm H3 của bài giảng một mục `### N.k <tên nhóm>`:
    - **Trên màn hình**: đủ mọi tình huống của nhóm, tên ngắn, đúng thứ tự (script kiểm tổng số);
    - **Lời kể** 2–4 câu kể gọn cả nhóm;
-   - **2 câu then chốt** (tối đa 3), mỗi câu có **Tình huống** một câu tả cảnh rồi **Nhật**/**Việt**. Ưu tiên câu chưa dùng ở mục Mẫu câu, câu là lượt của người học.
+   - **2 câu then chốt** (tối đa 3), mỗi câu có **Tình huống** 1–2 câu tả cảnh, tự đứng được (không viết "nối tiếp tình huống 9"), rồi **Nhật**/**Việt**. Ưu tiên câu chưa dùng ở mục Mẫu câu và là lượt của người học; nhóm không còn câu mới thì dùng lại câu đã có ở mục Mẫu câu, chọn câu không nằm trong Câu nên nói trôi. Câu của người kia được chọn khi đó là điều người học cần nghe ra.
+   - Một tình huống có lượt hỏi và lượt đáp giữa hai người, muốn giữ cả hai, thì viết thành **Hội thoại** (tên cảnh tả tình huống, không có dòng **Tình huống**).
 6. `## N+1. Tổng kết` – **Trên màn hình** 4–6 ý ≤ 10 từ, **Lời giảng** 3–5 câu, **Câu nên nói trôi** 3–5 câu từ danh sách cuối bài giảng.
 
 ### Chuyên đề
@@ -63,11 +64,20 @@ Nhãn và lộ trình phải đúng như guide. Chỉ dùng các nhãn: Lời k�
 4. `## 4. Phân biệt các cách nói dễ nhầm` – chỉ khi bài giảng có. **Trên màn hình** 3–5 dòng `tình huống bị kẹt → cách nói`, **Lời giảng** theo phần Phân biệt của bài giảng.
 5. `## N. Tổng kết` – **Trên màn hình** 3–5 ý, **Lời giảng** 2–4 câu, **Câu nên nói trôi** từ danh sách cuối bài giảng.
 
+## Dòng Mẫu, Nghĩa, Cấu trúc
+
+Khung `build` đã chép sẵn từ bài giảng. Chỗ nào quá dài hay có tiếng Việt lẫn vào, `build` bọc trong `{{…}}` kèm nguyên văn để rút gọn:
+
+- **Mẫu** chỉ có tiếng Nhật, chữ hiện thật to: một mẫu (`〜までに`), hoặc nhiều mẫu nối bằng ／ (`〜ませんか ／ 〜ましょうか`). Không "và", không ngoặc toàn góc （ ）.
+- **Nghĩa** ≤ 8 từ. Mục có hai chữ (なごむ／癒される) thì một nghĩa chung; phần khác nhau đưa vào Trên màn hình, mỗi chữ một ý.
+- **Cấu trúc** là một dòng công thức (`Động từ thể て ＋ もいいですか`). Phần giải thích cách nối của bài giảng chuyển vào Lời giảng, không bỏ mất.
+- Chữ hiện trên màn hình (tiêu đề, Mẫu, Nghĩa, Cấu trúc, Trên màn hình) không dùng ngoặc toàn góc （ ） (guide cấm); phần tùy chọn trong công thức dùng ngoặc thường ( ). Script báo lỗi ngoặc toàn góc.
+
 ## Câu, hội thoại và tô màu
 
 - **Câu Nhật và bản dịch chép nguyên văn từ bài giảng**, kể cả dấu câu. Không thêm câu, không cắt vế, không sửa bản dịch. Bỏ nhãn vai của bài giảng chuyên đề (`→ A:`) khi chép bản dịch. Script đối chiếu từng câu.
 - **Hội thoại**: dòng `**Hội thoại:** <tên cảnh ngắn>`, rồi các lượt `**A:**`/`**A dịch:**`, `**B:**`/`**B dịch:**` xen kẽ, đúng thứ tự và đúng người nói. Chỉ hai vai A và B.
-- **Tô màu**: phần mẫu hay cách nói đang giảng, chép **đúng y** một đoạn của câu Nhật trong khối; **Tô màu Việt** là cụm tương ứng, chép đúng y từ câu Việt. Hai dòng đi cùng nhau, cùng số đoạn; nhiều đoạn cách nhau bằng dấu chấm phẩy theo thứ tự xuất hiện. Câu tình huống và câu nên nói trôi thường không tô.
+- **Tô màu**: phần mẫu hay cách nói đang giảng, chép **đúng y** một đoạn của câu Nhật trong khối; **Tô màu Việt** là cụm tương ứng, chép đúng y từ câu Việt. Hai dòng đi cùng nhau, cùng số đoạn; nhiều đoạn cách nhau bằng `; ` (dấu chấm phẩy ASCII và một dấu cách) theo thứ tự xuất hiện. Tô đúng chữ như câu hiển thị (câu viết 和む thì tô 和む). Câu tình huống và câu nên nói trôi thường không tô.
 - **Giảng** (tùy chọn): 1–3 câu sau câu đơn, 1–2 câu sau đoạn hội thoại, nói cách ghép hay sắc thái mà Lời giảng chưa nói. Không mở đầu bằng việc chép lại câu Nhật (guide đã bắt đọc trọn câu khi câu hiện lên).
 - Câu nên nói trôi phải đã xuất hiện ở phần trên.
 
@@ -75,10 +85,10 @@ Nhãn và lộ trình phải đúng như guide. Chỉ dùng các nhãn: Lời k�
 
 - **Chỉ nói điều bài giảng đã nói.** Viết gọn, đổi câu cho dễ nghe, nhưng không thêm dữ kiện, quy tắc, lời khuyên, số liệu hay câu Nhật mới. Giữ nguyên mức chắc chắn và điều kiện.
 - **Tình huống**: giữ bốn điểm như bài giảng – ai nói gì, thì của sự việc, điều kiện và phạm vi, mức chắc chắn. Lời kể gọn không được biến "chủ nhà nói sẽ chuẩn bị" thành "đã chuẩn bị".
-- Lời đọc là văn nói: câu ngắn, mỗi câu một ý, giọng "mình" gọi "bạn". Không mở đầu kiểu "Trong video này…", không cổ vũ, không lặp tên mục.
+- Lời đọc là văn nói: câu ngắn, mỗi câu một ý, giọng "mình" gọi "bạn" (người dẫn tự đổi sang "các bạn" khi cần). Giới hạn số câu đếm theo dấu chấm; mục bài giảng nhiều ý thì được thêm một hai câu, đừng dồn thành câu ghép dài. Không mở đầu kiểu "Trong video này…", không cổ vũ, không lặp tên mục.
 - Chữ người xem thấy và nghe không có: "chặng", mã chặng, "nguồn", "sách", "tài liệu", "kịch bản", "guide", tiếng Anh. Bài chủ đề gọi là "chủ đề", bài chuyên đề gọi là "buổi này".
 - **Trên màn hình** là chữ hiện ra, không phải câu đọc: cụm ngắn, không dấu chấm cuối, không lặp nguyên câu Lời giảng.
-- Độ dài: chủ đề thường 2.000–3.500 chữ (nhiều mẫu và tình huống thì dài hơn), chuyên đề 1.000–2.000 chữ. Muốn ngắn thì rút lời, không bỏ câu Nhật.
+- Độ dài (script đếm cả nhãn và câu dịch): chủ đề thường 2.000–4.000 chữ, chuyên đề 1.000–2.300 chữ. Muốn ngắn thì rút lời, không bỏ câu Nhật.
 
 ## Quy trình một chặng
 
