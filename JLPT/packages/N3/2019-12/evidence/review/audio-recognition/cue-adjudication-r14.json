@@ -1,0 +1,1151 @@
+{
+  "packageSha": "739bd93921932d0f0608b7872f8cab0d2eaadc220c080a33d93f4dbfea3a6a92",
+  "masterSha": "cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61",
+  "dualEvidencePath": "audio-recognition/dual-evidence-739bd9392193.json",
+  "dualEvidenceSha": "50189f3790f7e848eafd56d10727246db7bbc986940d988d656d84ff009b26d2",
+  "waveformPath": "audio-recognition/waveform-boundaries-r14.json",
+  "waveformSha": "516194013ff35ec45a73d01abd0780734641f192d7d5a8727838237f0d5f4909",
+  "method": "Two independent full-master ASR passes for every cue, targeted independent Groq windows where a pass omitted words, plus master PCM energy at each question boundary; no claim of direct human listening.",
+  "thirdPasses": {
+    "#q-11": {
+      "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-1113000-1121000.json",
+      "sha256": "133cf2115b49d56c82092e600bbb01702befffd64e4efe22c22d7c61c0986e0c",
+      "segments": [
+        "女の学生は卒業したらまずどうすると言っていますか"
+      ]
+    },
+    "#q-23": {
+      "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-1930000-1955000.json",
+      "sha256": "3830ad630fa975a4b49e733751338102e6ac5756d73cf427e5d92297b6c5e4ed",
+      "segments": [
+        "4番 おださんお客様がいらっしゃったんだけど",
+        "クッキーか何かある",
+        "1 チョコレートならありますけど",
+        "2 ありがとうございますいただきます",
+        "3 クッキーの他にですか"
+      ]
+    },
+    "#q-26": {
+      "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-2022000-2055000.json",
+      "sha256": "20dccf7f7da911a61c63f441b56b3aaec2ecc577c36b8828c29862a43593be55",
+      "segments": [
+        "7番 会議の日程変わったことを山田さんにも連絡しないといけないね",
+        "1 会議いけないんですか",
+        "2 私から伝えときます",
+        "3 山田さんから聞いたんですね"
+      ]
+    },
+    "#q-27": {
+      "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-2062000-2085000.json",
+      "sha256": "8c08b6dc26f2851785e708534855fe31f496c2c13cbb64cb8d0b27c52a49a28d",
+      "segments": [
+        "8番 このお菓子甘くないからいくら食べても飽きないね",
+        "1 そんなに安かったの",
+        "2 つい食べ過ぎちゃうよねー",
+        "3 それじゃあ甘いのにしようか"
+      ]
+    },
+    "mondai-3": {
+      "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-1283000-1345000.json",
+      "sha256": "872d05a262ae847d0c8e23a68240746e203d0a3b5178985389cd269fbb0aed37",
+      "segments": [
+        "ん",
+        "問題3 問題3では",
+        "問題用紙に何も印刷されていません",
+        "この問題は 全体としてどんな内容かを聞く問題です",
+        "話の前に質問はありません",
+        "まず話を聞いてください それから",
+        "質問と選択肢を聞いて 1から4の中から",
+        "最も良いものを一つ選んでください",
+        "では始めます",
+        "1番 会社で男の人と女の人が話"
+      ]
+    }
+  },
+  "cues": [
+    {
+      "role": "question",
+      "locator": "#q-1",
+      "questionIds": [
+        "041a20ad-d0b6-52aa-ba43-94a525098fc2"
+      ],
+      "startMs": 45390,
+      "endMs": 108000,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 88.2,
+          "tailMatch": 69.0,
+          "bodyMatch": 91.5
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 89.3
+        }
+      ],
+      "waveformDb": [
+        -27.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-2",
+      "questionIds": [
+        "00bc060d-e8c3-5c1e-b515-2779a176e511"
+      ],
+      "startMs": 123180,
+      "endMs": 192610,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 88.9,
+          "bodyMatch": 97.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 94.9
+        }
+      ],
+      "waveformDb": [
+        -26.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-3",
+      "questionIds": [
+        "5b91bc70-1532-5693-8b2a-b20e4c9d123c"
+      ],
+      "startMs": 207810,
+      "endMs": 278720,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 91.3,
+          "bodyMatch": 97.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 98.5
+        }
+      ],
+      "waveformDb": [
+        -25.6,
+        -100.2,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-4",
+      "questionIds": [
+        "e0bd268d-3b77-511d-a169-03d92869dfb8"
+      ],
+      "startMs": 293890,
+      "endMs": 350700,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 93.6,
+          "bodyMatch": 97.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 97.4
+        }
+      ],
+      "waveformDb": [
+        -25.5,
+        -99.2,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-5",
+      "questionIds": [
+        "a2fa17d8-01f4-5d0c-b870-12bc41517236"
+      ],
+      "startMs": 365900,
+      "endMs": 447980,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.5,
+          "tailMatch": 72.7,
+          "bodyMatch": 96.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 96.5,
+          "tailMatch": 95.7,
+          "bodyMatch": 96.6
+        }
+      ],
+      "waveformDb": [
+        -26.7,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-6",
+      "questionIds": [
+        "ff50c73e-9e25-55d1-927b-915bc4b75f69"
+      ],
+      "startMs": 463130,
+      "endMs": 529720,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 95.9,
+          "tailMatch": 85.7,
+          "bodyMatch": 95.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 94.7
+        }
+      ],
+      "waveformDb": [
+        -25.3,
+        -99.1,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-7",
+      "questionIds": [
+        "d6f6eb32-05d4-5776-aa6e-08d15d78b809"
+      ],
+      "startMs": 587960,
+      "endMs": 673510,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 98.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 96.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 97.4
+        }
+      ],
+      "waveformDb": [
+        -26.6,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-8",
+      "questionIds": [
+        "8be062a3-d354-53f3-8f83-54278294ec67"
+      ],
+      "startMs": 688700,
+      "endMs": 787720,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 90.4,
+          "tailMatch": 100.0,
+          "bodyMatch": 95.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 95.8
+        }
+      ],
+      "waveformDb": [
+        -26.5,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-9",
+      "questionIds": [
+        "d08ea1cb-dfa5-5c88-8c21-ae9e2fc94db0"
+      ],
+      "startMs": 802910,
+      "endMs": 904060,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 95.4,
+          "bodyMatch": 95.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 96.6
+        }
+      ],
+      "waveformDb": [
+        -25.4,
+        -97.8,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-10",
+      "questionIds": [
+        "d9adbfd0-1a78-538b-a41e-78f28b08e236"
+      ],
+      "startMs": 919270,
+      "endMs": 999540,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.5,
+          "tailMatch": 100.0,
+          "bodyMatch": 98.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 97.2
+        }
+      ],
+      "waveformDb": [
+        -26.0,
+        -100.2,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-11",
+      "questionIds": [
+        "f80939ab-934a-58fb-8f40-5ea606e479bc"
+      ],
+      "startMs": 1014730,
+      "endMs": 1120050,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 33.3,
+          "bodyMatch": 88.4
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 98.3
+        }
+      ],
+      "waveformDb": [
+        -25.4,
+        -98.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-1113000-1121000.json",
+        "sha256": "133cf2115b49d56c82092e600bbb01702befffd64e4efe22c22d7c61c0986e0c",
+        "segments": [
+          "女の学生は卒業したらまずどうすると言っていますか"
+        ]
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp missed the repeated final question; ReazonSpeech and independent Groq window confirm it. Waveform confirms the cue end."
+    },
+    {
+      "role": "question",
+      "locator": "#q-12",
+      "questionIds": [
+        "365ffa5f-32aa-5415-99f1-271d849d00b1"
+      ],
+      "startMs": 1135250,
+      "endMs": 1242920,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 83.3,
+          "tailMatch": 93.9,
+          "bodyMatch": 83.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0,
+          "bodyMatch": 98.0
+        }
+      ],
+      "waveformDb": [
+        -25.6,
+        -109.9,
+        -52.9,
+        -22.8,
+        -24.1
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both ASR passes cover the repeated question. The next spoken ここでちょっと休みましょう begins after the cue and is a break announcement, not part of the answer."
+    },
+    {
+      "role": "question",
+      "locator": "#q-13",
+      "questionIds": [
+        "fae1ce80-4f78-581c-ba61-ab7508ea0a98"
+      ],
+      "startMs": 1340090,
+      "endMs": 1414260,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 83.3,
+          "bodyMatch": 94.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.0,
+          "bodyMatch": 91.8
+        }
+      ],
+      "waveformDb": [
+        -32.9,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-14",
+      "questionIds": [
+        "d115bc65-c685-52ef-b83c-c5646d9c094d"
+      ],
+      "startMs": 1425460,
+      "endMs": 1499450,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 94.9,
+          "tailMatch": 89.7,
+          "bodyMatch": 89.8
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 89.7,
+          "bodyMatch": 94.9
+        }
+      ],
+      "waveformDb": [
+        -40.1,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-15",
+      "questionIds": [
+        "a3370f1f-2a84-5c72-b44e-c7165fc4ac5b"
+      ],
+      "startMs": 1510650,
+      "endMs": 1589000,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 85.7,
+          "bodyMatch": 97.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 87.2,
+          "bodyMatch": 95.8
+        }
+      ],
+      "waveformDb": [
+        -25.4,
+        -79.7,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-16",
+      "questionIds": [
+        "902b6143-179c-5919-a1f0-96480e2e7372"
+      ],
+      "startMs": 1630940,
+      "endMs": 1655480,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 97.5,
+          "tailMatch": 78.3,
+          "bodyMatch": 94.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 88.0,
+          "bodyMatch": 91.5
+        }
+      ],
+      "waveformDb": [
+        -29.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-17",
+      "questionIds": [
+        "1165e273-f984-5e05-9c74-ab3ca5b32f3e"
+      ],
+      "startMs": 1668650,
+      "endMs": 1694690,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 61.0,
+          "tailMatch": 87.2,
+          "bodyMatch": 73.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 97.7,
+          "bodyMatch": 88.5
+        }
+      ],
+      "waveformDb": [
+        -29.0,
+        -101.2,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-18",
+      "questionIds": [
+        "704a8ff8-b733-5783-81ef-1a8a18bbca8a"
+      ],
+      "startMs": 1707870,
+      "endMs": 1737670,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 94.7,
+          "tailMatch": 82.4,
+          "bodyMatch": 85.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 94.7,
+          "bodyMatch": 87.0
+        }
+      ],
+      "waveformDb": [
+        -29.1,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-19",
+      "questionIds": [
+        "22b215ae-1c2e-53a3-977b-f0c6bebf80c2"
+      ],
+      "startMs": 1750850,
+      "endMs": 1776220,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 91.8,
+          "tailMatch": 62.5,
+          "bodyMatch": 83.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 95.9,
+          "tailMatch": 94.7,
+          "bodyMatch": 88.3
+        }
+      ],
+      "waveformDb": [
+        -27.4,
+        -102.1,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-20",
+      "questionIds": [
+        "f87acde1-2595-54d6-a8d8-6a79aa485b32"
+      ],
+      "startMs": 1829290,
+      "endMs": 1849260,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 78.3,
+          "bodyMatch": 87.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 92.3,
+          "bodyMatch": 84.3
+        }
+      ],
+      "waveformDb": [
+        -52.6,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-21",
+      "questionIds": [
+        "14ffb4ed-db76-5f47-87af-14df4f8cd268"
+      ],
+      "startMs": 1860480,
+      "endMs": 1883860,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 73.9,
+          "tailMatch": 86.7,
+          "bodyMatch": 83.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 87.5,
+          "bodyMatch": 88.6
+        }
+      ],
+      "waveformDb": [
+        -25.3,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-22",
+      "questionIds": [
+        "a97ac364-c4ff-5284-8e94-b694765e73b8"
+      ],
+      "startMs": 1895050,
+      "endMs": 1919360,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.9,
+          "tailMatch": 80.0,
+          "bodyMatch": 86.8
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 87.5,
+          "tailMatch": 95.7,
+          "bodyMatch": 79.8
+        }
+      ],
+      "waveformDb": [
+        -30.2,
+        -98.5,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-23",
+      "questionIds": [
+        "af6861b3-132f-57cc-9714-087611fef23e"
+      ],
+      "startMs": 1930600,
+      "endMs": 1952220,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 93.8,
+          "tailMatch": 66.7,
+          "bodyMatch": 80.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 95.7,
+          "bodyMatch": 79.2
+        }
+      ],
+      "waveformDb": [
+        -29.9,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-1930000-1955000.json",
+        "sha256": "3830ad630fa975a4b49e733751338102e6ac5756d73cf427e5d92297b6c5e4ed",
+        "segments": [
+          "4番 おださんお客様がいらっしゃったんだけど",
+          "クッキーか何かある",
+          "1 チョコレートならありますけど",
+          "2 ありがとうございますいただきます",
+          "3 クッキーの他にですか"
+        ]
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp and ReazonSpeech each captured part of choice 2; independent Groq captures both ありがとうございます and いただきます."
+    },
+    {
+      "role": "question",
+      "locator": "#q-24",
+      "questionIds": [
+        "bf68ec3e-4b62-5340-ba72-463857773f8a"
+      ],
+      "startMs": 1963430,
+      "endMs": 1986920,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 80.0,
+          "bodyMatch": 92.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 97.1,
+          "bodyMatch": 92.1
+        }
+      ],
+      "waveformDb": [
+        -29.5,
+        -102.4,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-25",
+      "questionIds": [
+        "f00795fc-f50a-5082-bc44-4b78c46919ef"
+      ],
+      "startMs": 1998120,
+      "endMs": 2018640,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 85.7,
+          "bodyMatch": 86.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 86.2,
+          "tailMatch": 85.7,
+          "bodyMatch": 78.9
+        }
+      ],
+      "waveformDb": [
+        -51.0,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "question",
+      "locator": "#q-26",
+      "questionIds": [
+        "db77ec01-e0dc-5352-b282-45eb0f5c60f0"
+      ],
+      "startMs": 2026000,
+      "endMs": 2051730,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 89.2,
+          "tailMatch": 93.8,
+          "bodyMatch": 75.4
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 81.8,
+          "tailMatch": 96.8,
+          "bodyMatch": 80.5
+        }
+      ],
+      "waveformDb": [
+        -25.9,
+        -102.9,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-2022000-2055000.json",
+        "sha256": "20dccf7f7da911a61c63f441b56b3aaec2ecc577c36b8828c29862a43593be55",
+        "segments": [
+          "7番 会議の日程変わったことを山田さんにも連絡しないといけないね",
+          "1 会議いけないんですか",
+          "2 私から伝えときます",
+          "3 山田さんから聞いたんですね"
+        ]
+      },
+      "decision": "approved",
+      "reason": "Old cue omitted the opening 会議の日程. Corrected start precedes the waveform onset; Whisper.cpp and independent Groq confirm the complete sentence. Spoken を is a colloquial particle difference from source HTML and does not change the key."
+    },
+    {
+      "role": "question",
+      "locator": "#q-27",
+      "questionIds": [
+        "84ddda71-8738-5469-b81f-3d65b620ea2f"
+      ],
+      "startMs": 2062880,
+      "endMs": 2083220,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 25.0,
+          "tailMatch": 63.6,
+          "bodyMatch": 57.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.3,
+          "bodyMatch": 86.6
+        }
+      ],
+      "waveformDb": [
+        -32.4,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-2062000-2085000.json",
+        "sha256": "8c08b6dc26f2851785e708534855fe31f496c2c13cbb64cb8d0b27c52a49a28d",
+        "segments": [
+          "8番 このお菓子甘くないからいくら食べても飽きないね",
+          "1 そんなに安かったの",
+          "2 つい食べ過ぎちゃうよねー",
+          "3 それじゃあ甘いのにしようか"
+        ]
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp full-master decode hallucinates numerals; ReazonSpeech and independent Groq window confirm all three alternatives. Direct waveform is silent after the original cue end; no extension is warranted."
+    },
+    {
+      "role": "question",
+      "locator": "#q-28",
+      "questionIds": [
+        "56c5d583-b738-5d96-90f5-38b49fdc9e85"
+      ],
+      "startMs": 2094430,
+      "endMs": 2116820,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 74.1,
+          "bodyMatch": 90.4
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 92.9,
+          "bodyMatch": 86.5
+        }
+      ],
+      "waveformDb": [
+        -29.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both independent full-master ASR passes cover the scripted dialogue and answer-bearing content; waveform confirms the final spoken syllable ends within the cue. Fuzzy scores are lexical triage only."
+    },
+    {
+      "role": "mondai",
+      "mondai": 1,
+      "mondaiId": "6807a9ea-4df0-51d7-8591-8480095232d0",
+      "startMs": 15320,
+      "endMs": 529720,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 97.8,
+          "tailMatch": 85.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 92.8,
+          "tailMatch": 100.0
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Whisper.cpp and ReazonSpeech detect the spoken mondai header at the revised start; source instruction meaning agrees with the speech."
+    },
+    {
+      "role": "mondai",
+      "mondai": 2,
+      "mondaiId": "6da57365-0634-5a98-8d32-0feb74ae639c",
+      "startMs": 544660,
+      "endMs": 1242920,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 85.5,
+          "tailMatch": 93.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 83.4,
+          "tailMatch": 100.0
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Both ASR passes detect 問題2 at the revised start. The audio says 問題用紙を見てください while source HTML says read the choices; the instruction to inspect choices before listening is equivalent."
+    },
+    {
+      "role": "mondai",
+      "mondai": 3,
+      "mondaiId": "0b28e1e6-f316-55b1-9333-a4f82ca96c5b",
+      "startMs": 1286460,
+      "endMs": 1588580,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.8,
+          "tailMatch": 78.8
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 94.5,
+          "tailMatch": 81.1
+        }
+      ],
+      "thirdPass": {
+        "path": "work/stt/cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61/whisper-large-v3-turbo-ja-300s-v1/timeline-1283000-1345000.json",
+        "sha256": "872d05a262ae847d0c8e23a68240746e203d0a3b5178985389cd269fbb0aed37",
+        "segments": [
+          "ん",
+          "問題3 問題3では",
+          "問題用紙に何も印刷されていません",
+          "この問題は 全体としてどんな内容かを聞く問題です",
+          "話の前に質問はありません",
+          "まず話を聞いてください それから",
+          "質問と選択肢を聞いて 1から4の中から",
+          "最も良いものを一つ選んでください",
+          "では始めます",
+          "1番 会社で男の人と女の人が話"
+        ]
+      },
+      "decision": "approved",
+      "reason": "ReazonSpeech and an independent Groq window identify the full 問題3 instruction and its onset; Whisper.cpp sees the beginning but loses part of the wording."
+    },
+    {
+      "role": "mondai",
+      "mondai": 4,
+      "mondaiId": "71451e55-4873-5fca-bc50-848d39b5bd15",
+      "startMs": 1597880,
+      "endMs": 1776220,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 62.5
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 92.9,
+          "tailMatch": 94.7
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Whisper.cpp and ReazonSpeech detect the spoken mondai header at the revised start; source instruction meaning agrees with the speech."
+    },
+    {
+      "role": "mondai",
+      "mondai": 5,
+      "mondaiId": "ae4e9b67-20d8-53a5-9ee0-3988f8387900",
+      "startMs": 1790200,
+      "endMs": 2116820,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 95.2,
+          "tailMatch": 74.1
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 91.7,
+          "tailMatch": 92.9
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Whisper.cpp and ReazonSpeech detect the spoken mondai header at the revised start; source instruction meaning agrees with the speech."
+    }
+  ],
+  "unresolved": []
+}

@@ -1,5 +1,7 @@
 # Kho đề JLPT và trang thi thử trong Harumii
 
+Tiến độ và các revision đã duyệt trong đợt bàn giao hiện tại nằm ở [biên bản phát hành](reports/RELEASE_PREP_2026-11-28.md). Các số liệu pilot bên dưới được giữ theo ngày kiểm kê.
+
 ## Bàn giao hợp đồng 1.3 ngày 28/11/2026
 
 - [N3 tháng 12/2025](packages/N3/2025-12/checkpoint.md) là mẫu 1.3, UUID `197d1a78-9205-54c3-b930-0ae50cf36af3`, revision 3. Đối chiếu độc lập hai HTML với 73 câu viết, 28 câu nghe, toàn bộ 391 lựa chọn và khóa, 5 ảnh, 28 script cùng 28 cặp mốc. Phạm vi luyện 5 mondai nghe được suy từ các cue câu đã có. Đây là phạm vi từ câu đầu đến câu cuối của mondai.

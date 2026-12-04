@@ -1,0 +1,47 @@
+{
+  "packageSha": "22ba0988297a929c021661c1f51bfba74c5e1fd278b7a9c3f70400edbf0261a0",
+  "cases": [
+    {
+      "role": "shared",
+      "locator": "#q-36",
+      "questionIds": [
+        "692879e1-7755-540f-a922-6b86f3217a70",
+        "c19164be-f5e1-5171-8d58-eec971b8f1ef"
+      ],
+      "startMs": 2807720,
+      "endMs": 2971910,
+      "mode": "leading-instruction",
+      "reason": "Đoạn chung bắt đầu bằng hướng dẫn nghe hai câu hỏi. Hai ASR nhận diện hội thoại ngay sau hướng dẫn và khớp câu hỏi cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[1]",
+      "questionIds": [],
+      "startMs": 7240,
+      "endMs": 482330,
+      "mode": "partial-recorded-intro",
+      "reason": "Bản thu mở đầu bằng lời giới thiệu trước khi có lời Nhật では始めます. Đã đặt mốc tới chính cụm này dựa trên Groq (cửa sổ hẹp), Reazon và PCM. Câu 1 giữ nút phát riêng.",
+      "proof": "audio-recognition/partial-mondai-1-intro.json",
+      "proofSha": "aa01e13bbefebc84b8109cd800c63a53d2fd4488d4531683422bbbffef098fdf"
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1418040,
+      "endMs": 2001320,
+      "mode": "long-instruction",
+      "reason": "Bản thu đọc hướng dẫn chi tiết hơn câu dẫn rút gọn trong HTML. Đầu mondai và câu cuối đều được hai ASR xác nhận."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2519420,
+      "endMs": 2971910,
+      "mode": "long-instruction",
+      "reason": "Bản thu đọc hướng dẫn chi tiết hơn câu dẫn rút gọn trong HTML. Đầu mondai và câu cuối đều được hai ASR xác nhận."
+    }
+  ],
+  "dualEvidenceSha": "e2fdba3e1dece65e8c1dc709f030471f011f86d0b32b2ad0ca636a8bb8521713"
+}

@@ -28,3 +28,7 @@ Nhập **thư mục mới được lệnh build in ra** tại `/admin/jlpt-exams
 **Khi đổi kênh hoặc thay episode.** Cùng GUID và feed được phép đổi URL enclosure. Đổi GUID hoặc feed cần đối chiếu lại timeline rồi chạy với `-ReplaceEpisode`. Tùy chọn này áp dụng cho mọi dòng khớp trong lần chạy. Có thể dùng `-Root <thư-mục-staging>` để kiểm tra bản sao trước. Để dùng bản XML đầy đủ mà admin đã lưu, truyền `-RssFile <đường-dẫn-xml>` cùng URL gốc trong B4. Khi mạng lỗi, lần chạy báo lỗi và giữ workbook trước đó.
 
 **Kiểm tra.** Chạy `py -3 tools/test_sync_exam_audio.py` để thử ghép theo tên/tựa, URL đã mã hóa, feed nhiều trang, trùng tên, sai thời lượng và chạy lặp. Kiểm tra thủ công bằng cách lọc “Khớp tên”, mở URL audio và so với file có đường dẫn ở cột G.
+
+**Bản thu đã hiệu đính.** Nếu thư mục raw của kỳ có `spotify-master.json`, trình đồng bộ xác thực cả SHA file gốc lẫn file thay thế. N2 tháng 7/2023 dùng bản 38:00 có câu nghe 27. Tập 37:34 được ghi cần thay audio và để trống URL cho đến khi bản thu khớp.
+
+Khi giữ cả hai MP3 trong thư mục raw, khai báo tên file cũ ở `archivedRaw` trong `spotify-master.json`. Trình kiểm kê chỉ loại bản lưu trữ khi cả SHA của nó và SHA của master thay thế đều khớp. Với N2 tháng 7/2023, file mang hậu tố `_old.mp3` là bản lưu trữ, file mang tên tập Spotify là bản đã bổ sung câu 27.

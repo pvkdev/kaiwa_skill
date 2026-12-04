@@ -29,6 +29,22 @@ def timeline():
 
 
 class ListeningPipelineTests(unittest.TestCase):
+    def test_retry_reopens_chunk_after_transport_reset(self):
+        import requests
+        from unittest.mock import Mock
+        with tempfile.TemporaryDirectory() as folder:
+            clip = Path(folder) / 'chunk.flac'
+            clip.write_bytes(b'FLAC')
+            uploads = []
+            def post(*args, **kwargs):
+                uploads.append(kwargs['files']['file'][1].read())
+                if len(uploads) == 1:
+                    raise requests.ConnectionError('reset')
+                return Mock(status_code=200, json=lambda: {'text': 'はい'})
+            with patch.object(requests, 'post', side_effect=post), patch.object(stt.time, 'sleep'):
+                self.assertEqual(stt.request_chunk(clip, 'offline'), {'text': 'はい'})
+            self.assertEqual(uploads, [b'FLAC', b'FLAC'])
+
     def test_partial_run_resumes_once_and_offsets_both_clocks(self):
         raw = dict(text="です", words=[dict(word="です", start=0.1, end=0.4)],
                    segments=[dict(text="です", start=0.0, end=0.5)])
@@ -79,6 +95,15 @@ class ListeningPipelineTests(unittest.TestCase):
         index = align.WordIndex(words)
         self.assertIsNone(index.script_range(script, 0, 10000))
         self.assertEqual(index.script_range(script, 0, len(script) * 10), (0, len(script) * 10))
+
+    def test_repeated_word_sequence_with_rewound_timestamps_is_rejected(self):
+        raw = {"text": "駅のホーム", "words": [
+            {"word": "駅", "start": 1.2, "end": 1.5},
+            {"word": "ホーム", "start": 4.1, "end": 4.3},
+            {"word": "駅", "start": 1.1, "end": 1.6},
+        ]}
+        with self.assertRaisesRegex(ValueError, "jumped backwards"):
+            stt.absolute_rows(raw, "words", 300000, 305000)
 
     def test_wrong_master_and_bad_local_times_rejected(self):
         data = timeline()

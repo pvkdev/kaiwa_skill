@@ -1,0 +1,82 @@
+# N3 2019-07 r14 — written review
+
+Package SHA-256: `7456f8ad8b34504250e692ab3fb0ff2ffe4dcb36fd5820d7f17891043aeb64fa`. Scan SHA-256: `ced665b17d8bcef15156db7975a30e553aada042902d4815c448f6b41e823ec8`.
+
+Reviewed 74/74 written questions against PDF pp3–12, including five cloze blanks, all 16 reading keys and the nature-class poster. No key or translation defect was found in this scope. Listening audio, cue alignment and Harumi UI remain separate gates.
+
+## UUID decisions
+
+- `e4a958f2-76b4-54ca-8592-0668668b084e` mojigoi M1 #1 p3: a — Đọc câu in và bốn phương án: ‘おそく’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `df7389d6-792a-573e-acaf-5cdf7fcc768a` mojigoi M1 #2 p3: b — Đọc câu in và bốn phương án: ‘せん’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `f8c7bde1-83f5-5254-9959-e5141e0ee7dc` mojigoi M1 #3 p3: b — Đọc câu in và bốn phương án: ‘ちょうさ’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `57ce1dd6-f709-5679-8f0d-9f2072012813` mojigoi M1 #4 p3: d — Đọc câu in và bốn phương án: ‘ゆうびん’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `07ed477a-6bef-5ad0-ac7c-465c90d0bede` mojigoi M1 #5 p3: c — Đọc câu in và bốn phương án: ‘こし’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `de368848-62ba-5898-9b33-093c4b7ca1ff` mojigoi M1 #6 p3: a — Đọc câu in và bốn phương án: ‘ほうがく’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `f5136e15-1f76-5e6d-b2e9-f7d3b291787f` mojigoi M1 #7 p3: c — Đọc câu in và bốn phương án: ‘つつんで’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `310ea416-8b9c-54bf-8533-9d7bf3db81c0` mojigoi M1 #8 p3: d — Đọc câu in và bốn phương án: ‘ちゅうしょく’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `7b04ad6d-29d6-5cae-bfeb-e7eb8acbab5f` mojigoi M2 #1 p3: c — Đọc câu in và bốn phương án: ‘最初’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `1e8587e8-1914-563a-af52-08e4b1de7be6` mojigoi M2 #2 p3: d — Đọc câu in và bốn phương án: ‘停電’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `88f717b6-4c84-5910-8f26-f3214e6d5663` mojigoi M2 #3 p3: a — Đọc câu in và bốn phương án: ‘訳して’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `3f2239ad-5e9c-5e0f-92c4-51d9e12d604f` mojigoi M2 #4 p3: b — Đọc câu in và bốn phương án: ‘家具’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `87471c20-d26a-567c-9a12-ff813aefbe84` mojigoi M2 #5 p3: d — Đọc câu in và bốn phương án: ‘内側’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `90678365-ee18-5fcb-aedb-163de830586a` mojigoi M2 #6 p3: b — Đọc câu in và bốn phương án: ‘浅い’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `50e5f38e-a0b7-59f8-a6c4-2bedcd5e3159` mojigoi M3 #1 p3: a — Đọc câu in và bốn phương án: ‘ノック’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `83e3ad10-4457-5fc2-938e-c839b5a79fa7` mojigoi M3 #2 p3: c — Đọc câu in và bốn phương án: ‘芸術’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `10bd37a5-2da0-5d35-9b4a-66fdd869a1af` mojigoi M3 #3 p4: a — Đọc câu in và bốn phương án: ‘冗談’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `61f0285a-24b9-538c-887e-d0fbdd9ab565` mojigoi M3 #4 p4: b — Đọc câu in và bốn phương án: ‘積極的な’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `24ea1c0a-9afd-588d-a1d7-340d772e2337` mojigoi M3 #5 p4: a — Đọc câu in và bốn phương án: ‘したしい’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `859806e0-38ad-562f-b888-ff4e4a1ec1de` mojigoi M3 #6 p4: b — Đọc câu in và bốn phương án: ‘集中’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `6784e89a-172a-52c2-80b2-2e7ee862a13e` mojigoi M3 #7 p4: c — Đọc câu in và bốn phương án: ‘取り消した’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `2c879c2d-bbf9-5b20-a9c8-f706bfbaae6e` mojigoi M3 #8 p4: b — Đọc câu in và bốn phương án: ‘しまって’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `0920c0aa-1c33-5511-bed7-b2f51058ca7e` mojigoi M3 #9 p4: d — Đọc câu in và bốn phương án: ‘さっそく’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `bfa01afe-fef6-5848-ba1e-44025633e707` mojigoi M3 #10 p4: c — Đọc câu in và bốn phương án: ‘間隔’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `e59f2311-289c-5c3d-83ed-8d15fe128310` mojigoi M3 #11 p4: d — Đọc câu in và bốn phương án: ‘うろうろ’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `45110f8c-b3fc-5cc7-8345-e4f20211314a` mojigoi M4 #1 p4: c — Đọc câu in và bốn phương án: ‘片付けた’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `2a71e9c0-b2dd-55e0-80bb-bc4ec66b6683` mojigoi M4 #2 p4: d — Đọc câu in và bốn phương án: ‘変な’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `38eb99f9-d045-524f-9042-e5eb7fb598a1` mojigoi M4 #3 p4: b — Đọc câu in và bốn phương án: ‘終わらせて’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `fa6ac9c5-0bad-562e-a736-bf35220099b3` mojigoi M4 #4 p4: a — Đọc câu in và bốn phương án: ‘よくないところ’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `60a6139e-4259-512c-b2aa-6bbeb69e3879` mojigoi M4 #5 p4: a — Đọc câu in và bốn phương án: ‘何も変えないで’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `3f514b96-5669-5b9b-96d6-4ab5f35233f2` mojigoi M5 #1 p4: d — Đọc câu in và bốn phương án: ‘アンケートの結果について、今日の会議で報告があった。’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `7fb8130a-9537-52f0-ab38-9b3b1fea1a82` mojigoi M5 #2 p5: d — Đọc câu in và bốn phương án: ‘会場は満員で、座れない人もたくさんいた。’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `6c418ed0-e1b2-5c7e-b974-a72e56d04060` mojigoi M5 #3 p5: b — Đọc câu in và bốn phương án: ‘牛乳に卵と砂糖を入れたら、よくかき混ぜてください。’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `0db033a6-d637-5593-a43e-55ab9440af1b` mojigoi M5 #4 p5: c — Đọc câu in và bốn phương án: ‘火災が発生したときのために、みんなで避難訓練をした。’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `918f5f07-d826-587a-a5f1-b02f85335b50` mojigoi M5 #5 p5: a — Đọc câu in và bốn phương án: ‘あの夫婦は、どんなときでもお互いに協力し合って生きてきた。’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `be42d3e8-3029-5c32-a4ee-20154e541aac` bunpou M1 #1 p5: b — Đọc câu in và bốn phương án: ‘も’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `64289a07-15b5-5417-9fb9-40c1f3271263` bunpou M1 #2 p5: d — Đọc câu in và bốn phương án: ‘を’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `8bc14b28-0ade-57bb-8104-88a38094e99a` bunpou M1 #3 p5: d — Đọc câu in và bốn phương án: ‘どうしても’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `46523edc-ed82-53dd-bf7f-20fad26967e5` bunpou M1 #4 p5: a — Đọc câu in và bốn phương án: ‘のほかに’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `b9a435a1-eecf-5f1b-88f5-442f15d8bdb8` bunpou M1 #5 p5: b — Đọc câu in và bốn phương án: ‘うちに’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `28be1e6e-94df-5b7b-9ac1-bebb6438cf04` bunpou M1 #6 p5: a — Đọc câu in và bốn phương án: ‘くださいます’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `4d69455d-c7f3-526b-8567-cf66d412c845` bunpou M1 #7 p6: c — Đọc câu in và bốn phương án: ‘来ちゃう’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `9db3ec09-fb06-5f6e-bd87-67bc9d139bef` bunpou M1 #8 p6: b — Đọc câu in và bốn phương án: ‘ないはずがない’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `f848b50d-6477-549b-b0bc-654ec6a9c9ed` bunpou M1 #9 p6: d — Đọc câu in và bốn phương án: ‘どちらからでも’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `b13541cb-7e3b-5583-aabb-25fc0fd3cfd9` bunpou M1 #10 p6: c — Đọc câu in và bốn phương án: ‘やわらかくなるまで’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `e2889991-9e93-53d6-8f9c-71023f5be55b` bunpou M1 #11 p6: b — Đọc câu in và bốn phương án: ‘書いてあったのに’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `3d408f5a-8664-560f-943a-da84b774ef9b` bunpou M1 #12 p6: c — Đọc câu in và bốn phương án: ‘入っていたことがあるんだ’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `8913bbf4-b2d4-5aad-91ab-c8b64c00c50a` bunpou M1 #13 p6: c — Đọc câu in và bốn phương án: ‘使いやすそうだ’ là cách đọc/cách dùng hợp câu; bản Việt và giải thích cùng nghĩa.
+- `2b8d5512-18a8-5246-8f32-c16296c27252` bunpou M2 #1 p6: a — Đã sắp lại bốn mảnh theo câu in; dấu ★ chứa ‘のため’, khớp câu hoàn chỉnh trong giải thích.
+- `91843f3f-7bc8-59c4-87d4-3e49b224cdf2` bunpou M2 #2 p6: c — Đã sắp lại bốn mảnh theo câu in; dấu ★ chứa ‘動物園は’, khớp câu hoàn chỉnh trong giải thích.
+- `aa1d5ea6-671d-5ab4-a26a-e05d6511330d` bunpou M2 #3 p6: c — Đã sắp lại bốn mảnh theo câu in; dấu ★ chứa ‘知らせを聞いて’, khớp câu hoàn chỉnh trong giải thích.
+- `0116816e-3457-5d13-a622-febafae91df9` bunpou M2 #4 p6: b — Đã sắp lại bốn mảnh theo câu in; dấu ★ chứa ‘私の家に’, khớp câu hoàn chỉnh trong giải thích.
+- `505bedc1-2bcd-5abf-be13-20fdf5b57353` bunpou M2 #5 p6: b — Đã sắp lại bốn mảnh theo câu in; dấu ★ chứa ‘アルバイトしていた’, khớp câu hoàn chỉnh trong giải thích.
+- `cc98c6b0-ff4e-54e9-ac75-b007f08beeaa` bunpou M3 #1 p7: d — Ô [19] trong bài văn du học sinh về kết bạn: chọn ‘できるのかわかりませんでした’ để câu khớp ngữ pháp và mạch kể; VI passage điền nghĩa.
+- `25b04d9b-9670-5130-84a7-4670cda3b3f8` bunpou M3 #2 p7: b — Ô [20] trong bài văn du học sinh về kết bạn: chọn ‘そして’ để câu khớp ngữ pháp và mạch kể; VI passage điền nghĩa.
+- `80bbfe9f-61f8-517b-b7d6-a833280d5e03` bunpou M3 #3 p7: d — Ô [21] trong bài văn du học sinh về kết bạn: chọn ‘ないかもしれないと思いました’ để câu khớp ngữ pháp và mạch kể; VI passage điền nghĩa.
+- `b6a1908c-fda1-5608-892c-f5eb2b2d00e4` bunpou M3 #4 p7: c — Ô [22] trong bài văn du học sinh về kết bạn: chọn ‘答えてくれました’ để câu khớp ngữ pháp và mạch kể; VI passage điền nghĩa.
+- `d2c56259-2b3f-54a2-b459-26afe1c3e477` bunpou M3 #5 p7: a — Ô [23] trong bài văn du học sinh về kết bạn: chọn ‘あのとき’ để câu khớp ngữ pháp và mạch kể; VI passage điền nghĩa.
+- `9a4e263b-e2f3-57b9-b6c8-610d0e41d63a` dokkai M4 #1 p7,8: a — Thông báo yêu cầu đặt lịch bằng máy tính ở phòng hướng dẫn trước ít nhất hai ngày rồi đến phòng đó đúng giờ.
+- `ef52587f-44d2-500f-bcdf-ba5a0598a6aa` dokkai M4 #2 p8: d — Người chuyển nhà giải thích cùng trọng lượng nhưng thùng trắng làm đồ có cảm giác nhẹ hơn.
+- `d63e5ce6-d1c3-5967-bece-251bc2c23f27` dokkai M4 #3 p8: b — Tanaka nhờ Kim gộp hai phần tài liệu và in cho đủ số người; thời hạn kiểm lại trước khi in là điều kiện phụ.
+- `e3f2152d-ea2b-5bfc-91ed-ac1032e379e4` dokkai M4 #4 p8,9: c — Một ít tiếng nói không đáng chú ý trong quán giúp tập trung; tiếng có nội dung hấp dẫn khiến người nghe phân tâm.
+- `5ade3542-da23-5051-85a1-33b60ea2ddcd` dokkai M5 #1 p9: d — Trưởng phòng vừa học piano, ngón tay chưa linh hoạt nên vô thức tập cử động ngón trên bàn.
+- `afabcc1a-77d4-5856-9fe8-d85fb6edcd32` dokkai M5 #2 p9: b — Ông nhận thấy mình chỉ nghĩ tới công việc cả ngày và muốn thử một việc mới.
+- `289de82c-cbae-5eed-a148-389e05757f0e` dokkai M5 #3 p9: a — Người kể muốn học ba lê từ nhỏ; sau câu đó phải là tìm lớp ba lê.
+- `ac880449-cb9a-5501-9dcd-e4c290f3ebe0` dokkai M5 #4 p9,10: c — Nhân viên trao bút chì ngũ giác để chúc người dự thi đỗ đại học, dựa vào âm 五角/合格.
+- `9080481a-78f2-5276-ad95-212a042df168` dokkai M5 #5 p10: c — Điều bất ngờ là ngân hàng ở Nhật dùng trò chơi chữ cho dịch vụ cổ vũ khách hàng.
+- `7ef106d9-3b5e-5cf7-926a-f3d84bcf5539` dokkai M5 #6 p10: b — Tác giả nói hiệu quả thực tế chưa chắc có, nhưng người đang cố gắng vẫn vui khi được cổ vũ.
+- `deae49ac-683a-5f4e-9fe6-465081355cc3` dokkai M6 #1 p10,11: d — Lối sống chỉ giữ vật thật sự cần và mình thích, giảm bớt đồ đạc tối đa.
+- `147ce838-894f-5243-b7b3-2423c2eef01a` dokkai M6 #2 p11: b — Bắt đầu bằng giảm quần áo, sách, túi của chính mình trong phòng riêng.
+- `1cd6b5f7-414b-5a93-80c3-a113b3b857d7` dokkai M6 #3 p11: a — Tác giả tự ý bỏ đồ mà bố mẹ coi trọng, nên họ nổi giận.
+- `b27cbae9-2ba6-53bf-a3fc-1aee0b8de147` dokkai M6 #4 p11: c — Cuối bài tác giả quyết định chỉ theo lối sống ấy trong phòng riêng vì cách nghĩ của bố mẹ khác.
+- `8df660cd-bc5d-5a10-acb1-0d97a0aec545` dokkai M7 #1 p11,12: d — Khóa một năm yêu cầu bưu thiếp tới nơi trước hoặc trong ngày 12/4; buổi giải thích ngày 6/4 không bắt buộc.
+- `d94fc70f-2779-5160-ad6c-b4dd6222bbc1` dokkai M7 #2 p11,12: c — Khóa một ngày chương trình 11/1 phải chuyển phí chậm nhất một tuần trước ngày diễn ra, tức 4/1.

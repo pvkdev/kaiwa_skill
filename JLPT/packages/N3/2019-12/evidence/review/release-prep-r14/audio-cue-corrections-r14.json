@@ -1,0 +1,80 @@
+{
+  "packageBeforeSha": "b029d31a12493855ba1a2a5e321c53820b2d15e5b1bce32e37b9e0c00a65edc5",
+  "packageAfterSha": "739bd93921932d0f0608b7872f8cab0d2eaadc220c080a33d93f4dbfea3a6a92",
+  "masterSha": "cbf5db951d0dce47ad9bc7ca45298bd473c5ad43ff74de6f05f1e2a6ce2e3e61",
+  "asr": {
+    "master-base-q5.json": "8df668c242373e4a02dc5472fdf5ac2fc658375f1ffe8054ce5da6b3a7e013a9",
+    "master-reazon-k2.json": "a8d434216aa702d7cc6ad3f75814894567d87669dbdb4987fad9c7f3cd4cc488"
+  },
+  "method": "Two independent full-master ASR passes; reviewed token boundaries. No claim of direct human listening.",
+  "corrections": [
+    {
+      "role": "mondai",
+      "number": 1,
+      "evidence": "ReazonSpeech 問題一 at 15320; Whisper.cpp 問題1 before first question",
+      "mondaiId": "6807a9ea-4df0-51d7-8591-8480095232d0",
+      "questionIds": [],
+      "before": 45390,
+      "after": 15320
+    },
+    {
+      "role": "mondai",
+      "number": 2,
+      "evidence": "ReazonSpeech 問題二 at 544660; Whisper.cpp 問題2 after q6",
+      "mondaiId": "6da57365-0634-5a98-8d32-0feb74ae639c",
+      "questionIds": [],
+      "before": 587960,
+      "after": 544660
+    },
+    {
+      "role": "mondai",
+      "number": 3,
+      "evidence": "ReazonSpeech 問題三 at 1286460; Whisper.cpp 問題3 after q12",
+      "mondaiId": "0b28e1e6-f316-55b1-9333-a4f82ca96c5b",
+      "questionIds": [],
+      "before": 1340090,
+      "after": 1286460
+    },
+    {
+      "role": "mondai",
+      "number": 4,
+      "evidence": "ReazonSpeech 問題四 at 1597880; Whisper.cpp 問題4 at 1598660",
+      "mondaiId": "71451e55-4873-5fca-bc50-848d39b5bd15",
+      "questionIds": [],
+      "before": 1630940,
+      "after": 1597880
+    },
+    {
+      "role": "mondai",
+      "number": 5,
+      "evidence": "ReazonSpeech 問題五 at 1790200; Whisper.cpp 問題5 after q19",
+      "mondaiId": "ae4e9b67-20d8-53a5-9ee0-3988f8387900",
+      "questionIds": [],
+      "before": 1829290,
+      "after": 1790200
+    },
+    {
+      "role": "question",
+      "locator": "#q-26",
+      "evidence": "Whisper.cpp starts 会議の日程... at 2025600; old cue 2029820 omits question; ReazonSpeech begins response-like 変わったこと after 2029880",
+      "mondaiId": "ae4e9b67-20d8-53a5-9ee0-3988f8387900",
+      "questionIds": [
+        "db77ec01-e0dc-5352-b282-45eb0f5c60f0"
+      ],
+      "before": 2029820,
+      "after": 2026000
+    },
+    {
+      "role": "question",
+      "locator": "#q-15",
+      "evidence": "Whisper.cpp finishes 利用しよう at 1590440; ReazonSpeech at 1588940; new end stays before mondai 4",
+      "mondaiId": "0b28e1e6-f316-55b1-9333-a4f82ca96c5b",
+      "questionIds": [
+        "a3370f1f-2a84-5c72-b44e-c7165fc4ac5b"
+      ],
+      "before": 1588580,
+      "after": 1589000
+    }
+  ],
+  "sourceContentUnchanged": true
+}

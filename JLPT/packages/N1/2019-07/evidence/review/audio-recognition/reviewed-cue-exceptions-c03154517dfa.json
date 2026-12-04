@@ -1,0 +1,72 @@
+{
+  "packageSha": "c03154517dfa34b94afbddeeeb15e25d81ac7e501697ae1aeaef077dcabb28af",
+  "method": "AI review of exact SHA-bound dual ASR windows and local third decode for q33; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-31",
+      "questionIds": [
+        "fd6d1406-e79d-5c19-a162-4053117071d0"
+      ],
+      "startMs": 2602980,
+      "endMs": 2630200,
+      "mode": "asr-tail-omission",
+      "reason": "Reazon bỏ lời cảm ơn đầu lựa chọn ③ nhưng nhận đuôi; Groq nhận đủ, hai đầu cue khớp.",
+      "anchor": "油断しないようにします"
+    },
+    {
+      "role": "question",
+      "locator": "#q-33",
+      "questionIds": [
+        "1a5f3966-861b-5f09-b8be-6e254acb0a80"
+      ],
+      "startMs": 2862890,
+      "endMs": 2999530,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon chỉ nhận các số phương án, bỏ lời ③/④; Groq master nhận đủ, Whisper.cpp độc lập nhận rõ phương án ④ インターネットで注文を受ける và phần ③.",
+      "thirdProof": "audio-recognition/local-whisper-q33-proof-r18.json",
+      "thirdProofSha256": "3e0eb1694a022655a9fc2ebb61f37cf1c0f0a586e73fc727fae7dd58ea11139e",
+      "thirdRaw": "audio-recognition/local-whisper-q33-r18.json"
+    },
+    {
+      "role": "shared",
+      "locator": "#q-35",
+      "questionIds": [
+        "8b0ae49e-b0a6-5313-96e2-2f9f21889748",
+        "024079b8-295b-5d2b-aa5a-be966a22170c"
+      ],
+      "startMs": 3011110,
+      "endMs": 3169920,
+      "mode": "leading-instruction",
+      "reason": "Cue shared chứa lời hướng dẫn trước chuyện; cả hai ASR nhận đủ phần chuyện và câu hỏi 2."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1472120,
+      "endMs": 2134080,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn nguồn dài hơn bản script VNJP; hai ASR nhận đúng số phần, nội dung hướng dẫn và đuôi."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[4]",
+      "questionIds": [],
+      "startMs": 2148500,
+      "endMs": 2630200,
+      "mode": "mondai-tail-asr-omission",
+      "reason": "Reazon bỏ lời cảm ơn đầu lựa chọn cuối nhưng giữ đuôi; Groq nhận đủ.",
+      "anchor": "油断しないようにします"
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2644600,
+      "endMs": 3169920,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn nguồn chi tiết hơn bản script VNJP; hai ASR nhận đúng nội dung và đuôi."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "packageSha": "1b88e13c6eb012b23f3d6b9c8efee58597f61ddbcda967ff3d2dc7a712477e08",
+  "method": "AI review of exact SHA-bound full-master ASR plus three local Whisper.cpp option windows; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-13",
+      "questionIds": [
+        "0ebb71f5-359b-591f-961b-e8d6fd5da19f"
+      ],
+      "startMs": 1482700,
+      "endMs": 1566760,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon K2 bỏ nội dung phương án ④; Groq master nhận đủ và Whisper.cpp độc lập xác nhận よく考えて買ったものは長く使える.",
+      "thirdProof": "audio-recognition/local-whisper-q13-proof-r22.json",
+      "thirdProofSha256": "8dab676df64165495bf42466a6c429cc4331e4e062dc7a98d23c8d714984390b",
+      "thirdRaw": "audio-recognition/local-whisper-q13-r22.json"
+    },
+    {
+      "role": "question",
+      "locator": "#q-18",
+      "questionIds": [
+        "b43a95ba-e60a-56b6-9e1e-87ed10c296fa"
+      ],
+      "startMs": 1952280,
+      "endMs": 2055640,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon bỏ nội dung ④; Groq master và Whisper.cpp độc lập xác nhận 犬は高齢者に癒しを与えてくれる (Whisper nhận gần âm).",
+      "thirdProof": "audio-recognition/local-whisper-q18-proof-r22.json",
+      "thirdProofSha256": "9cab2b7acdb90bfa0c7526d0d9017a4cc9be3a976516ad64126af20394a38b7b",
+      "thirdRaw": "audio-recognition/local-whisper-q18-r22.json"
+    },
+    {
+      "role": "question",
+      "locator": "#q-19",
+      "questionIds": [
+        "0cb8d2c6-009e-5be0-9d35-f5161d1447dd"
+      ],
+      "startMs": 2104460,
+      "endMs": 2129370,
+      "mode": "asr-omission",
+      "reason": "Reazon bỏ đầu câu dẫn nhưng giữ vế バイトが入ってなかったら và đuôi; Groq nhận đủ."
+    },
+    {
+      "role": "question",
+      "locator": "#q-33",
+      "questionIds": [
+        "a15c86da-6f4b-5f31-8bc8-dddae7ac8c79"
+      ],
+      "startMs": 2762790,
+      "endMs": 2901710,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon bỏ nội dung ④; Groq master và Whisper.cpp độc lập xác nhận trò chơi tìm tranh từ một phần hình.",
+      "thirdProof": "audio-recognition/local-whisper-q33-proof-r22.json",
+      "thirdProofSha256": "37e20da77b08a727022e9ceecdccf332b67f2c2d81f4dac5db1fbea341128f80",
+      "thirdRaw": "audio-recognition/local-whisper-q33-r22.json"
+    },
+    {
+      "role": "shared",
+      "locator": "#q-35",
+      "questionIds": [
+        "134fe2fa-2c74-58f0-a0b3-5be9c6bbc9f0",
+        "9ecdf19b-9bf9-5206-a18a-c41bdec28e19"
+      ],
+      "startMs": 2913130,
+      "endMs": 3088620,
+      "mode": "leading-instruction",
+      "reason": "Cue shared chứa lời hướng dẫn trước hội thoại; cả hai ASR nhận đủ thân và câu hỏi cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1428600,
+      "endMs": 2055640,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Đuôi mondai cũng chứa câu 18 Reazon bỏ phương án ④; Groq và Whisper.cpp độc lập xác nhận cả phương án này.",
+      "thirdProof": "audio-recognition/local-whisper-q18-proof-r22.json",
+      "thirdProofSha256": "9cab2b7acdb90bfa0c7526d0d9017a4cc9be3a976516ad64126af20394a38b7b",
+      "thirdRaw": "audio-recognition/local-whisper-q18-r22.json"
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2558440,
+      "endMs": 3088620,
+      "mode": "long-instruction",
+      "reason": "Hướng dẫn phần 5 dài hơn script, hai ASR khớp đầu và đuôi đủ theo ngưỡng."
+    }
+  ]
+}

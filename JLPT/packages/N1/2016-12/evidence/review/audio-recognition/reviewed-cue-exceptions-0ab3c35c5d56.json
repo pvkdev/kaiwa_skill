@@ -1,0 +1,50 @@
+{
+  "packageSha": "0ab3c35c5d569504a227db8de3811266ea0399e009031a3492ee126ac711faec",
+  "method": "AI review of exact SHA-bound dual full-master ASR and local third decode for q35; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-35",
+      "questionIds": [
+        "18089775-a009-55ac-9dea-fda9644f2031"
+      ],
+      "startMs": 3078800,
+      "endMs": 3223730,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon chỉ nhận số và bỏ lời phương án ③/④; Groq master và Whisper.cpp độc lập xác nhận 今ある商品の味を改善する / 味の種類を増やす.",
+      "thirdProof": "audio-recognition/local-whisper-q35-proof-r20.json",
+      "thirdProofSha256": "7fd0f14bc8ef901cc50ff284ee129c44178f053e314b2577860c02d2ce3bcbfc",
+      "thirdRaw": "audio-recognition/local-whisper-q35-r20.json"
+    },
+    {
+      "role": "shared",
+      "locator": "#q-37",
+      "questionIds": [
+        "c58b971e-8410-532a-8046-d6dbeb101d92",
+        "d6e8bedc-74d3-54c0-8698-96f1c190841b"
+      ],
+      "startMs": 3237260,
+      "endMs": 3430190,
+      "mode": "leading-instruction",
+      "reason": "Cue shared bắt đầu bằng hướng dẫn hai câu; hai ASR nhận đủ thân và câu cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1713660,
+      "endMs": 2340630,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn nguồn chi tiết hơn script; cả hai ASR nhận đúng số phần và đuôi."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2866740,
+      "endMs": 3430190,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn nguồn chi tiết hơn script; cả hai ASR nhận đúng số phần và đuôi."
+    }
+  ]
+}

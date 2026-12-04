@@ -1,6 +1,7 @@
 """Export the reviewed, dated JLPT corpus for the Harumi admin folder picker."""
 import argparse
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -9,12 +10,12 @@ from tempfile import TemporaryDirectory
 from uuid import uuid4
 
 from build_catalog import approved_entries
-from build_pilot_bundle import check_bundle, sha256
+from build_pilot_bundle import check_bundle, sha256, upload_assets
 from listening_stt import master_lock
 from verify_capture import verify
 
 
-def export(root):
+def export(root, *, link_assets=False):
     root = root.resolve()
     if not (root / "packages").is_dir():
         raise ValueError("Missing authoring directory: packages")
@@ -55,7 +56,7 @@ def export(root):
                 period = package["exam"]["slug"].replace("/", "-")
                 dest = f"{level}/JLPT-{level}-{period}-r{entry['revision']:02d}/package.json"
                 inputs = [(source, dest, entry["sha256"])]
-                inputs.extend((root / a["path"], a["path"], a["sha256"]) for a in package["assets"])
+                inputs.extend((root / a["path"], a["path"], a["sha256"]) for a in upload_assets(package))
                 for path, name, digest in inputs:
                     if name in manifest:
                         if manifest[name] != digest:
@@ -63,7 +64,13 @@ def export(root):
                         continue
                     target = stage / name
                     target.parent.mkdir(parents=True, exist_ok=True)
-                    shutil.copyfile(path, target)
+                    if link_assets and name.startswith("assets/sha256/"):
+                        try:
+                            os.link(path, target)
+                        except OSError:
+                            shutil.copyfile(path, target)
+                    else:
+                        shutil.copyfile(path, target)
                     manifest[name] = digest
                 entry["path"] = dest
             if entries:
@@ -92,9 +99,11 @@ def export(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--link-assets", action="store_true",
+                        help="Share immutable content-addressed asset files on the same local volume")
     try:
         args = parser.parse_args()
-        count = export(args.root)
+        count = export(args.root, link_assets=args.link_assets)
         print(f"{args.root.resolve() / 'publish-ready'}: {count} approved package(s)")
     except (ValueError, KeyError, OSError, subprocess.CalledProcessError) as error:
         sys.exit(str(error))

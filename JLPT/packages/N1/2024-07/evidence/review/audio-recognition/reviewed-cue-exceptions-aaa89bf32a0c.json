@@ -1,0 +1,56 @@
+{
+  "packageSha": "aaa89bf32a0c4fa05d58ea63766b86147473b4034b10ba1ac62b9ffd4bd9a487",
+  "method": "AI review of exact SHA-bound dual ASR windows; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-28",
+      "questionIds": [
+        "f6246d57-3328-52fc-8ac7-734fbe67a0d1"
+      ],
+      "startMs": 2597610,
+      "endMs": 2779260,
+      "mode": "leading-instruction",
+      "reason": "Cửa sổ đầu chứa lời hướng dẫn câu 1; hai transcript nhận đúng câu mở đầu trong toàn cue."
+    },
+    {
+      "role": "shared",
+      "locator": "#q-30",
+      "questionIds": [
+        "d7e09af5-67c9-5468-8672-513759f6c87a",
+        "64359426-14a3-5d0c-8b4a-3846d5da28f2"
+      ],
+      "startMs": 2787520,
+      "endMs": 2965360,
+      "mode": "leading-instruction",
+      "reason": "Cửa sổ đầu chứa lời hướng dẫn câu 2; hai transcript nhận đúng câu mở đầu trong đoạn shared."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[1]",
+      "questionIds": [],
+      "startMs": 65560,
+      "endMs": 647990,
+      "mode": "instruction-asr",
+      "reason": "Groq lặp token trong lời hướng dẫn 問題1; Reazon nhận đúng câu dẫn và cả hai khớp đuôi mondai."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1553380,
+      "endMs": 2159870,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn 問題3 dài hơn cửa sổ 24 giây; hai nhận dạng xác nhận mốc đầu mondai và đuôi câu cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2582520,
+      "endMs": 2965360,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn 問題5 dài hơn cửa sổ 24 giây; hai nhận dạng xác nhận mốc đầu mondai và đuôi câu cuối."
+    }
+  ]
+}

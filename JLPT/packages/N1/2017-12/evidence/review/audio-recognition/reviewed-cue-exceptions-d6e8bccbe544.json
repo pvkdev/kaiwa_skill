@@ -1,0 +1,47 @@
+{
+  "packageSha": "d6e8bccbe5448bd0f2da45cd261a2df915aca1bd98686ea83af657668f07f43d",
+  "method": "AI review of SHA-bound dual ASR and repeated-source-intro proof; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-24",
+      "questionIds": [
+        "7458f530-b551-50e6-a97c-8f31ff3819e5"
+      ],
+      "startMs": 2539710,
+      "endMs": 2562400,
+      "mode": "asr-omission",
+      "reason": "Reazon bỏ cụm đầu câu dẫn nhưng còn vế 昨日言っといてほしかったよ; Groq nhận đủ và hai đuôi khớp."
+    },
+    {
+      "role": "shared",
+      "locator": "#q-35",
+      "questionIds": [
+        "138b6ad8-21d7-56a9-9e68-1f6f2cc6155e",
+        "8ec6d7b8-738d-5003-9b77-3b1e5893b01a"
+      ],
+      "startMs": 3201190,
+      "endMs": 3387760,
+      "mode": "leading-instruction",
+      "reason": "Cue shared bắt đầu từ lời hướng dẫn hai câu trước đoạn nghe; cả hai ASR nhận đủ nội dung và câu cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1647760,
+      "endMs": 2316950,
+      "mode": "long-instruction",
+      "reason": "Lời hướng dẫn phần 3 của master dài hơn bản script; cả hai ASR xác nhận đầu và đuôi."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2855180,
+      "endMs": 3387760,
+      "mode": "source-wrong-intro",
+      "reason": "Master lặp sai lời dẫn 問題4 trước câu 32, không có 問題5; cue phần 5 bắt đầu đúng câu 32. Hai ASR xác nhận q32–35 và đuôi; xem proof mismatch SHA f9071ae9…"
+    }
+  ]
+}

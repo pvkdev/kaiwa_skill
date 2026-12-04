@@ -1,0 +1,121 @@
+{
+  "basePackageSha": "42c016d0c1ebd8a48eab21648d381ca6b4e808b04e4971b6450f250b8fdce6fc",
+  "masterSha": "617864b8cd07ce204284a4e18386f641db38abbeade6e50b6659465afab59ce7",
+  "headScanSha": "f43d5f8723798d59266c6d663991cf936ad67ea39cb53249b24774d1f8cfa13a",
+  "sources": {
+    "Reazon": {
+      "path": "work/evidence/batch/N1/2011-12/audio-recognition/master-reazon-k2.json",
+      "sha256": "b85c7f5690c7c26630208093805090fe15149c596ef4fc9522ea6d82020daa2e"
+    },
+    "Groq": {
+      "path": "work/stt/617864b8cd07ce204284a4e18386f641db38abbeade6e50b6659465afab59ce7/whisper-large-v3-turbo-ja-300s-v1/timeline-validated-splits.json",
+      "sha256": "bb735d1644887236f5a632cf503a664a6edbafb6d415c5966ed95f079e62173a"
+    }
+  },
+  "firstOpening": {
+    "Reazon": [
+      {
+        "startMs": 7240,
+        "text": "では"
+      },
+      {
+        "startMs": 8040,
+        "text": "始めます"
+      }
+    ],
+    "Groq": [
+      {
+        "startMs": 7380,
+        "text": "では"
+      },
+      {
+        "startMs": 7660,
+        "text": "始"
+      },
+      {
+        "startMs": 8420,
+        "text": "め"
+      },
+      {
+        "startMs": 8600,
+        "text": "ます"
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "mondai": 1,
+      "mondaiId": "4e2e4552-6d1f-5ef6-9777-50234cbc2651",
+      "oldStartMs": 15790,
+      "newStartMs": 7040,
+      "firstQuestionStartMs": 15790,
+      "priorEndMs": 0,
+      "evidence": "Reazon and Groq separately decode では始めます; the source master lacks a full 問題1では introduction."
+    },
+    {
+      "mondai": 2,
+      "mondaiId": "7e370f9a-03cf-5ac8-bd63-98df414c3f6a",
+      "oldStartMs": 748930,
+      "newStartMs": 591280,
+      "firstQuestionStartMs": 748930,
+      "priorEndMs": 575830,
+      "evidence": {
+        "anchorMs": 591480,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 591640
+      }
+    },
+    {
+      "mondai": 3,
+      "mondaiId": "82e914bb-5b78-51e6-a229-66b7ed5901f6",
+      "oldStartMs": 1766470,
+      "newStartMs": 1628060,
+      "firstQuestionStartMs": 1766470,
+      "priorEndMs": 1573110,
+      "evidence": {
+        "anchorMs": 1628260,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 1630540
+      }
+    },
+    {
+      "mondai": 4,
+      "mondaiId": "54369003-0d36-5eca-98b1-b05e3058dac3",
+      "oldStartMs": 2527470,
+      "newStartMs": 2443100,
+      "firstQuestionStartMs": 2527470,
+      "priorEndMs": 2431560,
+      "evidence": {
+        "anchorMs": 2443300,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 2443460
+      }
+    },
+    {
+      "mondai": 5,
+      "mondaiId": "8c19c43f-0513-5915-a663-204be60ab31a",
+      "oldStartMs": 3015280,
+      "newStartMs": 2967540,
+      "firstQuestionStartMs": 3015280,
+      "priorEndMs": 2956130,
+      "evidence": {
+        "anchorMs": 2967740,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 2967840
+      }
+    }
+  ],
+  "method": "Two independent audio-only full-master decodes corroborate the recorded starts. The first mondai starts with partial phrase では始めます; the preceding Chinese advertisement is outside the JLPT cue."
+}
