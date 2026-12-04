@@ -1,0 +1,80 @@
+{
+  "packageSha": "8364e36673f9aa0f9dcd2c227edf6d2dfffc4a8c0a9bb6970a1c5599bd4e9e22",
+  "proofFiles": {
+    "source-check/poster-p27.png": "64d372829379ad215e35addddfb0a4d64a31449ec9e955625bd6621b98f24cdf",
+    "source-check/independent-extract-2001c2e6ec0b.json": "4bd08c9ca28479fb2a2660f19e6e150b0e5a032f6b5e65867966310cf11bf3af",
+    "source-check/independent-extract-b7f67b1a6068.json": "fed98dd6c5938528210691804fd5143fd72b37f0c6c745ca79667bec672194b1"
+  },
+  "decisions": [
+    {
+      "finding": [
+        "mondai",
+        1,
+        "verify instruction source",
+        "master-groq-waveform"
+      ],
+      "reason": "Ở 13 giây có lời dẫn 問題1. Groq và Whisper.cpp cùng nhận diện hướng dẫn nghe câu hỏi trước rồi chọn 1 trong 4; câu 1 bắt đầu sau lời dẫn.",
+      "questionIds": []
+    },
+    {
+      "finding": [
+        "mondai",
+        4,
+        "confirm missing intro",
+        "一番さっき先輩に何言われたか知",
+        [
+          "日本の心臨の変化",
+          "日本の心臨の変化"
+        ]
+      ],
+      "reason": "Đối chiếu đúng thời điểm thay vì hai cụm đã kết thúc trước mốc. Whisper.cpp nhận 1番 tại 1574680 ms; Groq nhận 一番 rồi さっき先輩に何言われたか ngay sát 1574745 ms. Cả hai cùng chuyển sang thoại, không có lời dẫn riêng.",
+      "questionIds": []
+    },
+    {
+      "finding": [
+        "written",
+        "#q-71",
+        "content changed since source baseline"
+      ],
+      "reason": "Poster giấy trang 27 và hai bản trích độc lập xác nhận mỗi nhóm ghi đủ họ tên trên một đơn. Khóa C, câu Nhật, bản Việt và bảng cùng khớp.",
+      "questionIds": [
+        "c5c9c711-ac08-537c-885f-82ae496a2b89"
+      ]
+    },
+    {
+      "finding": [
+        "written",
+        "#q-72",
+        "content changed since source baseline"
+      ],
+      "reason": "Poster giấy ghi dự buổi hướng dẫn ngày 4/10, chuyển tác phẩm vào 7–9 giờ ngày 2/11 rồi dọn lúc 17:15–19:00 ngày 4/11. Khóa B ghi đúng hai việc trước khi mở hội.",
+      "questionIds": [
+        "f98bf987-7ba7-554d-8512-bb8a2682f2d8"
+      ]
+    },
+    {
+      "finding": [
+        "review",
+        "SOURCE_IMAGE_MISPLACED",
+        "listening #q-10 .vnjp-q-image img → #q-5 · HTML gắn sai ảnh. Bốn tranh thu tiền, trang trí, âm thanh, quay video khớp câu q5 hỏi việc ở tiệc và bốn cặp ký hiệu. Q10 hỏi nghiên cứu ngành dịch vụ và có lựa chọn chữ. Đã đổi binding, giữ locator và bytes ảnh gốc."
+      ],
+      "reason": "Ảnh gốc có bốn công việc tại tiệc, đã đối chiếu ảnh và hội thoại câu 5. Đáp án D là イ・エ (trang trí và quay phim). Câu 10 hỏi cách nghiên cứu khoa học và có lựa chọn bằng chữ.",
+      "questionIds": [
+        "8c6ce6a0-d178-5219-a528-b317f6c165f6",
+        "92684277-0060-5e20-8a4b-a04e15791fa1"
+      ]
+    },
+    {
+      "finding": [
+        "review",
+        "SUPPLEMENT_POSTER_REVIEW",
+        "M14 q71–72: poster VNJPClub local bị cắt; revision 2 dùng snapshot web #r71 (SHA ghim) và khóa đối chứng. Admin đối chiếu bản scan đề gốc trước phát hành."
+      ],
+      "reason": "Đã đối chiếu poster với ảnh scan trang 27 và hai bản trích đề độc lập cho câu 71–72.",
+      "questionIds": [
+        "c5c9c711-ac08-537c-885f-82ae496a2b89",
+        "f98bf987-7ba7-554d-8512-bb8a2682f2d8"
+      ]
+    }
+  ]
+}

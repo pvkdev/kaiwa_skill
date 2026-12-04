@@ -1,0 +1,2495 @@
+{
+  "packageSha": "41cb34a95a39b669b16d76cd9257582411b9c4ae365f26fee63ece25ee015ae4",
+  "toolSignature": "45d6726c30223927e11bb6f2c47f5615bb3bc0cab62917c110575fc90b1e46fc",
+  "method": "verify_capture + schema: authenticates source, order and keyed answer. Derived fields and audio evidence are reviewed separately.",
+  "sources": {
+    "written": "4c45d059d3cfcfb5972844f4c237e7ff048c4e1f7702202a5e28b9e8efae56ce",
+    "listening": "c010d0c5c31f96ed69697c090219155537c6c586604d66f220c336bdbcf72f0e",
+    "master": "848356bbfd00e0c4e91b5a20c55bae9a44b4d440fbdad76f912c4974b94b1919",
+    "release-prep-listening-instruction": "4dbac35c6f65802d8ac6a0f90962c0f0ae6006281d8343cf7ce673cb24ecf395",
+    "release-prep-structured-prompt": "2acc0e10518614db5834542b3d287882c33b0da3e899f09ebe53e9f62dc4e392",
+    "release-prep-speaker-label-rows": "d761e68e465c131cda0b23f51c0832a8290a7e98c8949a082be3e4d300f1b350",
+    "release-prep-omission-markers": "8ecee6fca0eee4091e1cd09798c7328310bd2b26298f3a365a5513aaf2344e9c",
+    "release-prep-structural-markers": "e69ab9bc3b81dbef63b5a01ca509401ade8a9bbf5adbf99f8ca450e8e5179856",
+    "release-prep-shared-question-timeline": "65059f78cc376585e62dc632aa6cba1b712c1595be8056917452a0dc6138ef06",
+    "release-prep-shared-question-candidates": "f091f4023fed901304f494fdad360fd520bfbff61e5838d76fe5c5f21d67811a",
+    "release-prep-shared-question-cues": "c0e7f16ed7a22bd4ea614a6435703f7c793530a3f0950b2e5418ffc81f787b02",
+    "release-prep-usage-book-choices": "0e638e7d2ced0b1ddaaae2c086a58379d54dc677c1234e174df2edafa0359033",
+    "release-prep-spotify-verification-manifest": "e8623f793b593642d6014c4386b23c65037aaf5de54ba3f28870821e3b6d1340",
+    "release-prep-rss-master-verification": "4bc36e6af73220593e796a96468fa400b8d6f77cb37d19be11e9ee6834caa03e",
+    "release-prep-bilingual-split-candidates": "fd41f981f37c6448e87ed770aadc62b5b1375d336cb5187981a3050cd70b7c0c",
+    "release-prep-bilingual-sentence-splits": "215ba64ee26f17fd6645b81ebd5bdbf6262afda1be5f9d2f5a44d3b37464772e",
+    "release-prep-bilingual-split-candidates-b": "7d641fdb9a38c2df39e6cd0e55e6feca85d59f552a3b9306111751b6e57d1248",
+    "release-prep-bilingual-sentence-splits-b": "76d08e29aee4cb986abb9ba6a94bc1ca439eecbfd576ac6e76b8aa319da94e8f",
+    "release-prep-bilingual-split-candidates-c": "91ac58cf89b3a9c902db9b70ac1cf418e3de32f1a49c2362722b055150b76200",
+    "release-prep-bilingual-sentence-splits-c": "0e88b113839d0e62ac93b4f5dc822c7d0bf23fd08af0f2a7b5f564ba822c54dd",
+    "release-prep-bilingual-split-candidates-d": "d6613be0a372fab3faee9556d905670cf5e702067aee1f57086c01ea0f59fff4",
+    "release-prep-bilingual-sentence-splits-d": "730dc2e558e2d9f971dd6786d6ac988f9a0627b64e7ae77cc6f6e44e3b56313b",
+    "release-prep-bilingual-extra-selection": "7dcd7e47f25f262c3c149c1bd16a80e0925101c2b59edbfb9a83d068b2caf357",
+    "release-prep-bilingual-extra-splits": "b28f0d9b9f1ccc6a04b38602c3e2e67d77802bedecaec24af6e4efbf67d8425b",
+    "release-prep-2012-12-short-and-phone": "e46e8ddc11b02abc2203f902791cb80d47a08043986336fe10a9dc601bbd10f5",
+    "release-prep-2012-12-theater-membership": "5377fa3d39fc2ebd724fabc53361337f52522dd214599594c1719b18c7e5e9fa",
+    "release-prep-2012-12-childrens-literature": "b3e93ad452df3e21ed1daaf6ec6573e87dac84bf84b39ecd33ebda0033d7b74b",
+    "release-prep-2012-12-dictionary-ab": "e149700799f7da8da0beffc88843c57e31490a9a0322018c89e219d6ae2e5167",
+    "release-prep-2012-12-fast-food": "6b1004c9ee6d48bd05800a84e13669a9a782c8b6a3c15760c77a45736d44b048",
+    "release-prep-2012-12-explain-clearly": "7552e727357d0a0bf280055383ed5048b2bd1b20a503e10d5fb84e81f773afcc",
+    "release-prep-2012-12-education": "2c2fdb98d664a31f6e5a61033dcc2e1432bf9d602affe8edd84810c1493b5ac6",
+    "release-prep-2012-12-advertising": "0ca31ecf67df9b9331d3542c2b662663727a66b27696da0e3a63c19df517a46f",
+    "release-prep-2012-12-bon-dance-cloze": "df27e1c4d89c8a1af851f2dd6dd9bdd5c016523c25002c51a7d0649078e1e248",
+    "release-prep-2012-12-final-sentence-splits": "48ddb0875229ca436c49a7f411abf3e08d1bb8faeabaa9a406e2e6dd89303e81"
+  },
+  "rows": [
+    {
+      "id": "2530ca71-9b45-53fc-8d4a-af3cf34ab0e5",
+      "locator": "#q-1",
+      "sourceId": "written",
+      "questionContentSha": "8607f7550b608cdbc70300a2f88feb47c1f8cd485e488c51035f3c6504fdafd5",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "7231de84-dddf-56cc-9e0a-6a007da2a70f",
+      "locator": "#q-2",
+      "sourceId": "written",
+      "questionContentSha": "540a2a9da2e12196c4b4631bf0c93b46d094a6a1d19801e6a58dd3e2b79a97eb",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "1c372f0c-6347-53a7-94a2-acef74264adb",
+      "locator": "#q-3",
+      "sourceId": "written",
+      "questionContentSha": "98f64cf7ac508ccf30d773d27956f753913ec204bd89cc80364651bdac3ef23d",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "c376b0bc-6c5a-5389-91c6-9af658f4f487",
+      "locator": "#q-4",
+      "sourceId": "written",
+      "questionContentSha": "73002f9589d4d26b7e0fa34d15c986c6a49e89a7f0c8f33d883b1a3843adac05",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "4f38d602-cd73-5cb6-be1a-c21909671364",
+      "locator": "#q-5",
+      "sourceId": "written",
+      "questionContentSha": "f24873084916a8bd63488ccd61c4cb69c91ea244dbb62f4fa28d757fc6b3613d",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "93a9c1ac-494b-536f-ad3b-a068ec669776",
+      "locator": "#q-6",
+      "sourceId": "written",
+      "questionContentSha": "d8298a398629d7409a4ce3473c16eabf993f0e0c88ab5065493232ad766121ed",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "36d4558c-b193-5c26-8a30-0a0140ec8f9d",
+      "locator": "#q-7",
+      "sourceId": "written",
+      "questionContentSha": "2031be4fdaa5161a766829e55d4477043549ec47a893ba94595328b9c2a071a5",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "58995242-7b02-5aa3-8e2b-69ceec246b79",
+      "locator": "#q-8",
+      "sourceId": "written",
+      "questionContentSha": "b8826b0bdf4b567d9acbd05014b166757f0ae1a4fce1eafe6ef2ffebff98751a",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "e15272f5-a095-50d9-80d6-b56634c5c4fc",
+      "locator": "#q-9",
+      "sourceId": "written",
+      "questionContentSha": "2feb57dd690f6fb8ce613087b74c67d4b77a6970b46b876391eb99e6d2badc44",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "94ca802a-33c8-59fd-aaf0-e14eb0f10e62",
+      "locator": "#q-10",
+      "sourceId": "written",
+      "questionContentSha": "3e84393f8d35a8adf605ee77b076c5dfa1b68a95d28f3e22dcc12863990d040f",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "400da19d-c438-589a-a369-0dcaaf6140c9",
+      "locator": "#q-11",
+      "sourceId": "written",
+      "questionContentSha": "eda26c077c33bed4fa8a542b117586be1ff0144f4e572f216154fefcbb84b589",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "30e21ec3-4a07-5fb4-a15d-ffc6044a59bd",
+      "locator": "#q-12",
+      "sourceId": "written",
+      "questionContentSha": "278488ef76f0d4da1d98511a56e48d8f9850b9d724b1dc254794653cea54c439",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "22f1ad22-959f-5ef1-9fba-6f9af073b5c8",
+      "locator": "#q-13",
+      "sourceId": "written",
+      "questionContentSha": "f0ae012864edbb1ad1a17a2a8f43485197cdbf782793947b3cfd235d40c470a8",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "8e628c31-dd52-5a59-b31b-db6c7092eb0e",
+      "locator": "#q-14",
+      "sourceId": "written",
+      "questionContentSha": "f8629ea9dc70a00e32424a830869f7dfe786ae8b86f3c36d09fff60b61852c98",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "451ad18e-853b-5ffe-a546-7f409260b3ff",
+      "locator": "#q-15",
+      "sourceId": "written",
+      "questionContentSha": "c2fc1980682ae09865865dce292dfba963d7e0e6b5a908f79a6a87107c70d21c",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "10ff9d62-71ac-5241-9354-d30b9abce2ba",
+      "locator": "#q-16",
+      "sourceId": "written",
+      "questionContentSha": "e86cdfd8e183898ad4384a6ef0ff98b4dc449e6f8d52c0bc2e47c654843a0c0e",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "34c06d9e-d1a7-5854-a24a-4448b9d95d44",
+      "locator": "#q-17",
+      "sourceId": "written",
+      "questionContentSha": "0998db93f905d8d87ecbcaefacac41b5d59cc362b67221d6d77e18191377414f",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "d3c2dbd3-7167-5279-a291-80a59f1d1e7a",
+      "locator": "#q-18",
+      "sourceId": "written",
+      "questionContentSha": "5fbd5c1f93ac847d1b7b2ee25d6a05ae7aac35687f67d26d9cb155a70f4e6ecf",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "db9474f0-6066-5d7a-b712-059673b32f0b",
+      "locator": "#q-19",
+      "sourceId": "written",
+      "questionContentSha": "3b77ec64447bdbf79296135dce5a8700583087033b3aa1d5853878dc7d7b65fc",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "cfb9dd2d-4b00-5ec7-8ab1-e69fbf1fe945",
+      "locator": "#q-20",
+      "sourceId": "written",
+      "questionContentSha": "5b2e1072e1815c1834c936c7feb9cf1511576786ba61a5b6ce3ee5c599852492",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "cfb9dd2d-4b00-5ec7-8ab1-e69fbf1fe945": [
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b8244995-184e-5749-abba-365b6c8586b4",
+      "locator": "#q-21",
+      "sourceId": "written",
+      "questionContentSha": "53a49cf576dbf2e6b7195756e020217f05e92e9129607f0310de406d3993186c",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "b8244995-184e-5749-abba-365b6c8586b4": [
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bba74333-f6d3-547f-8d17-7e8000340862",
+      "locator": "#q-22",
+      "sourceId": "written",
+      "questionContentSha": "9ca57e55fc0ec4cafd8aaa383ec6d261f8b1fc853ad2d8d458a1d3587c176904",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "bba74333-f6d3-547f-8d17-7e8000340862": [
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "50f4562d-9e71-56a8-a74e-ed98923647f3",
+      "locator": "#q-23",
+      "sourceId": "written",
+      "questionContentSha": "42e6a1db02ca1b078eb5a8e3d3b6be7c91aad9b42c9d1627c07cc206f06c3e2e",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "50f4562d-9e71-56a8-a74e-ed98923647f3": [
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "56a3438b-8ed7-56fd-a71d-13b92a68d5a7",
+      "locator": "#q-24",
+      "sourceId": "written",
+      "questionContentSha": "f9f664cac3871765ad3fcf5dd5b91c6a2d4027dce3181c40d0858aedbec6cb2d",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "56a3438b-8ed7-56fd-a71d-13b92a68d5a7": [
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e118ca5e-fc7a-5a4c-9160-2e2fd7a78747",
+      "locator": "#q-25",
+      "sourceId": "written",
+      "questionContentSha": "381d3ddad0768024016c03d8caa72dcdd480431aa61e588b0083ce400d3ef7b5",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "e118ca5e-fc7a-5a4c-9160-2e2fd7a78747": [
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9ad97ae6-98c3-50b8-979d-21ddbf8a0d15",
+      "locator": "#q-26",
+      "sourceId": "written",
+      "questionContentSha": "6434a2796a87af3147aad486378e40bbda035a8b1d5647f1678ddd696aa5d2ed",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "9465a6bd-df22-585e-bfe4-693dcba89d58",
+      "locator": "#q-27",
+      "sourceId": "written",
+      "questionContentSha": "5bc64b2e5becc16f9b26625f79019b23e205a4698b319b382fa1f5f56600035a",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "16766fac-7301-5755-a4e0-48e6498aa08d",
+      "locator": "#q-28",
+      "sourceId": "written",
+      "questionContentSha": "788b081a1d7db743bedd8b89285ac92ad1e78bed4bfa570d556e8515a90a54ab",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "bfb08449-c39e-55cb-baee-46a4fd790758",
+      "locator": "#q-29",
+      "sourceId": "written",
+      "questionContentSha": "c373f9c282c8a3d1397eeb7ec130ecd9ca88b57e2b72f3fdcb2197253c159b2c",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "da9873f5-cf74-559d-a28f-2b16e986b1c6",
+      "locator": "#q-30",
+      "sourceId": "written",
+      "questionContentSha": "044179f77c8ef84d8a73bb2f7d0455e8d6208ce994c654f4208c66bb6e07010a",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "2c59c385-ea48-5139-866a-dce9992e0d24",
+      "locator": "#q-31",
+      "sourceId": "written",
+      "questionContentSha": "191a15c90f47ca660e41842098f49517be4cee8e90a7d91cb7a92e29ff5e5fda",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "a0981684-ccb7-5c2b-8ae4-8aa38afc556c",
+      "locator": "#q-32",
+      "sourceId": "written",
+      "questionContentSha": "2c20be99e3886b7030dbc0e4a292fe997a32d7a454e61fe2b1aba49bdfd3eb96",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "e73d08ce-9ef2-544c-a293-ca7d84c11a00",
+      "locator": "#q-33",
+      "sourceId": "written",
+      "questionContentSha": "884821db211391de9d1e070d45e4feff09c5dfd5c8074a6137dc439bf6c53135",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "2af664c0-4c76-52f1-a033-3627d52386e7",
+      "locator": "#q-34",
+      "sourceId": "written",
+      "questionContentSha": "f06804fc80f4fd4871f629503cd8e6becb7dfe357e06de11123c580ef2913ca1",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "1863749e-ff3e-5251-b3f4-3958eb40845a",
+      "locator": "#q-35",
+      "sourceId": "written",
+      "questionContentSha": "a7e9cfcaa11e693bda6d26e8f3daaf93dcf7fcd1a8fe4260d21a087029f4e0f1",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "5bf803de-ee05-59e4-adf9-3f62fcd35dc1",
+      "locator": "#q-36",
+      "sourceId": "written",
+      "questionContentSha": "ccafb444db5c46fa410081d44c6c99c5362ece14c2eb4ecb748740e3800fa12e",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "2b765467-5e21-51f6-80de-c06279d5f838",
+      "locator": "#q-37",
+      "sourceId": "written",
+      "questionContentSha": "e569a09dba15e23626c60ec14f0d68f197754dfa08288b374f98526c6ce5589f",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {}
+    },
+    {
+      "id": "0d4bead6-7597-550b-b3c9-018ef2c78829",
+      "locator": "#q-38",
+      "sourceId": "written",
+      "questionContentSha": "637668d9cc07d07f1762bbda6510f16a086afe4335927da8152be5b84b311e15",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {}
+    },
+    {
+      "id": "e8a5c55f-0ec1-574f-a819-2ed94cb96864",
+      "locator": "#q-39",
+      "sourceId": "written",
+      "questionContentSha": "46c866b0d6fbc88a171bdc239311bd0d2be3c3794a26cb830b1cf661daf63886",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {}
+    },
+    {
+      "id": "288af8ed-1509-52d1-b55c-9b568f082c02",
+      "locator": "#q-40",
+      "sourceId": "written",
+      "questionContentSha": "0448dc96bdee521b5da477c086da096fdab735ec08a517bee952879291df4360",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {}
+    },
+    {
+      "id": "be1df439-5f8f-5a0f-af95-d305dc0c06b2",
+      "locator": "#q-41",
+      "sourceId": "written",
+      "questionContentSha": "4159fbf2edfa8fa90105160ff80a95ff48560012839113b9afe6a329fba00714",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "d7cbaf61-0b08-5fde-b023-4c8149332510": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-bon-dance-cloze",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "35be8a61-2953-5d61-870f-999a4dcd2ad5",
+      "locator": "#q-42",
+      "sourceId": "written",
+      "questionContentSha": "58e0688757302f70826bef62dadbec8f72ab0bc9d6d2e0ab2915e85ea62edef9",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "d7cbaf61-0b08-5fde-b023-4c8149332510": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-bon-dance-cloze",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23fdc584-c455-50a2-9971-bb20875a533e",
+      "locator": "#q-43",
+      "sourceId": "written",
+      "questionContentSha": "6022471ce2cd81531ed76abf7097bf352956d66f31beaca54e202edafeabfa81",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "d7cbaf61-0b08-5fde-b023-4c8149332510": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-bon-dance-cloze",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "947c025f-82cc-5b00-bf21-89d226cc53b1",
+      "locator": "#q-44",
+      "sourceId": "written",
+      "questionContentSha": "7eafe1e50ae662dbc2524f0afeb18dae0bece959285039fcd4676fbacf65acc7",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "d7cbaf61-0b08-5fde-b023-4c8149332510": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-bon-dance-cloze",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3be9f970-93b4-5e3a-8899-8bd6e4fb391d",
+      "locator": "#q-45",
+      "sourceId": "written",
+      "questionContentSha": "2226ba6c944e0f4bd62700b2386d3f038192f51da43af1707000c5a0528e3d53",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "d7cbaf61-0b08-5fde-b023-4c8149332510": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-bon-dance-cloze",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c358bd71-0fe2-5a0d-aab7-cd0c286e3773",
+      "locator": "#q-46",
+      "sourceId": "written",
+      "questionContentSha": "7e6cd4e04992f0f61294e3171b966626bb656a5ab00faeb462193f87222c1164",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "2292393e-c4fc-568d-ae65-1166abf1ff24": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-short-and-phone",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d7940955-123e-5736-8a70-d8078311184e",
+      "locator": "#q-47",
+      "sourceId": "written",
+      "questionContentSha": "9ba2ed13adbec253e6846c2c9a0855080e44849392374e1dacc87f83707d6db3",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "cee02910-d990-59ff-8e42-45d838c6b1ed": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-short-and-phone",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1ddb3a5-8fcd-58eb-803a-39b12d3709b6",
+      "locator": "#q-48",
+      "sourceId": "written",
+      "questionContentSha": "18b6cd48c144fe50b14660dcd45e8d87aba49ea9ee29deea7c5725a7f879d6f1",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "47164e90-bdcd-55f6-a547-00c8c5141a56": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-short-and-phone",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2428b8cc-b076-52a2-90e5-a9f31c26612a",
+      "locator": "#q-49",
+      "sourceId": "written",
+      "questionContentSha": "6e91f5f7a12dd30115f2aaf02d35b0a30beba0ec612466843e98e9081d857ce0",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "81f71bf5-75c0-50fa-9697-424e8ec05bc3": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-short-and-phone",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "be3f7993-9a49-5ea3-8dd2-92859853f0b3",
+      "locator": "#q-50",
+      "sourceId": "written",
+      "questionContentSha": "255e6d36116082a1050657b23b382e86187f6c1148b33ada523aac166fdf317e",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "4257a093-00e2-5916-96fe-9af1d4b12e95": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-explain-clearly",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02e58889-e33c-56ae-b483-827c130d1d70",
+      "locator": "#q-51",
+      "sourceId": "written",
+      "questionContentSha": "3f460ad37713da1a1b36dd2971ccdc3fbc669aaca9ff81bce78d4f3f3e4383b1",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "4257a093-00e2-5916-96fe-9af1d4b12e95": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-explain-clearly",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "52dc027f-58c0-5f9c-9f5b-a7a1798094af",
+      "locator": "#q-52",
+      "sourceId": "written",
+      "questionContentSha": "e8533248741c973cd9ee4ff4714c7438f365e6f3ea2350f0f7840589755512c5",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "4257a093-00e2-5916-96fe-9af1d4b12e95": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-explain-clearly",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abaacb99-70ac-567b-913a-6142a0aa58be",
+      "locator": "#q-53",
+      "sourceId": "written",
+      "questionContentSha": "9bc47b7ddfc955bbd00658a553c1bfa09b73aa6e4cb5a772156cdd6436e2fb38",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "f367dbbf-1d78-513c-b08c-b1ca1de507a7": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-childrens-literature",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ab631df-d3f8-54d3-ab37-e05ed5b6b420",
+      "locator": "#q-54",
+      "sourceId": "written",
+      "questionContentSha": "0f3f7f5dd5e14e9ac0b7055a4ff858c3119e8d49547a778ae3fdc95dffdad8a6",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "f367dbbf-1d78-513c-b08c-b1ca1de507a7": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-childrens-literature",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d8980bd7-f237-5784-902a-94f33dfcce02",
+      "locator": "#q-55",
+      "sourceId": "written",
+      "questionContentSha": "e5899fcab174e101925362f665b0050ba7a1043995bb3e78a908ab6b9d42a8fa",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "f367dbbf-1d78-513c-b08c-b1ca1de507a7": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-childrens-literature",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bf78a416-78fb-5566-87ed-253936941e6e",
+      "locator": "#q-56",
+      "sourceId": "written",
+      "questionContentSha": "bf732335f73ad05be1e36f58cdbd1e97fa71cd889a7404f806fb299f828b4412",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "a609b45e-c043-5804-8ea0-650a1f19b4ba": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-omission-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-fast-food",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "de5e717b-344a-5574-8191-827e4a30d85a",
+      "locator": "#q-57",
+      "sourceId": "written",
+      "questionContentSha": "d07efb501b9c5710b7ab28732278a75a2b2868880fe016330f0f1a11b700cdd0",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "a609b45e-c043-5804-8ea0-650a1f19b4ba": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-omission-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-fast-food",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a95ea6d0-afab-5ba9-b2c0-c23c8e248dcf",
+      "locator": "#q-58",
+      "sourceId": "written",
+      "questionContentSha": "81e5f296e659445243cf725d8d25df620bbb2aa4cc7f42142f2081e228c1bfd1",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "a609b45e-c043-5804-8ea0-650a1f19b4ba": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-omission-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-fast-food",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "400ee40d-6dc2-5994-b433-73b5985441d4",
+      "locator": "#q-59",
+      "sourceId": "written",
+      "questionContentSha": "a20a705b36cf9567fb2db0ad37af1ed860cded877e1c32d2d096a675d7745ca2",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "1fc0ec04-12c4-5d42-8319-9e86e3b91bee": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-education",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1438fee5-a337-5492-9414-452b4bad7dc2",
+      "locator": "#q-60",
+      "sourceId": "written",
+      "questionContentSha": "bd47f6c1a56d3ae21a23eb6209ac74585462cbea74efc3e241ad5f6fae071a12",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "1fc0ec04-12c4-5d42-8319-9e86e3b91bee": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-education",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "674a2388-d7a8-58fa-b054-e73187caac27",
+      "locator": "#q-61",
+      "sourceId": "written",
+      "questionContentSha": "98f79cad7ecf9e9ae69e96aa2fd0bd68fcdf20dc0ede9c84c916b5535f7219f7",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "1fc0ec04-12c4-5d42-8319-9e86e3b91bee": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-education",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "15011dac-d4b5-57a3-9dc4-afb608466b14",
+      "locator": "#q-62",
+      "sourceId": "written",
+      "questionContentSha": "575f89f216c0ee9d674360088a0b2c0b231cfb9d58ab70a417079cac319513e9",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "1fc0ec04-12c4-5d42-8319-9e86e3b91bee": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-education",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2b56e88b-72da-5fef-a6e7-a494dda8c4ba",
+      "locator": "#q-63",
+      "sourceId": "written",
+      "questionContentSha": "b818616d81c3701f35794da5862fa0b0a373fd16f800e24ac2f3465769de3a9d",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "9c7efb9c-a7c6-5ad2-bf41-56a4a427f1c4": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-dictionary-ab",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "88f89b76-657e-5ccb-8d02-0f01434447d9",
+      "locator": "#q-64",
+      "sourceId": "written",
+      "questionContentSha": "0bf80c1c7703c7d2127a03c03e0b4385ae72472b34bc127c47b39016670562f7",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "9c7efb9c-a7c6-5ad2-bf41-56a4a427f1c4": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-structural-markers",
+            "status": "pending"
+          },
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-dictionary-ab",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "73801640-b525-5bfc-9b42-1f859195a358",
+      "locator": "#q-65",
+      "sourceId": "written",
+      "questionContentSha": "de3dda8248dddfbaaac542c3b69aab32165715b007394d65368cc0fa9521771b",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "00b34856-dfd9-5ea5-bde4-c6c9c636ec00": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-advertising",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "483af8f6-6d3e-537d-8f51-1c7b14642f29",
+      "locator": "#q-66",
+      "sourceId": "written",
+      "questionContentSha": "db5d86f2c3b0d815425ffe88a74a3d3e52d5bfd173143109f7c673338daf0d4a",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "00b34856-dfd9-5ea5-bde4-c6c9c636ec00": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-advertising",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07f83e90-bbce-559c-904d-97261fc34b28",
+      "locator": "#q-67",
+      "sourceId": "written",
+      "questionContentSha": "d9a3a4290762a5a4a9abf1d87107d7205583ea8d5bcf5211f84dd912de85155f",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "00b34856-dfd9-5ea5-bde4-c6c9c636ec00": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-advertising",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "79127bdf-6136-5acc-9b75-d0e974e8c395",
+      "locator": "#q-68",
+      "sourceId": "written",
+      "questionContentSha": "03a3f834d1f17844b0bd245e7081c5e364925afcc1139e8a011fa9fc4655b363",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "00b34856-dfd9-5ea5-bde4-c6c9c636ec00": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-advertising",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d1234a6d-836b-5fb5-8893-cc55e2490c9d",
+      "locator": "#q-69",
+      "sourceId": "written",
+      "questionContentSha": "2d46d20ce0f7e9c93a4f561cf78e0abaf4ee91d47b800f620e2fcbef7bdec3bc",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "3aa08dd7-749b-58bf-8d54-08243097d7b0": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-theater-membership",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "69d29351-c875-5400-9e19-44df63257b6a",
+      "locator": "#q-70",
+      "sourceId": "written",
+      "questionContentSha": "166799a364c7dcc49e57a99f81ee129cc51163f31bedf462bacdcf5eb718d789",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "3aa08dd7-749b-58bf-8d54-08243097d7b0": [
+          {
+            "pointer": "/passage/viMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-theater-membership",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ae10da05-0aa8-5f95-b806-da85f5cae3ec",
+      "locator": "#q-1",
+      "sourceId": "listening",
+      "questionContentSha": "553b17d03afb742cbc32a64d67084dde743608caa4d99e3bccb9f17193950c56",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "ae10da05-0aa8-5f95-b806-da85f5cae3ec": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-structured-prompt",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-structured-prompt",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3d277fa7-bf49-51dc-85d2-ea4f2c3ec0c9",
+      "locator": "#q-2",
+      "sourceId": "listening",
+      "questionContentSha": "b7856c1406eacafe352241b9569664d82af283e87b74e37f1dfe4ecd4fbbc9b2",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "3d277fa7-bf49-51dc-85d2-ea4f2c3ec0c9": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-extra-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "00f84209-a765-5ece-a425-80b4e5620b91",
+      "locator": "#q-3",
+      "sourceId": "listening",
+      "questionContentSha": "cf325cb6b0a4d54445e0febcd1576fe4a518425670140296fe3bc5368432fcfe",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "00f84209-a765-5ece-a425-80b4e5620b91": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "514e52ca-ea42-5b1e-a105-236496c18482",
+      "locator": "#q-4",
+      "sourceId": "listening",
+      "questionContentSha": "865d7fdc8f205f42dbb2bab8e61b1fc136f916d2309f92729faf438c3f32fb10",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "514e52ca-ea42-5b1e-a105-236496c18482": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-c",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4879213e-1b9a-5221-ac5b-d18c79a75776",
+      "locator": "#q-5",
+      "sourceId": "listening",
+      "questionContentSha": "f81dd5e93d81369d1bc7b427e57a868b3bdbceb0317813f32a773d015eca1fda",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "4879213e-1b9a-5221-ac5b-d18c79a75776": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "933ad61e-68a1-5d8d-a4ed-2e65ea78dfca",
+      "locator": "#q-6",
+      "sourceId": "listening",
+      "questionContentSha": "d17912cd7baea8ca553e106b86fb7fc62124a18da3f487da690aae5d1f1f9e55",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "933ad61e-68a1-5d8d-a4ed-2e65ea78dfca": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-c",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-extra-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "52c49a22-c9b8-57a3-b425-c3583808feb7",
+      "locator": "#q-7",
+      "sourceId": "listening",
+      "questionContentSha": "9679152c7cf1c50e1853abe3a0bced33c3512bde5f57a217f9b749e68995bdfc",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "52c49a22-c9b8-57a3-b425-c3583808feb7": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-b",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05fddcf1-8f6e-5041-8597-666c0006619a",
+      "locator": "#q-8",
+      "sourceId": "listening",
+      "questionContentSha": "e555b684a436f3e0061b2a234b898ff4812665f709b22b0748a9023ee7131847",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "05fddcf1-8f6e-5041-8597-666c0006619a": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f0eec198-7742-58aa-ac0b-ff99a26c5f5e",
+      "locator": "#q-9",
+      "sourceId": "listening",
+      "questionContentSha": "bb514f2676bbd04a614a2d04631fe7ac334703189932b62e77e88202c76c0286",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "f0eec198-7742-58aa-ac0b-ff99a26c5f5e": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-c",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1f0d7ab4-5280-5ab2-9652-bb64549180e0",
+      "locator": "#q-10",
+      "sourceId": "listening",
+      "questionContentSha": "3118ee03fe65fb682145446f83ac83bb1a0a94ff838429f1c9de2f4c77e449e6",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "1f0d7ab4-5280-5ab2-9652-bb64549180e0": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-b",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-d",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-extra-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f901b70e-9901-5ae7-9a67-0601f57b56a0",
+      "locator": "#q-11",
+      "sourceId": "listening",
+      "questionContentSha": "8fb25102ad95bec8ef12e5c3bf1aa56f5206844516333401a5dfe059d0dd26dd",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "f901b70e-9901-5ae7-9a67-0601f57b56a0": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20428a7f-2e56-52bd-9e39-de9fbc48d150",
+      "locator": "#q-12",
+      "sourceId": "listening",
+      "questionContentSha": "eb9f7799da685998927c71a9a49a5c522b839354a34fd4fab705c1b7cc5588cc",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "20428a7f-2e56-52bd-9e39-de9fbc48d150": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-d",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5bc67cc7-32a5-5bfe-a144-9fbb1d504d77",
+      "locator": "#q-13",
+      "sourceId": "listening",
+      "questionContentSha": "7619af0dcfbcfbd4c3c0f4cadd54383df43e17ad2c75282295b6492bb5ce580b",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "5bc67cc7-32a5-5bfe-a144-9fbb1d504d77": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "42424875-577a-5b73-87ec-b39c07d36d6e",
+      "locator": "#q-14",
+      "sourceId": "listening",
+      "questionContentSha": "b923ea9d45a012383dbb441ad6b799e99f0aabc73009b1c1a380559033170853",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "42424875-577a-5b73-87ec-b39c07d36d6e": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6a7c7591-1fb2-5cc9-888f-a25cf4ea14b8",
+      "locator": "#q-15",
+      "sourceId": "listening",
+      "questionContentSha": "c967c63c698124e58256cb7bfcdea126b753ee795f56576916e357c31e7fcbff",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "6a7c7591-1fb2-5cc9-888f-a25cf4ea14b8": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "494bdd5d-4832-5db2-9911-c1fe93940dc4",
+      "locator": "#q-16",
+      "sourceId": "listening",
+      "questionContentSha": "e43afba432061f0184286b90cacb3653645d95f3305ce3b39e55b2a9003e8068",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "494bdd5d-4832-5db2-9911-c1fe93940dc4": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b3d92ca0-8dd8-57ef-bf1f-5f805e37620a",
+      "locator": "#q-17",
+      "sourceId": "listening",
+      "questionContentSha": "e214a2bbece99f1aeb9b034529bc7af2b237d02f65d32a5072412397564018d3",
+      "baselineKeyAndExplanation": true,
+      "answer": "d",
+      "derivedFields": {
+        "b3d92ca0-8dd8-57ef-bf1f-5f805e37620a": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "df11dd54-7416-5bd7-aef7-902c7dc43b7a",
+      "locator": "#q-18",
+      "sourceId": "listening",
+      "questionContentSha": "18c77c3d2ae45c0f714ada7788ccbc69eeccd8cbc5e234ce143d7b0a13b3b836",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "df11dd54-7416-5bd7-aef7-902c7dc43b7a": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-extra-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "66f330dd-42cb-51d2-a9c6-f92d3acd179d",
+      "locator": "#q-19",
+      "sourceId": "listening",
+      "questionContentSha": "47a3bbc85d599d10cafbf63ff3854a9fb334f4ad497639541b63ff1b72168d6e",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "66f330dd-42cb-51d2-a9c6-f92d3acd179d": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-c",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0ee464b4-057b-581d-837e-762f32a877ea",
+      "locator": "#q-20",
+      "sourceId": "listening",
+      "questionContentSha": "bcf6b16881f368f2df90053a41694376fbc7c8b50647b84754f2bde3fce3e4cf",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "0ee464b4-057b-581d-837e-762f32a877ea": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-extra-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4fff3ca1-3f3a-5243-961d-c8ebde475fa2",
+      "locator": "#q-21",
+      "sourceId": "listening",
+      "questionContentSha": "f54d6decac055041ba65134c37b38b4ef4facb39a04d5764af3b7c15af06d3c3",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "4fff3ca1-3f3a-5243-961d-c8ebde475fa2": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2ed4ed62-f1ef-516d-8688-764ea3d2ba38",
+      "locator": "#q-22",
+      "sourceId": "listening",
+      "questionContentSha": "77662be2bb380ee362dc559983ef25b2e823d96d6916ccaf563b705dc04bd6a7",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "2ed4ed62-f1ef-516d-8688-764ea3d2ba38": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "739166e5-2de1-5a19-8c13-a68a96ffffbf",
+      "locator": "#q-23",
+      "sourceId": "listening",
+      "questionContentSha": "da20353990a880fd6e91d1de301d65bc43ac3f0fb1a72ad5e6187a0a5cb350f2",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "739166e5-2de1-5a19-8c13-a68a96ffffbf": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0ff6ce41-5e4b-5c68-8dc4-2eedb210115d",
+      "locator": "#q-24",
+      "sourceId": "listening",
+      "questionContentSha": "653230b23e79e4723a10288bbe0b4757f7ad3b858388c4cf9f9e29cd406326e4",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "0ff6ce41-5e4b-5c68-8dc4-2eedb210115d": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02029dbf-5ac3-5d65-9bad-c5f738c5ca67",
+      "locator": "#q-25",
+      "sourceId": "listening",
+      "questionContentSha": "3d843eaa4525bf4e3e3429d5e7ebc8a6929bdcbdf906f86879a8fe22709aa6bc",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "02029dbf-5ac3-5d65-9bad-c5f738c5ca67": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11831c41-519f-509c-80c9-48d9f87ea236",
+      "locator": "#q-26",
+      "sourceId": "listening",
+      "questionContentSha": "d4f2cd6f740d387a2e790a4617c59db0e2d090796bf1741bb6ae25fdd6f71e22",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "11831c41-519f-509c-80c9-48d9f87ea236": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b7ca0a22-68d9-5b41-9dc9-2828a55f1832",
+      "locator": "#q-27",
+      "sourceId": "listening",
+      "questionContentSha": "19cbe506f918cf48b6e08b903b86eaadb80f8e107cfb2ff874ded6d6a754807b",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "b7ca0a22-68d9-5b41-9dc9-2828a55f1832": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cc167540-6dc9-5c76-bcd1-97df53ae5136",
+      "locator": "#q-28",
+      "sourceId": "listening",
+      "questionContentSha": "f64f546c4c47b88736cc09a6ac4abb2e4610e30ae574ca7f60e0e90de6abd134",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "cc167540-6dc9-5c76-bcd1-97df53ae5136": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d6ee5efe-4145-5bd9-8c0f-d60e12727673",
+      "locator": "#q-29",
+      "sourceId": "listening",
+      "questionContentSha": "b3493921d97dd43b372a932efaa1647f6173634b75dfcdfaa034e646a87fc6cd",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "d6ee5efe-4145-5bd9-8c0f-d60e12727673": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "af3cb158-a1e9-5011-a2fa-6112f22ac391",
+      "locator": "#q-30",
+      "sourceId": "listening",
+      "questionContentSha": "6a7698b86a073f5a2dda4285ae209fe0bc0b94a543cbf3e9a614876c83f2ed69",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "af3cb158-a1e9-5011-a2fa-6112f22ac391": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1e7c611c-be05-5ce9-ae06-dbd546a073e4",
+      "locator": "#q-31",
+      "sourceId": "listening",
+      "questionContentSha": "f8d00ca047947ea451ce1189ce033baed6b7b86fda38d84caa0ca5871f90a162",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "1e7c611c-be05-5ce9-ae06-dbd546a073e4": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3e628f23-3d17-5d78-81f7-6e129be95886",
+      "locator": "#q-32",
+      "sourceId": "listening",
+      "questionContentSha": "a424bf7445b7dbe51355d37a0e2998cd235b42cc7099747c160aa2145e701e53",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "3e628f23-3d17-5d78-81f7-6e129be95886": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02de9854-0162-5663-8b62-ef79a412f007",
+      "locator": "#q-33",
+      "sourceId": "listening",
+      "questionContentSha": "c0d09c0e2fa6937c16aa717ff8984e820dfe7108185c4a4545ae08dc811f85f2",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "02de9854-0162-5663-8b62-ef79a412f007": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "acb07c28-ca83-5afb-bdec-cd935be1bd34",
+      "locator": "#q-34",
+      "sourceId": "listening",
+      "questionContentSha": "1944b5c551f4758451b9d4ce40b7bc52d1561e6d2180cac83181a2066cab6bd3",
+      "baselineKeyAndExplanation": true,
+      "answer": "c",
+      "derivedFields": {
+        "acb07c28-ca83-5afb-bdec-cd935be1bd34": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-b",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits-d",
+            "status": "pending"
+          },
+          {
+            "pointer": "/jlptListenScript/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "334c96f7-bda3-5b64-8db4-1247ceaf4e34",
+      "locator": "#q-35",
+      "sourceId": "listening",
+      "questionContentSha": "0c691ca651660aafdff81498adc5a2b8ba29b6fc54d8609f1d4fade9d41d9d26",
+      "baselineKeyAndExplanation": true,
+      "answer": "b",
+      "derivedFields": {
+        "334c96f7-bda3-5b64-8db4-1247ceaf4e34": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ],
+        "33b6e88a-722a-5e42-aee1-13358bec3740": [
+          {
+            "pointer": "/audio/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/audio/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/audio/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    },
+    {
+      "id": "19481193-0724-57ac-a4d2-542fa30fa09b",
+      "locator": "#q-36",
+      "sourceId": "listening",
+      "questionContentSha": "24a7294f75c384083d0acf2ca846c02a6fa87fb475e815c15d8b95ca2f12a7c0",
+      "baselineKeyAndExplanation": true,
+      "answer": "a",
+      "derivedFields": {
+        "19481193-0724-57ac-a4d2-542fa30fa09b": [
+          {
+            "pointer": "/prompt/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/translationVi",
+            "origin": "ai",
+            "sourceId": "release-prep-listening-instruction",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/0/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/1/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/2/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          },
+          {
+            "pointer": "/choices/3/textVi",
+            "origin": "ai",
+            "sourceId": "release-prep-usage-book-choices",
+            "status": "pending"
+          }
+        ],
+        "33b6e88a-722a-5e42-aee1-13358bec3740": [
+          {
+            "pointer": "/audio/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-speaker-label-rows",
+            "status": "pending"
+          },
+          {
+            "pointer": "/audio/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-bilingual-sentence-splits",
+            "status": "pending"
+          },
+          {
+            "pointer": "/audio/scriptViMd",
+            "origin": "ai",
+            "sourceId": "release-prep-2012-12-final-sentence-splits",
+            "status": "pending"
+          }
+        ]
+      }
+    }
+  ]
+}

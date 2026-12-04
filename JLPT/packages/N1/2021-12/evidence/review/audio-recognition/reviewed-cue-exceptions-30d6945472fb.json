@@ -1,0 +1,59 @@
+{
+  "packageSha": "30d6945472fb9afb5c11c10e9a8a60b88f0a0a3d2099396185e7ef4bb09f287a",
+  "method": "AI review of exact SHA-bound dual ASR windows; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-28",
+      "questionIds": [
+        "8dbc0c55-36b5-58ff-8bca-530b1b84921d"
+      ],
+      "startMs": 2898330,
+      "endMs": 2922430,
+      "mode": "asr-tail-omission",
+      "reason": "Reazon lược ありがとうございます ở phương án cuối nhưng giữ 助かります; Groq nhận đủ phương án và hai transcript khớp cue trước/sau.",
+      "anchor": "助かります"
+    },
+    {
+      "role": "question",
+      "locator": "#q-33",
+      "questionIds": [
+        "72d4e168-15c3-527e-94b8-75619ebf2169"
+      ],
+      "startMs": 3086870,
+      "endMs": 3268270,
+      "mode": "leading-instruction-asr-omission",
+      "reason": "Cửa sổ đầu chứa lời hướng dẫn câu 1; Reazon lược 会社で nhưng nhận 上司と社員2人 và thoại tiếp; Groq nhận đầy đủ, cả hai khớp đuôi."
+    },
+    {
+      "role": "shared",
+      "locator": "#q-35",
+      "questionIds": [
+        "329ea2ff-e09d-5d83-b655-20a927ac2320",
+        "dc987fdb-6e28-5ff5-9a17-301068a4c500"
+      ],
+      "startMs": 3280010,
+      "endMs": 3454050,
+      "mode": "leading-instruction",
+      "reason": "Cửa sổ đầu chứa lời hướng dẫn câu 2; hai transcript nhận đúng câu mở đầu và câu hỏi 2 trong đoạn shared."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1823320,
+      "endMs": 2545790,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn 問題3 dài hơn cửa sổ 24 giây; hai nhận dạng xác nhận mốc đầu mondai và đuôi câu cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 3071760,
+      "endMs": 3454050,
+      "mode": "long-instruction",
+      "reason": "Lời dẫn 問題5 dài hơn cửa sổ 24 giây; hai nhận dạng xác nhận mốc đầu mondai và đuôi câu cuối."
+    }
+  ]
+}

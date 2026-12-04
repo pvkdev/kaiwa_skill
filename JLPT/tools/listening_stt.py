@@ -79,11 +79,19 @@ def request_chunk(path, key):
               ("response_format", "verbose_json"), ("timestamp_granularities[]", "word"),
               ("timestamp_granularities[]", "segment")]
     for attempt in range(3):
-        with path.open("rb") as chunk:
-            response = requests.post("https://api.groq.com/openai/v1/audio/transcriptions",
-                                     headers={"Authorization": f"Bearer {key}"}, data=fields,
-                                     files={"file": ("chunk.flac", chunk, "audio/flac")},
-                                     allow_redirects=False, timeout=(15, 180))
+        try:
+            with path.open("rb") as chunk:
+                response = requests.post("https://api.groq.com/openai/v1/audio/transcriptions",
+                                         headers={"Authorization": f"Bearer {key}"}, data=fields,
+                                         files={"file": ("chunk.flac", chunk, "audio/flac")},
+                                         allow_redirects=False, timeout=(15, 180))
+        except requests.exceptions.SSLError:
+            raise
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as error:
+            if attempt == 2:
+                raise ValueError("Groq connection unavailable. Cached chunks are reusable.") from error
+            time.sleep(2 ** attempt)
+            continue
         if response.status_code == 200:
             return response.json()
         retry_after = response.headers.get("Retry-After")
@@ -114,6 +122,8 @@ def absolute_rows(raw, field, start, end):
             raise ValueError("Invalid chunk timestamp.")
         if hi * 1000 > end - start + 1000:
             raise ValueError("Timestamp exceeds its chunk by more than one second.")
+        if results and start + round(1000 * lo) < results[-1]["startMs"] - 1000:
+            raise ValueError(f"Groq {field} timestamps jumped backwards by more than one second.")
         text = item[key].strip()
         if text:
             results.append({"text": text, "startMs": min(end, start + round(1000 * lo)),

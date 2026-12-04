@@ -6,6 +6,25 @@ Từ gốc JLPT, chạy `py -3 -X utf8 tools/build_publish_ready.py`. Chỉ gói
 
 Admin chọn **cả thư mục publish-ready**. Catalog trỏ tới dạng `N3/JLPT-N3-2024-12-r02/package.json`, cùng `assets/sha256/` ở gốc. Các SHA, URL RSS, UUID và revision giữ nguyên như khi review. [Hợp đồng triển khai admin cho Claude Opus](../../harumi/design/jlpt/ADMIN_IMPLEMENTATION_CONTRACT.md)
 
+
+## Cache media trên máy dev
+
+Harumi phát trực tiếp URL HTTPS trong `masterAudio.rss.enclosureUrl` (URL media của tập Spotify). Bộ upload chỉ chứa catalog, 112 JSON đề và 379 ảnh. MP3 gốc dùng cho STT và đối chiếu thời gian nằm trong kho biên soạn. JSON vẫn ghi SHA của master để các mốc nghe truy được về đúng bản thu. Với gói cũ chưa có RSS, importer tiếp tục hỗ trợ audio local.
+
+Để chuẩn bị cache cho lần xuất mới, chạy từ gốc kho dữ liệu sau khi build thành công:
+
+```powershell
+$mediaCache = New-Item -ItemType Directory -Force -Path 'work/harumi-dev-media'
+Get-ChildItem -LiteralPath 'publish-ready/assets/sha256' -File -Recurse | ForEach-Object {
+    $entry = Join-Path $mediaCache.FullName $_.Name
+    if (!(Test-Path -LiteralPath $entry)) {
+        New-Item -ItemType HardLink -Path $entry -Target $_.FullName | Out-Null
+    }
+}
+```
+
+Trên máy khác, đặt `JLPT_PILOT_MEDIA_DIR` thành đường dẫn tuyệt đối tới cache của máy đó rồi khởi động frontend dev. Nếu máy đã nhập các tài sản từ kho khác, giữ cả những tệp đó trong cache mới theo tên SHA để các đề cũ tiếp tục mở được.
+
 ## Biên soạn và thử một kỳ với hợp đồng 1.3
 
 Gói N3 tháng 12/2025 revision 3 đã kiểm 101 lời giải với HTML gốc. Chọn `pilot-upload/22d5ee6b4eb971a7` để nhập riêng revision này. Sau khi nộp bài, mở **Giải thích đáp án** ở câu nghe có sơ đồ hiệu sách để đối chiếu với VNJPClub.
@@ -68,3 +87,7 @@ Dùng `--output-root <thư-mục-staging>` cho converter khi đối chiếu thay
 - Cùng package và revision đã nhập sạch trả `unchanged`. Bản nguồn mới hơn cập nhật theo UUID. Bản có thay đổi tay trên DB hoặc cùng revision nhưng khác bytes yêu cầu chủ động bật **Cho phép ghi đè**. Preview sẽ chạy lại. Importer từ chối bản cũ hơn, xung đột slug/UUID, mondai dùng bởi đề khác hoặc bản loại bỏ ID câu/mondai đang tham chiếu. Nếu nhận 409 do có người sửa sau preview, kiểm tra lại trước khi ghi. Tạo lại riêng furigana trên đề sạch vẫn cho phép retry import bình thường.
 - `GET /api/exam/admin/jlpt-exams` trả danh sách gói đã nhập. `GET /api/exam/admin/jlpt-exams/{id}` trả `id, name, level, slug, revision, version, content, importMetadata`. `PUT` cùng URL nhận `{expectedVersion,content,name?,masterAudioUrl?,audioSegments?,sentencePairs?}`. Body chứa đầy đủ content với cấu trúc và UUID của bản GET. Sửa sai âm/sai vị trí hoặc sai cấu trúc trả 400. Bản đã đổi sau lần đọc trả 409.
 - Source app ở `frontend/src/components/admin/jlpt-exams`, `frontend/src/lib/exam/jlpt{PilotImport,WorkspaceApi,BlockEnrich}.ts`, `backend/src/Harumi.Exam/Features/ImportJlptPackage`. Khi đổi schema, cập nhật bản nhúng trong backend và so SHA. Kiểm thử frontend bằng `node node_modules/vitest/vitest.mjs run jlpt` ở thư mục frontend; backend bằng `dotnet test backend/tests/Harumi.Exam.Tests/Harumi.Exam.Tests.csproj`. Để chạy test dữ liệu thật, đặt `HARUMI_JLPT_TEST_POSTGRES` đến DB test, `HARUMI_JLPT_TEST_BUNDLE` đến thư mục upload, `HARUMI_JLPT_TEST_QUESTION_COUNT=517`.
+
+## Xuất nhanh thư mục local cùng ổ đĩa
+
+Dùng `py -3 tools/build_publish_ready.py --link-assets` để xuất các gói đã duyệt trên cùng một ổ đĩa. Windows dùng hard link cho các ảnh cần upload. Master đã có enclosure RSS được loại khỏi bộ upload. File JSON của từng đề và catalog vẫn được ghi riêng. Khi thay ảnh hoặc audio, thêm tệp mới theo SHA-256 mới rồi xuất lại. Sửa trực tiếp bytes của tệp media qua một hard link sẽ làm thay đổi tất cả tên cùng trỏ vào tệp đó. Bộ xuất kiểm SHA của từng tệp và tự chuyển sang sao chép nếu hệ thống tệp không hỗ trợ liên kết. Thư mục này vẫn có đủ các tệp để chọn trong Harumi hoặc sao chép sang máy khác.

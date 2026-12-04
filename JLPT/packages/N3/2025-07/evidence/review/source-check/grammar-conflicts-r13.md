@@ -1,0 +1,10 @@
+# N3 2025-07 grammar 問題2 source conflicts
+
+Package r13 SHA-256: `9fbab6319b137fc95c43f16a23858762913cda6ca9e0c8c4c776ff8d1f6f5649`. Captured answer-page HTML: `njlptcenter-grammar-2025-07.html`, SHA-256 `994bf1f7b95a72b1f09aa9ef94fc3760cf1982d4e657c449282f29f9f60a8e93`, URL: https://njlptcenter.wordpress.com/2025/07/07/jlpt-n3-answer-2025-7-grammar/ .
+
+- `86cce171-39ea-5fe6-b3f9-2b524db73f6b`, `#q-50` / 問15: four pieces make `お金を稼ぐことがどれだけ大変なことかわかった。`. The HTML source explanation inserts one extra `が` after `ことか`. The independent answer page has the form without this extra particle. Current r13 preserves the source explanation and flags `SOURCE_EXPLANATION_EXTRA_GA` pending a scoped correction.
+- `303a23be-ffef-571c-aa94-87c9ba4bccdb`, `#q-52` / 問17: captured choice 2 is `作り方`; the four pieces cannot form a grammatical sentence. The completed sentence requires `作り方は`, also present in the [answer page](https://njlptcenter.wordpress.com/2025/07/07/jlpt-n3-answer-2025-7-grammar/), [independent question transcription](https://www.studocu.vn/vn/document/truong-dai-hoc-fpt/japanese-language/n3-%E3%81%88%E3%82%89-%E5%95%8F%E9%A1%8C%E9%9B%86-2025-%E8%AA%9E%E5%BD%99%E3%81%A8%E6%96%87%E6%B3%95%E7%B7%B4%E7%BF%92/175755954) and [published exercise PDF transcription](https://www.scribd.com/document/1059880714/Ebook-N3-14N-7-2026-18-6). Current r13 preserves the captured choice and flags `SOURCE_OPTION_PARTICLE_MISSING` pending a printed-paper image and hash-scoped correction.
+
+This evidence confirms the linguistic conflict and points to the likely correction. It is not a scan of the original exam paper; the JA source fields were not changed in r13. The full Vietnamese meaning was completed independently of this source correction.
+
+Trang 8 PDF bản dựng có dấu Dũng Mori hiển thị đầy đủ bốn mảnh, trong đó phương án 2 ghi 作り方は. Đã kiểm trực quan ảnh cắt và text layer. Bản này do trình soạn thảo xuất PDF, là nguồn đối chiếu độc lập. SHA-256 PDF 2911a5a83b6f148de1a7ffa862dc4e5b5cc239cf1662d0fa0f9bbf8adc8b0f1e. [Trang công bố](https://tiengnhatcoban.net/jlpt-n3-7-2025.html) · [Ảnh trang 8, 問17](tiengnhatcoban-202507-p8-q17.png).

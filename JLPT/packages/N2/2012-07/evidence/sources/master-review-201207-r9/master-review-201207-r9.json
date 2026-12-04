@@ -1,0 +1,99 @@
+{
+  "packageSha": "942e6f98119e43fce7e5decba8d2a5bb678a7f1ec9308eecbe2b27b4e04218d0",
+  "masterSha": "b746823f07a7967a9b486eec096bcabeb044c51215efba1d9a148ece03a06ac0",
+  "dualDigest": "da30d654a9a7526e8a1fd7e217e090a332a4d39fba32dfe0ce9d246600dc3cbf",
+  "engines": {
+    "Whisper.cpp base": {
+      "path": "work/evidence/batch/N2/2012-07/audio-recognition/master-base-q5.json",
+      "sha256": "bf570cd168556b6d46ff31d9371ff5c732cb4a9436281cece608466770a7e6fb",
+      "modelSha": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898"
+    },
+    "Groq Whisper Large V3 Turbo": {
+      "path": "work/stt/b746823f07a7967a9b486eec096bcabeb044c51215efba1d9a148ece03a06ac0/whisper-large-v3-turbo-ja-300s-v1/timeline-validated-splits.json",
+      "sha256": "ea971182fd7660b1ccaf5f8800c7d6c8ee080104bf24b92d9d194e74fbc2a4a9",
+      "model": "whisper-large-v3-turbo"
+    }
+  },
+  "heads": {
+    "fd15463c-355e-5b16-8f7f-cb43a7edfebe": {
+      "anchorMs": 82980,
+      "engines": [
+        "Reazon",
+        "Groq"
+      ],
+      "otherMs": 83160
+    },
+    "40e4285b-afbb-5614-a452-046962ef22ac": {
+      "anchorMs": 540000,
+      "engines": [
+        "Reazon",
+        "Groq"
+      ],
+      "otherMs": 540160
+    },
+    "78dd1c2d-ea22-5f9e-a7a0-979930188db0": {
+      "anchorMs": 1255660,
+      "engines": [
+        "Reazon",
+        "Groq"
+      ],
+      "otherMs": 1255760
+    },
+    "1e3e51ba-9f82-5374-8ae3-a0dfbb516597": {
+      "anchorMs": 1760360,
+      "engines": [
+        "Reazon",
+        "Groq"
+      ],
+      "otherMs": 1760540
+    },
+    "2bcdd76a-bb32-500c-9ad9-23cc30b0b3f9": {
+      "anchorMs": 2123420,
+      "engines": [
+        "Reazon",
+        "Groq"
+      ],
+      "otherMs": 2123600
+    }
+  },
+  "question": {
+    "role": "question",
+    "mondaiId": "1e3e51ba-9f82-5374-8ae3-a0dfbb516597",
+    "questionIds": [
+      "8bf6f503-d7d2-5c43-ae66-63af7bda9852"
+    ],
+    "locator": "#q-22",
+    "startMs": 1947630,
+    "endMs": 1972090,
+    "expectedStart": "お疲れ様。やっぱり新企画のプレゼントは君に限るよ。",
+    "expectedEnd": "３．そう言っていただけると、ありがたいんです。",
+    "script": "お疲れ様。やっぱり新企画のプレゼントは君に限るよ。\n１．以後注意します。申し訳ございません。\n２．限られた時間で、大変だったでしょう。\n３．そう言っていただけると、ありがたいんです。",
+    "evidence": [
+      {
+        "engine": "Whisper.cpp base",
+        "head": "番、お疲れ様、やっぱり新企画のプレゼンは君に関いるよ1、いご注意しますもしわけございません2、限られた時間で大変だったでしょう3、そういっていただけるとあり",
+        "tail": "1、いご注意しますもしわけございません2、限られた時間で大変だったでしょう3、そういっていただけるとありがたい",
+        "body": "番、お疲れ様、やっぱり新企画のプレゼンは君に関いるよ1、いご注意しますもしわけございません2、限られた時間で大変だったでしょう3、そういっていただけるとありがたい",
+        "headMatch": 93.1,
+        "tailMatch": 91.9,
+        "lead": "6",
+        "after": "です"
+      },
+      {
+        "engine": "Groq Whisper Large V3 Turbo",
+        "head": "6番お疲れ様やっぱり新企画のプレゼンは君に限るよ1以後注意します申し訳ございません2限られた時間で大変だったでしょう3そう言っていただけるとありがたいです",
+        "tail": "1以後注意します申し訳ございません2限られた時間で大変だったでしょう3そう言っていただけるとありがたいです",
+        "body": "6番お疲れ様やっぱり新企画のプレゼンは君に限るよ1以後注意します申し訳ございません2限られた時間で大変だったでしょう3そう言っていただけるとありがたいです",
+        "headMatch": 96.6,
+        "tailMatch": 97.4,
+        "lead": "",
+        "after": ""
+      }
+    ]
+  },
+  "bindingReview": {
+    "63–65": "人間の口の特徴",
+    "66–68": "子育て休暇の目的・条件・手続き",
+    "69–70": "A/B 逃げたいという気持ちの比較"
+  }
+}

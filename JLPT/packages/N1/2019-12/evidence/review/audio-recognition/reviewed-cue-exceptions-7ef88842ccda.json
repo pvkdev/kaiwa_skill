@@ -1,0 +1,88 @@
+{
+  "packageSha": "7ef88842ccda9367cb0c7e4df9c5e1a377a129931ad57ca699fa458a0dbf7358",
+  "method": "AI review of SHA-bound full-master ASR, local third decode for q33; no human listening claimed.",
+  "cases": [
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[1]",
+      "questionIds": [],
+      "startMs": 4910,
+      "endMs": 568680,
+      "mode": "source-no-intro",
+      "reason": "Master nguồn bắt đầu phần nghe tại câu đầu, không có lời dẫn mondai; cả Reazon K2 và Groq nhận đúng câu đầu và đuôi phần, với SHA và mốc đã đối chiếu."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[2]",
+      "questionIds": [],
+      "startMs": 583820,
+      "endMs": 1312700,
+      "mode": "source-no-intro",
+      "reason": "Master nguồn bắt đầu phần nghe tại câu đầu, không có lời dẫn mondai; cả Reazon K2 và Groq nhận đúng câu đầu và đuôi phần, với SHA và mốc đã đối chiếu."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1327710,
+      "endMs": 1927170,
+      "mode": "source-no-intro",
+      "reason": "Master nguồn bắt đầu phần nghe tại câu đầu, không có lời dẫn mondai; cả Reazon K2 và Groq nhận đúng câu đầu và đuôi phần, với SHA và mốc đã đối chiếu."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[4]",
+      "questionIds": [],
+      "startMs": 1938270,
+      "endMs": 2376880,
+      "mode": "source-no-intro",
+      "reason": "Master nguồn bắt đầu phần nghe tại câu đầu, không có lời dẫn mondai; cả Reazon K2 và Groq nhận đúng câu đầu và đuôi phần, với SHA và mốc đã đối chiếu."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2388020,
+      "endMs": 2886850,
+      "mode": "source-no-intro",
+      "reason": "Master nguồn bắt đầu phần nghe tại câu đầu, không có lời dẫn mondai; cả Reazon K2 và Groq nhận đúng câu đầu và đuôi phần, với SHA và mốc đã đối chiếu."
+    },
+    {
+      "role": "question",
+      "locator": "#q-23",
+      "questionIds": [
+        "5b98dde9-e42f-5ebc-bfe0-35a63087eb6b"
+      ],
+      "startMs": 2074570,
+      "endMs": 2097730,
+      "mode": "asr-tail-omission",
+      "reason": "Reazon K2 bỏ đầu lựa chọn ③ nhưng còn cụm cuối; Groq nhận đủ câu và hai đầu cue khớp.",
+      "anchor": "気が"
+    },
+    {
+      "role": "question",
+      "locator": "#q-27",
+      "questionIds": [
+        "a30a402b-5f29-5b72-8cda-279922d8bdc7"
+      ],
+      "startMs": 2214140,
+      "endMs": 2234740,
+      "mode": "asr-omission",
+      "reason": "Reazon K2 bỏ cụm tên hai người ở câu dẫn; Groq nhận đủ, đuôi và các cue lân cận khớp."
+    },
+    {
+      "role": "question",
+      "locator": "#q-33",
+      "questionIds": [
+        "d40e443c-ea8c-5dd2-8ad4-7cb890de23fc"
+      ],
+      "startMs": 2574820,
+      "endMs": 2740010,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon K2 chỉ nhận số ③/④, bỏ lời đọc hai lựa chọn. Groq full-master nhận đủ; Whisper.cpp độc lập trên cửa sổ 27,14–27,41 phút xác nhận ③ dịch vụ cho mượn máy ảnh một ngày và ④ tổ chức triển lãm ảnh.",
+      "thirdProof": "audio-recognition/local-whisper-q33-proof-r23.json",
+      "thirdProofSha256": "15fd3803a37826a1cb4ac0997abb29db4d865ffea6e46f378f35a83f4c5d5ef7",
+      "thirdRaw": "audio-recognition/local-whisper-q33-r23.json"
+    }
+  ]
+}

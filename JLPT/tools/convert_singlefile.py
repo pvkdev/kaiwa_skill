@@ -60,6 +60,12 @@ def write_exact(path, data):
     os.replace(stream.name, path)
 
 
+def question_images(question):
+    wrappers = question.find("vnjp-q-image") + question.find("q-body")
+    images = {node for wrapper in wrappers for node in wrapper.walk() if node.tag == "img"}
+    return [node for node in question.walk() if node in images]
+
+
 def first(node, cls):
     return next((n for n in node.walk() if cls in n.classes), None)
 
@@ -546,7 +552,7 @@ class Package:
                 reviewStatus="pending", note=f"{selector}; source bytes {self.capture_hash}; patch SHA-256 {self.editorial_hash}."))
         else:
             self.issue("EXPLANATION_TO_AUTHOR", f"{self.source} {selector} · AI cần soạn lời giải khi đủ căn cứ.", uid)
-        images = [img for n in original.find("vnjp-q-image") for img in n.walk() if img.tag == "img"]
+        images = question_images(original)
         if len(images) > 1:
             raise ValueError(f"Multiple question images: {selector}")
         if images:
@@ -585,6 +591,13 @@ class Package:
                     current = dict(id=self.node(f"{section}/m{number}", loc, heading.text()),
                         section=section, mondaiNumber=number, label=label,
                         instruction=tidy(ja(first(element, "tieude"))), blocks=[])
+                    if self.level == "N2" and section == "choukai":
+                        wrong_directions = ((number == 4 and "やじるし" in current["instruction"])
+                                            or (number == 5 and "そのへんじ" in current["instruction"]))
+                        if wrong_directions:
+                            self.issue("LISTENING_INSTRUCTION_MISMATCH",
+                                       "Chỉ dẫn HTML thuộc dạng câu N3. Đối chiếu hướng dẫn của mondai N2 trước phát hành.",
+                                       current["id"], severity="error")
                     self.content[section]["mondais"].append(current)
                     grouped[key] = current
                 if section == "choukai" and (player := first(element, "vnjp-choukai-mondai-player")):

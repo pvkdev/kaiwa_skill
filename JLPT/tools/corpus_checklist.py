@@ -16,6 +16,12 @@ sys.path.insert(0, str(ROOT / ".agents/skills/jlpt-exam-ingest/scripts"))
 from audit_sources import audit_page
 
 
+SINGLE_SECTION_EXAMS = {
+    ("N3", "2015-07"): ("written", "N3/1507/KIEM_TRA.md"),
+    ("N1", "2026-07"): ("listening", "N1/2607/KIEM_TRA.md"),
+}
+
+
 def write_report(path, text):
     with NamedTemporaryFile(dir=path.parent, suffix=".tmp", delete=False) as stream:
         tmp = Path(stream.name)
@@ -36,6 +42,19 @@ def inventory(root):
         else:
             periods[(page["level"], page["period"])].append(page)
     packages = {(p.parent.parent.name, p.parent.name): p for p in (root / "packages").glob("*/*/package.json")}
+    author_roots = {}
+    index = root / "work/evidence/batch/release-prep-index.json"
+    if index.is_file():
+        for row in json.loads(index.read_bytes())["periods"]:
+            key = row["level"], row["period"]
+            staged = root / row["package"]
+            canonical = packages.get(key)
+            if not staged.is_file() or row["draftValidation"] != "PASS" or sha256(staged) != row["sha256"]:
+                continue
+            if canonical and json.loads(canonical.read_bytes())["revision"] >= row["revision"]:
+                continue
+            packages[key] = staged
+            author_roots[key] = root / row["authorRoot"]
     masters = defaultdict(list)
     for path in root.glob("N[1-5]/*/*"):
         if path.parent.name.lower() in ("old", "sample") or not path.is_file():
@@ -53,7 +72,7 @@ def inventory(root):
                 continue
             # The admin may move a capture to old/ after freezing a package.
             try:
-                archived = source_snapshot(root, s)
+                archived = source_snapshot(author_roots.get((level, period), root), s)
             except ValueError:
                 continue
             if sha256(archived) == s["sha256"]:
@@ -77,12 +96,12 @@ def inventory(root):
                     for q in b["questions"]:
                         if shared or (q.get("jlptListenScript") or {}).get("scriptJaMd", "").strip():
                             scripts.add(nodes.get(q["id"]))
-        scope = "written" if (level, period) == ("N3", "2015-07") and not captures["listening"] else "full"
+        scope, scope_evidence = SINGLE_SECTION_EXAMS.get((level, period), ("full", None))
         master = (package or {}).get("masterAudio") or {}
         playable = master.get("assetId") or master.get("rss")
         local = masters[level, period]
         gaps = []
-        for part in (("written",) if scope == "written" else ("written", "listening")):
+        for part in (("written", "listening") if scope == "full" else (scope,)):
             if captures[part] != 1:
                 gaps.append({"owner": "admin" if not captures[part] else "editor", "field": part,
                              "detail": "thiếu HTML" if not captures[part] else "có nhiều HTML cần đối chiếu"})
@@ -129,7 +148,7 @@ def inventory(root):
                           revision=package["revision"] if package else None, counts=counts,
                           audioUrl=(master.get("rss") or {}).get("enclosureUrl"),
                           localAudio=local,
-                          scopeEvidence="N3/1507/KIEM_TRA.md" if scope == "written" else None,
+                          scopeEvidence=scope_evidence,
                           sources=[dict(path=p["path"], sha256=p["sha256"], part=p["section"],
                                         questions=p["questionCount"],
                                         unverifiedKeys=p.get("unverifiedKeys", []), missingScript=p.get("requestScript", []),
@@ -153,9 +172,10 @@ def main():
         for page in exam["sources"]:
             sizes[page["part"]] += page["questions"]
         package = f"[r{exam['revision']}](../{exam['package']})" if exam["package"] else "Chờ biên soạn"
-        listen = sizes["listening"] if exam["scope"] == "full" else "Nguồn chỉ có phần viết"
+        written = sizes["written"] if exam["scope"] != "listening" else "Ngoài phạm vi"
+        listen = sizes["listening"] if exam["scope"] != "written" else "Ngoài phạm vi"
         state = "Hoàn thành" if exam["status"] == "complete" else "Còn thiếu"
-        lines.append(f"| {exam['level']} | {exam['slug']} | {sizes['written']} | {listen} | {package} | {state} |")
+        lines.append(f"| {exam['level']} | {exam['slug']} | {written} | {listen} | {package} | {state} |")
         requested = [gap for gap in exam["gaps"] if gap["owner"] == "admin"]
         has_master_request = any(gap["field"] == "master" for gap in requested)
         if has_master_request:

@@ -1,0 +1,62 @@
+{
+  "packageSha": "e94c3fe5bc557677343462c8f76ceaee3151c164cb812ccb04e9382905983059",
+  "method": "AI review of exact SHA-bound dual ASR windows and local third decode for q33; no human listening claimed.",
+  "cases": [
+    {
+      "role": "question",
+      "locator": "#q-21",
+      "questionIds": [
+        "0dcf26ae-4ff3-5819-be7d-3664aa4be238"
+      ],
+      "startMs": 2232190,
+      "endMs": 2251530,
+      "mode": "asr-tail-omission",
+      "reason": "Reazon bỏ lời chúc mừng đầu lựa chọn ③ nhưng giữ phần cuối; Groq nhận đủ và mốc đầu khớp.",
+      "anchor": "頑張ったね"
+    },
+    {
+      "role": "question",
+      "locator": "#q-33",
+      "questionIds": [
+        "6747aa6b-bd77-5fc1-aec0-b3d3ea853b68"
+      ],
+      "startMs": 2812370,
+      "endMs": 2970340,
+      "mode": "third-asr-tail-confirmation",
+      "reason": "Reazon chỉ nhận số phương án; Groq master nhận đủ, Whisper.cpp cục bộ độc lập xác nhận lựa chọn ④ Internet đặt lịch và ③ ghế mát xa.",
+      "thirdProof": "audio-recognition/local-whisper-q33-proof-r25.json",
+      "thirdProofSha256": "452af32c632a651ad25533d0e8196e58037c073f86ac7d07243a21111cb9fbc0",
+      "thirdRaw": "audio-recognition/local-whisper-q33-r25.json"
+    },
+    {
+      "role": "shared",
+      "locator": "#q-35",
+      "questionIds": [
+        "54075f8a-46e1-561e-8133-0e70d35b4998",
+        "9c2e8955-9599-5ea5-ad88-67b4f48f499f"
+      ],
+      "startMs": 2982040,
+      "endMs": 3152830,
+      "mode": "leading-instruction-asr-omission",
+      "reason": "Cue shared chứa lời hướng dẫn hai câu trước chuyện; cả hai ASR nhận đủ nội dung và câu hỏi cuối."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "questionIds": [],
+      "startMs": 1485940,
+      "endMs": 2121690,
+      "mode": "long-instruction",
+      "reason": "Lời hướng dẫn nguồn dài hơn bản script; cả hai ASR xác nhận phần và đuôi."
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "questionIds": [],
+      "startMs": 2603460,
+      "endMs": 3152830,
+      "mode": "long-instruction",
+      "reason": "Lời hướng dẫn nguồn có thêm phần không có câu luyện tập; cả hai ASR xác nhận phần và đuôi."
+    }
+  ]
+}

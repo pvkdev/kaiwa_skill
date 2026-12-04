@@ -1,0 +1,1121 @@
+{
+  "packageSha": "6b19739b39bed73a6841ed035ab7f39a02e5765595b97293618ed772a8eeab6f",
+  "masterSha": "dd567c324727c24f457180c5effa073d5aede464c58f24b14aa23aa43482942c",
+  "dualEvidenceSha": "2609912325b44a4d7c7b420494363d2501316de81fc8630099482f2ae7a8a544",
+  "engines": {
+    "Whisper.cpp base": {
+      "path": "work/evidence/batch/N3/2024-12/audio-recognition/master-base-q5.json",
+      "sha256": "46d23ebca5dfb4b54d58d6fb4a72db482eab985ddeb5e784f841bb2de23fe9f3",
+      "modelSha": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898"
+    },
+    "ReazonSpeech K2": {
+      "path": "work/evidence/batch/N3/2024-12/audio-recognition/master-reazon-k2.json",
+      "sha256": "c0dd26252660dadd8832951809d279805ed482dd4aad3d2fae1f6200b5d4970c",
+      "model": "291488c8151be24d7da4bf7af26e533fad96e407"
+    },
+    "Groq Whisper Large V3 Turbo": {
+      "path": "work/stt/dd567c324727c24f457180c5effa073d5aede464c58f24b14aa23aa43482942c/whisper-large-v3-turbo-ja-300s-v1/timeline-validated-splits.json",
+      "sha256": "81ac1bdc0c2e40fdfd34b3d26b07bed027acaaf5c98e6182af4b6ec8d84197fd",
+      "model": "whisper-large-v3-turbo"
+    }
+  },
+  "method": "Three independent ASR timelines, lexical head/tail review and manually stated semantic adjudication of three weak fuzzy scores; no claim of direct human listening. r10→r11 changes only Vietnamese option-number punctuation, not JA scripts or cue timing.",
+  "cues": [
+    {
+      "role": "question",
+      "locator": "#q-1",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [
+        "ac3629d5-b500-54cd-a267-0fbf5d2c6dc5"
+      ],
+      "startMs": 189300,
+      "endMs": 246680,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.6,
+          "tailMatch": 98.5
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-2",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [
+        "d3134c64-b72a-54a5-a508-79800ba0ce4a"
+      ],
+      "startMs": 258500,
+      "endMs": 332660,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 55.8,
+          "tailMatch": 98.4
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 96.8,
+          "tailMatch": 88.5
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-3",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [
+        "6fdd84c3-461c-5178-8ff8-68e5a0799a8d"
+      ],
+      "startMs": 344400,
+      "endMs": 424490,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 95.6,
+          "tailMatch": 90.6
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-4",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [
+        "62bf6516-bec1-5077-9cc1-cdccca3f99ec"
+      ],
+      "startMs": 436210,
+      "endMs": 530390,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 95.7,
+          "tailMatch": 90.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-5",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [
+        "877fbdd4-c13a-565d-9d56-4431094ef262"
+      ],
+      "startMs": 542120,
+      "endMs": 637640,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 37.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-6",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [
+        "6e331505-8f9e-51fb-acf2-00f81863f6ce"
+      ],
+      "startMs": 649410,
+      "endMs": 715180,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 97.7,
+          "tailMatch": 98.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-7",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [
+        "eaa1f180-d028-5754-a85d-387ed5a9a371"
+      ],
+      "startMs": 871490,
+      "endMs": 956280,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 92.7,
+          "tailMatch": 94.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 94.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 95.2,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-8",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [
+        "09446558-915f-5fdb-8e76-2e5a530b06b7"
+      ],
+      "startMs": 968000,
+      "endMs": 1066020,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 84.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-9",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [
+        "a37a6052-958b-575c-b350-ef4a2c81558c"
+      ],
+      "startMs": 1077700,
+      "endMs": 1181150,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.7,
+          "tailMatch": 80.8
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-10",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [
+        "3bb22a63-50e1-5588-966d-1309fae814a1"
+      ],
+      "startMs": 1192910,
+      "endMs": 1273460,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-11",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [
+        "50a9ad6d-2f1a-5c9f-bf99-9c602cc860f0"
+      ],
+      "startMs": 1285220,
+      "endMs": 1400240,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 95.1
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 94.4,
+          "tailMatch": 95.1
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-12",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [
+        "43d72fe4-286b-5d0f-830a-553fe4765b38"
+      ],
+      "startMs": 1411900,
+      "endMs": 1505100,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 91.5,
+          "tailMatch": 94.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 96.4,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 97.1,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-13",
+      "mondaiId": "e630eede-4a1d-527c-9dd5-94b56ba7e920",
+      "questionIds": [
+        "7a45d83b-6538-577c-9a43-8cb1e52a9bba"
+      ],
+      "startMs": 1710100,
+      "endMs": 1804160,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 95.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 97.5,
+          "tailMatch": 95.2
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-14",
+      "mondaiId": "e630eede-4a1d-527c-9dd5-94b56ba7e920",
+      "questionIds": [
+        "f7c5b94e-5d1e-599f-bec5-90ae718dfe3e"
+      ],
+      "startMs": 1811900,
+      "endMs": 1909260,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.6,
+          "tailMatch": 57.1
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-15",
+      "mondaiId": "e630eede-4a1d-527c-9dd5-94b56ba7e920",
+      "questionIds": [
+        "901ca814-ec89-50b6-86b5-604551eb2dc5"
+      ],
+      "startMs": 1917000,
+      "endMs": 1991400,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 85.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.6
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-16",
+      "mondaiId": "a80e6023-ed36-5460-b07c-d9b59d2e3636",
+      "questionIds": [
+        "8c8e8315-58ec-5d55-8b10-aa49e25407d5"
+      ],
+      "startMs": 2080400,
+      "endMs": 2104870,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 85.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 90.9
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 90.9
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-17",
+      "mondaiId": "a80e6023-ed36-5460-b07c-d9b59d2e3636",
+      "questionIds": [
+        "0b57cb54-7a54-5510-9258-43fde75c099d"
+      ],
+      "startMs": 2114800,
+      "endMs": 2140980,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 47.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.3
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-18",
+      "mondaiId": "a80e6023-ed36-5460-b07c-d9b59d2e3636",
+      "questionIds": [
+        "a858d88b-d209-5486-926e-6f0f8c32b29a"
+      ],
+      "startMs": 2150900,
+      "endMs": 2175560,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 88.6,
+          "tailMatch": 94.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 90.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-19",
+      "mondaiId": "a80e6023-ed36-5460-b07c-d9b59d2e3636",
+      "questionIds": [
+        "1f4abe9c-6638-55cb-9c71-61333422fca5"
+      ],
+      "startMs": 2185400,
+      "endMs": 2214470,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 95.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 93.3
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 97.9
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-20",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "4a0a80fb-57a0-5f2a-a913-181916887000"
+      ],
+      "startMs": 2308590,
+      "endMs": 2334300,
+      "strictEngines": [
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": "Whisper.cpp phonetically retains the afternoon tennis practice and advice (ゴモのテニスの練習寄せんだろ); Groq resolves the full sentence, while Reazon independently resolves the final choice. The r10 end 2,334,300 ms follows the final syllable in Reazon and Groq.",
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 84.0,
+          "tailMatch": 66.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 61.9,
+          "tailMatch": 66.7
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-21",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "9d71e085-6d51-5d5c-b025-7d4b4b987b1f"
+      ],
+      "startMs": 2341510,
+      "endMs": 2365560,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 93.1,
+          "tailMatch": 73.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 93.1,
+          "tailMatch": 90.9
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 93.1,
+          "tailMatch": 90.9
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-22",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "2e40d834-990e-5b63-82e6-6fbd08c55694"
+      ],
+      "startMs": 2373500,
+      "endMs": 2399470,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 95.1,
+          "tailMatch": 75.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.6
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-23",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "686fd463-c3cf-5ca6-9d38-a6be1d966ba7"
+      ],
+      "startMs": 2407410,
+      "endMs": 2434760,
+      "strictEngines": [
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": "Groq resolves the final response exactly. Reazon independently has はい…お待ちしていますね, with 返事 weakly decoded; its final ね is inside the cue. Whisper also has 返事 phonetically as 編じ and its timing drifts after the cue.",
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 95.5,
+          "tailMatch": 80.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 78.6
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-24",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "adb04fce-088f-5449-8e93-ee305aaa3f32"
+      ],
+      "startMs": 2442720,
+      "endMs": 2464910,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 76.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 89.7
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-25",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "27810bba-9419-5eb8-b203-d26fbaf854c2"
+      ],
+      "startMs": 2472800,
+      "endMs": 2498920,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 86.8,
+          "tailMatch": 94.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 94.7
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-26",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "7a08a64d-5040-54e5-9e3e-a517d398f252"
+      ],
+      "startMs": 2506800,
+      "endMs": 2534100,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 80.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.6
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-27",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "6cdd95b9-a37b-560b-b830-829528669e25"
+      ],
+      "startMs": 2541990,
+      "endMs": 2570470,
+      "strictEngines": [
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 91.5,
+          "tailMatch": 78.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 93.8
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "locator": "#q-28",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [
+        "9009fc60-ea7d-5b18-a2d7-b768e9b9a3bd"
+      ],
+      "startMs": 2578390,
+      "endMs": 2606000,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 93.9,
+          "tailMatch": 96.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.3
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[1]",
+      "mondaiId": "6666bca7-5440-5e25-9650-9add1c449b27",
+      "questionIds": [],
+      "startMs": 74700,
+      "endMs": 715180,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 94.2,
+          "tailMatch": 98.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 92.8,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[2]",
+      "mondaiId": "51eb687f-3b58-5af3-b340-8764270090eb",
+      "questionIds": [],
+      "startMs": 727700,
+      "endMs": 1505100,
+      "strictEngines": [
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": "All three decoders locate the start of spoken 問題2 near 727,800 ms. The spoken guidance says 問題用紙を見てください/時間があります, while captured HTML instruction uses the equivalent せんたくしを読んでください/読む時間があります. Preserve source instruction; no question or key changes.",
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 79.1,
+          "tailMatch": 94.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 82.5,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 86.6,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[3]",
+      "mondaiId": "e630eede-4a1d-527c-9dd5-94b56ba7e920",
+      "questionIds": [],
+      "startMs": 1554500,
+      "endMs": 1991400,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 85.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 93.9,
+          "tailMatch": 96.6
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 93.8,
+          "tailMatch": 100.0
+        }
+      ]
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[4]",
+      "mondaiId": "a80e6023-ed36-5460-b07c-d9b59d2e3636",
+      "questionIds": [],
+      "startMs": 1999900,
+      "endMs": 2214470,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 92.9,
+          "tailMatch": 95.7
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 92.9,
+          "tailMatch": 93.3
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 100.0,
+          "tailMatch": 97.9
+        }
+      ]
+    },
+    {
+      "role": "mondai",
+      "locator": "(.mondai-block)[5]",
+      "mondaiId": "5d721826-f3dc-5873-b303-f0dc8d859c9a",
+      "questionIds": [],
+      "startMs": 2225500,
+      "endMs": 2606000,
+      "strictEngines": [
+        "Whisper.cpp base",
+        "ReazonSpeech K2",
+        "Groq Whisper Large V3 Turbo"
+      ],
+      "manualSemanticAdjudication": null,
+      "decision": "approved",
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 92.7,
+          "tailMatch": 96.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 94.0,
+          "tailMatch": 96.3
+        },
+        {
+          "engine": "Groq Whisper Large V3 Turbo",
+          "headMatch": 98.2,
+          "tailMatch": 100.0
+        }
+      ]
+    }
+  ],
+  "unresolved": []
+}

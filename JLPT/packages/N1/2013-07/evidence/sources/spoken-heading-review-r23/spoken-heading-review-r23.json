@@ -1,0 +1,298 @@
+{
+  "base": "9a99cd2034d3d039827f65bbf2a5cb8011bcbdbeaf5caf675f59b99acace68c0",
+  "masterSha": "75e34c516a4ffc1b81b16094525813d601c80c819b393b516610e3b9e6dde6be",
+  "sources": {
+    "Reazon": {
+      "path": "work/evidence/batch/N1/2013-07/audio-recognition/master-reazon-k2.json",
+      "sha256": "0bc347bcb1040f3299953e9c424bd978766f20c21dbdac2369dc9a60d9827a14"
+    },
+    "Groq": {
+      "path": "work/stt/75e34c516a4ffc1b81b16094525813d601c80c819b393b516610e3b9e6dde6be/whisper-large-v3-turbo-ja-300s-v1/timeline-validated-splits.json",
+      "sha256": "5921a6f4f723e6dba5c07fe662c9d48d2793159c5936789ce57d888833163c48"
+    },
+    "Groq-window": {
+      "path": "work/stt/75e34c516a4ffc1b81b16094525813d601c80c819b393b516610e3b9e6dde6be/whisper-large-v3-turbo-ja-300s-v1/timeline-1233000-1249000.json",
+      "sha256": "03ca8cb6c9249dff08fc90c0d9384d510e7b0e4497327251b34a65200bdc8821"
+    }
+  },
+  "rows": [
+    {
+      "number": 1,
+      "previous": {
+        "mondaiId": "d321d1ca-b47c-52ed-8eef-3212e681376d",
+        "questionIds": [],
+        "role": "mondai",
+        "startMs": 104550,
+        "endMs": 578960,
+        "sourceId": "listening",
+        "locator": "Question span: #q-1 .vnjp-choukai-q-player[data-start] to #q-6 .vnjp-choukai-q-player[data-start] (intro not measured)"
+      },
+      "chosen": 76240,
+      "evidence": {
+        "mondaiId": "d321d1ca-b47c-52ed-8eef-3212e681376d",
+        "number": 1,
+        "oldStart": 104550,
+        "firstQuestion": 104550,
+        "endMs": 578960,
+        "priorEnd": 0,
+        "hits": {
+          "Reazon": [
+            [
+              76340,
+              77880,
+              "問題一"
+            ],
+            [
+              78540,
+              80000,
+              "問題一では"
+            ]
+          ],
+          "Groq": [
+            [
+              76520,
+              76960,
+              "問題1問題1ではまず質問を"
+            ],
+            [
+              78620,
+              79060,
+              "問題1ではまず質問を聞いて"
+            ]
+          ]
+        },
+        "corroborated": {
+          "anchorMs": 76340,
+          "engines": [
+            "Reazon",
+            "Groq"
+          ],
+          "otherMs": 76520
+        }
+      }
+    },
+    {
+      "number": 2,
+      "previous": {
+        "mondaiId": "f5a9c2d6-a39d-5eb3-9d79-095ff863216f",
+        "questionIds": [],
+        "role": "mondai",
+        "startMs": 621180,
+        "endMs": 1191070,
+        "sourceId": "listening",
+        "locator": "Question span: #q-7 .vnjp-choukai-q-player[data-start] to #q-12 .vnjp-choukai-q-player[data-start] (intro not measured)"
+      },
+      "chosen": 583780,
+      "evidence": {
+        "mondaiId": "f5a9c2d6-a39d-5eb3-9d79-095ff863216f",
+        "number": 2,
+        "oldStart": 621180,
+        "firstQuestion": 621180,
+        "endMs": 1191070,
+        "priorEnd": 578960,
+        "hits": {
+          "Reazon": [
+            [
+              583880,
+              585220,
+              "問題二"
+            ],
+            [
+              585940,
+              587280,
+              "問題二では"
+            ]
+          ],
+          "Groq": [
+            [
+              584040,
+              584500,
+              "問題2問題2ではまず質問を"
+            ],
+            [
+              585780,
+              586480,
+              "問題2ではまず質問を聞いて"
+            ]
+          ]
+        },
+        "corroborated": {
+          "anchorMs": 583880,
+          "engines": [
+            "Reazon",
+            "Groq"
+          ],
+          "otherMs": 584040
+        }
+      }
+    },
+    {
+      "number": 3,
+      "previous": {
+        "mondaiId": "f068b001-9d62-589f-b0b4-45b686a8d65b",
+        "questionIds": [],
+        "role": "mondai",
+        "startMs": 1289800,
+        "endMs": 1904470,
+        "sourceId": "listening",
+        "locator": "Question span: #q-13 .vnjp-choukai-q-player[data-start] to #q-18 .vnjp-choukai-q-player[data-start] (intro not measured)"
+      },
+      "chosen": 1235440,
+      "evidence": {
+        "mondaiId": "f068b001-9d62-589f-b0b4-45b686a8d65b",
+        "number": 3,
+        "oldStart": 1289800,
+        "firstQuestion": 1289800,
+        "endMs": 1904470,
+        "priorEnd": 1191070,
+        "hits": {
+          "Reazon": [
+            [
+              1235540,
+              1236980,
+              "問題三"
+            ],
+            [
+              1237680,
+              1239200,
+              "問題三では"
+            ]
+          ],
+          "Groq": [
+            [
+              1238000,
+              1238280,
+              "問題3では問題用紙に何も"
+            ]
+          ]
+        },
+        "corroborated": {
+          "anchorMs": 1235540,
+          "otherMs": 1235720,
+          "engines": [
+            "Reazon",
+            "Groq-window"
+          ]
+        }
+      }
+    },
+    {
+      "number": 4,
+      "previous": {
+        "mondaiId": "edb3e1cf-50cd-5984-a0cc-86b3147dddda",
+        "questionIds": [],
+        "role": "mondai",
+        "startMs": 1946320,
+        "endMs": 2320260,
+        "sourceId": "listening",
+        "locator": "Question span: #q-19 .vnjp-choukai-q-player[data-start] to #q-32 .vnjp-choukai-q-player[data-start] (intro not measured)"
+      },
+      "chosen": 1911900,
+      "evidence": {
+        "mondaiId": "edb3e1cf-50cd-5984-a0cc-86b3147dddda",
+        "number": 4,
+        "oldStart": 1946320,
+        "firstQuestion": 1946320,
+        "endMs": 2320260,
+        "priorEnd": 1904470,
+        "hits": {
+          "Reazon": [
+            [
+              1912000,
+              1913420,
+              "問題四"
+            ],
+            [
+              1914040,
+              1915480,
+              "問題四では"
+            ]
+          ],
+          "Groq": [
+            [
+              1912180,
+              1912500,
+              "問題4問題4では問題用紙に"
+            ],
+            [
+              1913880,
+              1914580,
+              "問題4では問題用紙に何も"
+            ]
+          ]
+        },
+        "corroborated": {
+          "anchorMs": 1912000,
+          "engines": [
+            "Reazon",
+            "Groq"
+          ],
+          "otherMs": 1912180
+        }
+      }
+    },
+    {
+      "number": 5,
+      "previous": {
+        "mondaiId": "ccb1a92d-f9c9-5464-9c1b-8e0fd266a46f",
+        "questionIds": [],
+        "role": "mondai",
+        "startMs": 2371980,
+        "endMs": 2844020,
+        "sourceId": "listening",
+        "locator": "Question span: #q-33 .vnjp-choukai-q-player[data-start] to #q-36 .vnjp-choukai-q-player[data-start] (intro not measured)"
+      },
+      "chosen": 2327120,
+      "evidence": {
+        "mondaiId": "ccb1a92d-f9c9-5464-9c1b-8e0fd266a46f",
+        "number": 5,
+        "oldStart": 2371980,
+        "firstQuestion": 2371980,
+        "endMs": 2844020,
+        "priorEnd": 2320260,
+        "hits": {
+          "Reazon": [
+            [
+              2327220,
+              2328540,
+              "問題五"
+            ],
+            [
+              2329240,
+              2330600,
+              "問題五では"
+            ]
+          ],
+          "Groq": [
+            [
+              2327360,
+              2327840,
+              "問題5問題5では長めの話"
+            ],
+            [
+              2329040,
+              2329820,
+              "問題5では長めの話を聞"
+            ]
+          ]
+        },
+        "corroborated": {
+          "anchorMs": 2327220,
+          "engines": [
+            "Reazon",
+            "Groq"
+          ],
+          "otherMs": 2327360
+        }
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "mondaiId": "f068b001-9d62-589f-b0b4-45b686a8d65b",
+      "timeline": "work/stt/75e34c516a4ffc1b81b16094525813d601c80c819b393b516610e3b9e6dde6be/whisper-large-v3-turbo-ja-300s-v1/timeline-1233000-1249000.json",
+      "sha256": "03ca8cb6c9249dff08fc90c0d9384d510e7b0e4497327251b34a65200bdc8821",
+      "matched": true
+    }
+  ]
+}

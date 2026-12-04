@@ -1,0 +1,82 @@
+{
+  "inputSha": "04c38a05b89e518fc0730ebdd7703ed8043cf5ded0d56b83544d6b77c7ca98d3",
+  "masterSha": "42dde5069370f19895eae8efb0b139107fe57919d467a77e18de4e1e604f676d",
+  "sources": {
+    "Reazon": {
+      "path": "work/evidence/batch/N2/2016-07/audio-recognition/master-reazon-k2.json",
+      "sha256": "1ba38d5ede2d49b91d22a25256289a61ae50d60570b618b5011d94832ef59865"
+    },
+    "Groq": {
+      "path": "work/stt/42dde5069370f19895eae8efb0b139107fe57919d467a77e18de4e1e604f676d/whisper-large-v3-turbo-ja-300s-v1/timeline-validated-splits.json",
+      "sha256": "1ce6dcb32a13a9fe8560f03507d3feb78078b52f9467cb25b9c4c13553aa8096"
+    },
+    "Whisper.cpp": {
+      "path": "work/evidence/batch/N2/2016-07/audio-recognition/master-base-q5.json",
+      "sha256": "5d0041aaf5e639601dc80c95d5d64c2805fbc8a4131eee5197176923dc9fa233"
+    },
+    "Whisper.cpp-window-4": {
+      "path": "work/evidence/batch/N2/2016-07/audio-recognition/local-heading-1896520-1910920.json",
+      "sha256": "cf34c3b67bc8d1fb4037f47f3903976801406f0d7fe6b21cd211f3dba32e4adb"
+    }
+  },
+  "changes": {
+    "a44ff00a-4f1b-54c1-9b0c-7668e9c3e340": {
+      "number": 1,
+      "old": 115320,
+      "start": 82940,
+      "observation": {
+        "anchorMs": 83140,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 83320
+      },
+      "rejectedSilentOnsetsPeak16": {}
+    },
+    "d851f774-2f71-524c-90b1-84b534ca2838": {
+      "number": 3,
+      "old": 1419210,
+      "start": 1371520,
+      "observation": {
+        "anchorMs": 1371720,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 1371900
+      },
+      "rejectedSilentOnsetsPeak16": {}
+    },
+    "2bff9a75-c352-5faf-8b8e-7e506ed10574": {
+      "number": 4,
+      "old": 1944380,
+      "start": 1896400,
+      "observation": {
+        "anchorMs": 1897920,
+        "otherMs": 1896600,
+        "engines": [
+          "Reazon",
+          "Whisper.cpp-window"
+        ]
+      },
+      "rejectedSilentOnsetsPeak16": {}
+    },
+    "2ff38773-d143-5a91-a74a-5ff059c6ed9a": {
+      "number": 5,
+      "old": 2407840,
+      "start": 2360040,
+      "observation": {
+        "anchorMs": 2360240,
+        "engines": [
+          "Reazon",
+          "Groq"
+        ],
+        "otherMs": 2361300
+      },
+      "rejectedSilentOnsetsPeak16": {
+        "2350020": 0
+      }
+    }
+  }
+}

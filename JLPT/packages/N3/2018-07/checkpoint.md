@@ -1,22 +1,7 @@
-# Pilot N3 2018-07
+# N3 2018-07 · r15
 
-Đã chuyển nguyên dữ liệu có trong nguồn. Trạng thái draft.
+SHA-256 `d2b02ae69223464881f390d25da3ea790412e3a9391548ecdab27cd3701630d6`. Nguồn đã duyệt `ac2bc1607f54840f541e24eb8d8d9c6c044cafff4265c08b86eaf171d8438394`.
 
-- written · `N3/1807/Thi thử JLPT N3 online, chọn kỳ thi và phần thi ｜ VNJPCLUB (26_11_2026 13：43：04).html` · SHA-256 `6fe09975e95d373da79354f5f4fbd18ff4c039e82b9dbeb01b8d9d3ff9657a18`
-- listening · `N3/1807/Thi thử JLPT N3 online, chọn kỳ thi và phần thi ｜ VNJPCLUB (26_11_2026 13：45：02).html` · SHA-256 `ab864bafc1dee794c06882834bb21d5a9a5305d91f3459a6d26f45c2d126eb62`
+Đã rà 102 câu theo đề và ngữ cảnh của từng câu, bảng phí giặt và bốn hình nghe. Năm mondai bắt đầu ở đầu lời giới thiệu. Câu nghe 12 kết thúc sau lời hỏi lại về buổi giao lưu; đã đối chiếu Groq và Reazon. Đã sửa cách hiển thị nhóm phương án số bằng tiếng Việt tại 6 câu nghe và kiểm JA, VI, JAVI trên Chrome.
 
-## Kiểm kê
-
-- mojigoi · 5 mondai, 35 câu.
-- bunpou · 3 mondai, 23 câu.
-- dokkai · 4 mondai, 16 câu.
-- choukai · 5 mondai, 28 câu.
-
-Mốc audio có bằng chứng: 28.
-
-## Việc còn lại
-
-- MISSING_MASTER · 1
-- EDITORIAL_REVIEW · 1
-
-Xem `review.issues` trong gói để tìm UUID và locator từng câu. Bước tiếp là rà bài giải, bổ sung script/audio rồi tăng revision; giữ lại ID hiện tại.
+102 câu đã kiểm trên Harumi. 400 cặp JA–VI đã kiểm trong Chrome. Quyết định theo UUID và bằng chứng đối chiếu audio nằm ở evidence/review.

@@ -61,6 +61,24 @@ def fixture(root, level):
 
 
 class ReleaseChecks(unittest.TestCase):
+    def test_capture_timestamp_matches_harumi_date_time_schema(self):
+        from validate_package import FORMATS
+        for valid in ('2026-11-29T23:45:00+09:00', '2026-11-29T14:45:00.05Z'):
+            self.assertTrue(FORMATS.conforms(valid, 'date-time'), valid)
+        for invalid in ('2026-11-29', '2026-02-30T14:45:00Z', '2026-11-29T14:45:00'):
+            self.assertFalse(FORMATS.conforms(invalid, 'date-time'), invalid)
+
+    def test_local_export_shares_only_addressed_assets(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            package = fixture(root, "N4")
+            self.assertEqual(export(root, link_assets=True), 1)
+            upload = root / "publish-ready"
+            image = next((upload / "assets").rglob("*.png"))
+            self.assertTrue(image.samefile(root / image.relative_to(upload)))
+            exported_package = next((upload / "N4").rglob("package.json"))
+            self.assertFalse(package.samefile(exported_package))
+
     def test_export_retry_changed_receipt_and_withdrawal(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

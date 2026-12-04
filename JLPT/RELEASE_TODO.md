@@ -1,5 +1,7 @@
 # Kế hoạch bàn giao kho JLPT và đưa đề vào Harumi
 
+Tiến độ và các revision đã duyệt trong đợt bàn giao hiện tại nằm ở [biên bản phát hành](reports/RELEASE_PREP_2026-11-28.md). Các số liệu pilot bên dưới được giữ theo ngày kiểm kê.
+
 Mốc kiểm kê 28/11/2026. Tất cả thao tác triển khai và nghiệm thu diễn ra trên dev local. Mục tiêu là chuẩn bị skill và ứng dụng trong khi admin tải raw. Chỉ mở hàng đợi biên soạn toàn kho sau khi admin báo đã tải xong. Trong tài liệu này, “publish” là cho phép người học dùng đúng revision đã duyệt trong Harumi.
 
 **Quyết định hiện hành.** Claude Opus triển khai admin M4.1 theo [hợp đồng admin](../../harumi/design/jlpt/ADMIN_IMPLEMENTATION_CONTRACT.md). Codex phụ trách repo dữ liệu. M4.2 và mọi nghiệm thu bằng tài khoản người học được hoãn tới sau khi chủ kho xác nhận dữ liệu đạt. “Publish” trong giai đoạn này chỉ ghi nhận revision đã duyệt ở admin dev.

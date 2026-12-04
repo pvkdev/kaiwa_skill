@@ -2,8 +2,10 @@
 import argparse
 import hashlib
 import json
+import re
 import sys
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
@@ -11,6 +13,16 @@ from jlpt_coverage import checklist_issues
 
 
 HERE = Path(__file__).resolve().parent
+FORMATS = FormatChecker()
+
+
+@FORMATS.checks("date-time", raises=ValueError)
+def has_timestamp(value):
+    if not isinstance(value, str):
+        return True
+    if not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]+)?(?:Z|[+-][0-9]{2}:[0-5][0-9])", value, re.I):
+        return False
+    return datetime.fromisoformat(value.upper()).tzinfo is not None
 
 
 def read(path):
@@ -60,7 +72,7 @@ def unique(values, label):
 
 def schema_check(data, filename):
     schema = read(HERE / filename)
-    validator = Draft202012Validator(schema, format_checker=FormatChecker())
+    validator = Draft202012Validator(schema, format_checker=FORMATS)
     error = next(validator.iter_errors(data), None)
     ensure(error is None, f"{error.json_path}: {error.message}" if error else "")
 

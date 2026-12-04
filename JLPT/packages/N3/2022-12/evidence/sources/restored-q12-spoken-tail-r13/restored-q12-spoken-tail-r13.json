@@ -1,0 +1,54 @@
+{
+  "basePackageSha": "c864f3c1a0773c5975fb9ffa7d9bab11548333e19956b36e9e20a547db6fa083",
+  "questionId": "5f2906e1-d49e-5d52-b792-6e16e7430b69",
+  "locator": "#q-12",
+  "masterSha": "d1f086d62174336df37271f0e430e6bf671970b0fe580a2d12df1bc5d1153976",
+  "dualEvidenceSha": "32b0043e4197b5a77c3a8688d18c66eeaee295d9858fb0ebde8704bc7a31c56a",
+  "waveformSha": "49bfe88a266b1c879335300ba6f618dd1df76c9dfb0a5d7aa0751a6445ca92f7",
+  "groqTimelineSha": "6e23523d7fd03a58c605edf88a8c1e3633bc9f4cdb92a25883881059a7c08ac9",
+  "spokenWords": [
+    {
+      "text": "何",
+      "startMs": 1315340,
+      "endMs": 1315560
+    },
+    {
+      "text": "ですか",
+      "startMs": 1315560,
+      "endMs": 1316000
+    }
+  ],
+  "expectedEnd": "どのグループもインタビューで必ず聞かなければならないことは何ですか。",
+  "oldEndMs": 1315910,
+  "newEndMs": 1316300,
+  "oldWaveformDb": [
+    -15.9,
+    -25.6,
+    -22.0,
+    -99.1,
+    -160.0
+  ],
+  "affectedCues": [
+    {
+      "mondaiId": "4bf75cd9-8b09-5193-8660-2903bb1142cb",
+      "questionIds": [
+        "5f2906e1-d49e-5d52-b792-6e16e7430b69"
+      ],
+      "startMs": 1229580,
+      "endMs": 1315910,
+      "role": "question",
+      "sourceId": "listening",
+      "locator": "#q-12 .vnjp-choukai-q-player[data-start]"
+    },
+    {
+      "mondaiId": "4bf75cd9-8b09-5193-8660-2903bb1142cb",
+      "questionIds": [],
+      "role": "mondai",
+      "startMs": 647140,
+      "endMs": 1315910,
+      "sourceId": "listening",
+      "locator": "Question span: #q-7 .vnjp-choukai-q-player[data-start] to #q-12 .vnjp-choukai-q-player[data-start] (intro not measured)"
+    }
+  ],
+  "reason": "Original boundary falls 90 ms before final ですか has finished; master PCM remains active after old end and quiet by 250–500 ms. New end includes the complete question with 300 ms margin."
+}

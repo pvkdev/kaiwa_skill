@@ -140,6 +140,17 @@ def inventory(root):
             if folder.is_dir() and match:
                 key = (level.name, f"20{match[1]}-{match[2]}")
                 files = [p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in AUDIO]
+                manifest = folder / "spotify-master.json"
+                if len(files) > 1 and manifest.is_file():
+                    config = json.loads(manifest.read_bytes())
+                    archive_name = config.get("archivedRaw")
+                    active = folder / config["raw"]
+                    archived = next((f for f in files if f.name == archive_name), None)
+                    if archived and active in files and active != archived:
+                        with archived.open("rb") as old, active.open("rb") as current:
+                            if (hashlib.file_digest(old, "sha256").hexdigest() == config["rawSha256"]
+                                    and hashlib.file_digest(current, "sha256").hexdigest() == config["sha256"]):
+                                files.remove(archived)
                 if files or not (folder / ".defer-audio-rss").is_file():
                     recordings[key].update(files)
     for path in sorted((root / "packages").glob("*/*/package.json")):
@@ -163,6 +174,31 @@ def atomic_bytes(path, raw):
         os.replace(temp, path)
     finally:
         temp.unlink(missing_ok=True)
+
+
+def spotify_master(root, raw_file):
+    """Resolve a reviewed replacement while keeping the downloaded source intact."""
+    manifest = raw_file.parent / "spotify-master.json"
+    if not manifest.is_file():
+        return raw_file, None
+    config = json.loads(manifest.read_bytes())
+    replacement = (root / config["replacement"]).resolve()
+    if (not replacement.is_relative_to(root.resolve()) or replacement.name != raw_file.name
+            or config["raw"] != raw_file.name or not isinstance(config["durationMs"], int)
+            or config["durationMs"] <= 0):
+        raise ValueError("Manifest bản thu thay thế không khớp file hoặc kỳ.")
+    archived_name = config.get("archivedRaw")
+    if archived_name:
+        if Path(archived_name).name != archived_name or archived_name == raw_file.name:
+            raise ValueError("Tên tệp lưu trữ không hợp lệ.")
+        archived = raw_file.with_name(archived_name)
+        if archived.is_file():
+            replacement, raw_file = raw_file, archived
+    for path, expected in ((raw_file, config["rawSha256"]), (replacement, config["sha256"])):
+        with path.open("rb") as stream:
+            if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
+                raise ValueError("SHA của bản thu gốc hoặc bản thay thế đã đổi.")
+    return replacement, config["durationMs"]
 
 
 def install_rss(record, rss, root, file, replace, seconds):
@@ -243,12 +279,21 @@ def reconcile(root, feed, index, replace=False):
                     else:
                         state = "Khớp tên"
                         rss = {"feedUrl": feed, "episodeGuid": guid, "enclosureUrl": next(iter(urls))}
-                        if package:
-                            try:
+                        has_replacement = (file.parent / "spotify-master.json").is_file()
+                        try:
+                            file, expected_ms = spotify_master(root, file)
+                            if expected_ms and (seconds is None or abs(expected_ms - seconds * 1000) >= 2000):
+                                rss = None
+                                state = "Cần thay audio trên RSS"
+                                raise ValueError("Tập RSS chưa khớp thời lượng bản thu đã hiệu đính.")
+                            if package:
                                 migration = install_rss(package, rss, root, file, replace, seconds)
-                            except (ValueError, OSError) as exc:
-                                migration = "Cần kiểm tra gói"
-                                issues.append(f"{key[0]} {key[1]}: {exc}")
+                        except (KeyError, ValueError, OSError) as exc:
+                            if state != "Cần thay audio trên RSS" and has_replacement:
+                                state = "Kiểm tra bản thu thay thế"
+                                rss = None
+                            migration = "Cần kiểm tra gói"
+                            issues.append(f"{key[0]} {key[1]}: {exc}")
             if index is None and package:
                 rss = (package[2].get("masterAudio") or {}).get("rss")
                 if rss and state == "Chờ RSS":

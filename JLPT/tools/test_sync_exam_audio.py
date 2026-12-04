@@ -1,3 +1,4 @@
+import hashlib
 import json
 from io import BytesIO
 from pathlib import Path
@@ -38,6 +39,44 @@ class RssBinding(unittest.TestCase):
         self.data = json.loads(FIXTURE.read_bytes())
         self.data["exam"].update(year=2025, month=12)
         self.path.write_text(json.dumps(self.data), encoding="utf-8")
+
+    def test_archived_source_and_promoted_master_are_one_recording(self):
+        from sync_exam_audio import inventory, spotify_master
+        import hashlib
+        old = self.audio.with_name(self.audio.stem + "_old.mp3")
+        self.audio.rename(old)
+        self.audio.write_bytes(b"restored track")
+        config = {"raw": self.audio.name, "archivedRaw": old.name,
+                  "rawSha256": hashlib.sha256(old.read_bytes()).hexdigest(),
+                  "sha256": hashlib.sha256(self.audio.read_bytes()).hexdigest(),
+                  "replacement": "review/" + self.audio.name, "durationMs": 66000}
+        (self.audio.parent / "spotify-master.json").write_text(json.dumps(config))
+        recordings, _ = inventory(self.root)
+        self.assertEqual(next(iter(recordings.values())), {self.audio})
+        self.assertEqual(spotify_master(self.root, self.audio), (self.audio, 66000))
+        old.write_bytes(b"unrecognized backup")
+        self.assertEqual(len(next(iter(inventory(self.root)[0].values()))), 2)
+
+    def test_reviewed_replacement_rejects_old_episode_before_a_package_exists(self):
+        self.path.unlink()
+        replacement = self.root / "edited" / self.audio.name
+        replacement.parent.mkdir()
+        replacement.write_bytes(b"corrected audio")
+        manifest = {"raw": self.audio.name, "rawSha256": hashlib.sha256(self.audio.read_bytes()).hexdigest(),
+                    "replacement": replacement.relative_to(self.root).as_posix(),
+                    "sha256": hashlib.sha256(replacement.read_bytes()).hexdigest(), "durationMs": 66000}
+        (self.audio.parent / "spotify-master.json").write_text(json.dumps(manifest), encoding="utf8")
+        rows, issues = reconcile(self.root, FEED, episodes(item(self.audio.stem)))
+        self.assertTrue(issues)
+        self.assertEqual(rows[0][2:4], ["Cần thay audio trên RSS", None])
+        rows, issues = reconcile(self.root, FEED, episodes(item(self.audio.stem, duration="01:06")))
+        self.assertFalse(issues)
+        self.assertEqual(rows[0][3], URL)
+        self.assertEqual(rows[0][6], manifest["replacement"])
+        replacement.write_bytes(b"changed")
+        rows, issues = reconcile(self.root, FEED, episodes(item(self.audio.stem, duration="01:06")))
+        self.assertTrue(issues)
+        self.assertIsNone(rows[0][3])
 
     def test_title_then_idempotent_reimport(self):
         index = episodes(item(self.audio.stem))

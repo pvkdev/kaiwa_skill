@@ -1,0 +1,1055 @@
+{
+  "packageSha": "22cdd8cf63dcacf6d486bcc2a630b540c563b036512a94d8cc0d669848706f65",
+  "masterSha": "e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868",
+  "dualEvidencePath": "audio-recognition/dual-evidence-22cdd8cf63dc.json",
+  "dualEvidenceSha": "5e5e6a050417f5285f0826d41db61e3a2f32eb986fe1e907d47b90ee0a6edd06",
+  "waveformPath": "audio-recognition/waveform-boundaries-22cdd8cf63dc.json",
+  "waveformSha": "72a62732da03bf1ff8467360d87474b32a23d398e99686afe406d1d300a887b9",
+  "method": "Two independent full-master ASR passes, five targeted Groq windows for weak cues and mondai 3, PCM energy after each question cue; no claim of direct human listening.",
+  "thirdPasses": {
+    "#q-9": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-920000-1010000.json",
+      "sha256": "e10467efedfef53f2fe20b4287c94f90166a16aa7cb019daa65407ab901d31fb",
+      "phrase": "部品が不足してて生産が止まっちゃいそう"
+    },
+    "#q-13": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1433000-1725000.json",
+      "sha256": "65502a894a60b7e05778528141b64761a1a9d8d2f2cbd569041a81bc3413fe17",
+      "phrase": "電車の中の忘れ物"
+    },
+    "#q-14": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1433000-1725000.json",
+      "sha256": "65502a894a60b7e05778528141b64761a1a9d8d2f2cbd569041a81bc3413fe17",
+      "phrase": "よく眠るための方法"
+    },
+    "#q-15": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1433000-1725000.json",
+      "sha256": "65502a894a60b7e05778528141b64761a1a9d8d2f2cbd569041a81bc3413fe17",
+      "phrase": "夏休みの宿題"
+    },
+    "#q-17": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1795000-1832000.json",
+      "sha256": "ca446920c8621cd196a58851f9eaffb8cdff93d4eda8d6eaaec7939648334bd5",
+      "phrase": "下ろしましょうか"
+    },
+    "#q-26": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-2135000-2195000.json",
+      "sha256": "6d5fc14e65d1f497675bd07ace1a26de76c730c848da0d1d7c6fbd7731993871",
+      "phrase": "順番がどうしたの"
+    },
+    "mondai-3": {
+      "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1382000-1433000.json",
+      "sha256": "5d828a139e47211db2a9d78cf4377bc8dd2852f538ba1480b1d50c893f97f013",
+      "phrase": "問題3では問題用紙に何も印刷されていません"
+    }
+  },
+  "cues": [
+    {
+      "role": "question",
+      "locator": "#q-1",
+      "questionIds": [
+        "0a234529-1689-5f96-99ad-2c1358d9dbd0"
+      ],
+      "startMs": 124230,
+      "endMs": 198710,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -21.1,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-2",
+      "questionIds": [
+        "625b4fe2-0860-5b53-80a8-81fd5bf5700b"
+      ],
+      "startMs": 213750,
+      "endMs": 277590,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.2,
+          "tailMatch": 97.1
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -23.1,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-3",
+      "questionIds": [
+        "3780c1ed-660d-5761-8495-a5c751b53576"
+      ],
+      "startMs": 292630,
+      "endMs": 385970,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.8,
+          "tailMatch": 94.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 91.8,
+          "tailMatch": 94.1
+        }
+      ],
+      "waveformEndDb": [
+        -19.7,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-4",
+      "questionIds": [
+        "467da746-819d-51e1-84e8-e5771abe2bea"
+      ],
+      "startMs": 401030,
+      "endMs": 475660,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 96.6,
+          "tailMatch": 90.9
+        }
+      ],
+      "waveformEndDb": [
+        -19.7,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-5",
+      "questionIds": [
+        "8cb1f399-513c-5e7b-97a3-528d47455611"
+      ],
+      "startMs": 490770,
+      "endMs": 587340,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 82.4
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 96.5,
+          "tailMatch": 92.6
+        }
+      ],
+      "waveformEndDb": [
+        -20.6,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-6",
+      "questionIds": [
+        "0fa86c72-ad5a-5ca9-aa64-d77384be5421"
+      ],
+      "startMs": 602320,
+      "endMs": 676470,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -21.4,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-7",
+      "questionIds": [
+        "31404cd3-e2f7-5440-9b83-ed9964395a07"
+      ],
+      "startMs": 730240,
+      "endMs": 813310,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 75.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -19.6,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-8",
+      "questionIds": [
+        "0857ed9b-89e9-5097-bb7d-78febfce2136"
+      ],
+      "startMs": 826020,
+      "endMs": 910720,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -18.9,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-9",
+      "questionIds": [
+        "0e0c2ab9-bba1-5f8a-b334-91436a01f12a"
+      ],
+      "startMs": 925790,
+      "endMs": 1003340,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 37.9,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -19.3,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-920000-1010000.json",
+        "sha256": "e10467efedfef53f2fe20b4287c94f90166a16aa7cb019daa65407ab901d31fb",
+        "phrase": "部品が不足してて生産が止まっちゃいそう"
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp misses a short phrase; Reazon and targeted independent Groq confirm the answer-bearing wording. PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-10",
+      "questionIds": [
+        "d85b4e8f-6c5d-5c4d-bd20-772fbdf366cb"
+      ],
+      "startMs": 1018380,
+      "endMs": 1130230,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -20.4,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-11",
+      "questionIds": [
+        "a705385c-7b94-56cd-b697-c0ea57921a19"
+      ],
+      "startMs": 1145280,
+      "endMs": 1228930,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 90.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -18.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-12",
+      "questionIds": [
+        "06641e24-09ae-5e2d-976a-02529b58f81a"
+      ],
+      "startMs": 1243980,
+      "endMs": 1330540,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        }
+      ],
+      "waveformEndDb": [
+        -22.7,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-13",
+      "questionIds": [
+        "79c970cd-ed1d-520c-807e-d545a4f61e52"
+      ],
+      "startMs": 1439010,
+      "endMs": 1532490,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 50.0,
+          "tailMatch": 33.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 94.1
+        }
+      ],
+      "waveformEndDb": [
+        -23.1,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1433000-1725000.json",
+        "sha256": "65502a894a60b7e05778528141b64761a1a9d8d2f2cbd569041a81bc3413fe17",
+        "phrase": "電車の中の忘れ物"
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp misses a short phrase; Reazon and targeted independent Groq confirm the answer-bearing wording. PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-14",
+      "questionIds": [
+        "762ae4af-9145-565f-b807-76b1c2a14320"
+      ],
+      "startMs": 1543560,
+      "endMs": 1617980,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 33.3,
+          "tailMatch": 74.1
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 97.0
+        }
+      ],
+      "waveformEndDb": [
+        -26.1,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1433000-1725000.json",
+        "sha256": "65502a894a60b7e05778528141b64761a1a9d8d2f2cbd569041a81bc3413fe17",
+        "phrase": "よく眠るための方法"
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp misses a short phrase; Reazon and targeted independent Groq confirm the answer-bearing wording. PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-15",
+      "questionIds": [
+        "0020525e-1c72-5ac4-96cc-8406b41a2194"
+      ],
+      "startMs": 1629080,
+      "endMs": 1719870,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 23.1,
+          "tailMatch": 31.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.3
+        }
+      ],
+      "waveformEndDb": [
+        -26.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1433000-1725000.json",
+        "sha256": "65502a894a60b7e05778528141b64761a1a9d8d2f2cbd569041a81bc3413fe17",
+        "phrase": "夏休みの宿題"
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp misses a short phrase; Reazon and targeted independent Groq confirm the answer-bearing wording. PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-16",
+      "questionIds": [
+        "082fd141-7c6b-5942-bdf7-a1faeb0cb8d9"
+      ],
+      "startMs": 1764180,
+      "endMs": 1789850,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.9,
+          "tailMatch": 82.8
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 90.6,
+          "tailMatch": 86.7
+        }
+      ],
+      "waveformEndDb": [
+        -24.0,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-17",
+      "questionIds": [
+        "85461b58-8095-5851-be08-dc0a5a9c2d2f"
+      ],
+      "startMs": 1802910,
+      "endMs": 1826220,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 68.6,
+          "tailMatch": 25.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 75.0
+        }
+      ],
+      "waveformEndDb": [
+        -22.3,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1795000-1832000.json",
+        "sha256": "ca446920c8621cd196a58851f9eaffb8cdff93d4eda8d6eaaec7939648334bd5",
+        "phrase": "下ろしましょうか"
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp misses a short phrase; Reazon and targeted independent Groq confirm the answer-bearing wording. PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-18",
+      "questionIds": [
+        "5d671f14-d307-5a16-9196-02854bb91a97"
+      ],
+      "startMs": 1839310,
+      "endMs": 1863570,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 97.1
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 87.5
+        }
+      ],
+      "waveformEndDb": [
+        -21.6,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-19",
+      "questionIds": [
+        "1b3db3b3-0aea-5941-a7ea-72e85569c074"
+      ],
+      "startMs": 1876630,
+      "endMs": 1901000,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 83.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.3
+        }
+      ],
+      "waveformEndDb": [
+        -20.9,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-20",
+      "questionIds": [
+        "bed139dd-4d7d-57cd-887d-4b52062eaa3d"
+      ],
+      "startMs": 1954180,
+      "endMs": 1975170,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 83.9,
+          "tailMatch": 88.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 90.3,
+          "tailMatch": 96.3
+        }
+      ],
+      "waveformEndDb": [
+        -21.2,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-21",
+      "questionIds": [
+        "eb929833-72ae-5b7e-b07e-a01e3362eb7b"
+      ],
+      "startMs": 1986260,
+      "endMs": 2011270,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.7,
+          "tailMatch": 92.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 86.7,
+          "tailMatch": 96.6
+        }
+      ],
+      "waveformEndDb": [
+        -24.2,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-22",
+      "questionIds": [
+        "8124e346-a5a8-5748-8124-aaa321978da5"
+      ],
+      "startMs": 2022380,
+      "endMs": 2040660,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 91.7,
+          "tailMatch": 76.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 83.3,
+          "tailMatch": 93.3
+        }
+      ],
+      "waveformEndDb": [
+        -24.9,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-23",
+      "questionIds": [
+        "959a6475-91e9-56e1-9ade-2cd2b3d85de3"
+      ],
+      "startMs": 2051750,
+      "endMs": 2075110,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 92.1,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 94.7,
+          "tailMatch": 96.8
+        }
+      ],
+      "waveformEndDb": [
+        -53.3,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-24",
+      "questionIds": [
+        "a1ee7877-81f5-59f2-9cc0-5e611200deb2"
+      ],
+      "startMs": 2086240,
+      "endMs": 2107460,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 96.3,
+          "tailMatch": 95.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 89.3,
+          "tailMatch": 95.2
+        }
+      ],
+      "waveformEndDb": [
+        -25.0,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-25",
+      "questionIds": [
+        "2d75c3ec-8c63-5c44-bae8-18fc1baeed6c"
+      ],
+      "startMs": 2118540,
+      "endMs": 2140510,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 93.8,
+          "tailMatch": 95.2
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 95.2
+        }
+      ],
+      "waveformEndDb": [
+        -23.6,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-26",
+      "questionIds": [
+        "4aa1a714-d5bc-5d0e-bd58-5efd3206b8fb"
+      ],
+      "startMs": 2151580,
+      "endMs": 2173670,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 32.0,
+          "tailMatch": 93.8
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 89.7
+        }
+      ],
+      "waveformEndDb": [
+        -24.7,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-2135000-2195000.json",
+        "sha256": "6d5fc14e65d1f497675bd07ace1a26de76c730c848da0d1d7c6fbd7731993871",
+        "phrase": "順番がどうしたの"
+      },
+      "decision": "approved",
+      "reason": "Whisper.cpp misses a short phrase; Reazon and targeted independent Groq confirm the answer-bearing wording. PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-27",
+      "questionIds": [
+        "e6464a21-ba97-5bff-ba44-83b87483388e"
+      ],
+      "startMs": 2184740,
+      "endMs": 2207270,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 87.1,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 96.8,
+          "tailMatch": 90.3
+        }
+      ],
+      "waveformEndDb": [
+        -22.8,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "question",
+      "locator": "#q-28",
+      "questionIds": [
+        "fdd02fcf-a0d6-5702-84f5-18cefbcf0d1f"
+      ],
+      "startMs": 2218340,
+      "endMs": 2238470,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 75.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 100.0,
+          "tailMatch": 96.8
+        }
+      ],
+      "waveformEndDb": [
+        -23.3,
+        -160.0,
+        -160.0,
+        -160.0,
+        -160.0
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Two independent full-master ASR passes cover the Japanese prompt, decisive dialogue and final alternative; PCM silent after cue."
+    },
+    {
+      "role": "mondai",
+      "mondai": 1,
+      "mondaiId": "3dba32c0-a5e7-5311-aa7c-34d07ea39c96",
+      "startMs": 90140,
+      "endMs": 676470,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 100.0,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 92.8,
+          "tailMatch": 100.0
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Instruction begins at the spoken 問題Nでは; two full-master ASR timelines align, with Groq resolving mondai 3."
+    },
+    {
+      "role": "mondai",
+      "mondai": 2,
+      "mondaiId": "fecc100d-baa3-5afa-abe6-b3b38976e852",
+      "startMs": 689500,
+      "endMs": 1330540,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 81.2,
+          "tailMatch": 100.0
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 85.9,
+          "tailMatch": 100.0
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Instruction begins at the spoken 問題Nでは; two full-master ASR timelines align, with Groq resolving mondai 3."
+    },
+    {
+      "role": "mondai",
+      "mondai": 3,
+      "mondaiId": "110e2005-93a8-5216-b502-9ea251156be0",
+      "startMs": 1387500,
+      "endMs": 1719870,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 50.0,
+          "tailMatch": 31.6
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 94.4,
+          "tailMatch": 96.3
+        }
+      ],
+      "thirdPass": {
+        "path": "work/stt/e783a2ccfade27923f1e59d70450e251ca872b035d871394e212fd712c145868/whisper-large-v3-turbo-ja-300s-v1/timeline-1382000-1433000.json",
+        "sha256": "5d828a139e47211db2a9d78cf4377bc8dd2852f538ba1480b1d50c893f97f013",
+        "phrase": "問題3では問題用紙に何も印刷されていません"
+      },
+      "decision": "approved",
+      "reason": "Instruction begins at the spoken 問題Nでは; two full-master ASR timelines align, with Groq resolving mondai 3."
+    },
+    {
+      "role": "mondai",
+      "mondai": 4,
+      "mondaiId": "33ccba6f-0588-5396-9aa8-60a2a701f271",
+      "startMs": 1731980,
+      "endMs": 1901000,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 80.6,
+          "tailMatch": 83.3
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 92.9,
+          "tailMatch": 96.3
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Instruction begins at the spoken 問題Nでは; two full-master ASR timelines align, with Groq resolving mondai 3."
+    },
+    {
+      "role": "mondai",
+      "mondai": 5,
+      "mondaiId": "39476b13-726a-5907-a3fa-5a66a1b15853",
+      "startMs": 1915540,
+      "endMs": 2238470,
+      "scores": [
+        {
+          "engine": "Whisper.cpp base",
+          "headMatch": 97.2,
+          "tailMatch": 75.9
+        },
+        {
+          "engine": "ReazonSpeech K2",
+          "headMatch": 90.2,
+          "tailMatch": 96.8
+        }
+      ],
+      "thirdPass": null,
+      "decision": "approved",
+      "reason": "Instruction begins at the spoken 問題Nでは; two full-master ASR timelines align, with Groq resolving mondai 3."
+    }
+  ],
+  "unresolved": []
+}
