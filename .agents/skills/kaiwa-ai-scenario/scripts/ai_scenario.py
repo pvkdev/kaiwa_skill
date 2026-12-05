@@ -10,7 +10,6 @@ Từ gốc repo (Windows dùng `py -X utf8`):
   python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py status
   python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py export
   python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py site
-  python3 -X utf8 .agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py batch --chat 1
 
 mark tự cập nhật docs/index.html (GitHub Pages) sau mỗi lần đổi trạng thái; site cập nhật thủ công.
 
@@ -99,6 +98,36 @@ def speaker_name(role):
     return re.split(r"[,，(]", role)[0].strip()
 
 
+def make_learner_fn(row, dialogues):
+    """Xác định vai người học trong một hội thoại V11, theo thứ tự ưu tiên:
+    1) vai ghi rõ 'người học'; 2) vai khớp vai đầu tiên của sự kiện trong V10;
+    3) tên xuất hiện ở hầu hết hội thoại của chặng; 4) vai khai báo đầu tiên.
+    Đo trên các hội thoại có nhãn sẵn: đúng 2.342/2.343 khi không dùng bước 1."""
+    roles0 = {e["id"]: (e.get("roles") or [""])[0].lower().strip() for e in row["events"]}
+    share = collections.Counter(n for x in dialogues for n in {speaker_name(s["role_vi"]) for s in x["speakers"]})
+    total = len(dialogues) or 1
+
+    def desc(role):
+        parts = re.split(r"[,，]", role, 1)
+        return (parts[1] if len(parts) > 1 else parts[0]).strip().lower()
+
+    def fn(x):
+        sp = x["speakers"]
+        tagged = [s["id"] for s in sp if "người học" in s["role_vi"]]
+        if len(tagged) == 1:
+            return tagged[0]
+        r0 = roles0.get(x.get("event_id"), "")
+        if r0 and r0 != "người học":
+            m = [s["id"] for s in sp if r0 in s["role_vi"].lower() or (desc(s["role_vi"]) and desc(s["role_vi"]) in r0)]
+            if len(m) == 1:
+                return m[0]
+        ranked = sorted(((share[speaker_name(s["role_vi"])] / total, s["id"]) for s in sp), reverse=True)
+        if len(ranked) > 1 and ranked[0][0] >= 0.9 and ranked[1][0] < 0.6:
+            return ranked[0][1]
+        return sp[0]["id"] if sp else None
+    return fn
+
+
 def load_stage(code):
     rows = v10_rows()
     if code not in rows:
@@ -116,14 +145,12 @@ def load_stage(code):
     proper = sorted({n for n in names if n and n[0].isupper() and not n.lower().startswith(("người", "nhân viên", "bạn", "khách", "anh", "chị"))})
     turn_role = {}       # (situation_uid, turn) -> 'learner' | 'other' | 'unknown'
     dia_by_uid = {}
+    learner_of = make_learner_fn(row, dia)
     for x in dia:
         dia_by_uid[x["situation_uid"]] = x
-        learners = [s["id"] for s in x["speakers"] if "người học" in s["role_vi"] or speaker_name(s["role_vi"]) == hero]
+        me = learner_of(x)
         for i, t in enumerate(x["turns"], 1):
-            if len(learners) != 1:
-                turn_role[(x["situation_uid"], i)] = "unknown"
-            else:
-                turn_role[(x["situation_uid"], i)] = "learner" if t["speaker_id"] == learners[0] else "other"
+            turn_role[(x["situation_uid"], i)] = "unknown" if me is None else ("learner" if t["speaker_id"] == me else "other")
     event_of = {s["uid"]: s["event_id"] for s in row["situations"]}
     examples = []
     for e in lec_src.get("examples", []):
@@ -139,15 +166,16 @@ def load_stage(code):
                 grammar.append(m)
     terms = [t for g in voc["groups"] for t in g["terms"]]
     return {"code": code, "row": row, "src": src, "examples": examples, "grammar": grammar, "terms": terms,
-            "dialogues": dia, "dia_by_uid": dia_by_uid, "hero": hero, "names": proper}
+            "dialogues": dia, "dia_by_uid": dia_by_uid, "hero": hero, "names": proper, "learner_of": learner_of}
 
 
 def counterpart_genders(st, event_id):
     out = set()
     for x in st["dialogues"]:
         if x["event_id"] == event_id:
+            me = st["learner_of"](x)
             for s in x["speakers"]:
-                if not ("người học" in s["role_vi"] or speaker_name(s["role_vi"]) == st["hero"]):
+                if s["id"] != me:
                     out.add(s.get("gender"))
     return out
 
@@ -163,8 +191,9 @@ def counterpart_gender(st, event_id):
     for x in st["dialogues"]:
         if x["event_id"] != event_id:
             continue
+        me = st["learner_of"](x)
         for s in x["speakers"]:
-            if not ("người học" in s["role_vi"] or speaker_name(s["role_vi"]) == st["hero"]):
+            if s["id"] != me:
                 g[s.get("gender")] += 1
     top = g.most_common(1)
     return top[0][0] if top else None
@@ -240,8 +269,8 @@ def cmd_build(code, force=False, allow_unapproved=False):
 def write_brief(st, path):
     row = st["row"]
     L = [f"# Brief Kaiwa AI · {st['code']} · {row['title']}", "",
-         f"Cấp {row['level']} · {row.get('track', '')} · nhân vật chính trong hội thoại mẫu: {st['hero'] or '(không rõ)'}. "
-         "Tên này là của hội thoại mẫu, không đưa vào entry.", "",
+         f"Cấp {row['level']} · {row.get('track', '')}. Vai người học trong V10: {', '.join(sorted({e['roles'][0] for e in row['events'] if e.get('roles')}))}. "
+         "Tên người trong hội thoại mẫu chỉ là của bản mẫu, không đưa vào entry.", "",
          f"Mục tiêu chặng: {row.get('objective', '')}", "",
          "## Bài giảng", "", f"Đọc toàn bài: `{rel(st['src']['lecture'])}`.", "",
          "Mẫu ngữ pháp (tự đưa vào knowledge): " + "、".join(st["grammar"]), "",
@@ -255,6 +284,10 @@ def write_brief(st, path):
             ctx = x["context_vi"] if x else ""
             spk = "; ".join(f"{p['role_vi']} ({p.get('gender')})" for p in x["speakers"]) if x else ""
             L.append(f"- **{s['id']} {s['title']}.** {ctx} _Vai: {spk}_")
+        own = [e for e in st["examples"] if e["event_id"] == ev["id"] and e["role"] != "other" and not has_name(st, e["ja"], e["vi"])]
+        if len(own) < 3:
+            L += ["", f"⚠ Nhóm này chỉ có {len(own)} câu của người học không chứa tên. Bổ sung key_sentences_ja bằng câu của người học ở nhóm khác "
+                  "trong cùng chặng nếu hợp cảnh, hoặc dùng câu có tên (khuôn thay tên bằng …)."]
         L += ["", "Câu của vai người học trong bài giảng (chọn key_sentences_ja và example_ja từ đây). "
               "Ghi chú: [người nghe] lấy từ hội thoại; ⚠ tên riêng = câu có tên người, chỉ dùng khi không có câu khác; "
               "dài = trên 40 ký tự, khó nhắc lại.", ""]
@@ -634,29 +667,6 @@ def cmd_status():
         print(f"{k:16}{v}")
 
 
-def cmd_batch(chat=None):
-    """Tiến độ theo phân công trong kaiwa_ai/batch/ASSIGNMENTS.json."""
-    path = PLAN / "kaiwa_ai" / "batch" / "ASSIGNMENTS.json"
-    if not path.exists():
-        die(f"Chưa có {rel(path)}")
-    plan = read(path)
-    for ch, subs in plan["chats"].items():
-        if chat and str(chat) != ch:
-            continue
-        print(f"## Chat {ch}")
-        for name, d in subs.items():
-            c = collections.Counter()
-            nxt = None
-            for code in d["stages"]:
-                s = stage_status(code) or "chưa làm"
-                c[s] += 1
-                if nxt is None and s in ("chưa làm", "draft", "needs_fix"):
-                    nxt = f"{code} ({s})"
-            done = c["reviewed"]
-            print(f"{name}: {done}/{len(d['stages'])} reviewed · " + ", ".join(f"{k} {v}" for k, v in sorted(c.items()) if k != "reviewed")
-                  + f" · việc tiếp theo: {nxt or 'không còn'}")
-
-
 def cmd_export():
     rows = v10_rows()
     stages = []
@@ -689,7 +699,6 @@ def main():
     m = sub.add_parser("mark"); m.add_argument("code"); m.add_argument("status", choices=STATUSES); m.add_argument("--note", default="")
     m.add_argument("--no-site", action="store_true", help="không cập nhật docs/index.html sau khi đổi trạng thái")
     sub.add_parser("site")
-    bt = sub.add_parser("batch"); bt.add_argument("--chat", default=None)
     q = sub.add_parser("queue"); q.add_argument("--next", type=int, default=10)
     sub.add_parser("status"); sub.add_parser("export")
     a = ap.parse_args()
@@ -705,8 +714,6 @@ def main():
         cmd_mark(a.code, a.status, a.note, not a.no_site)
     elif a.cmd == "site":
         refresh_site()
-    elif a.cmd == "batch":
-        cmd_batch(a.chat)
     elif a.cmd == "queue":
         cmd_queue(a.next)
     elif a.cmd == "status":

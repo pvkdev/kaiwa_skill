@@ -16,7 +16,7 @@ Dùng cho chặng ở trạng thái `checked`. Người rà đọc nội dung th
 5. Quyết định:
    - **reviewed**: mọi điểm đạt. Lỗi nhỏ về chữ (một từ dịch sát, một khuôn cắt chưa khéo) được sửa thẳng trong `draft.json`, chạy lại `check`, ghi vào `review.md`.
    - **needs_fix**: cần viết lại nội dung (cảnh hẹp, hồ sơ dặn hành vi, gợi ý trùng chức năng…). `--note` liệt kê từng chỗ: entry, field, vấn đề, hướng sửa.
-   - **blocked**: nguồn có vấn đề người viết không tự xử lý được (bài giảng mâu thuẫn hội thoại, thiếu câu của người học). Ghi vào mục "Cần chủ dự án quyết" của log đang dùng (`BATCH_LOG.md` khi chạy trong repo, `batch/LOG_CHAT_<n>.md` khi chạy theo phân công).
+   - **blocked**: nguồn có vấn đề người viết không tự xử lý được (bài giảng mâu thuẫn hội thoại, thiếu câu của người học). Ghi vào mục "Cần chủ dự án quyết" của `kaiwa_skill/planning/kaiwa_ai/BATCH_LOG.md`.
 
 ```bash
 S=.agents/skills/kaiwa-ai-scenario/scripts/ai_scenario.py
