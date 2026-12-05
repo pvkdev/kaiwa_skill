@@ -85,14 +85,14 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-so-15 | Sub Sơ | reviewed | 31 | 1644 | 1 |
 | S-064 | Sub Sơ | reviewed | 36 | 2871 | 0 |
 | S-065 | Sub Sơ | reviewed | 33 | 2973 | 0 |
-| S-066 | Sub Sơ | checked | 29 | 2835 | 0 |
-| S-067 | Sub Sơ | checked | 43 | 3521 | 0 |
-| S-068 | Sub Sơ | checked | 35 | 2899 | 0 |
-| S-069 | Sub Sơ | chờ | — | — | 0 |
-| sj-so-16 | Sub Sơ | chờ | — | — | 0 |
-| S-070 | Sub Sơ | chờ | — | — | 0 |
-| S-071 | Sub Sơ | chờ | — | — | 0 |
-| S-072 | Sub Sơ | chờ | — | — | 0 |
+| S-066 | Sub Sơ | reviewed | 29 | 2835 | 0 |
+| S-067 | Sub Sơ | reviewed | 43 | 3521 | 0 |
+| S-068 | Sub Sơ | reviewed | 35 | 2899 | 0 |
+| S-069 | Sub Sơ | reviewed | 36 | 2642 | 0 |
+| sj-so-16 | Sub Sơ | checked | 21 | 1242 | 0 |
+| S-070 | Sub Sơ | checked | 33 | 2569 | 0 |
+| S-071 | Sub Sơ | checked | 34 | 2843 | 0 |
+| S-072 | Sub Sơ | checked | 33 | 2745 | 0 |
 | S-073 | Sub Sơ | chờ | — | — | 0 |
 | S-074 | Sub Sơ | chờ | — | — | 0 |
 | sj-so-17 | Sub Sơ | chờ | — | — | 0 |
@@ -248,15 +248,15 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-trung-29 | Sub Trung | reviewed | 28 | 1390 | 0 |
 | T-116 | Root | reviewed | 41 | 4387 | 1 |
 | T-117 | Sub Trung | reviewed | 41 | 4493 | 1 |
-| T-118 | Root | checked | 44 | 4451 | 0 |
+| T-118 | Root | reviewed | 44 | 4268 | 1 |
 | sj-trung-30 | Sub Trung | reviewed | 20 | 1093 | 0 |
-| T-119 | Root | draft | — | — | 0 |
+| T-119 | Root | reviewed | 34 | 3198 | 1 |
 | T-120 | Sub Trung | reviewed | 31 | 3125 | 0 |
-| T-121 | Root | chờ | — | — | 0 |
+| T-121 | Root | reviewed | 31 | 2922 | 1 |
 | T-122 | Sub Trung | reviewed | 40 | 3825 | 0 |
-| sj-trung-31 | Root | chờ | — | — | 0 |
+| sj-trung-31 | Root | reviewed | 22 | 1088 | 1 |
 | T-123 | Sub Trung | reviewed | 37 | 3893 | 0 |
-| T-124 | Root | chờ | — | — | 0 |
+| T-124 | Root | checked | 29 | 2910 | 0 |
 | T-125 | Sub Trung | reviewed | 48 | 4432 | 0 |
 | T-126 | Root | chờ | — | — | 0 |
 | sj-trung-32 | Sub Trung | reviewed | 20 | 1153 | 0 |
@@ -264,27 +264,27 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-128 | Sub Trung | reviewed | 41 | 3569 | 0 |
 | T-129 | Sub Thượng | checked | 37 | 3729 | 0 |
 | T-130 | Sub Trung | reviewed | 32 | 3779 | 1 |
-| T-131 | Sub Thượng | draft | — | — | 0 |
+| T-131 | Sub Thượng | checked | 36 | 3834 | 0 |
 | sj-trung-33 | Sub Trung | reviewed | 20 | 1180 | 0 |
-| T-132 | Sub Thượng | chờ | — | — | 0 |
+| T-132 | Sub Thượng | checked | 41 | 3506 | 0 |
 | T-133 | Sub Trung | reviewed | 33 | 3588 | 0 |
-| T-134 | Sub Thượng | chờ | — | — | 0 |
+| T-134 | Sub Thượng | checked | 34 | 3834 | 0 |
 | T-135 | Sub Trung | reviewed | 38 | 4172 | 1 |
-| sj-trung-34 | Sub Thượng | chờ | — | — | 0 |
+| sj-trung-34 | Sub Thượng | checked | 20 | 1190 | 0 |
 | T-136 | Sub Trung | reviewed | 50 | 4187 | 1 |
 | T-137 | Sub Thượng | chờ | — | — | 0 |
-| T-138 | Sub Trung | checked | 32 | 3489 | 0 |
+| T-138 | Sub Trung | reviewed | 32 | 3489 | 0 |
 | T-139 | Sub Thượng | chờ | — | — | 0 |
 | sj-trung-35 | Sub Trung | reviewed | 21 | 1196 | 0 |
 | T-140 | Sub Thượng | chờ | — | — | 0 |
-| T-141 | Sub Trung | checked | 30 | 3515 | 0 |
+| T-141 | Sub Trung | reviewed | 30 | 3542 | 1 |
 | T-147 | Root | chờ | — | — | 0 |
-| T-148 | Sub Trung | chờ | — | — | 0 |
+| T-148 | Sub Trung | checked | 48 | 4485 | 0 |
 | T-142 | Sub Thượng | chờ | — | — | 0 |
-| sj-trung-36 | Sub Trung | chờ | — | — | 0 |
-| T-143 | Root | chờ | — | — | 0 |
-| T-144 | Sub Trung | chờ | — | — | 0 |
-| T-145 | Root | chờ | — | — | 0 |
+| sj-trung-36 | Sub Trung | checked | 24 | 1339 | 0 |
+| T-143 | Sub Trung | checked | 27 | 2917 | 0 |
+| T-144 | Sub Trung | checked | 28 | 3409 | 0 |
+| T-145 | Sub Trung | draft | — | — | 0 |
 | H-001 | Sub Thượng | reviewed | 26 | 3004 | 1 |
 | H-002 | Sub Thượng | reviewed | 25 | 2858 | 0 |
 | sj-thuong-01 | Sub Thượng | reviewed | 21 | 1394 | 0 |
