@@ -73,7 +73,7 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-054 | Sub Sơ | reviewed | 39 | 3604 | 0 |
 | S-055 | Sub Sơ | reviewed | 39 | 3303 | 0 |
 | S-056 | Sub Sơ | reviewed | 35 | 3240 | 0 |
-| S-081 | Sub Sơ | chờ | — | — | 0 |
+| S-081 | Sub Sonnet | reviewed | 28 | 3618 | 0 |
 | S-057 | Sub Sơ | reviewed | 37 | 3345 | 0 |
 | S-058 | Sub Sơ | reviewed | 30 | 2768 | 0 |
 | sj-so-14 | Sub Sơ | reviewed | 16 | 1012 | 0 |
@@ -93,16 +93,16 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-070 | Sub Sơ | reviewed | 33 | 2569 | 0 |
 | S-071 | Sub Sơ | reviewed | 34 | 2843 | 0 |
 | S-072 | Sub Sơ | reviewed | 33 | 2745 | 0 |
-| S-073 | Sub Sơ | checked | 36 | 2916 | 0 |
-| S-074 | Sub Sơ | draft | — | — | 0 |
-| sj-so-17 | Sub Sơ | chờ | — | — | 0 |
-| S-075 | Sub Sơ | chờ | — | — | 0 |
-| S-076 | Sub Sơ | chờ | — | — | 0 |
-| S-077 | Sub Sơ | chờ | — | — | 0 |
-| S-078 | Sub Sơ | chờ | — | — | 0 |
-| sj-so-18 | Sub Sơ | chờ | — | — | 0 |
-| S-079 | Sub Sơ | chờ | — | — | 0 |
-| S-080 | Sub Sơ | chờ | — | — | 0 |
+| S-073 | Sub Sơ | reviewed | 36 | 2916 | 0 |
+| S-074 | Sub Sơ | reviewed | 32 | 2880 | 0 |
+| sj-so-17 | Sub Sơ | reviewed | 14 | 1012 | 0 |
+| S-075 | Sub Sonnet | reviewed | 36 | 3173 | 0 |
+| S-076 | Sub Sonnet | reviewed | 28 | 3379 | 0 |
+| S-077 | Sub Sonnet | reviewed | 28 | 3239 | 0 |
+| S-078 | Sub Sonnet | reviewed | 38 | 3407 | 0 |
+| sj-so-18 | Sub Sonnet | reviewed | 16 | 1258 | 0 |
+| S-079 | Sub Sonnet | reviewed | 32 | 3178 | 0 |
+| S-080 | Sub Sonnet | reviewed | 32 | 3299 | 0 |
 | T-001 | Sub Trung | reviewed | 27 | 2827 | 1 |
 | T-003 | Root | reviewed | 24 | 2556 | 0 |
 | sj-trung-01 | Sub Trung | reviewed | 26 | 1405 | 0 |
@@ -258,9 +258,9 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-123 | Sub Trung | reviewed | 37 | 3893 | 0 |
 | T-124 | Root | reviewed | 29 | 2936 | 1 |
 | T-125 | Sub Trung | reviewed | 48 | 4432 | 0 |
-| T-126 | Root | checked | 31 | 3323 | 0 |
+| T-126 | Root | reviewed | 31 | 3317 | 0 |
 | sj-trung-32 | Sub Trung | reviewed | 20 | 1153 | 0 |
-| T-127 | Sub Trung | chờ | — | — | 0 |
+| T-127 | Root | reviewed | 34 | 3710 | 1 |
 | T-128 | Sub Trung | reviewed | 41 | 3569 | 0 |
 | T-129 | Sub Thượng | reviewed | 37 | 3729 | 0 |
 | T-130 | Sub Trung | reviewed | 32 | 3779 | 1 |
@@ -272,19 +272,19 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-135 | Sub Trung | reviewed | 38 | 4172 | 1 |
 | sj-trung-34 | Sub Thượng | reviewed | 20 | 1190 | 0 |
 | T-136 | Sub Trung | reviewed | 50 | 4187 | 1 |
-| T-137 | Sub Thượng | checked | 28 | 2969 | 0 |
+| T-137 | Root | reviewed | 28 | 2969 | 0 |
 | T-138 | Sub Trung | reviewed | 32 | 3489 | 0 |
-| T-139 | Sub Thượng | draft | — | — | 0 |
+| T-139 | Root | reviewed | 43 | 4114 | 0 |
 | sj-trung-35 | Sub Trung | reviewed | 21 | 1196 | 0 |
-| T-140 | Sub Thượng | chờ | — | — | 0 |
+| T-140 | Sub Sonnet | reviewed | 24 | 3612 | 0 |
 | T-141 | Sub Trung | reviewed | 30 | 3542 | 1 |
-| T-147 | Root | draft | — | — | 0 |
+| T-147 | Root | reviewed | 32 | 3299 | 0 |
 | T-148 | Sub Trung | reviewed | 48 | 4490 | 1 |
-| T-142 | Sub Thượng | chờ | — | — | 0 |
+| T-142 | Sub Sonnet | reviewed | 27 | 4202 | 0 |
 | sj-trung-36 | Sub Trung | reviewed | 24 | 1339 | 0 |
-| T-143 | Sub Trung | checked | 27 | 2917 | 0 |
-| T-144 | Sub Trung | checked | 28 | 3409 | 0 |
-| T-145 | Sub Trung | checked | 35 | 3816 | 0 |
+| T-143 | Root | reviewed | 27 | 2920 | 1 |
+| T-144 | Root | reviewed | 28 | 3423 | 1 |
+| T-145 | Root | reviewed | 35 | 3825 | 1 |
 | H-001 | Sub Thượng | reviewed | 26 | 3004 | 1 |
 | H-002 | Sub Thượng | reviewed | 25 | 2858 | 0 |
 | sj-thuong-01 | Sub Thượng | reviewed | 21 | 1394 | 0 |
@@ -375,6 +375,17 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 - S-031, cảnh 18 chốt hóa đơn 2.000 yên, cảnh 19 nói đưa 2.000 yên và nhận lại 700 yên. Bài giảng không nối hai cảnh. Kịch bản trình bày riêng.
 - H-040, cảnh 16 nói đã cắt xong, cảnh 17 nói phần tay chưa cắt. Bài giảng không nối hai cảnh. Kịch bản trình bày hai nhánh riêng.
 - Bản video.py hiện có hai ký tự điều khiển U+0008 ở regex định nhận diện riêng từ “nguồn”. Root kiểm thủ công các phần tự soạn; cần chỉnh biểu thức ở lượt bảo trì script.
+- 05/12/2026, S-078. Tình huống 1 ghi đóng cửa lúc 0 giờ 30 đêm, tình huống 5 và 10 ghi đóng lúc 22 giờ. Kịch bản coi là các cảnh ở các nơi khác nhau, không nhắc tên cơ sở ở cảnh 22 giờ.
+- S-079, tình huống 13 và 14. Lịch vẫn là phòng 203 tòa chính, rồi báo tuần sau đổi phòng. Kịch bản kể theo thứ tự. Tên chương trình tiếng Anh viết tắt bị lược, chỉ còn "Chương trình của quận Shinjuku dạy tiếng Nhật".
+- S-080, tình huống 11 và 12. Số liệu giờ đón khác nhau, kịch bản kể thành hai nhánh. Mục Lưu ý thực tế dịch "JR East" thành "JR Đông Nhật Bản", tên tuyến và ga giữ chữ Latin vì bài giảng dùng vậy.
+- S-081, mục Mẫu 3.1 và 3.6. Bài giảng không có dòng Mẫu tiếng Nhật thuần, kịch bản dùng "〜れる ／ 〜られる" và "乗せる席 ／ 縫った星の印".
+- S-075, Lưu ý thực tế. Giữ chữ Latin "Toyoko Inn" và "hotel it. osaka shinmachi" theo bài giảng và theo T-127 đã duyệt. Có thể đổi thành "một khách sạn ở Osaka" nếu muốn bỏ chữ Latin.
+- sj-so-18. Mở màn nói chuyện tìm lớp nhưng ví dụ mục 3.1 và 3.2 về món ăn Nhật, quà sinh nhật. Tiêu đề mục 3.1 là cả câu ví dụ, dòng Mẫu ghi "〜はどう？". Phần Cấu trúc nói đặt tên người trước は nhưng ví dụ đặt tên ở đầu câu.
+- T-140, tình huống 13 so với 14 và 15. Nhà thi đấu Midori vừa ngừng nhận thêm vừa đã nhận hai mẹ con. Kịch bản kể thành các nhánh khác nhau ("có lúc… có lúc…").
+- T-142, tình huống 15. Bài giảng gọi người nói là "quản lý" mà không nói ở đâu, kịch bản viết là báo nơi làm.
+- T-145. Một câu trong bài giảng không rõ "anh" là ai (Morita cảm ơn Ishii… giúp anh khỏi kể lại), kịch bản giữ nguyên độ mơ hồ.
+- T-144. Chỗ "so thử một mặt hàng" bài giảng không rõ là kế hoạch hay việc đã làm, kịch bản không thêm "sẽ".
+- T-127, T-143, T-144, T-145: đã tách câu đọc dài sau khi rà (từ 13–23% câu trên 34 chữ xuống 0%).
 
 ## Vướng mắc đã xử lý
 
