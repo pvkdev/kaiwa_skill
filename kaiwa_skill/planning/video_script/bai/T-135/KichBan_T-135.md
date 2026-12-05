@@ -175,7 +175,7 @@
 - Có bảng chi tiết thì báo bảo hiểm
 **Cấu trúc:** Thể た ＋ ら ／ thể ない đổi ない thành なければ
 
-**Lời giảng:** Dùng たら để nói bước sau khi việc trước xảy ra. Tính từ đuôi い đổi い thành かったら, danh từ và tính từ đuôi な dùng だったら. Khi nêu trường hợp chưa xảy ra, đổi ない thành なければ, như 連絡がなければ. Dùng mẫu để hỏi quá giờ mà chưa có tin thì gọi đâu, hoặc hẹn báo sau khi xưởng có bảng chi tiết.
+**Lời giảng:** Dùng たら để nói bước sau khi việc trước xảy ra. Tính từ đuôi い đổi い thành かったら, danh từ và tính từ đuôi な dùng だったら. Khi muốn đặt điều kiện phủ định, đổi ない thành なければ, như 連絡がなければ. Dùng mẫu để hỏi quá giờ mà chưa có tin thì gọi đâu, hoặc hẹn báo sau khi xưởng có bảng chi tiết.
 
 **Nhật:** はい、この番号で受けられます。逆に、15時半を過ぎても連絡がなければ、私からはどこに電話すればいいですか。
 **Việt:** Vâng, tôi nghe được ở số này. Còn nếu quá 15 giờ 30 mà chưa có tin, tôi gọi ở đâu ạ?
@@ -208,7 +208,7 @@
 - Hỏi kéo xe và kiểm giá
 - Nhắc giờ, số gọi và mã
 
-**Lời kể:** Bạn đỗ xe trắng nhỏ ở điểm nghỉ Aoba sau khi đi Quốc lộ mười sáu hướng Chiba, báo lối vào từ làn đó, xe bên phải cổng, biển cuối hai bảy bốn một, nhân viên đọc lại để xe cứu hộ vào đúng lối, còn khi báo hiện tượng bạn nói đèn bật, xe không tăng tốc và bạn vừa tự tắt máy, không thấy khói hay mùi lạ và xin người đến xem. Ở cảnh trên cao tốc, hai người đã ở chỗ an toàn phía ngoài lan can, tổng đài đang điều xe và dặn đợi tại đó, sẽ gọi vào số hiện tại khi sắp tới. Khi kỹ thuật viên nói không sửa được tại bãi, bạn hỏi kéo tới xưởng Minamimachi, xác nhận xưởng nhận được hôm nay rồi đề nghị xem phí trước, quầy sẽ tra địa chỉ, quãng đường, giá và giờ. Xe kéo đã được bố trí, dự kiến tới khoảng mười lăm giờ ba mươi, bạn nghe được ở số đang dùng, quá giờ chưa có tin thì gọi lại quầy này và đọc mã năm mươi tư.
+**Lời kể:** Bạn đỗ xe trắng nhỏ ở điểm nghỉ Aoba sau khi đi Quốc lộ mười sáu hướng Chiba, báo lối vào từ làn đó, xe bên phải cổng, biển cuối hai bảy bốn một, nhân viên đọc lại để xe cứu hộ vào đúng lối, còn khi báo hiện tượng bạn nói đèn bật, xe không tăng tốc và bạn vừa tự tắt máy, không thấy khói hay mùi lạ và xin người đến xem. Ở cảnh trên cao tốc, hai người đã ở chỗ an toàn phía ngoài lan can, tổng đài đang điều xe và dặn đợi tại đó, sẽ gọi vào số hiện tại khi sắp tới. Khi kỹ thuật viên nói không sửa được tại bãi, bạn hỏi kéo tới xưởng Minamimachi, xác nhận xưởng nhận được hôm nay rồi xin kiểm chi phí trước khi điều xe, quầy sẽ tra địa chỉ, quãng đường, giá và giờ. Xe kéo đã được bố trí, dự kiến tới khoảng mười lăm giờ ba mươi, bạn nghe được ở số đang dùng, quá giờ chưa có tin thì gọi lại quầy này và đọc mã năm mươi tư.
 
 **Tình huống:** Bạn tả cách vào bãi, màu xe và bốn số cuối để cứu hộ tìm đúng.
 **Nhật:** 千葉方面の車線から入るほうです。入口から見て右手に、白い軽自動車が止まっています。ナンバーの下４桁は27-41です。
@@ -273,7 +273,7 @@
 - Thống nhất mốc mỗi người đang chỉ
 - Nhờ ghi phần mình chưa biết
 
-**Lời kể:** Bạn nói thấy xe trắng đi từ bên phải và dừng sau tiếng động, chưa biết tốc độ nên sẽ kể đúng phần ấy cho cảnh sát. Theo hướng dẫn, bạn xưng Mori và xin tên, số, Nakajima cho cách viết tên, sẽ gọi lại nếu lỡ máy, bạn cũng cho số để hai bên kiểm. Khi người kia muốn quyết tiền sửa, bạn nói chưa thể hứa, đợi cảnh sát xác nhận rồi hỏi bảo hiểm, hai bên đồng ý xác nhận thông tin liên hệ cần thiết. Khi người kia nói vạch bên kia ngã tư còn bạn đang hỏi vạch phía bưu điện, bạn đề nghị lấy bưu điện và ngã tư làm mốc, đứng tại chỗ để chỉ cho cảnh sát, còn việc ai di chuyển trước, bạn chỉ nhớ đang đạp phanh thì nghe va, chưa chắc đã dừng hẳn, cảnh sát sẽ ghi riêng phần mỗi người kể và phần bạn chưa xác nhận.
+**Lời kể:** Bạn nói thấy xe trắng đi từ bên phải và dừng sau tiếng động, chưa biết tốc độ nên sẽ kể đúng phần ấy cho cảnh sát. Theo hướng dẫn, bạn xưng Mori và xin tên, số, Nakajima cho cách viết tên, sẽ gọi lại nếu lỡ máy, bạn cũng cho số để hai bên kiểm. Khi người kia muốn chốt ai trả tiền sửa, bạn chưa hứa gì, sẽ đợi cảnh sát xác nhận sự việc rồi hỏi bên bảo hiểm về khoản tiền và ai sẽ trả, hai bên đồng ý xác nhận thông tin liên hệ cần thiết. Khi người kia nói vạch bên kia ngã tư còn bạn đang hỏi vạch phía bưu điện, bạn đề nghị lấy bưu điện và ngã tư làm mốc, đứng tại chỗ để chỉ cho cảnh sát, còn việc ai di chuyển trước, bạn chỉ nhớ đang đạp phanh thì nghe va, chưa chắc đã dừng hẳn, cảnh sát sẽ ghi riêng phần mỗi người kể và phần bạn chưa xác nhận.
 
 **Tình huống:** Bạn hỏi tên và số liên lạc theo hướng dẫn của cảnh sát.
 **Nhật:** 警察官から、名前と連絡先を確認するように言われました。森と申します。お名前と、連絡のつく番号を伺ってもいいですか。

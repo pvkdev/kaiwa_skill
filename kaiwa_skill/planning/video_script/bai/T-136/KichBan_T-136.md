@@ -252,7 +252,7 @@
 **Nhật:** 二人で参加したいんですが、連れは日本語がまだあまり話せません。説明を聞くだけでなく、見本を見ながら作れますか。
 **Việt:** Tôi muốn đăng ký hai người, nhưng bạn đi cùng chưa nói được nhiều tiếng Nhật. Ngoài phần nghe giải thích, chúng tôi có thể vừa xem mẫu vừa làm không ạ?
 
-**Tình huống:** Người mới dùng bàn xoay chọn lớp cơ bản và xin học từ bước đặt đất.
+**Tình huống:** Người chưa từng dùng bàn xoay chọn lớp cơ bản và xin học từ bước đặt đất.
 **Nhật:** まだありません。いきなり応用だと難しそうなので、基本コースのほうにします。最初の置き方から教えていただけますか。
 **Việt:** Tôi chưa dùng. Vào thẳng lớp nâng cao có vẻ khó nên tôi chọn lớp cơ bản. Anh có dạy từ cách đặt đất ban đầu không ạ?
 
@@ -327,7 +327,7 @@
 - Hỏi cách dùng vệt xanh lam
 - Chốt việc làm trong 10 phút
 
-**Lời kể:** Bạn chỉ đoạn viền bị bè do đã tô thêm lúc màu đầu còn bóng, người hướng dẫn dặn để yên đoạn đó rồi xem nét còn lại. Lau chỗ nhòe có thể làm mất màu quanh đó, nên bạn xin giữ hoa giữa đĩa, người hướng dẫn nói có thể đợi khô rồi thêm nét ngắn ở ngoài và lúc đó mới quyết thêm bao nhiêu. Khi được gợi ý nặn lại để viền đều, bạn chọn giữ dáng, xưởng chỉ kiểm nứt trước khi nung, còn ở cảnh màu xanh lam loang tròn, bạn xin dùng vệt làm nhụy và hai người sẽ kiểm bề mặt trước khi thêm cánh. Chỉ còn mười phút và màu chưa khô, bạn chọn để yên vệt xanh, thêm ba chấm nhỏ ở viền khô phía đối diện rồi gọi người hướng dẫn trước khi di chuyển đĩa.
+**Lời kể:** Bạn chỉ đoạn viền bị bè do đã tô thêm lúc màu đầu còn bóng, người hướng dẫn dặn để yên đoạn đó rồi xem nét còn lại. Lau chỗ nhòe có thể làm mất màu quanh đó, nên bạn xin giữ hoa giữa đĩa, người hướng dẫn nói có thể đợi khô rồi thêm nét ngắn ở ngoài và lúc đó mới quyết thêm bao nhiêu. Khi được gợi ý nặn lại để viền đều, bạn chọn giữ dáng, xưởng chỉ kiểm xem vết nứt có ảnh hưởng khi nung không, còn ở cảnh màu xanh lam loang tròn, bạn hỏi giữ vệt được không, người hướng dẫn gợi ý dùng nó làm nhụy rồi cùng kiểm bề mặt trước khi thêm cánh. Khi chỉ còn mười phút và màu chưa khô, người hướng dẫn gợi ý giữ nguyên vệt xanh và chấm ba chấm nhỏ ở viền khô phía đối diện, Mori chọn cách đó và sẽ gọi họ sau khi chấm, trước khi di chuyển đĩa.
 
 **Hội thoại:** Bạn muốn giữ bông hoa, người hướng dẫn nêu cách chỉ chỉnh phần ngoài.
 **A:** 真ん中の花は気に入っています。そこは残して、外側だけ整える方法はありますか。
@@ -354,7 +354,7 @@
 - Đến lấy và xin xem màu
 - Nhắc điều đã học rồi cảm ơn
 
-**Lời kể:** Đĩa mới nặn phải ở lại để làm khô và nung, xưởng sẽ báo khi xong, bạn không có ở Kyoto tháng sau nên hỏi gửi, người hướng dẫn xác nhận gửi được và dặn kiểm địa chỉ, cước ở quầy. Bạn xin chụp kỷ niệm, ở đây được chụp tác phẩm và tay mình nhưng không quay lúc thực hành mẫu, bạn sẽ đợi phần mẫu xong và tránh người khác. Bạn hỏi khoản năm trăm yên, phần đất đầu đã gồm trong phí, chỉ thêm tiền nếu dùng một túi nữa, làm bát nhỏ bằng phần đang có thì không thêm và nếu lấy thêm thì báo trước khi mở. Khi được báo đĩa đã nung, Mori quay lại đưa thẻ, xin xem viền xanh ở cạnh cửa sổ, nhắc đã hiểu cách đỡ trong khi nối đất, người hướng dẫn gợi ý lần sau có thể thử món sâu hơn, nhận gói đĩa và Mori cảm ơn vì đã nhìn gần vị trí tay.
+**Lời kể:** Đĩa mới nặn phải ở lại để làm khô và nung, xưởng sẽ báo khi xong, bạn không có ở Kyoto tháng sau nên hỏi gửi, người hướng dẫn xác nhận gửi được và dặn kiểm địa chỉ, cước ở quầy. Bạn xin chụp kỷ niệm, ở đây được chụp tác phẩm và tay mình nhưng không quay cảnh người hướng dẫn làm mẫu, bạn sẽ đợi phần mẫu xong và tránh người khác. Bạn hỏi khoản năm trăm yên, phần đất đầu đã gồm trong phí, chỉ thêm tiền nếu dùng một túi nữa, làm bát nhỏ bằng phần đang có thì không thêm và nếu lấy thêm thì báo trước khi mở. Khi được báo đĩa đã nung, Mori tới lấy, đưa thẻ và thấy viền lên xanh lá, người hướng dẫn chỉ chỗ cạnh cửa sổ để xem rõ hơn, Mori nhắc khi nối đất thì đỡ bằng ngón tay từ bên trong để đồ ít biến dạng, người hướng dẫn gợi ý lần sau thử món sâu hơn và nhận gói đĩa, Mori cảm ơn vì được nhìn gần vị trí đặt tay.
 
 **Tình huống:** Bạn sẽ chờ tin đĩa xong, nhưng hỏi có thể gửi nếu không quay lại Kyoto.
 **Nhật:** では、連絡が来てから取りに来ればいいんですね。来月は京都にいないので、受け取りに来られなければ送ってもらえますか。

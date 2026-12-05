@@ -252,7 +252,7 @@
 - Đổi chủ đề khi Kenta từ chối
 - Nhắc lại điều hai bên định bàn
 
-**Lời kể:** Linh thấy bản tóm tắt đề xuất mở phòng học thêm giờ chiều tối hai buổi một tuần và hỏi Kenta có tiện bàn không. Kenta đồng ý nghe ngắn, còn Linh nói chưa xem bản gốc nên chưa biết ai được dùng và có bắt đầu tháng sau không. Khi Kenta muốn tập trung vào ảnh hưởng tới các nhà phải đưa đón, Linh nhận xem bản gốc có ghi ai phụ trách và hai người để ngỏ nếu thiếu. Ở bữa tối, Kenta đi làm mệt nên không muốn bàn, Linh tôn trọng ý cậu và chuyển sang bộ phim cuối tuần.
+**Lời kể:** Linh thấy bản tóm tắt đề xuất mở phòng học thêm giờ chiều tối hai buổi một tuần và hỏi Kenta có tiện bàn không. Kenta đồng ý nghe ngắn, còn Linh nói chưa xem bản gốc nên chưa biết ai được dùng và có bắt đầu tháng sau không. Khi Kenta muốn tập trung vào chuyện đưa đón, cậu chỉ kể trường hợp nhà mình và Linh nghe riêng trường hợp ấy. Linh nhận xem bản gốc có ghi ai phụ trách đưa đón, hai người để ngỏ nếu thiếu. Ở bữa tối, Kenta đi làm mệt nên không muốn bàn. Linh chuyển sang bộ phim cuối tuần và Kenta muốn kể cảnh cuối làm cậu bất ngờ.
 
 **Tình huống:** Kenta muốn bàn chuyện đưa đón theo trường hợp nhà mình. Linh nói điều hai người còn cần kiểm trong văn bản.
 **Nhật:** いいよ。今分かるのは夕方の利用を増やす案があることだけ。送迎を誰が担うかは資料に書いてあるか確認しよう。
@@ -271,7 +271,7 @@
 - Để ngỏ hai điểm khi chưa mở được tệp
 - Báo lại điều thấy trong bản giấy
 
-**Lời kể:** Kenta nghe nói bảy mươi phần trăm phụ huynh ủng hộ qua lời người quen, nên Linh đề nghị khoan dùng số đó và xem ai được hỏi, hỏi cách nào và có bao nhiêu người trả lời. Thứ Hai là ngày đăng đề xuất, ngày bắt đầu chưa thấy và hai người sẽ đợi thông báo quyết định rồi mới xem giờ dùng. Khi một tiêu đề cá nhân nói đã quyết, họ kiểm trang thị trấn vẫn ghi đề xuất. Tệp gốc chưa mở được thì Linh hẹn thử lại hôm sau, nếu vẫn không được sẽ hỏi đầu mối, rồi khi có bản giấy ở quầy cô mới biết bản đề xuất ghi từ cấp hai trở lên, nhân viên còn đang xem xét và chưa ghi đưa đón.
+**Lời kể:** Kenta nghe nói bảy mươi phần trăm phụ huynh ủng hộ qua lời người quen, nên Linh đề nghị khoan dùng số đó và xem ai được hỏi, hỏi cách nào và có bao nhiêu người trả lời. Thứ Hai là ngày đăng đề xuất, ngày bắt đầu chưa thấy và hai người sẽ đợi thông báo quyết định rồi mới xem giờ dùng. Tiêu đề bài bình luận cá nhân nói đã quyết, còn trang thị trấn vẫn ghi đề xuất. Kenta khoan báo người khác là đã chốt. Khi tệp gốc chưa mở, họ để ngỏ lứa tuổi được dùng và cách bố trí người trực. Linh hẹn thử lại hôm sau, nếu vẫn không được sẽ hỏi đầu mối. Khi lấy bản giấy ở quầy, cô mới đọc thấy đề xuất dành cho học sinh cấp hai trở lên, bố trí nhân viên còn đang xem xét và chưa ghi chuyện đưa đón.
 
 **Tình huống:** Kenta thấy đề xuất đăng thứ Hai và nghĩ đã dùng được theo giờ mới. Linh chỉ lại chữ trong tiêu đề và mốc thực sự đang có.
 **Nhật:** 見出しは「利用時間の変更案」。月曜は案を出した日で、開始日はまだ書いていないよ。
@@ -309,7 +309,7 @@
 - Dừng khi câu nói chuyển sang chuyện gia đình
 - Nhắc lại điều chung và câu hỏi còn mở
 
-**Lời kể:** Kenta muốn có chỗ cho các em khó học yên tĩnh ở nhà và nghĩ mở hai buổi cũng có thể giúp một số em. Linh lo học sinh ở xa có thể về muộn nếu chỉ có phòng trước ga, nên muốn hỏi thị trấn về khu phục vụ và giờ về dự kiến, rồi hỏi các em giờ muốn dùng, khó khăn khi đi về. Kenta muốn thử ở trước ga và mở rộng nếu nhiều người đến. Cậu muốn biết thời gian thử và ai được hỏi, còn Linh muốn nghe cả người ở xa không đến được. Khi Kenta nhắc chuyện riêng của Linh, cô xin dừng và cậu xin lỗi, đến hôm sau hai người nhắc lại mục đích chung và thống nhất hỏi về kế hoạch thử, tiêu chí đánh giá, chờ trả lời rồi mới quyết có bàn tiếp không.
+**Lời kể:** Kenta muốn có chỗ cho các em khó học yên tĩnh ở nhà và nghĩ mở hai buổi cũng có thể giúp một số em. Linh hiểu mục tiêu ấy, muốn làm rõ lứa tuổi được dùng và giờ về. Linh lo học sinh ở xa có thể về muộn nếu chỉ có phòng trước ga, nên muốn hỏi thị trấn về khu phục vụ và giờ về dự kiến, rồi hỏi các em giờ muốn dùng, khó khăn khi đi về. Kenta muốn thử ở trước ga và mở rộng nếu nhiều người đến. Cậu muốn biết thời gian thử và ai được hỏi, còn Linh muốn nghe cả người ở xa không đến được. Khi Kenta nhắc chuyện riêng của Linh, cô xin dừng và cậu xin lỗi, đến hôm sau hai người nhắc lại mong muốn chung là thêm chỗ học và thống nhất hỏi về kế hoạch thử, tiêu chí đánh giá, chờ trả lời rồi mới quyết có bàn tiếp không.
 
 **Tình huống:** Linh nghe Kenta nói về chỗ học và hỏi lại điều quan trọng nhất với cậu.
 **Nhật:** ケンタは、家で静かに勉強しにくい子にも場所が増えることを一番大事にしてるんだよね。
@@ -332,7 +332,7 @@
 - Đính chính khi ý riêng thành ý cả nhóm
 - Chốt điều đã thống nhất trong biên bản
 
-**Lời kể:** Trước nhóm, Linh mời Yui nói về đưa đón hoặc góp ý bằng giấy sau, Yui cho biết phải biết giờ kết thúc mới tính được ai đi đón. Khi Kenta nghĩ học sinh ở xa đều muốn tới, Linh đề nghị hỏi chính các em về giờ muốn dùng và trở ngại đi về, để các em chọn có trả lời không. Còn mười phút, nhóm giữ hai câu hỏi về người vận hành và đường về của người ở xa rồi chờ trả lời mới tổng hợp thuận hay chống. Sato sửa lại lời tóm tắt để biên bản chỉ ghi việc gửi câu hỏi, tách ý kiến có điều kiện của Linh, rồi sẽ phát câu trả lời khi tới và hỏi ý ở cuộc họp sau.
+**Lời kể:** Trước nhóm, Linh mời Yui nói về đưa đón hoặc góp ý bằng giấy sau, Yui cần biết giờ kết thúc mới tính được ai đi đón, còn Linh giữ riêng chuyện nhà chị. Khi Kenta nghĩ học sinh ở xa đều muốn tới, Linh đề nghị hỏi chính các em về giờ muốn dùng và trở ngại đi về, để các em chọn có trả lời không. Còn mười phút, nhóm giữ hai câu hỏi về người vận hành và đường về của người ở xa. Linh nhờ Sato hỏi ý mọi người ngay tại đó trước khi gửi. Nhóm chờ trả lời mới tổng hợp thuận hay chống. Sato sửa lại lời tóm tắt để biên bản chỉ ghi việc gửi câu hỏi, tách ý kiến có điều kiện của Linh, rồi sẽ phát câu trả lời khi tới và hỏi ý ở cuộc họp sau.
 
 **Tình huống:** Sato báo chỉ còn mười phút và hỏi nhóm muốn giữ câu hỏi nào. Linh nêu hai điều cần hỏi thị trấn.
 **Nhật:** 一つは町の案で誰が夕方の学習室を運営するか。もう一つは、遠い地区の利用者の帰り方をどう考えているかです。
@@ -355,7 +355,7 @@
 - Gửi trang công bố khi Kenta chủ động hỏi
 - Giữ kế hoạch đi dạo như thường
 
-**Lời kể:** Vài hôm sau, Linh hỏi lời nào khiến Kenta thấy bị xem nhẹ, rồi giải thích vì sao muốn nghe cả người ở xa không tới được. Kenta hiểu và xin lỗi vì đã nhắc việc nhà Linh. Cô thấy hai buổi có thể giúp một số người nên cởi mở hơn với việc thử, còn quyết định sẽ đợi xem điều kiện đi về và vận hành. Khi thị trấn đã trả lời mà Kenta chưa muốn xem, Linh giữ lại, tới lúc cậu hỏi bản gốc thì mới gửi trang công bố, tên và ngày bản giấy để cậu đọc trước hoặc hỏi quầy nếu tệp còn không mở. Hai người để chuyện bàn tiếp tùy Kenta và vẫn hẹn đi dạo lúc chín giờ sáng thứ Bảy trước ga.
+**Lời kể:** Vài hôm sau, Linh hỏi lời nào khiến Kenta thấy bị xem nhẹ, rồi giải thích vì sao muốn nghe cả người ở xa không tới được. Kenta hiểu và xin lỗi vì đã nhắc việc nhà Linh. Cô thấy hai buổi có thể giúp một số người nên cởi mở hơn với việc thử, nhưng sẽ xem điều kiện đi về và vận hành rồi mới quyết. Kenta cũng đồng ý cần hỏi học sinh ở xa. Khi thị trấn đã trả lời mà Kenta chưa muốn xem, Linh giữ lại, tới lúc cậu hỏi bản gốc thì mới gửi trang công bố, tên và ngày bản giấy để cậu đọc trước hoặc hỏi quầy nếu tệp còn không mở. Kenta sẽ tự đọc nguyên văn lúc rảnh rồi chọn có bàn tiếp không. Hai người vẫn hẹn đi dạo lúc chín giờ sáng thứ Bảy trước ga.
 
 **Tình huống:** Vài hôm sau, Linh muốn biết câu mình nói khi bàn việc thử khiến Kenta lấn cấn ở đâu.
 **Nhật:** この前の話し方で、私のどの言葉が引っかかった？　次に話すなら知っておきたい。

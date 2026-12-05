@@ -155,7 +155,7 @@
 - Hết phần chào thì ra đón
 **Cấu trúc:** Thể て ＋ から ／ Thể た ＋ ら
 
-**Lời giảng:** 確認してから cho biết chỉ đề xuất ngày giao sau khi kiểm với kho về số lượng và ngày dự kiến. 挨拶が終わったら lấy lúc phần chào kết thúc làm mốc Seki ra đón. Với tính từ đuôi い, đổi い thành かったら, riêng いい thành よかったら. Danh từ và tính từ đuôi な dùng だったら ở dạng khẳng định.
+**Lời giảng:** 確認してから cho biết chỉ đề xuất ngày giao sau khi kiểm với kho về số lượng và ngày dự kiến. 挨拶が終わったら lấy lúc phần chào kết thúc làm mốc Seki ra đón. Với tính từ đuôi い, đổi い thành かったら, riêng いい thành よかったら. Danh từ và tính từ đuôi な dùng だったら ở dạng khẳng định. Với phủ định, thêm ら sau dạng quá khứ phủ định.
 
 **Nhật:** では、倉庫に数と納品日の見込みを確認してから、私から山川商店に次の納品日の案を出します。いつまでに連絡する予定でしたか。
 **Việt:** Vậy tôi sẽ xác nhận với kho về số lượng và ngày giao dự kiến, rồi đề xuất ngày giao mới với cửa hàng Yamakawa. Mình dự định liên hệ chậm nhất lúc nào ạ?
@@ -253,15 +253,11 @@
 - Xin dự từ 19h đến 20h
 - Báo chậm nhất chiều hôm sau
 
-**Lời kể:** Seki mời Duy đi tiệc thứ Năm tuần sau. Anh hỏi chào ai và có khách ngoài công ty không. Seki nói đón Mai, có hai người bên đối tác, Duy có thể ngồi với nhóm mình lúc đầu và cần trả lời chậm nhất chiều hôm sau. Nếu nhận lời, anh nghe hẹn bảy giờ tối ở quán 花灯り phía cửa đông ga, đến thẳng quán và nói tên đặt bàn là Seki. Nếu có việc thứ Năm không dời được, Duy cảm ơn, nhờ chuyển lời chào tới Mai và hẹn thứ Sáu tự chào cô; Seki bỏ tên anh khỏi số người. Nếu xin dự một tiếng, Duy chốt bảy đến tám giờ sau khi nghe Seki đồng ý và báo Mai dự kiến nói sau lúc nâng ly lúc bảy giờ. Khi thấy lời mời trên kênh công ty và hỏi có bắt buộc không, anh nghe buổi này tự nguyện, số người chỉ để báo quán. Nếu vắng thì báo Seki, vẫn trả lời chậm nhất chiều hôm sau.
+**Lời kể:** Seki mời Duy đi tiệc thứ Năm tuần sau để đón Mai. Có hai người bên đối tác, Duy có thể ngồi với nhóm mình lúc đầu và trả lời chậm nhất chiều mai. Nếu đi, anh tới quán 花灯り phía cửa đông ga lúc bảy giờ tối và nói tên đặt bàn là Seki. Nếu vắng vì có việc không dời được, anh cảm ơn, nhờ chuyển lời chào và tự chào Mai ở chỗ làm thứ Sáu. Seki bỏ tên anh khỏi số người. Nếu chỉ dự một tiếng, Seki đồng ý và ghi lại. Mai dự kiến nói sau lúc nâng ly lúc bảy giờ, Duy chốt về lúc tám giờ. Khi được hỏi có bắt buộc không, Seki nói buổi này tự nguyện, câu trả lời dùng để báo số người cho quán. Vắng thì báo chị chậm nhất chiều mai.
 
 **Tình huống:** Hỏi đối tượng buổi tiệc và khách ngoài công ty
 **Nhật:** まだ予定は入っていません。どなたの歓迎会ですか。社外の方もいらっしゃいますか。
 **Việt:** Tôi chưa có lịch gì ạ. Mình chào mừng ai vậy chị? Có người ngoài công ty tới không?
-
-**Tình huống:** Nhờ gửi lời chào tới người mới
-**Nhật:** マイさんには「ようこそ。これからよろしくお願いします」と伝えていただけますか。金曜に職場でもご挨拶します。
-**Việt:** Chị nhắn chị Mai giúp “Chào mừng chị. Mong được làm việc cùng chị” nhé? Thứ Sáu tôi cũng sẽ chào ở chỗ làm.
 
 **Tình huống:** Hỏi rõ buổi này có tự nguyện không
 **Nhật:** 会社の連絡に歓迎会の案内が出ていたので、全員参加かと思ったんですが、参加は自由でしょうか。
@@ -276,11 +272,7 @@
 - Nói mình mới muốn tìm hiểu
 - Hẹn Mori 14h thứ Tư
 
-**Lời kể:** Ở tiệc tất niên, Duy cảm ơn Mori đã xem lại thứ tự lịch xuất bị trùng hồi tháng mười một. Mori nhớ thông báo tới hai chỗ gây khó theo dõi nên hai người hẹn sau nghỉ xem thông báo nào trùng. Duy bắt chuyện với Fukui về việc nhóm anh bận nhất trong năm. Fukui kể mùa thu đổi chữ trên hộp nhiều lần và đã gửi kho một mẫu chốt để giảm nhầm. Sang đầu năm Duy chúc năm mới và nghe nhóm Fukui định gom thông báo xuất hàng, thử với việc gấp trước. Khi Fukui tưởng Duy muốn phụ trách từ tuần tới, anh nói mình mới muốn nghe cách làm, nếu sau này liên quan thì hỏi nhóm mình. Fukui sẽ giải thích dịp khác và chưa tính Duy vào người nhận. Sau kỳ nghỉ, Duy xin Mori mười phút về việc đã nói ở tiệc. Chị hẹn hai giờ chiều thứ Tư, Duy mang ví dụ một đơn lên cả màn hình lẫn kênh chat để xem chỗ nào trùng rồi mới chọn cách theo dõi.
-
-**Tình huống:** Bắt chuyện về một việc nhóm kia đã làm
-**Nhật:** 福井さんの部署とは普段あまり話す機会がないんですが、今年はどの仕事が一番忙しかったですか。
-**Việt:** Bình thường tôi ít có dịp nói chuyện với bộ phận anh. Năm nay nhóm anh bận nhất việc nào vậy ạ?
+**Lời kể:** Ở tiệc tất niên, Duy cảm ơn Mori đã cùng xem thứ tự lúc lịch xuất tháng mười một bị trùng. Hai người hẹn đầu năm xem lại các thông báo bị gửi hai chỗ. Khi Duy hỏi việc bận nhất, Fukui kể đợt đổi chữ trên hộp mùa thu, nhóm đã gửi mẫu chốt cho kho để giảm nhầm. Duy chúc năm mới rồi nghe nhóm Fukui sẽ thử gom thông báo xuất gấp về một chỗ. Fukui tưởng anh muốn phụ trách từ tuần tới. Duy nói mình muốn nghe, nếu sau này liên quan sẽ hỏi nhóm mình. Fukui hẹn giải thích dịp khác, chưa xếp anh vào người phụ trách. Sau nghỉ, Duy xin Mori mười phút, chị hẹn hai giờ chiều thứ Tư. Anh mang ví dụ một đơn được báo qua màn hình lẫn kênh chat để xem phần nào trùng.
 
 **Tình huống:** Chúc đầu năm và hỏi việc sắp làm
 **Nhật:** 明けましておめでとうございます。今年もよろしくお願いします。福井さんの部署は、年明けに何から始めるんですか。
@@ -299,15 +291,11 @@
 - Để ngỏ dịp gặp sau khi chuyển
 - Báo Yamakawa chậm nhất 15h
 
-**Lời kể:** Duy hỏi người mới muốn được gọi thế nào, Mai nói gọi Mai là được. Anh xin giới thiệu Mori, người sẽ làm cùng Mai, rồi đợi Mori quay lại để nói về việc hằng ngày. Khi Seki mời nói khoảng một phút, Mai giới thiệu mình nhập đơn và mong học từ nhận đơn đến xuất hàng. Ở buổi tiễn Matsuda, Duy cảm ơn anh đã báo cả kho lẫn khách lúc ngày giao đổi đột ngột; Matsuda ghi nhận Duy phát hiện việc đổi và hai người hẹn hỏi tiếp sáng mai ở chỗ làm. Trong cảnh chào lúc chuyển nhóm, Duy mong gặp mỗi tháng, Matsuda chưa biết lịch mới nhưng nghĩ có thể gặp trong họp. Duy để ngỏ dịp gặp và chúc anh mạnh khỏe. Hôm sau Matsuda chưa báo Yamakawa ngày giao mới. Kho nói có thể xuất thứ Năm và đang kiểm số lượng. Duy nhận kiểm số và ngày giao dự kiến rồi đề xuất với khách, chậm nhất ba giờ chiều hôm đó sẽ liên hệ kể cả khi mới báo được là đang kiểm.
+**Lời kể:** Duy hỏi cách gọi và Mai nói gọi Mai là được. Anh xin giới thiệu Mori là người sẽ làm cùng và đợi chị quay lại bàn để nói việc hằng ngày. Khi Seki mời nói một phút, Mai nói mình nhập đơn và muốn học từ nhận đơn đến xuất hàng. Ở buổi tiễn, Duy cảm ơn Matsuda đã báo kho và khách khi ngày giao đổi gấp. Matsuda ghi nhận Duy phát hiện việc đổi. Hai người hẹn sáng mai hỏi phần bàn giao dở. Matsuda chưa rõ lịch nhóm mới, có thể gặp Duy trong họp. Duy để ngỏ dịp gặp và chúc anh mạnh khỏe. Hôm sau, Duy nhận liên hệ Yamakawa vì khách chưa biết ngày giao mới. Kho nói có thể xuất thứ Năm và còn kiểm số lượng. Anh kiểm số và ngày dự kiến trước khi đề xuất. Matsuda dặn chậm nhất ba giờ chiều báo khách, kể cả lúc đó vẫn đang kiểm.
 
 **Tình huống:** Hỏi Mai cách gọi ở chỗ làm
 **Nhật:** マイさん、ようこそ。職場では、マイさんとお呼びしていいですか。
 **Việt:** Chào mừng chị Mai. Ở chỗ làm tôi gọi chị là Mai được không ạ?
-
-**Tình huống:** Cảm ơn Matsuda về lần báo đổi ngày giao
-**Nhật:** 松田さん、急に納品日が変わった日に、倉庫にも先方にも連絡してくださって、本当に助かりました。今までありがとうございました。
-**Việt:** Anh Matsuda, hôm ngày giao đổi đột ngột, anh báo cả kho lẫn khách nên tôi đỡ rất nhiều. Cảm ơn anh đã giúp tôi suốt thời gian qua.
 
 **Tình huống:** Nghe hạn báo lại khách
 **Nhật:** 今日の１５時までです。それまでに数や納品日が分からなければ、確認中だと先に知らせてください。
@@ -322,15 +310,11 @@
 - Làm rõ mình muốn chúc mừng
 - Lần sau kiểm cả mã đơn
 
-**Lời kể:** Duy chúc Shinohara thăng chức và nhắc cách cô gom những chỗ người mới hay vướng để anh biết cần liên hệ ai và tự làm tiếp. Cô muốn từ tháng sau anh báo nếu còn điểm khó dùng. Khi nhóm xử lý xong trường hợp thứ một trăm của đợt chuyển hệ thống, Duy ghi nhận cả người báo cáo và người kiểm. Tani kể đã kiểm dữ liệu trùng tuần cuối, rồi muốn cảm ơn những người đã giúp. Shinohara khi nhận lời chúc cũng nhắc đã gom góp ý người dùng, Mori xem phần cho người mới và Tani xem phần tồn kho. Duy sẽ báo lại rằng cách hướng dẫn dễ dùng hơn. Khi Shinohara tưởng Duy xin vào nhóm mới tháng sau, anh nói mình chỉ muốn chúc mừng và cảm ơn, nếu sau này có nguyện vọng sẽ nói trong họp nhóm. Sau dịp mừng mốc một trăm, anh cảm ơn Tani riêng. Nghe khó tìm mã ở mấy mục cuối và có mã sẽ dễ kiểm hơn, anh nói lần tới chuẩn bị sẽ kiểm cả mã.
+**Lời kể:** Duy chúc Shinohara thăng chức và cảm ơn cô đã gom những chỗ người mới hay vướng vào phần hướng dẫn, nhờ vậy anh biết hỏi ai và tự làm tiếp. Cô muốn anh báo nếu tháng sau còn điểm khó. Khi nhóm chuyển hệ thống xử lý xong trường hợp thứ một trăm, Duy cảm ơn cả người báo cáo lẫn người kiểm và mời nâng ly mừng cả nhóm. Tani kể chuyện kiểm dữ liệu trùng tuần cuối và muốn cảm ơn người đã giúp. Shinohara nhắc cô gom góp ý của người dùng, Mori xem phần cho người mới và Tani xem phần tồn kho. Cô muốn cảm ơn họ, còn Duy sẽ báo cách hướng dẫn giờ dễ dùng hơn. Khi cô tưởng anh xin vào nhóm mới, Duy nói ý mình là chúc mừng và cảm ơn. Nếu sau này muốn vào, anh nói trong họp nhóm. Anh cảm ơn Tani riêng rồi nhận kiểm cả mã đơn lần tới, vì nghe nói mấy mục cuối khó dò mã.
 
 **Tình huống:** Chúc mừng và nêu đúng việc mình nhớ
 **Nhật:** 篠原さん、ご昇進おめでとうございます。今年、新人が迷いやすいところを一つずつ整理して、手順書にまとめてくださったことが、印象に残っています。
 **Việt:** Chúc mừng chị Shinohara được thăng chức ạ. Tôi vẫn nhớ năm nay chị đã tập hợp từng điểm người mới dễ vướng rồi đưa vào tài liệu hướng dẫn.
-
-**Tình huống:** Ghi nhận cả người kiểm phía sau
-**Nhật:** 切り替えの対応、１００件まで終わりましたね。報告した人も、裏で確認した人も、本当にお疲れさまでした。谷さんはどんなところを担当されていたんですか。
-**Việt:** Việc chuyển hệ thống đã xử lý được 100 trường hợp rồi nhỉ. Cảm ơn cả những người báo cáo và những người kiểm tra phía sau. Anh Tani phụ trách phần nào vậy ạ?
 
 **Tình huống:** Nhận lời chúc và ghi nhận đóng góp chung
 **Nhật:** お祝いの言葉をありがとうございます。手順は私一人で作ったわけではなく、実際に使う皆さんが気づいた点を集めて直したんです。
@@ -345,11 +329,7 @@
 - Hỏi Tani về tên viết tắt và mã
 - Bàn giao lúc trưa, Duy nhận ca chiều
 
-**Lời kể:** Duy và Katō mừng ra mắt đúng hẹn, nhớ lần cuối thử màn hình không mở. Duy kiểm luồng đơn, Katō xem màn hình tiếp nhận, cả nhóm chia nhau kiểm. Khi bàn tuần đầu sau ra mắt, Katō nhận theo dõi sáng mai, còn buổi chiều và những ngày sau sẽ bàn vào đầu ngày, cùng xem đã có câu hỏi nào chưa. Nếu được hỏi có thể đánh dấu xong tất cả không, Duy giữ một mục còn đợi khách xem có mở được màn hình. Anh sẽ kiểm sáng hôm sau, hỏi lại nếu chưa có tin và cập nhật riêng. Duy hỏi Tani đã kiểm phần nào trước ra mắt, rồi nghe chuyện tên viết tắt khác nhau dù mã giống; lần tới anh muốn chuẩn bị cả danh sách tên viết tắt. Sáng hôm sau, Katō nhận đến trưa và bàn giao cho Duy buổi chiều. Việc chưa xong ghi đang xác nhận, việc gấp báo Katō trong ngày; hai người xem ai trực ngày mai vào chiều muộn.
-
-**Tình huống:** Nhắc lần cả nhóm vượt qua lỗi lúc thử
-**Nhật:** 予定どおり公開できましたね。加藤さん、お疲れさまでした。テストの最後に、画面が開かなかったときは焦りました。
-**Việt:** Mình ra mắt đúng kế hoạch rồi nhỉ. Anh Katō vất vả rồi. Cuối đợt thử mà không mở được màn hình, lúc đó tôi cuống thật.
+**Lời kể:** Duy và Katō mừng ra mắt đúng hẹn và nhớ lần thử cuối màn hình không mở. Duy kiểm luồng đơn, Katō xem màn hình nhận yêu cầu, cả nhóm chia nhau kiểm. Một tuần tính từ hôm sau có thể có câu hỏi của khách. Katō nhận theo dõi sáng mai, hai người bàn ca chiều và các ngày sau vào đầu ngày, rồi xem đã có câu nào tới chưa. Duy giữ riêng một mục đợi khách xác nhận có mở được màn hình mới không. Anh kiểm sáng mai, hỏi lại nếu chưa có tin và cập nhật riêng. Tani kể khi đối chiếu danh sách cũ với màn hình mới, có lần anh phải mở chi tiết vì tên viết tắt trông khác dù mã giống. Duy muốn chuẩn bị danh sách tên viết tắt lần tới. Hôm sau, Katō bàn giao lúc trưa, Duy nhận ca chiều. Việc chưa xong ghi đang xác nhận, việc gấp báo Katō trong ngày. Chiều muộn hai người xem ai trực ngày mai.
 
 **Tình huống:** Chừa lại một mục đang đợi khách
 **Nhật:** 公開の作業は終わりましたが、先方の担当者が新しい画面を開けるか、一件返事を待っています。その項目だけは残しておきたいです。
@@ -368,7 +348,7 @@
 - Hẹn 12h10 ở cửa căng tin
 - Báo dị ứng tôm, hỏi dầu và dụng cụ
 
-**Lời kể:** Khi Mori hỏi uống bia không, Duy xin đồ không cồn và chọn trà ô long để nâng ly, Mori chọn uống cùng loại. Khi chị mời nếm rượu lần nữa, anh nhắc đã quyết định không uống, mời chị đừng rót, và vẫn nâng ly bằng trà. Mori mời cả bàn dùng đồ uống tự chọn. Khi được rủ đi tăng hai, Duy nói mai dậy sớm, chào Seki trước khi về và nhờ Mori gửi lời chào mọi người. Muốn nghe tiếp chuyện của chị, anh đề nghị ăn trưa tuần sau. Mori rảnh trưa thứ Tư, hai người hẹn mười hai giờ mười ở cửa căng tin để nói về phần chị mới nhận. Khi gọi món, Duy báo dị ứng tôm, hỏi nước sốt, nước dùng và nếu có món không dùng tôm thì hỏi cả dầu và dụng cụ dùng chung. Anh đợi phần bếp xác nhận được và bỏ món nếu vẫn còn điều chưa rõ.
+**Lời kể:** Duy chọn trà ô long để nâng ly, Mori uống cùng loại. Khi được mời nếm rượu, Duy nhắc đã quyết định không uống và chị không cần rót. Mori mời mọi người dùng đồ uống tự chọn. Duy xin thôi tăng hai vì mai dậy sớm, hẹn cảm ơn Seki trước khi về và nhờ Mori gửi lời chào. Anh muốn nghe tiếp chuyện, Mori rảnh trưa thứ Tư tuần sau. Họ hẹn gặp lúc mười hai giờ mười ở cửa căng tin để nói về phần Mori mới nhận. Khi gọi món, Duy báo dị ứng tôm và hỏi cả sốt, nước dùng. Nếu có món khác thì hỏi xem có dùng chung dầu hay dụng cụ với món tôm không. Anh chờ điều bếp xác nhận được và bỏ món nếu vẫn còn điểm chưa rõ.
 
 **Tình huống:** Chọn đồ uống không cồn để nâng ly
 **Nhật:** ウーロン茶をお願いします。乾杯もそれでご一緒します。
@@ -391,15 +371,15 @@
 - Sáng sau chuyển sơ đồ đúng hẹn
 - Làm rõ lần sau chưa chọn quán
 
-**Lời kể:** Tàu trễ, Duy báo Seki có thể tới khoảng bảy giờ hai mươi tối. Cả bàn đã nâng ly và đang nghe lời chào, nên anh nhắn rồi đợi ở lối vào cho tới khi chị ra và dẫn qua cửa bên. Nếu bảng chỗ thiếu tên, Duy nhắc đã báo dự khoảng ba giờ chiều hôm qua và hỏi có nên đợi ở cửa. Seki kiểm thấy tổng đã tính anh, chỉ bảng thiếu tên, rồi dẫn anh đến ghế trống bàn B. Khi xin về sớm vì sáng mai có lịch, Duy cảm ơn Seki đã giới thiệu Fukui và hứa mai mang sơ đồ. Câu lúc chào về là nói vui lần sau chọn quán này. Hôm sau anh mang đúng sơ đồ từ cửa đông ga đến lối vào mặt đường để phân biệt hai lối. Seki sẽ xem trước để cân nhắc dùng tham khảo. Khi chị tưởng lần tới đã chọn quán, Duy nói câu ở tiệc là đùa và anh chưa đặt. Hai người sẽ xác nhận số người, mục đích rồi trao đổi với người phụ trách buổi tới.
+**Lời kể:** Tàu trễ, Duy dự kiến tới lúc bảy giờ hai mươi tối. Cả bàn đang nghe lời chào sau khi nâng ly, nên anh nhắn rồi đợi ở lối vào. Seki đón sau phần chào và dẫn qua cửa bên. Khi bảng chỗ thiếu tên, anh nhắc đã báo dự khoảng ba giờ chiều qua. Seki kiểm thấy tổng đã tính Duy, rồi dẫn anh vào ghế trống bàn B. Khi xin về sớm vì sáng mai có lịch, Duy cảm ơn chị đã giới thiệu Fukui và hứa mang sơ đồ. Anh nói vui lần sau chọn luôn quán này. Sáng sau anh mang sơ đồ từ cửa đông ga đến lối vào mặt đường để phân biệt hai lối. Seki sẽ xem trước và cân nhắc dùng tham khảo. Khi chị tưởng đã chốt quán, Duy giải thích đó là câu đùa và mình chưa đặt. Lần tới sẽ xác nhận số người và mục đích rồi hỏi người phụ trách.
 
 **Tình huống:** Báo giờ tới dự kiến và hỏi buổi tiệc đã tới đâu
 **Nhật:** 電車が少し遅れています。お店に着くのは１９時２０分ごろになりそうです。もう何か始まっていますか。
 **Việt:** Tàu trễ một chút. Có lẽ tôi đến quán khoảng 7 giờ 20 tối. Mọi người đã bắt đầu phần nào chưa ạ?
 
-**Tình huống:** Nhờ Seki kiểm khi bảng chỗ thiếu tên
-**Nhật:** 入口の席表にドゥイの名前が見当たりません。昨日、参加できるとお伝えしたんですが、確認していただけますか。
-**Việt:** Trên bảng chỗ ngồi ở cửa tôi chưa thấy tên Duy. Hôm qua tôi có báo tham gia được, chị kiểm lại giúp tôi nhé?
+**Tình huống:** Sáng sau mang sơ đồ đúng như đã hẹn
+**Nhật:** 昨日はお世話になりました。福井さんとお話しできてよかったです。お約束していた、駅からお店までの地図を持ってきました。
+**Việt:** Cảm ơn chị về hôm qua ạ. Tôi vui vì nói chuyện được với anh Fukui. Tôi mang sơ đồ từ ga tới quán như đã hứa.
 
 **Tình huống:** Làm rõ câu nói đùa ở buổi tiệc
 **Nhật:** いえ、昨日の「次もここで決まり」は冗談でした。紛らわしい言い方でしたね。まだお店は決めていません。

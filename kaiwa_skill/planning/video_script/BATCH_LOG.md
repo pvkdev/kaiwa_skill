@@ -80,14 +80,14 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | S-059 | Sub Sơ | reviewed | 34 | 3049 | 0 |
 | S-060 | Sub Sơ | reviewed | 37 | 3033 | 1 |
 | S-061 | Sub Sơ | reviewed | 26 | 2498 | 1 |
-| S-062 | Sub Sơ | checked | 28 | 2614 | 0 |
+| S-062 | Sub Sơ | reviewed | 28 | 2608 | 1 |
 | S-063 | Sub Sơ | reviewed | 33 | 2551 | 0 |
-| sj-so-15 | Sub Sơ | checked | 31 | 1638 | 0 |
-| S-064 | Sub Sơ | checked | 36 | 2871 | 0 |
-| S-065 | Sub Sơ | checked | 33 | 2973 | 0 |
-| S-066 | Sub Sơ | chờ | — | — | 0 |
-| S-067 | Sub Sơ | chờ | — | — | 0 |
-| S-068 | Sub Sơ | chờ | — | — | 0 |
+| sj-so-15 | Sub Sơ | reviewed | 31 | 1644 | 1 |
+| S-064 | Sub Sơ | reviewed | 36 | 2871 | 0 |
+| S-065 | Sub Sơ | reviewed | 33 | 2973 | 0 |
+| S-066 | Sub Sơ | checked | 29 | 2835 | 0 |
+| S-067 | Sub Sơ | checked | 43 | 3521 | 0 |
+| S-068 | Sub Sơ | checked | 35 | 2899 | 0 |
 | S-069 | Sub Sơ | chờ | — | — | 0 |
 | sj-so-16 | Sub Sơ | chờ | — | — | 0 |
 | S-070 | Sub Sơ | chờ | — | — | 0 |
@@ -246,11 +246,11 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | T-114 | Sub Trung | reviewed | 26 | 3029 | 1 |
 | T-115 | Root | reviewed | 26 | 3088 | 0 |
 | sj-trung-29 | Sub Trung | reviewed | 28 | 1390 | 0 |
-| T-116 | Root | draft | — | — | 0 |
+| T-116 | Root | reviewed | 41 | 4387 | 1 |
 | T-117 | Sub Trung | reviewed | 41 | 4493 | 1 |
-| T-118 | Root | chờ | — | — | 0 |
+| T-118 | Root | checked | 44 | 4451 | 0 |
 | sj-trung-30 | Sub Trung | reviewed | 20 | 1093 | 0 |
-| T-119 | Root | chờ | — | — | 0 |
+| T-119 | Root | draft | — | — | 0 |
 | T-120 | Sub Trung | reviewed | 31 | 3125 | 0 |
 | T-121 | Root | chờ | — | — | 0 |
 | T-122 | Sub Trung | reviewed | 40 | 3825 | 0 |
@@ -262,25 +262,25 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | sj-trung-32 | Sub Trung | reviewed | 20 | 1153 | 0 |
 | T-127 | Root | chờ | — | — | 0 |
 | T-128 | Sub Trung | reviewed | 41 | 3569 | 0 |
-| T-129 | Root | chờ | — | — | 0 |
-| T-130 | Sub Trung | checked | 32 | 3770 | 0 |
-| T-131 | Root | chờ | — | — | 0 |
+| T-129 | Sub Thượng | checked | 37 | 3729 | 0 |
+| T-130 | Sub Trung | reviewed | 32 | 3779 | 1 |
+| T-131 | Sub Thượng | draft | — | — | 0 |
 | sj-trung-33 | Sub Trung | reviewed | 20 | 1180 | 0 |
-| T-132 | Root | chờ | — | — | 0 |
-| T-133 | Sub Trung | checked | 33 | 3588 | 0 |
-| T-134 | Root | chờ | — | — | 0 |
-| T-135 | Sub Trung | checked | 38 | 4157 | 0 |
-| sj-trung-34 | Root | chờ | — | — | 0 |
-| T-136 | Sub Trung | chờ | — | — | 0 |
-| T-137 | Root | chờ | — | — | 0 |
-| T-138 | Sub Trung | chờ | — | — | 0 |
-| T-139 | Root | chờ | — | — | 0 |
-| sj-trung-35 | Sub Trung | chờ | — | — | 0 |
-| T-140 | Root | chờ | — | — | 0 |
-| T-141 | Sub Trung | chờ | — | — | 0 |
+| T-132 | Sub Thượng | chờ | — | — | 0 |
+| T-133 | Sub Trung | reviewed | 33 | 3588 | 0 |
+| T-134 | Sub Thượng | chờ | — | — | 0 |
+| T-135 | Sub Trung | reviewed | 38 | 4172 | 1 |
+| sj-trung-34 | Sub Thượng | chờ | — | — | 0 |
+| T-136 | Sub Trung | reviewed | 50 | 4187 | 1 |
+| T-137 | Sub Thượng | chờ | — | — | 0 |
+| T-138 | Sub Trung | checked | 32 | 3489 | 0 |
+| T-139 | Sub Thượng | chờ | — | — | 0 |
+| sj-trung-35 | Sub Trung | reviewed | 21 | 1196 | 0 |
+| T-140 | Sub Thượng | chờ | — | — | 0 |
+| T-141 | Sub Trung | checked | 30 | 3515 | 0 |
 | T-147 | Root | chờ | — | — | 0 |
 | T-148 | Sub Trung | chờ | — | — | 0 |
-| T-142 | Root | chờ | — | — | 0 |
+| T-142 | Sub Thượng | chờ | — | — | 0 |
 | sj-trung-36 | Sub Trung | chờ | — | — | 0 |
 | T-143 | Root | chờ | — | — | 0 |
 | T-144 | Sub Trung | chờ | — | — | 0 |
@@ -359,13 +359,13 @@ Mỗi người giữ một mã đang viết. Hàng đợi từng người theo t
 | H-057 | Sub Thượng | reviewed | 37 | 3772 | 1 |
 | H-058 | Sub Thượng | reviewed | 43 | 4234 | 0 |
 | H-059 | Sub Thượng | reviewed | 38 | 3871 | 0 |
-| H-060 | Sub Thượng | checked | 40 | 4261 | 0 |
+| H-060 | Sub Thượng | reviewed | 40 | 4354 | 1 |
 | sj-thuong-17 | Sub Thượng | reviewed | 21 | 1431 | 0 |
 | H-061 | Sub Thượng | reviewed | 42 | 4254 | 0 |
 | H-062 | Sub Thượng | reviewed | 35 | 3571 | 0 |
-| H-063 | Sub Thượng | checked | 41 | 4101 | 0 |
+| H-063 | Sub Thượng | reviewed | 41 | 4101 | 0 |
 | sj-thuong-18 | Sub Thượng | reviewed | 29 | 1439 | 0 |
-| H-064 | Sub Thượng | draft | — | — | 0 |
+| H-064 | Sub Thượng | reviewed | 44 | 4489 | 2 |
 
 ## Cần chủ dự án quyết
 
