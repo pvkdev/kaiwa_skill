@@ -35,6 +35,7 @@ Từ gốc repo, `py -X utf8 .agents/skills/kaiwa-video-script/scripts/video.py 
 - `mark <mã> reviewed|needs_fix|blocked --note "…"`: người rà ghi kết quả.
 - `queue [--next n] [--level Sơ|Trung|Thượng] [--kind chu_de|chuyen_de]`: chặng có bài giảng đã duyệt mà chưa có kịch bản, theo thứ tự V10.
 - `status`: đếm theo loại và trạng thái.
+- `site`: dựng lại dữ liệu cho trang làm việc `kaiwa_skill/planning/video_script/HuongDan.html` (tương đương trang của bunpou_skill: danh sách theo tab, 4 bước làm video, nút copy). `check` và `mark` tự cập nhật dữ liệu của chặng vừa đổi, nên thường không cần chạy; chạy khi sửa tay kịch bản, `series.json` hay guide. Dữ liệu sinh ở `bai/_index.js` và `bai/<mã>/_phu/data.js`, không sửa tay. Hướng dẫn cho người làm video: `kaiwa_skill/planning/video_script/HUONG_DAN_SU_DUNG.md`.
 
 ## Cấu trúc kịch bản
 

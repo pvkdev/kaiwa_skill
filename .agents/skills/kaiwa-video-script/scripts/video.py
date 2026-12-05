@@ -6,10 +6,12 @@ Từ gốc repo:
   py -X utf8 .agents/skills/kaiwa-video-script/scripts/video.py check T-002
   py -X utf8 .agents/skills/kaiwa-video-script/scripts/video.py queue --next 6
   py -X utf8 .agents/skills/kaiwa-video-script/scripts/video.py status
+  py -X utf8 .agents/skills/kaiwa-video-script/scripts/video.py site     # dựng lại dữ liệu trang HuongDan.html
 
 build: đọc bài giảng (chủ đề hoặc chuyên đề), dựng khung KichBan_<mã>.md với mọi câu Nhật/Việt điền sẵn
        và các chỗ {{…}} để người viết điền. Không ghi đè kịch bản đã có, trừ khi --force.
 check: kiểm kịch bản đối chiếu bài giảng; khi không còn lỗi thì sinh TuyChinh_<mã>.txt.
+check và mark tự cập nhật dữ liệu trang HuongDan.html (kaiwa_skill/planning/video_script/).
 Script chỉ kiểm định dạng và truy vết, không nghiệm thu chất lượng giảng.
 """
 import argparse
@@ -662,9 +664,26 @@ def cmd_check(code):
     meta["check"] = {"ja": info["ja"], "words": info["words"], "warnings": len(W)}
     write_json(d / "_phu" / "meta.json", meta)
     print(f"ĐẠT · {len(W)} cảnh báo · đã sinh {rel(d / f'TuyChinh_{code}.txt')} ({len(tc)} ký tự)")
+    refresh_site(code)
     if len(tc) > 4500:
         print("CẢNH BÁO  tùy chỉnh dài; nếu NotebookLM báo quá dài, bỏ khối CHỮ TRÊN MÀN HÌNH (đã có trong guide)")
     return 0
+
+
+def refresh_site(code=None):
+    """Cập nhật dữ liệu trang HuongDan.html (không làm hỏng lệnh gọi nếu lỗi). Bỏ qua khi chạy ở thư mục xuất riêng."""
+    if os.environ.get("KAIWA_VIDEO_DIR"):
+        return
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import build_site
+        if code:
+            build_site.refresh(code)
+        else:
+            n = build_site.build_all()
+            print(f"Đã dựng dữ liệu HuongDan.html – {n} chặng. Bấm F5 trang để xem.")
+    except Exception as e:
+        print(f"CẢNH BÁO  chưa cập nhật được HuongDan.html: {e}")
 
 
 def cmd_mark(code, state, note):
@@ -681,6 +700,7 @@ def cmd_mark(code, state, note):
                                            "state": state, "note": note or ""})
     write_json(mp, meta)
     print(f"{code}: {state}")
+    refresh_site(code)
 
 
 def cmd_queue(n, level=None, kind=None):
@@ -733,6 +753,7 @@ def main():
     q.add_argument("--level")
     q.add_argument("--kind", choices=["chu_de", "chuyen_de"])
     sub.add_parser("status")
+    sub.add_parser("site")
     a = ap.parse_args()
     if a.cmd == "build":
         cmd_build(a.code, a.force, a.allow_unapproved)
@@ -742,6 +763,8 @@ def main():
         cmd_mark(a.code, a.state, a.note)
     elif a.cmd == "queue":
         cmd_queue(a.next, a.level, a.kind)
+    elif a.cmd == "site":
+        refresh_site()
     else:
         cmd_status()
 
